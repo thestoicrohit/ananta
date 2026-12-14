@@ -1,0 +1,47 @@
+{
+  "_comment": "Curated cinematic tours for Story Mode. Each tour is an ordered list of existing node ids; the player flies the camera to each in turn and narrates that node's own (cited) description — it never invents text. Titles/subtitles are editorial framing only. Unknown ids are skipped safely.",
+  "tours": [
+    {
+      "id": "creation",
+      "title": "The Dawn of Creation",
+      "subtitle": "From the causal waters, a universe is born",
+      "icon": "✦",
+      "nodes": ["maha-vishnu", "causal-ocean", "ananta-shesha", "brahma", "multiverse", "mount-meru"]
+    },
+    {
+      "id": "churning",
+      "title": "The Churning of the Ocean",
+      "subtitle": "Devas and asuras churn the sea of milk for the nectar of immortality",
+      "icon": "🌊",
+      "nodes": ["samudra-manthan", "mandara", "vasuki", "kurma", "dhanvantari", "lakshmi", "mohini"]
+    },
+    {
+      "id": "dashavatara",
+      "title": "The Ten Descents",
+      "subtitle": "Viṣṇu steps into the world, age after age, to restore dharma",
+      "icon": "🪷",
+      "nodes": ["matsya", "kurma", "varaha", "narasimha", "vamana", "parashurama", "rama", "krishna", "buddha", "kalki"]
+    },
+    {
+      "id": "ramayana",
+      "title": "The Rāmāyaṇa",
+      "subtitle": "The exile of Rāma, the loss of Sītā, and the war for her return",
+      "icon": "🏹",
+      "nodes": ["rama", "sita", "lakshmana", "hanuman", "jatayu", "sugriva", "ravana", "kumbhakarna", "setu-bandhana"]
+    },
+    {
+      "id": "mahabharata",
+      "title": "The Mahābhārata",
+      "subtitle": "Kin against kin on the field of Kurukṣetra, and the song that steadied Arjuna",
+      "icon": "⚔",
+      "nodes": ["krishna", "arjuna", "bhishma", "karna", "drona", "draupadi", "abhimanyu", "kurukshetra-war", "bhagavad-gita", "kurukshetra"]
+    },
+    {
+      "id": "shakti",
+      "title": "The Great Goddess",
+      "subtitle": "The Mother's power — slayer of demons, the fierce and the serene",
+      "icon": "🔱",
+      "nodes": ["devi", "durga", "mahishasura-mardini", "kali", "chhinnamasta", "saptamatrika", "parvati"]
+    }
+  ]
+}

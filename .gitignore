@@ -1,0 +1,20 @@
+# staging / scratch (not part of the app)
+assets/art_staging/
+
+# local zip checkpoints — large, not part of the app (keep them off GitHub)
+satmos_snapshots/
+*.zip
+
+# stray / generated files not part of the app
+Gemini_Generated_Image_2il3362il3362il3.png
+ananta-constellation.png
+
+# Claude Code tool config (local, not part of the app)
+.claude/
+
+# OS cruft
+Thumbs.db
+.DS_Store
+
+# local-only editor/tool state
+.claude/settings.local.json

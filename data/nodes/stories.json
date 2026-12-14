@@ -1,0 +1,211 @@
+{
+  "_comment": "Event nodes. Every story MUST carry tellings[] (SCHEMA.md §4) — parallel cited versions shown side by side rather than flattened (spec §5, §10). tag each telling puranic|folk|regional. 'creation-sequence' is the opening scene / first vertical slice (spec §2, §13).",
+  "nodes": [
+    {
+      "id": "creation-sequence",
+      "type": "story",
+      "name": "The Creation Sequence",
+      "aliases": ["Sṛṣṭi", "The birth of Brahmā", "The navel-lotus creation"],
+      "epithets": ["The opening scene"],
+      "tradition": ["vaishnava", "shaiva"],
+      "yuga": "satya-yuga",
+      "place": "causal-ocean",
+      "tier": null,
+      "description": "The primordial scene: Mahā-Viṣṇu reclines on Ananta-Śeṣa upon the causal waters, Lakṣmī at his feet; a lotus rises from his navel, and upon it four-faced Brahmā is born. From here the universe is created. The scriptures tell this with notable differences — chiefly over who originates whom — which this project shows in parallel rather than reconciling.",
+      "sources": ["BhP:3.8", "BhP:2.9", "ViP:1.2"],
+      "media": { "image": "assets/hero-creation.png", "thumb": null },
+      "tags": ["creation", "opening-scene", "vertical-slice"],
+      "tellings": [
+        {
+          "label": "Bhāgavata / Vāyu Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "Viṣṇu reclines in yoga-nidrā on the causal waters. A lotus springs from his navel and on it Brahmā is born. Bewildered and seeing only water, Brahmā enters the lotus-stalk seeking its source; unable to find the end even after long searching, he returns, sits in meditation, and through tapas hears the syllables 'ta-pa' and receives the vision of Viṣṇu in Vaikuṇṭha, who grants him the knowledge and power to create.",
+          "sources": ["BhP:3.8.10-33", "BhP:3.9", "VaP:1"],
+          "verify": true,
+          "_verifyNote": "BhP 3.8–3.9 is the core locus (Maitreya's account to Vidura). Vāyu Purāṇa parallel cited to book only — confirm chapter."
+        },
+        {
+          "label": "Bhāgavata — Catuḥślokī (2.9)",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "In the account Śuka gives Parīkṣit, after his austerity Brahmā is shown Vaikuṇṭha and Viṣṇu teaches him the four seed-verses of the Bhāgavata (the Catuḥślokī), on which all creation is to be founded.",
+          "sources": ["BhP:2.9.30-36"],
+          "verify": true,
+          "_verifyNote": "Catuḥślokī is traditionally BhP 2.9.33-36; confirm exact verse span."
+        },
+        {
+          "label": "Śiva Purāṇa (I) — Śiva arrives",
+          "tradition": ["shaiva"],
+          "tag": "puranic",
+          "summary": "As Brahmā is seated on the navel-lotus, Śiva appears so swiftly that the tidal waves of the causal ocean shower over him. The question 'Who speaks from the navel-lotus?' frames the Śaiva meeting of the gods, establishing Śiva's presence at the very origin.",
+          "sources": ["SiP:Rudra.Srishti"],
+          "verify": true,
+          "_verifyNote": "Rudra Saṁhitā, Sṛṣṭi Khaṇḍa — confirm chapter/verse. Paraphrased from spec §5."
+        },
+        {
+          "label": "Śiva Purāṇa (II) — Brahmā from Śiva",
+          "tradition": ["shaiva"],
+          "tag": "puranic",
+          "summary": "In the Śaiva telling, Brahmā is first produced by Śiva from his right limb and only then placed upon the navel-lotus as Śiva's māyā. Here the supreme origin is Śiva, and the Vaiṣṇava navel-lotus scene is reframed as occurring within Śiva's will. From this branch 'how life forms' unfolds: Brahmā's mind-born sons (the Saptarṣi, Nārada, the Kumāras, Dakṣa), the Prajāpatis, and the Manus and Manvantaras.",
+          "sources": ["SiP:Rudra.Srishti"],
+          "verify": true,
+          "_verifyNote": "Śaiva reversal of origin — confirm precise Rudra Saṁhitā locus."
+        },
+        {
+          "label": "Viṣṇu Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "The Viṣṇu Purāṇa frames creation as Viṣṇu (as Brahmā, the rajas aspect) bringing forth the cosmos out of pradhāna (primal matter) through the agitation of the three guṇas, giving a more cosmological, less narrative account of the same origin.",
+          "sources": ["ViP:1.2"],
+          "verify": true,
+          "_verifyNote": "ViP Book 1 Ch 2 (the pradhāna / guṇa creation). Confirm verse span."
+        }
+      ]
+    },
+    {
+      "id": "samudra-manthan",
+      "type": "story",
+      "name": "Samudra Manthan",
+      "aliases": ["The Churning of the Ocean of Milk", "Kṣīra-sāgara-manthana", "Amṛta-manthana"],
+      "epithets": ["The churning for nectar"],
+      "tradition": ["vaishnava", "pan-hindu"],
+      "yuga": "satya-yuga",
+      "place": null,
+      "tier": null,
+      "description": "Devas and asuras, weakened by Durvāsa's curse, together churn the ocean of milk for the nectar of immortality (amṛta). Mount Mandara is the churning rod and Vāsuki the rope; Viṣṇu as Kūrma (the tortoise) supports the sinking mountain on his back. The churning yields many treasures — including the goddess Lakṣmī, who emerges and chooses Viṣṇu — and first the deadly poison Hālāhala, which Śiva drinks to save creation. Viṣṇu finally takes the form of the enchantress Mohinī to recover the nectar from the asuras.",
+      "sources": ["BhP:8.5-8.9", "ViP:1.9"],
+      "tags": ["creation", "manthana", "churning"],
+      "tellings": [
+        {
+          "label": "Bhāgavata Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "The full churning narrative across Canto 8: the pact of devas and asuras, Kūrma bearing Mandara, the emergence of Hālāhala (drunk by Śiva), of Lakṣmī who garlands Viṣṇu, of Dhanvantari with the amṛta, and of Mohinī who secures the nectar for the devas.",
+          "sources": ["BhP:8.5", "BhP:8.6", "BhP:8.7", "BhP:8.8", "BhP:8.9"],
+          "verify": true,
+          "_verifyNote": "Canto 8 chapters 5-12 cover the broader arc; the core churning is 8.6-8.9. Confirm chapter boundaries for display."
+        }
+      ]
+    },
+
+    {
+      "id": "prajapati-creation",
+      "type": "story",
+      "name": "How Life Forms — the Prajāpati Creation",
+      "aliases": ["The secondary creation", "The peopling of the worlds"],
+      "epithets": ["From Brahmā, all beings"],
+      "tradition": ["pan-hindu"],
+      "yuga": "satya-yuga",
+      "place": "satyaloka",
+      "tier": null,
+      "description": "Having received the power to create, Brahmā brings forth the lineages of living beings: first the mind-born sages (the Kumāras, Nārada, the Saptarṣi), then the Prajāpatis led by Dakṣa, whose daughters become the mothers of gods, asuras, nāgas, beasts and birds; and the Manus, each of whom rules an age (manvantara). This is the branch 'how life forms' that follows the Creation sequence.",
+      "sources": ["BhP:3.12", "BhP:3.20", "Manu:1"],
+      "tags": ["creation", "genealogy"],
+      "tellings": [
+        {
+          "label": "Bhāgavata Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "Brahmā creates from his mind the four Kumāras, then the sages and Prajāpatis (Marīci, Atri, Aṅgiras, Pulastya, Pulaha, Kratu, Bhṛgu, Vasiṣṭha, Dakṣa, Nārada), and from his body the first man and woman, Svāyambhuva Manu and Śatarūpā. Through Dakṣa's daughters and Kaśyapa, the gods, asuras and all species descend.",
+          "sources": ["BhP:3.12", "BhP:3.20", "BhP:6.6"],
+          "verify": true,
+          "_verifyNote": "Mind-born sons: BhP 3.12; Kaśyapa's progeny: BhP 6.6. Confirm verse spans."
+        },
+        {
+          "label": "Manusmṛti",
+          "tradition": ["pan-hindu"],
+          "tag": "puranic",
+          "summary": "Manu's account: the self-existent Lord brings forth the waters and the cosmic egg, is born as Brahmā, and from him issue the great sages, the Prajāpatis, the Manus and the ordered classes of beings, along with time and the yugas.",
+          "sources": ["Manu:1.5-1.59"],
+          "verify": true,
+          "_verifyNote": "Manusmṛti Ch 1 creation account; confirm verse range."
+        }
+      ]
+    },
+    {
+      "id": "daksha-yajna",
+      "type": "story",
+      "name": "Dakṣa's Sacrifice",
+      "aliases": ["Dakṣa Yajña", "The self-immolation of Satī"],
+      "epithets": ["The slight against Śiva"],
+      "tradition": ["shaiva", "shakta"],
+      "yuga": "satya-yuga",
+      "place": null,
+      "tier": null,
+      "description": "The Prajāpati Dakṣa holds a great sacrifice but pointedly excludes his son-in-law Śiva. His daughter Satī, unable to bear the insult to her lord, casts her body into the sacrificial fire. In grief and wrath Śiva creates the fierce Vīrabhadra, who destroys the sacrifice and beheads Dakṣa — later restored with a goat's head. Satī is reborn as Pārvatī.",
+      "sources": ["BhP:4.2", "BhP:4.4", "BhP:4.7"],
+      "tags": ["shaiva", "shakti"],
+      "tellings": [
+        {
+          "label": "Bhāgavata Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "Dakṣa curses Śiva and omits him from the yajña; Satī immolates herself in yogic fire; Śiva's wrath looses Vīrabhadra and the gaṇas, who wreck the sacrifice and behead Dakṣa, who is afterward revived with a goat's head when Śiva relents.",
+          "sources": ["BhP:4.2-4.7"],
+          "verify": true,
+          "_verifyNote": "BhP Canto 4, chapters 2-7. Confirm chapter boundaries."
+        },
+        {
+          "label": "Śiva Purāṇa",
+          "tradition": ["shaiva"],
+          "tag": "puranic",
+          "summary": "The Śaiva telling emphasises Satī as the Goddess choosing to leave her body, and Vīrabhadra and Bhadrakālī as emanations of Śiva's fury; it leads into Satī's rebirth as Pārvatī and her winning of Śiva.",
+          "sources": ["SiP:Rudra.Sati"],
+          "verify": true,
+          "_verifyNote": "Śiva Purāṇa, Rudra Saṁhitā, Satī Khaṇḍa; confirm chapters."
+        }
+      ]
+    },
+    {
+      "id": "gajendra-moksha",
+      "type": "story",
+      "name": "The Liberation of Gajendra",
+      "aliases": ["Gajendra Mokṣa"],
+      "epithets": ["The elephant's cry"],
+      "tradition": ["vaishnava"],
+      "yuga": null,
+      "place": null,
+      "tier": null,
+      "description": "The elephant-king Gajendra, seized by a crocodile at a lake and struggling for a thousand years, at last surrenders and cries out to the Supreme. Viṣṇu rushes on Garuḍa and frees him with the Sudarśana cakra — the paradigm of grace answering helpless surrender (śaraṇāgati).",
+      "sources": ["BhP:8.2", "BhP:8.3", "BhP:8.4"],
+      "tags": ["bhakti", "grace"],
+      "tellings": [
+        {
+          "label": "Bhāgavata Purāṇa",
+          "tradition": ["vaishnava"],
+          "tag": "puranic",
+          "summary": "Gajendra, once a king, offers a lotus and a prayer of total surrender; Viṣṇu appears instantly, slays the crocodile (a cursed gandharva) and lifts the elephant from the water, granting him liberation.",
+          "sources": ["BhP:8.2-8.4"],
+          "verify": true,
+          "_verifyNote": "BhP Canto 8, chapters 2-4. Confirm."
+        }
+      ]
+    },
+    {
+      "id": "mahishasura-mardini",
+      "type": "story",
+      "name": "Durgā Slays Mahiṣāsura",
+      "aliases": ["Mahiṣāsura Mardinī", "The victory of the Goddess"],
+      "epithets": ["What no god could do"],
+      "tradition": ["shakta"],
+      "yuga": "satya-yuga",
+      "place": null,
+      "tier": null,
+      "description": "The buffalo-demon Mahiṣāsura, granted that no man or god may kill him, conquers heaven and drives out the Devas. Their combined energies (tejas) blaze forth and take form as the warrior Goddess Durgā, armed by every god; after a great battle she slays Mahiṣa — the central myth of the Śākta tradition.",
+      "sources": ["MkP:DM.2", "MkP:DM.3"],
+      "tags": ["shakti", "devi-core"],
+      "tellings": [
+        {
+          "label": "Devī Māhātmya (Mārkaṇḍeya Purāṇa)",
+          "tradition": ["shakta"],
+          "tag": "puranic",
+          "summary": "The Devī Māhātmya recounts how the gods' pooled radiance becomes Durgā, who receives each god's weapon, rides a lion, and after a titanic duel beheads Mahiṣāsura as he shifts between buffalo and man — establishing the Goddess as the supreme power.",
+          "sources": ["MkP:DM.2-DM.4"],
+          "verify": true,
+          "_verifyNote": "Devī Māhātmya chapters 2-4 (Madhyama Caritra). Confirm chapter numbering."
+        }
+      ]
+    }
+  ]
+}

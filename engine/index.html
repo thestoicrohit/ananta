@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ānanta — Sanātana Cosmos</title>
+  <meta name="description" content="An interactive, zoomable map of Hindu cosmology, scripture, deities and the stories that bind them — a cited knowledge graph rendered as a living multiverse of orbiting universes." />
+  <meta name="theme-color" content="#0b1224" />
+  <!-- social preview (Open Graph + Twitter). NOTE: for crawlers, set og:image/og:url to the
+       FULL absolute URL once the deploy domain is known — relative paths may not be fetched. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ānanta — Sanātana Cosmos, a living map of Hindu cosmology" />
+  <meta property="og:description" content="Zoom through eight universes of deities, epics, sages and sacred places — an interactive, cited knowledge graph of the Sanātana cosmos." />
+  <meta property="og:image" content="../assets/hero-creation.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ānanta — Sanātana Cosmos, a living map of Hindu cosmology" />
+  <meta name="twitter:description" content="Zoom through eight universes of deities, epics, sages and sacred places — an interactive, cited knowledge graph." />
+  <meta name="twitter:image" content="../assets/hero-creation.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b1224'/><circle cx='16' cy='16' r='10.5' fill='none' stroke='%23e8c07d' stroke-opacity='0.45' stroke-width='1'/><circle cx='16' cy='16' r='6.5' fill='none' stroke='%23e8c07d' stroke-opacity='0.8' stroke-width='1'/><circle cx='16' cy='16' r='2.6' fill='%23e8c07d'/></svg>" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Ānanta" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="css/app.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="intro-active">
+  <canvas id="stage"></canvas>
+  <canvas id="stage3d" class="stage3d"></canvas>
+  <div id="tip3d" class="tip3d"></div>
+
+  <section id="intro" class="intro" aria-label="Opening — the Creation">
+    <div class="hero-wrap">
+      <img class="hero-img" src="../assets/hero-creation.png" alt="Mahā-Viṣṇu reclining on Ananta-Śeṣa at the dawn of creation" />
+    </div>
+    <div class="sun-glow"></div>
+    <div class="intro-veil"></div>
+    <div class="intro-content">
+      <div class="intro-kicker">The dawn of creation</div>
+      <h1 class="intro-title">Ānanta</h1>
+      <div class="intro-wordmark">Sanātana&nbsp;Cosmos</div>
+      <p class="intro-sub">Mahā-Viṣṇu reclines on Ananta-Śeṣa — the endless one — upon the causal waters; from the lotus of his navel, a universe is born.</p>
+      <button class="enter-hint" id="enter">
+        <span>Scroll to enter the cosmos</span>
+        <span class="chev">⌄</span>
+      </button>
+    </div>
+  </section>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">॥</span>
+      <span class="brand-text">
+        <span class="brand-name">Ānanta</span>
+        <span class="brand-sub">Sanātana Cosmos</span>
+      </span>
+    </div>
+
+    <div class="searchbox">
+      <input id="search" type="text" placeholder="Search — Narasiṁha, Bhāgavata, Kurukṣetra…" autocomplete="off" />
+      <div id="results" class="results"></div>
+    </div>
+
+    <nav class="views">
+      <button data-view="cosmos" class="on">Cosmos</button>
+      <button data-view="network">Network</button>
+      <button data-view="timeline">Timeline</button>
+      <button data-view="3d">3D</button>
+    </nav>
+
+    <div id="filters" class="filters"></div>
+
+    <div id="utility" class="utility"></div>
+  </header>
+
+  <div class="crumbbar">
+    <button id="back" class="back" title="Back">‹</button>
+    <div id="breadcrumb" class="breadcrumb"></div>
+  </div>
+
+  <aside id="panel" class="panel"></aside>
+
+  <div id="legend" class="legend"></div>
+
+  <div id="ask" class="ask">
+    <div id="ask-answer" class="ask-answer"></div>
+    <form id="ask-form" class="ask-form">
+      <span class="ask-spark">✦</span>
+      <input id="ask-input" class="ask-input" type="text" autocomplete="off"
+        placeholder="Ask the cosmos — e.g. how is Śiva connected to the churning?" />
+      <button id="ask-send" class="ask-send" type="submit">Ask</button>
+    </form>
+  </div>
+
+  <div id="deeptime" class="deeptime"></div>
+
+  <div id="status" class="status">Loading the cosmos…</div>
+
+  <script type="module" src="js/app.js"></script>
+  <script>
+    // register the offline service worker (install it as an app; works with no connection)
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

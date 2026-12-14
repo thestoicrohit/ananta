@@ -1,0 +1,57 @@
+{
+  "_comment": "The four ages (spec §8) — the timeline spine from myth into history. durationYears are the traditional figures (divine-scaled), from BhP Canto 3.11 / Manusmṛti 1. A mahāyuga = 4,320,000 human years.",
+  "nodes": [
+    {
+      "id": "satya-yuga",
+      "type": "yuga",
+      "name": "Satya Yuga",
+      "aliases": ["Kṛta Yuga", "Krita Yuga", "The age of truth"],
+      "epithets": ["The golden age", "Dharma on four legs"],
+      "tradition": ["pan-hindu"],
+      "tier": null,
+      "description": "The first and longest age, when dharma stands complete on all four legs and truth prevails. Associated with the earlier avatāras (Matsya, Kūrma, Varāha, Narasiṁha, Vāmana).",
+      "sources": ["BhP:3.11.18-19", "MBh:Vana.149"],
+      "tags": ["timeline"],
+      "meta": { "order": 1, "durationYears": 1728000 }
+    },
+    {
+      "id": "treta-yuga",
+      "type": "yuga",
+      "name": "Tretā Yuga",
+      "aliases": ["Treta Yuga"],
+      "epithets": ["Dharma on three legs"],
+      "tradition": ["pan-hindu"],
+      "tier": null,
+      "description": "The second age, when dharma stands on three legs. The age of Rāma; of the rishis Viśvāmitra, Vasiṣṭha, Agastya and Vālmīki; and of Paraśurāma and Vāmana among the avatāras.",
+      "sources": ["BhP:3.11.19", "Ram:Bala.1"],
+      "tags": ["timeline"],
+      "meta": { "order": 2, "durationYears": 1296000 }
+    },
+    {
+      "id": "dvapara-yuga",
+      "type": "yuga",
+      "name": "Dvāpara Yuga",
+      "aliases": ["Dvapara Yuga"],
+      "epithets": ["Dharma on two legs"],
+      "tradition": ["pan-hindu"],
+      "tier": null,
+      "description": "The third age, when dharma stands on two legs. The age of Kṛṣṇa and the Mahābhārata; of Vyāsa, Nārada and Durvāsa. It ends with Kṛṣṇa's departure, which marks the onset of Kali.",
+      "sources": ["BhP:3.11.19", "MBh:Adi.2"],
+      "tags": ["timeline"],
+      "meta": { "order": 3, "durationYears": 864000 }
+    },
+    {
+      "id": "kali-yuga",
+      "type": "yuga",
+      "name": "Kali Yuga",
+      "aliases": ["Kali Yuga", "The dark age"],
+      "epithets": ["Dharma on one leg", "The age of quarrel"],
+      "tradition": ["pan-hindu"],
+      "tier": null,
+      "description": "The fourth and current age, when dharma stands on a single leg. Traditionally dated from Kṛṣṇa's departure; the age of datable history and of the ācāryas (Śaṅkara, Rāmānuja, Madhva, Caitanya). To close with the Kalki avatāra.",
+      "sources": ["BhP:3.11.19", "BhP:12.2"],
+      "tags": ["timeline"],
+      "meta": { "order": 4, "durationYears": 432000 }
+    }
+  ]
+}

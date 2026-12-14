@@ -1,0 +1,145 @@
+{
+  "_comment": "Verse-level scripture text for the reading layer (spec §7, the living library). Keyed by the exact 'ABBREV:locus' citation string used in nodes/edges, so clicking a citation opens the verse. The Sanskrit is public-domain śruti/smṛti; the translations are the project's own plain renderings, not a copyrighted translator's. verify:true asks for a check against a critical edition before this is treated as study-grade. Seed set — expands verse-by-verse over phases.",
+  "verses": {
+    "BG:4.7-8": {
+      "ref": "Bhagavad Gītā 4.7–8",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥७॥\nपरित्राणाय साधूनां विनाशाय च दुष्कृताम्।\nधर्मसंस्थापनार्थाय सम्भवामि युगे युगे॥८॥",
+      "iast": "yadā yadā hi dharmasya glānir bhavati bhārata |\nabhyutthānam adharmasya tadātmānaṁ sṛjāmy aham ||7||\nparitrāṇāya sādhūnāṁ vināśāya ca duṣkṛtām |\ndharma-saṁsthāpanārthāya sambhavāmi yuge yuge ||8||",
+      "translation": "Whenever dharma declines and adharma rises, O Bhārata, then I send forth Myself. For the protection of the good, the destruction of the wicked, and the firm establishing of dharma, I come into being age after age.",
+      "note": "Kṛṣṇa's declaration of his repeated descent (avatāra) — the charter of the Daśāvatāra.",
+      "verify": true
+    },
+    "IsU:1": {
+      "ref": "Īśa Upaniṣad 1",
+      "node": "isha-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥",
+      "iast": "īśāvāsyam idaṁ sarvaṁ yat kiñca jagatyāṁ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam ||",
+      "translation": "All this — whatever moves in this moving world — is pervaded by the Lord. Enjoy through renunciation; do not covet, for whose is wealth?",
+      "note": "The opening verse of the Īśa Upaniṣad.",
+      "verify": true
+    },
+    "ChU:6.8": {
+      "ref": "Chāndogya Upaniṣad 6.8.7",
+      "node": "chandogya-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "स य एषोऽणिमैतदात्म्यमिदं सर्वं तत्सत्यं स आत्मा तत्त्वमसि श्वेतकेतो।",
+      "iast": "sa ya eṣo'ṇimā aitad-ātmyam idaṁ sarvaṁ tat satyaṁ sa ātmā tat tvam asi śvetaketo |",
+      "translation": "That which is the subtle essence — this whole world has it as its Self. That is the Real. That is the Self. That thou art, Śvetaketu.",
+      "note": "The mahāvākya 'tat tvam asi' — Uddālaka's teaching to his son Śvetaketu (6.8.7).",
+      "verify": true
+    },
+    "BrU:1.4": {
+      "ref": "Bṛhadāraṇyaka Upaniṣad 1.4.10",
+      "node": "brihadaranyaka-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "अहं ब्रह्मास्मि।",
+      "iast": "ahaṁ brahmāsmi |",
+      "translation": "I am Brahman.",
+      "note": "The mahāvākya of the Bṛhadāraṇyaka (1.4.10): knowing thus, the sage became the All.",
+      "verify": true
+    },
+    "AitU:3.3": {
+      "ref": "Aitareya Upaniṣad 3.3",
+      "node": "aitareya-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "प्रज्ञानं ब्रह्म।",
+      "iast": "prajñānaṁ brahma |",
+      "translation": "Consciousness is Brahman.",
+      "note": "The mahāvākya of the Aitareya (Ṛgveda tradition).",
+      "verify": true
+    },
+    "ManU:1": {
+      "ref": "Māṇḍūkya Upaniṣad 1",
+      "node": "mandukya-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "ॐ इत्येतदक्षरमिदं सर्वं तस्योपव्याख्यानं भूतं भवद्भविष्यदिति सर्वमोंकार एव।",
+      "iast": "oṁ ity etad akṣaram idaṁ sarvaṁ tasyopavyākhyānaṁ bhūtaṁ bhavad bhaviṣyad iti sarvam oṁkāra eva |",
+      "translation": "Oṁ — this syllable is all this. Its further exposition: all that is past, present, and future is but Oṁ; and whatever is beyond the three times, that too is Oṁ.",
+      "note": "The opening of the Māṇḍūkya, on Oṁ and the states of consciousness.",
+      "verify": true
+    },
+    "TaiU:2.1": {
+      "ref": "Taittirīya Upaniṣad 2.1.1",
+      "node": "taittiriya-upanishad",
+      "tradition": ["advaita", "pan-hindu"],
+      "devanagari": "सत्यं ज्ञानमनन्तं ब्रह्म।",
+      "iast": "satyaṁ jñānam anantaṁ brahma |",
+      "translation": "Brahman is truth, knowledge, the infinite.",
+      "note": "The definition of Brahman from the Brahmānanda Vallī (2.1.1).",
+      "verify": true
+    },
+    "RV:1.1": {
+      "ref": "Ṛgveda 1.1.1",
+      "node": "rig-veda",
+      "tradition": ["pan-hindu"],
+      "devanagari": "अग्निमीळे पुरोहितं यज्ञस्य देवमृत्विजम्।\nहोतारं रत्नधातमम्॥",
+      "iast": "agnim īḷe purohitaṁ yajñasya devam ṛtvijam |\nhotāraṁ ratna-dhātamam ||",
+      "translation": "I praise Agni, the chosen priest, god and minister of the sacrifice, the invoker, most lavish of treasure.",
+      "note": "The very first verse of the Ṛgveda — the opening words of the śruti tradition.",
+      "verify": true
+    },
+    "RV:3.62.10": {
+      "ref": "Ṛgveda 3.62.10 — the Gāyatrī",
+      "node": "rig-veda",
+      "tradition": ["pan-hindu"],
+      "devanagari": "ॐ भूर्भुवः स्वः।\nतत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि।\nधियो यो नः प्रचोदयात्॥",
+      "iast": "oṁ bhūr bhuvaḥ svaḥ |\ntat savitur vareṇyaṁ bhargo devasya dhīmahi |\ndhiyo yo naḥ pracodayāt ||",
+      "translation": "Oṁ. Earth, atmosphere, heaven. May we meditate on the excellent radiance of the god Savitṛ (the Sun); may he inspire our thoughts.",
+      "note": "The Gāyatrī mantra, addressed to Savitṛ — the most venerated verse of the tradition.",
+      "verify": true
+    },
+    "VSN:1": {
+      "ref": "Viṣṇu Sahasranāma 1 (MBh Anuśāsana 149)",
+      "node": "vishnu-sahasranama",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः।\nभूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः॥",
+      "iast": "viśvaṁ viṣṇur vaṣaṭkāro bhūta-bhavya-bhavat-prabhuḥ |\nbhūta-kṛd bhūta-bhṛd bhāvo bhūtātmā bhūta-bhāvanaḥ ||",
+      "translation": "The Universe itself; Viṣṇu the all-pervader; the sacred utterance; lord of what was, what is, and what will be; maker of beings, sustainer of beings, pure Being; the Self of all beings, the nourisher of all beings.",
+      "note": "The first śloka of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.",
+      "verify": true
+    },
+    "DM:5.9": {
+      "ref": "Devī Māhātmya 5 — the 'yā devī' hymn",
+      "node": "devi-mahatmya",
+      "tradition": ["shakta"],
+      "devanagari": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+      "iast": "yā devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā |\nnamas tasyai namas tasyai namas tasyai namo namaḥ ||",
+      "translation": "To the Goddess who abides in all beings in the form of power — to her, to her, to her, salutation upon salutation.",
+      "note": "The refrain of the Tantric hymn in the Devī Māhātmya, saluting the Goddess as consciousness, power, peace and every force in all that is.",
+      "verify": true
+    },
+    "HC:1": {
+      "ref": "Hanumān Cālīsā, opening caupāī",
+      "node": "hanuman-chalisa",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥",
+      "iast": "jaya hanumāna gyāna guna sāgara |\njaya kapīsa tihu loka ujāgara ||",
+      "translation": "Hail Hanumān, ocean of wisdom and virtue; hail lord of the monkeys, illumining the three worlds.",
+      "note": "The first verse of Tulsīdās's forty-verse hymn to Hanumān.",
+      "verify": true
+    },
+    "SL:1": {
+      "ref": "Saundarya Laharī 1",
+      "node": "soundarya-lahari",
+      "tradition": ["shakta", "advaita"],
+      "devanagari": "शिवः शक्त्या युक्तो यदि भवति शक्तः प्रभवितुं\nन चेदेवं देवो न खलु कुशलः स्पन्दितुमपि।",
+      "iast": "śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavituṁ\nna ced evaṁ devo na khalu kuśalaḥ spanditum api |",
+      "translation": "Only when joined with Śakti does Śiva gain the power to create; without her, the god cannot so much as stir.",
+      "note": "The famous opening of the Saundarya Laharī, declaring the inseparability of Śiva and the Goddess.",
+      "verify": true
+    },
+    "STS:1": {
+      "ref": "Śiva Tāṇḍava Stotra 1",
+      "node": "shiva-tandava-stotra",
+      "tradition": ["shaiva"],
+      "devanagari": "जटाटवीगलज्जलप्रवाहपावितस्थले\nगलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।",
+      "iast": "jaṭāṭavī-galaj-jala-pravāha-pāvita-sthale\ngale'valambya lambitāṁ bhujaṅga-tuṅga-mālikām |",
+      "translation": "In the ground hallowed by the torrent of water streaming from the forest of his matted hair, upon his throat hangs a lofty garland of serpents.",
+      "note": "The opening of the hymn ascribed to Rāvaṇa, its thundering meter miming the dance of Śiva.",
+      "verify": true
+    }
+  }
+}

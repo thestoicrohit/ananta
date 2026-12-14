@@ -1,0 +1,1339 @@
+// cosmos.js — the view engine. The cosmos is a DIVINE MANDALA revealed by zoom:
+//   centre      : Mahā-Viṣṇu, the radiant source
+//   ring 1      : the Trimūrti — Brahmā, Viṣṇu, Śiva (all you see at the start)
+//   ring 2      : the great deities, their worlds, the universe-structure, the yugas
+//   ring 3      : the avatāras, the Devas & Navagraha, the 14 lokas, the rishis
+//   ring 4      : the characters and the stories
+//   ring 5      : the whole text library and the sacred places
+// Scroll out and ring after ring opens — "nesting outward endlessly". The whole
+// mandala revolves slowly around the source. Network & Timeline are alternate layouts.
+
+const TYPE_COLOR = {
+  deity: "#e8c07d", avatar: "#d8a657", character: "#c58a63", figure: "#b0a0b8",
+  text: "#7fb0a6", story: "#d98f6d", place: "#86a878", loka: "#6f93a6", yuga: "#b38bc0",
+};
+const TYPE_RADIUS = { deity: 7, avatar: 7, character: 5.5, figure: 5.5, text: 5.5, story: 8, place: 6, loka: 7, yuga: 9 };
+
+// each domain is its own universe within the cosmos, with a signature hue.
+// these colour the sector nebulae, the sub-cosmos sky, and every node's outer halo.
+const DOMAIN_COLOR = {
+  vishnu:  "#4f9fd6", // Nārāyaṇa blue — the preserving waters
+  epic:    "#cf9460", // earthen bronze — the human world of the epics
+  shiva:   "#9fc0cf", // ash and moonlight — the ascetic cool
+  devi:    "#d86a86", // śakti crimson-rose — the Mother's power
+  brahma:  "#e3b24e", // creative gold-saffron — the ordering mind
+  cosmos:  "#8f86d8", // the indigo void — space, the lokas, the churning
+  time:    "#b98bc8", // yuga violet — the turning of the ages
+  library: "#74b2a4", // scripture teal — the living word
+};
+const DOMAIN_LABEL = {
+  vishnu: "Vaiṣṇava", epic: "The Epics", shiva: "Śaiva", devi: "Śākta",
+  brahma: "Sages & Creation", cosmos: "The Cosmos", time: "The Ages", library: "The Library",
+};
+
+// ---------- THE MULTIVERSE ----------
+// Each domain is a separate island-galaxy floating in the void. "The Cosmos"
+// sits at the heart (0,0); the seven other universes orbit it. Every galaxy is
+// a little mandala of its own — a radiant core at centre, members packed into
+// concentric shells that spread across a FULL circle (so nothing crowds), the
+// outer shells resolving into view only as you zoom INTO that universe.
+// Within a galaxy the graph becomes an ORBITAL HIERARCHY: a central sun (the
+// galaxy's chief deity), planets orbiting it (its avatāras, consorts, kin,
+// stories), moons orbiting each planet (their associates), and so on — every
+// body revolving around its own parent, as a solar system nests inside a galaxy.
+const START_SCALE = 0.42;          // opening frame, eased outward to the whole multiverse on enter
+const ISLAND_ORBIT = 2200;         // how far the seven orbiting universes sit from the cosmic centre
+const ORBIT_BY_DEPTH = [0, 440, 170, 82, 48, 30]; // a child's orbit radius around its parent, by depth
+const SUBRING_STEP = 42;           // extra radius for crowded sibling rings
+const ORBIT_GAP = 150;             // target arc-spacing between siblings sharing a parent
+// Keplerian revolution: period grows with radius (ω ∝ r^-1.5), so a body close to
+// its parent laps quickly while a far one crawls — just like planets round a sun.
+const ORBIT_SPEED_K = 0.2;         // tuning constant for angular speed
+const ORBIT_SPEED_MAX = 0.00042;   // cap so the innermost bodies never spin dizzyingly
+// bubble-tree spacing — keeps the top levels (what you see first) clear of overlap
+const DEPTH_MIN_R = [0, 300, 132, 74, 48, 34]; // floor radius of a parent's child-ring, by the children's depth
+const RING_GAP = 22;               // clear space kept between adjacent sibling sub-trees
+const GALAXY_GAP = 300;            // clear space kept between whole universes
+// how much of each child's sub-tree width to reserve. 1 = never-overlap everywhere (very spread);
+// a little under 1 packs the deep, late-revealed leaves tighter so galaxies stay compact & legible.
+const SUBTREE_SPREAD = 0.62;
+// the ring of universes turns very slowly around the cosmic heart (radians/ms of scene-clock);
+// tied to the scene clock, so it stills together with the orbits when you rest on a body.
+const GALAXY_DRIFT = (Math.PI * 2) / (16 * 60 * 1000); // ~one revolution every 16 minutes
+
+// where each universe sits. "cosmos" is the centre; the rest ring evenly around it.
+// hand-tuned so clear gaps (not galaxies) fall under the top header AND the bottom ask-bar
+const ISLAND_ANGLE = {
+  vishnu: -60, library: -10, epic: 40, shiva: 112,
+  devi: 150, brahma: 200, time: 250,
+};
+// the deeper a body sits in the hierarchy, the closer you must zoom to see it;
+// suns and the great deities always shine so every galaxy reads from afar.
+const DEPTH_REVEAL = { 1: 0.4, 2: 0.66, 3: 0.92 };
+const DEPTH_REVEAL_DEEP = 1.15;    // depth 4 and beyond
+const REVEAL_BAND = 0.22;          // zoom-span over which a body fades in
+
+const TRIMURTI = new Set(["vishnu", "shiva", "brahma"]);
+const MAJOR_DEITIES = new Set(["devi", "lakshmi", "parvati", "saraswati", "ganesha", "kartikeya", "indra", "hanuman", "garuda"]);
+const DEITY_WORLDS = new Set(["vaikuntha", "kailasa", "satyaloka", "devi-realm", "svarga"]);
+const STRUCTURE = new Set(["multiverse", "one-universe", "causal-ocean", "ananta-shesha", "trimurti", "navagraha"]);
+
+const VISHNU_DOMAIN = new Set(["vishnu", "lakshmi", "garuda", "hanuman", "vaikuntha", "gajendra-moksha", "sita", "radha"]);
+const SHIVA_DOMAIN = new Set(["shiva", "parvati", "ganesha", "kartikeya", "kailasa", "kama", "daksha-yajna"]);
+const DEVI_DOMAIN = new Set(["devi", "durga", "kali", "devi-realm", "mahishasura-mardini"]);
+const BRAHMA_DOMAIN = new Set(["brahma", "saraswati", "satyaloka", "creation-sequence", "prajapati-creation"]);
+const COSMOS_DOMAIN = new Set([
+  "maha-vishnu", "multiverse", "one-universe", "causal-ocean", "ananta-shesha", "trimurti",
+  "navagraha", "mount-meru", "samudra-manthan",
+  "indra", "agni", "vayu", "varuna", "yama", "kubera", "ashvins",
+  "surya", "chandra", "mangala", "budha", "brihaspati", "shukra", "shani", "rahu", "ketu",
+]);
+// thematic lenses — the nine planetary deities (Navagraha), hub included
+const GRAHAS = new Set(["navagraha", "surya", "chandra", "mangala", "budha", "brihaspati", "shukra", "shani", "rahu", "ketu"]);
+
+const TAU = Math.PI * 2;
+const DEG = Math.PI / 180;
+const lerp = (a, b, t) => a + (b - a) * t;
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+// "#rrggbb" + alpha(0..1) -> "rgba(r,g,b,a)"
+const hexA = (hex, a) => {
+  const h = hex.replace("#", "");
+  const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
+  return `rgba(${r},${g},${b},${a})`;
+};
+// blend two "#rrggbb" colours; t=0 -> a, t=1 -> b
+const mixHex = (a, b, t) => {
+  const pa = a.replace("#", ""), pb = b.replace("#", "");
+  const ch = (s, i) => parseInt(s.slice(i, i + 2), 16);
+  const m = (i) => Math.round(lerp(ch(pa, i), ch(pb, i), t)).toString(16).padStart(2, "0");
+  return `#${m(0)}${m(2)}${m(4)}`;
+};
+
+export class ViewEngine {
+  constructor(canvas, graph, handlers = {}) {
+    this.canvas = canvas;
+    this.ctx = canvas.getContext("2d");
+    this.graph = graph;
+    this.handlers = handlers;
+    this.mode = "cosmos";
+    this.selected = null;
+    this.root = null;      // when set, cosmos shows the sub-cosmos of this node
+    this._local = null;
+    this.epoch = null;     // current yuga (deep-time), highlighted in the timeline view
+    this.discoveredFn = null; // journey: (id) => has the user beheld this node?
+    this._blooms = [];     // transient reveal rings for newly discovered nodes
+    this.hover = null;
+    this.filter = { traditions: null };
+    this.lens = null;      // active thematic lens: "yuga" | "loka" | "place" | "graha" | null
+    this.t0 = performance.now();
+    this.dpr = Math.max(1, window.devicePixelRatio || 1);
+
+    this.cam = { x: 0, y: 0, scale: START_SCALE };
+    this.camTarget = { x: 0, y: 0, scale: START_SCALE };
+    this._zoomLock = 0;
+
+    this._layoutMandala();
+    this._bindEvents();
+    this._resize();
+    window.addEventListener("resize", () => this._resize());
+  }
+
+  // ---------- reveal level & domain ----------
+  _revealLevel(n) {
+    if (n.id === "maha-vishnu") return 0;
+    if (typeof n.revealLevel === "number") return n.revealLevel; // data-driven override
+    if (TRIMURTI.has(n.id)) return 1;
+    if (MAJOR_DEITIES.has(n.id) || DEITY_WORLDS.has(n.id) || STRUCTURE.has(n.id)) return 2;
+    if (n.type === "yuga") return 2;
+    if (n.type === "avatar") return 3;
+    if (n.type === "loka" || n.id === "mount-meru") return 3;
+    if (n.type === "deity") return 3;   // the remaining Devas, Durgā, Kālī, planets
+    if (n.type === "figure") return 3;   // rishis, prajāpatis, ācāryas
+    if (n.type === "character") return 4;
+    if (n.type === "story") return 4;
+    if (n.type === "text") return 5;
+    if (n.type === "place") return 5;
+    return 4;
+  }
+
+  _domain(n) {
+    if (n.domain) return n.domain; // data-driven sector placement
+    if (n.type === "avatar") return "vishnu";
+    if (n.type === "yuga") return "time";
+    if (n.type === "text") return "library";
+    if (VISHNU_DOMAIN.has(n.id)) return "vishnu";
+    if (SHIVA_DOMAIN.has(n.id)) return "shiva";
+    if (DEVI_DOMAIN.has(n.id)) return "devi";
+    if (BRAHMA_DOMAIN.has(n.id)) return "brahma";
+    if (COSMOS_DOMAIN.has(n.id) || n.type === "loka") return "cosmos";
+    if (n.type === "figure") return "brahma";       // sages belong to the creative order
+    if (n.type === "character") return "epic";
+    if (n.type === "place") return "epic";          // earthly places of the epics
+    return "cosmos";
+  }
+
+  // public: which universe a node belongs to, and that universe's signature colour
+  domainOf(id) { const n = this.graph.get(id); return n ? this._domain(n) : "cosmos"; }
+  domainColor(id) { const n = this.graph.get(id); return (n && DOMAIN_COLOR[this._domain(n)]) || "#e8c07d"; }
+  // which universe a node belongs to — for the trail's "Cosmos › <Universe> › …" step
+  universeOf(id) {
+    const n = this.graph.get(id); if (!n) return null;
+    const dom = this._domain(n);
+    return { dom, label: DOMAIN_LABEL[dom] || dom, color: DOMAIN_COLOR[dom] || "#e8c07d" };
+  }
+
+  _layoutMandala() {
+    const nodes = this.graph.all();
+    const byDom = new Map();
+    const deg = new Map();
+    for (const n of nodes) {
+      const dom = this._domain(n);
+      if (!byDom.has(dom)) byDom.set(dom, []);
+      byDom.get(dom).push(n);
+      deg.set(n.id, this.graph.neighbors(n.id).length);
+    }
+    this.islandCenter = new Map(); // dom -> {x,y}
+    this.islandMaxR = new Map();   // dom -> outer radius (atmospheres, labels, framing)
+    this.mandala = new Map();
+
+    // importance: the great deities (low reveal level) first, then the best-connected
+    const rank = (n) => this._revealLevel(n) * 100000 - (deg.get(n.id) || 0);
+
+    for (const [dom, list] of byDom) {
+      list.sort((p, q) => rank(p) - rank(q) || (p.id < q.id ? -1 : 1));
+      const inDom = new Set(list.map((n) => n.id));
+
+      // --- the orbital tree: each body hangs off its most important same-galaxy relative ---
+      const parent = new Map(), depth = new Map(), assigned = new Set();
+      const root = list[0];
+      parent.set(root.id, null); depth.set(root.id, 0); assigned.add(root.id);
+      for (let i = 1; i < list.length; i++) {
+        const n = list[i];
+        let best = null, bestRank = Infinity;
+        for (const nb of this.graph.neighbors(n.id)) {
+          const pid = nb.node.id;
+          if (!assigned.has(pid) || !inDom.has(pid)) continue;
+          const r = rank(nb.node);
+          if (r < bestRank) { bestRank = r; best = pid; }
+        }
+        if (!best) best = root.id;               // no kin in this galaxy → orbit the sun directly
+        parent.set(n.id, best); depth.set(n.id, (depth.get(best) || 0) + 1); assigned.add(n.id);
+      }
+
+      // one mandala entry per node; the bubble-tree pass below fills in localR / localAngle
+      for (const n of list) {
+        const pid = parent.get(n.id);
+        this.mandala.set(n.id, {
+          dom, parent: pid, depth: depth.get(n.id) || 0, localR: 0, localAngle: 0,
+          rl: this._revealLevel(n), seed: hash(n.id), isRoot: pid == null,
+        });
+      }
+      const childrenOf = new Map();
+      for (const n of list) {
+        const p = parent.get(n.id); if (p == null) continue;
+        if (!childrenOf.has(p)) childrenOf.set(p, []);
+        childrenOf.get(p).push(n.id);
+      }
+
+      // --- BUBBLE-TREE placement ---
+      // Every parent's children sit on ONE ring (so they share an angular speed and revolve
+      // together without ever drifting into each other). The ring's radius is made large
+      // enough that each child's WHOLE sub-tree gets an angular wedge wide enough to hold it,
+      // so no two sub-trees can touch. Returns the radius of the disc this sub-tree fills.
+      const place = (id, d) => {
+        const kids = childrenOf.get(id);
+        const selfR = this._baseRadius(id, parent.get(id) == null);
+        if (!kids || !kids.length) return selfR;
+        const rho = kids.map((k) => place(k, d + 1));               // each child's sub-tree radius
+        const w = rho.map((cr) => 2 * cr * SUBTREE_SPREAD + RING_GAP); // arc each child reserves
+        let sum = 0; for (const s of w) sum += s;                    // total arc the children need
+        const maxChild = Math.max(...rho);
+        const minR = DEPTH_MIN_R[Math.min(d + 1, DEPTH_MIN_R.length - 1)];
+        const R = Math.max(minR, sum / TAU, selfR + maxChild * SUBTREE_SPREAD + RING_GAP);
+        const phase = hash("k" + id) * TAU;
+        let acc = 0;
+        kids.forEach((k, i) => {
+          const slot = w[i];
+          const m = this.mandala.get(k);
+          m.localR = R; m.localAngle = phase + ((acc + slot / 2) / sum) * TAU;
+          acc += slot;
+        });
+        return R + maxChild;
+      };
+      this.islandMaxR.set(dom, place(root.id, 0));
+    }
+
+    // --- SPACE THE GALAXIES so no two universes overlap ---
+    // "cosmos" keeps the centre; the rest ride an orbit widened until it clears both the
+    // centre galaxy and every neighbour, given how large each has grown.
+    this.islandCenter.set("cosmos", { x: 0, y: 0 });
+    const cosmosR = this.islandMaxR.get("cosmos") || 0;
+    const ringDoms = [...byDom.keys()].filter((d) => d !== "cosmos" && ISLAND_ANGLE[d] != null)
+      .sort((a, b) => ISLAND_ANGLE[a] - ISLAND_ANGLE[b]);
+    let orbit = ISLAND_ORBIT;
+    for (const d of ringDoms) orbit = Math.max(orbit, cosmosR + (this.islandMaxR.get(d) || 0) + GALAXY_GAP);
+    for (let i = 0; i < ringDoms.length; i++) {
+      const a = ringDoms[i], b = ringDoms[(i + 1) % ringDoms.length];
+      let dDeg = ISLAND_ANGLE[b] - ISLAND_ANGLE[a]; if (i === ringDoms.length - 1) dDeg += 360;
+      const half = Math.abs(dDeg) * DEG / 2;
+      if (half > 0.01) {
+        const need = (this.islandMaxR.get(a) || 0) + (this.islandMaxR.get(b) || 0) + GALAXY_GAP;
+        orbit = Math.max(orbit, need / (2 * Math.sin(half)));
+      }
+    }
+    this._islandOrbit = orbit;
+    for (const d of ringDoms) {
+      const a = ISLAND_ANGLE[d] * DEG;
+      this.islandCenter.set(d, { x: Math.cos(a) * orbit, y: Math.sin(a) * orbit });
+    }
+    // undrifted anchors — the live islandCenter is rotated from these each frame (galaxy drift)
+    this._islandBase = new Map([...this.islandCenter].map(([d, c]) => [d, { x: c.x, y: c.y }]));
+
+    // nested positioning needs parents placed before their children
+    this._depthOrder = [...this.mandala.keys()].sort((a, b) => this.mandala.get(a).depth - this.mandala.get(b).depth);
+
+    // who orbits whom — for drawing the lineage links and lighting the path on hover
+    this._childrenOf = new Map();
+    for (const [id, m] of this.mandala) {
+      if (m.parent == null) continue;
+      if (!this._childrenOf.has(m.parent)) this._childrenOf.set(m.parent, []);
+      this._childrenOf.get(m.parent).push(id);
+    }
+
+    const mv = this.mandala.get("maha-vishnu"); // the source, anchored at the very heart
+    if (mv) { mv.isRoot = true; mv.parent = null; mv.depth = 0; mv.localR = 0; }
+
+    this._computeGalaxyLinks();
+  }
+
+  // the chain of parents from a body up to its galaxy's sun
+  _ancestryOf(id) {
+    const chain = []; let cur = id, guard = 0;
+    while (cur != null && guard++ < 40) { chain.push(cur); cur = this.mandala.get(cur)?.parent; }
+    return chain;
+  }
+
+  // when the cursor rests on a body, light its whole lineage (sun → … → it → its moons)
+  _computeLit() {
+    if (this.hover && this.mandala.has(this.hover)) {
+      const s = new Set(this._ancestryOf(this.hover));
+      for (const kid of (this._childrenOf.get(this.hover) || [])) s.add(kid);
+      this._lit = s;
+    } else this._lit = null;
+  }
+
+  // the faint lines that show what orbits what — the "path" you follow as you zoom in.
+  // Everything shows softly; the lineage under the cursor blazes gold while the rest dims.
+  _drawOrbitLinks(ctx) {
+    const pos = this.positions; if (!pos) return;
+    const lit = this._lit, vb = this._vb;
+    ctx.save();
+    ctx.lineCap = "round";
+    for (const [id, m] of this.mandala) {
+      if (m.parent == null) continue;
+      const a = pos.get(id), b = pos.get(m.parent);
+      if (!a || !b) continue;
+      // both endpoints off the same side of the screen → the link can't cross it
+      if (vb && ((a.x < vb.l && b.x < vb.l) || (a.x > vb.r && b.x > vb.r) ||
+                 (a.y < vb.t && b.y < vb.t) || (a.y > vb.b && b.y > vb.b))) continue;
+      const ra = this._revealAlpha(id);
+      if (ra <= 0.05) continue;
+      const onPath = lit && lit.has(id) && lit.has(m.parent);
+      if (onPath) {
+        ctx.globalAlpha = 0.85 * ra;
+        ctx.strokeStyle = "#ffe4a8";
+        ctx.lineWidth = 2.2 / this.cam.scale;
+      } else {
+        ctx.globalAlpha = (lit ? 0.045 : 0.16) * ra;
+        ctx.strokeStyle = DOMAIN_COLOR[m.dom] || "#8899aa";
+        ctx.lineWidth = 1 / this.cam.scale;
+      }
+      ctx.beginPath(); ctx.moveTo(b.x, b.y); ctx.lineTo(a.x, a.y); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // the faint web binding the universes: which galaxies share threads, and how many
+  _computeGalaxyLinks() {
+    const pairs = new Map();
+    for (const e of this.graph.edges) {
+      const a = this.mandala.get(e.from)?.dom, b = this.mandala.get(e.to)?.dom;
+      if (!a || !b || a === b) continue;
+      const key = a < b ? a + "|" + b : b + "|" + a;
+      pairs.set(key, (pairs.get(key) || 0) + 1);
+    }
+    this.galaxyLinks = [...pairs.entries()].map(([k, count]) => { const [a, b] = k.split("|"); return { a, b, count }; });
+  }
+
+  // nested orbits: every body's position is its parent's position plus its own orbit
+  _mandalaPositions(t) {
+    const map = new Map();
+    for (const id of this._depthOrder) {
+      const m = this.mandala.get(id); if (!m) continue;
+      if (m.isRoot) { const c = this.islandCenter.get(m.dom) || { x: 0, y: 0 }; map.set(id, { x: c.x, y: c.y }); continue; }
+      const p = map.get(m.parent) || this.islandCenter.get(m.dom) || { x: 0, y: 0 };
+      const omega = Math.min(ORBIT_SPEED_K / Math.pow(Math.max(m.localR, 40), 1.5), ORBIT_SPEED_MAX); // near=fast, far=slow
+      const a = m.localAngle + t * omega;
+      const r = m.localR + Math.sin(t * 0.0005 + m.seed * TAU) * 3;
+      map.set(id, { x: p.x + Math.cos(a) * r, y: p.y + Math.sin(a) * r });
+    }
+    return map;
+  }
+
+  // the drawn radius of a body from its importance — used by the layout before mandala is filled
+  _baseRadius(id, isRoot) {
+    const n = this.graph.get(id);
+    const rl = this._revealLevel(n);
+    let factor = rl === 0 ? 2.6 : rl === 1 ? 1.9 : rl === 2 ? 1.4 : 1;
+    if (isRoot) factor = Math.max(factor, 1.8);
+    return (TYPE_RADIUS[n.type] || 6) * factor;
+  }
+
+  // a four-pointed star path (the "story" node silhouette)
+  _spark(ctx, x, y, outer, inner) {
+    ctx.beginPath();
+    for (let i = 0; i < 8; i++) {
+      const a = (i * Math.PI) / 4 - Math.PI / 2;
+      const rr = i % 2 === 0 ? outer : inner;
+      const px = x + Math.cos(a) * rr, py = y + Math.sin(a) * rr;
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+  }
+
+  _nodeRadius(n) {
+    if (this.root && n.id === this.root) return (TYPE_RADIUS[n.type] || 6) * 2.4; // centre of a sub-cosmos
+    const m = this.mandala.get(n.id);
+    const rl = m?.rl ?? 3;
+    let factor = rl === 0 ? 2.6 : rl === 1 ? 1.9 : rl === 2 ? 1.4 : 1;
+    if (m && m.isRoot) factor = Math.max(factor, 1.8); // a galaxy's sun
+    return (TYPE_RADIUS[n.type] || 6) * factor;
+  }
+
+  // ---------- fly-into: a node's own sub-cosmos ----------
+  // The focus node sits at the centre; its connections orbit it, grouped by relation.
+  // Clicking any of them dives further; the breadcrumb surfaces back out.
+  _localLayout(id) {
+    const local = new Map();
+    local.set(id, { r: 0, angle: 0 });
+    const nbrs = dedupeNeighbors(this.graph.neighbors(id));
+    const groups = new Map();
+    for (const nb of nbrs) {
+      if (!groups.has(nb.label)) groups.set(nb.label, []);
+      groups.get(nb.label).push(nb);
+    }
+    const keys = [...groups.keys()];
+    const baseR = 340;
+    keys.forEach((k, gi) => {
+      const members = groups.get(k);
+      const gCenter = (TAU * gi) / keys.length - Math.PI / 2;
+      const span = Math.min((TAU / keys.length) * 0.82, 0.45 + members.length * 0.14);
+      members.forEach((nb, i) => {
+        const a = members.length === 1 ? gCenter : gCenter - span / 2 + (span * i) / (members.length - 1);
+        local.set(nb.node.id, { r: baseR + (i % 2) * 52, angle: a });
+      });
+    });
+    return local;
+  }
+
+  _localPositions(t) {
+    const spin = t * 0.00003;
+    const map = new Map();
+    for (const [id, m] of this._local) {
+      if (m.r === 0) { map.set(id, { x: 0, y: 0 }); continue; }
+      const a = m.angle + spin;
+      map.set(id, { x: Math.cos(a) * m.r, y: Math.sin(a) * m.r });
+    }
+    return map;
+  }
+
+  // ---------- network (ego graph) ----------
+  _layoutNetwork(id) {
+    const map = new Map();
+    if (!this.graph.get(id)) return map;
+    map.set(id, { x: 0, y: 0 });
+    const nbrs = dedupeNeighbors(this.graph.neighbors(id));
+    const R = 230 + nbrs.length * 6;
+    nbrs.forEach((nb, i) => {
+      const a = (TAU * i) / Math.max(1, nbrs.length) - Math.PI / 2;
+      map.set(nb.node.id, { x: Math.cos(a) * R, y: Math.sin(a) * R });
+    });
+    this._networkEdges = collectEgoEdges(this.graph, id, nbrs);
+    return map;
+  }
+
+  // ---------- timeline ----------
+  _layoutTimeline() {
+    const yugas = this.graph.all().filter((n) => n.type === "yuga")
+      .sort((a, b) => (a.meta?.order ?? 0) - (b.meta?.order ?? 0));
+    const colW = 320, map = new Map();
+    const bands = new Map();
+    yugas.forEach((y, i) => { bands.set(y.id, i * colW); map.set(y.id, { x: i * colW, y: -300 }); });
+    const timelessX = yugas.length * colW;
+    const stack = new Map();
+    for (const n of this.graph.all()) {
+      if (n.type === "yuga") continue;
+      let x = n.yuga && bands.has(n.yuga) ? bands.get(n.yuga) : timelessX;
+      const k = stack.get(x) || 0; stack.set(x, k + 1);
+      map.set(n.id, { x: x + ((k % 3) * 85 - 85), y: -200 + k * 40 });
+    }
+    this._timelineMeta = { yugas, colW, timelessX };
+    return map;
+  }
+
+  // ---------- public API ----------
+  setMode(mode) {
+    this._exitLens(); // a lens is a cosmos-overview tool; leave it when changing views
+    this.mode = mode;
+    if (mode === "network" && this.selected) this.positions = this._layoutNetwork(this.selected);
+    if (mode === "timeline") this.positions = this._layoutTimeline();
+    if (mode === "network" || mode === "timeline") this._fitCamera();
+    if (mode === "cosmos") { if (this.selected) this.focus(this.selected); else this.home(); }
+  }
+
+  setFilter(filter) { this.filter = filter; }
+
+  // ---------- thematic lenses ----------
+  // does a node belong to the currently active lens's theme?
+  _lensMatch(n) {
+    switch (this.lens) {
+      case "yuga":  return n.type === "yuga";
+      case "loka":  return n.type === "loka";
+      case "place": return n.type === "place" && !(n.tags && n.tags.includes("nakshatra"));
+      case "graha": return GRAHAS.has(n.id);
+      default:      return false;
+    }
+  }
+  // toggle a lens on/off; on, fly out to the overview and frame that theme's constellation
+  setLens(key) {
+    const next = (this.lens === key) ? null : key;
+    this.lens = null; // clear first so the internal mode/home reset doesn't ghost the map
+    if (this.mode !== "cosmos") this.setMode("cosmos");
+    if (this.handlers.onExit) this.handlers.onExit();
+    this.selected = null; this.root = null; this._local = null;
+    this.lens = next;
+    const t = this._clock != null ? this._clock : (performance.now() - this.t0);
+    this.positions = this._mandalaPositions(t);
+    if (this.lens) this._fitTo((n) => this._lensMatch(n));
+    else this._frameMultiverse();
+    this._zoomLock = performance.now() + 400;
+    if (this.handlers.onLens) this.handlers.onLens(this.lens);
+    return this.lens;
+  }
+  // navigating anywhere (home, dive, travel) drops any active lens and tells the UI
+  _exitLens() {
+    if (!this.lens) return;
+    this.lens = null;
+    if (this.handlers.onLens) this.handlers.onLens(null);
+  }
+  // frame the camera on the matching nodes — robust to far-flung strays (e.g. Goloka among the lokas),
+  // so the camera lands on the main cluster, not the empty space between it and an outlier.
+  _fitTo(pred) {
+    const pos = this.positions; if (!pos || !pos.size) { this._frameMultiverse(); return; }
+    const pts = [];
+    for (const [id, p] of pos) { const n = this.graph.get(id); if (n && pred(n)) pts.push(p); }
+    if (!pts.length) { this._frameMultiverse(); return; }
+    // centroid, then drop points far beyond the median distance (outliers)
+    let cx = 0, cy = 0; for (const p of pts) { cx += p.x; cy += p.y; } cx /= pts.length; cy /= pts.length;
+    const dist = pts.map((p) => Math.hypot(p.x - cx, p.y - cy)).sort((a, b) => a - b);
+    const med = dist[Math.floor(dist.length / 2)] || 0;
+    const cut = Math.max(med * 3, 400); // generous floor so tight groups keep every member
+    let keep = pts.filter((p) => Math.hypot(p.x - cx, p.y - cy) <= cut);
+    if (keep.length < 2) keep = pts;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const p of keep) {
+      minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
+      minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
+    }
+    const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
+    const padX = 150, padTop = 72, padBot = 185; // clear band between the header and the legend/ask bar
+    const availW = Math.max(w - padX * 2, 100), availH = Math.max(h - padTop - padBot, 100);
+    const scale = clamp(Math.min(availW / Math.max(maxX - minX, 1), availH / Math.max(maxY - minY, 1)), 0.09, 1.1);
+    const bandCenterY = padTop + availH / 2; // screen-y where the group's centre should sit
+    this.camTarget.scale = scale;
+    this.camTarget.x = (minX + maxX) / 2;
+    this.camTarget.y = (minY + maxY) / 2 + (h / 2 - bandCenterY) / scale;
+  }
+
+  // deep-time: mark the current age and glide the timeline to its column
+  setEpoch(id) {
+    this.epoch = id;
+    if (this.mode !== "timeline") return;
+    const m = this._timelineMeta; if (!m) return;
+    const i = m.yugas.findIndex((y) => y.id === id);
+    if (i >= 0) { this.camTarget.x = i * m.colW; this.camTarget.y = 60; this.camTarget.scale = 0.72; }
+  }
+
+  // return to the grand overview — the whole multiverse of island-galaxies
+  home() {
+    this._exitLens();
+    this.selected = null; this.root = null; this._local = null;
+    this._frameMultiverse();
+    this._zoomLock = performance.now() + 500; // ignore the trailing wheel from the enter gesture
+  }
+
+  // frame every galaxy at once, centred on the cosmic heart
+  _frameMultiverse() {
+    let ext = 700;
+    if (this.islandCenter) {
+      for (const [dom, c] of this.islandCenter) {
+        ext = Math.max(ext, Math.hypot(c.x, c.y) + (this.islandMaxR.get(dom) || 0) + 300);
+      }
+    }
+    const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
+    const s = clamp(Math.min(w, h) / (2 * ext), 0.05, 1.5);
+    this.camTarget = { x: 0, y: 0, scale: s };
+  }
+
+  // suns and great deities always shine; deeper bodies resolve as you zoom IN.
+  _depthAlpha(m) {
+    if (!m) return 1;
+    if (m.isRoot || m.rl <= 2) return 1;
+    const thr = DEPTH_REVEAL[m.depth] ?? DEPTH_REVEAL_DEEP;
+    return clamp((this.cam.scale - (thr - REVEAL_BAND)) / REVEAL_BAND, 0, 1);
+  }
+  _revealAlpha(id) {
+    if (this.root || this.mode !== "cosmos") return 1; // sub-cosmos & other views: always show
+    return this._depthAlpha(this.mandala.get(id));
+  }
+
+  // frame the whole mandala (everything)
+  frameAll() { this.root = null; this.positions = this._mandalaPositions(performance.now() - this.t0); this._fitCamera(); }
+
+  // fly the camera through an ordered path of nodes — the "Ask the cosmos" tour.
+  // Dives into each node in turn (lighting its threads), pausing at each station.
+  tour(ids, dwell = 1700) {
+    this.cancelTour();
+    if (!ids || !ids.length) return;
+    const seq = ids.slice();
+    let i = 0;
+    const step = () => {
+      if (i >= seq.length) { this._tourTimer = null; return; }
+      if (this.graph.get(seq[i])) this.focus(seq[i]);
+      i++;
+      if (i < seq.length) this._tourTimer = setTimeout(step, dwell);
+      else this._tourTimer = null;
+    };
+    step();
+  }
+  cancelTour() { if (this._tourTimer) { clearTimeout(this._tourTimer); this._tourTimer = null; } }
+
+  // select a node. In cosmos this DIVES into its sub-cosmos; elsewhere it eases to it.
+  focus(id) {
+    this._exitLens();
+    this.selected = id;
+    if (this.mode === "cosmos") {
+      this.root = id;
+      this._local = this._localLayout(id);
+      this.positions = this._localPositions(performance.now() - this.t0);
+      this._fitCamera();
+    } else if (this.mode === "network") {
+      this.positions = this._layoutNetwork(id);
+      this._fitCamera();
+    } else {
+      const p = this._focusPoint(id);
+      if (p) { this.camTarget.x = p.x; this.camTarget.y = p.y; }
+    }
+    if (this.handlers.onSelect) this.handlers.onSelect(id);
+  }
+
+  _focusPoint(id) {
+    const pos = this.positions;
+    if (pos && pos.has(id)) return pos.get(id);
+    const lad = this.graph.neighbors(id).map((nb) => pos && pos.get(nb.node.id)).filter(Boolean);
+    if (lad.length) return { x: avg(lad, "x"), y: avg(lad, "y") };
+    return { x: this.cam.x, y: this.cam.y };
+  }
+
+  _fitCamera() {
+    if (!this.positions || this.positions.size === 0) return;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const p of this.positions.values()) {
+      minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
+      minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
+    }
+    const w = this.canvas.clientWidth, h = this.canvas.clientHeight, pad = 130;
+    this.camTarget.scale = clamp(Math.min(w / ((maxX - minX) + pad * 2), h / ((maxY - minY) + pad * 2)), 0.08, 2.2);
+    this.camTarget.x = (minX + maxX) / 2;
+    this.camTarget.y = (minY + maxY) / 2;
+  }
+
+  // the orbiting universes wheel very slowly around the cosmic heart; "cosmos" holds the centre.
+  // Driven by the scene clock, so it stills with the orbits when the cursor rests on a body.
+  _applyGalaxyDrift(t) {
+    if (!this.islandCenter || !this._islandBase) return;
+    const ang = t * GALAXY_DRIFT, cs = Math.cos(ang), sn = Math.sin(ang);
+    for (const [dom, b] of this._islandBase) {
+      if (dom === "cosmos") { this.islandCenter.set(dom, { x: b.x, y: b.y }); continue; }
+      this.islandCenter.set(dom, { x: b.x * cs - b.y * sn, y: b.x * sn + b.y * cs });
+    }
+  }
+
+  start() { const loop = () => { this._frame(); this._raf = requestAnimationFrame(loop); }; loop(); }
+  stop() { cancelAnimationFrame(this._raf); }
+
+  _frame() {
+    if (this.paused) return; // 2D render suspended while the 3D universe is active
+    // A hand-rolled clock, so the cosmos can slow its dance when you rest on a body.
+    const now = performance.now();
+    if (this._lastFrame == null) { this._lastFrame = now; this._clock = now - this.t0; this._timeScale = 1; }
+    const dt = Math.min(now - this._lastFrame, 60); this._lastFrame = now;
+    // Resting the cursor on a body nearly stills the heavens so you can trace its lineage;
+    // move away and the gentle revolution resumes.
+    const want = (this.hover && this.mode === "cosmos") ? 0.07 : 1;
+    this._timeScale = lerp(this._timeScale, want, 0.08);
+    this._clock += dt * this._timeScale;
+    const t = this._clock;
+    if (this.mode === "cosmos") {
+      this._applyGalaxyDrift(t);
+      this.positions = this.root ? this._localPositions(t) : this._mandalaPositions(t);
+    }
+    this.cam.x = lerp(this.cam.x, this.camTarget.x, 0.075);
+    this.cam.y = lerp(this.cam.y, this.camTarget.y, 0.075);
+    this.cam.scale = lerp(this.cam.scale, this.camTarget.scale, 0.075);
+    this._render(t);
+  }
+
+  _render(t) {
+    const ctx = this.ctx, W = this.canvas.clientWidth, H = this.canvas.clientHeight;
+    ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+    ctx.clearRect(0, 0, W, H);
+    this._paintBackground(ctx, W, H, t);
+
+    ctx.save();
+    ctx.translate(W / 2, H / 2);
+    ctx.scale(this.cam.scale, this.cam.scale);
+    ctx.translate(-this.cam.x, -this.cam.y);
+    // world-space bounds of what's on screen — used to skip drawing anything off-screen
+    const _hw = (W / 2) / this.cam.scale, _hh = (H / 2) / this.cam.scale;
+    this._vb = { l: this.cam.x - _hw, t: this.cam.y - _hh, r: this.cam.x + _hw, b: this.cam.y + _hh };
+
+    if (this.mode === "cosmos" && !this.root) {
+      this._computeLit();
+      if (!this.lens) { // a lens shows only its constellation — skip the orbit web, rings & atmospheres
+        this._drawGalaxyLinks(ctx);
+        this._paintDomainAtmospheres(ctx, t);
+        this._drawRevealRings(ctx, t);
+        this._drawOrbitLinks(ctx);
+      }
+    } else { this._lit = null; }
+    if (this.mode === "timeline") this._drawTimelineBands(ctx);
+
+    this._drawThreads(ctx);
+    this._drawNodes(ctx, t);
+    this._drawBlooms(ctx);
+    if (this.mode === "cosmos" && !this.root && !this.lens) this._drawDomainLabels(ctx, t);
+    ctx.restore();
+
+    // the locator map floats in screen space, on top of everything — in the overview AND
+    // after you dive into a node, so you always know which universe you're inside.
+    if (this.mode === "cosmos") this._drawMinimap(ctx, W, H);
+  }
+
+  // ---------- locator minimap: "where am I, where is my view" ----------
+  // the nearest galaxy to a world point, if the point falls within its reach
+  _galaxyAt(wx, wy, loose = false) {
+    if (!this.islandCenter) return null;
+    let best = null, bestD = Infinity;
+    for (const [dom, c] of this.islandCenter) {
+      const R = (this.islandMaxR.get(dom) || 200) * (loose ? 1.35 : 1.0) + 70;
+      const d = Math.hypot(wx - c.x, wy - c.y);
+      if (d < R && d < bestD) { bestD = d; best = dom; }
+    }
+    return best;
+  }
+
+  // glide the camera to frame a whole universe
+  _flyToGalaxy(dom) {
+    const c = this.islandCenter.get(dom); if (!c) return;
+    const r = (this.islandMaxR.get(dom) || 300) + 140;
+    const w = this.canvas.clientWidth, h = this.canvas.clientHeight;
+    this.camTarget.x = c.x; this.camTarget.y = c.y;
+    this.camTarget.scale = clamp(Math.min(w, h) / (2 * r), 0.08, 2.0);
+    this._zoomLock = performance.now() + 450;
+    if (this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
+  }
+
+  _minimapToWorld(sx, sy) {
+    const mm = this._minimap; if (!mm) return { x: this.cam.x, y: this.cam.y };
+    return { x: mm.minX + (sx - mm.offX) / mm.scaleM, y: mm.minY + (sy - mm.offY) / mm.scaleM };
+  }
+
+  // search: fly to a node IN THE OVERVIEW and light it in context (don't dive straight in,
+  // so you see where it lives and what it's bound to). A second click dives in.
+  locate(id) {
+    const n = this.graph.get(id); if (!n) return;
+    this._exitLens();
+    if (this.mode !== "cosmos") { this.focus(id); return; }
+    this.root = null; this._local = null;
+    const t = this._clock != null ? this._clock : (performance.now() - this.t0);
+    this.positions = this._mandalaPositions(t);
+    const p = this.positions.get(id);
+    if (!p) { this.focus(id); return; }           // orphan with no mandala seat → dive in
+    const m = this.mandala.get(id);
+    const thr = m ? (DEPTH_REVEAL[m.depth] ?? DEPTH_REVEAL_DEEP) : 0.6;
+    this.camTarget.x = p.x; this.camTarget.y = p.y;
+    this.camTarget.scale = clamp(thr + 0.3, 0.55, 1.8);
+    this.selected = id; this.hover = id; this._computeLit();
+    this._zoomLock = performance.now() + 550;
+    if (this.handlers.onSelect) this.handlers.onSelect(id);
+  }
+
+  // cinematic spotlight: fly to a node in the overview and light its lineage, WITHOUT
+  // diving in or opening the side panel — used by Story Mode so the camera glides across
+  // the living cosmos while narration plays.
+  spotlight(id) {
+    const n = this.graph.get(id); if (!n) return;
+    this._exitLens();
+    this.root = null; this._local = null;
+    const t = this._clock != null ? this._clock : (performance.now() - this.t0);
+    this.positions = this._mandalaPositions(t);
+    const p = this.positions.get(id);
+    if (!p) return;
+    const m = this.mandala.get(id);
+    const thr = m ? (DEPTH_REVEAL[m.depth] ?? DEPTH_REVEAL_DEEP) : 0.6;
+    this.camTarget.x = p.x; this.camTarget.y = p.y;
+    this.camTarget.scale = clamp(thr + 0.45, 0.7, 2.0);
+    this.selected = id; this.hover = id; this._computeLit();
+    this.bloom(id);
+    this._zoomLock = performance.now() + 600;
+  }
+
+  // leave a sub-cosmos and fly straight to a universe (used by the map while dived in)
+  travelTo(dom) {
+    this._exitLens();
+    this.selected = null; this.root = null; this._local = null;
+    if (this.handlers.onExit) this.handlers.onExit();
+    this._flyToGalaxy(dom);
+  }
+
+  _drawMinimap(ctx, W, H) {
+    if (!this.islandCenter || this.islandCenter.size === 0) return;
+    // on phones the header wraps into this corner — the trail breadcrumb orients you instead
+    if (W <= 760) { this._minimap = null; return; }
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const [dom, c] of this.islandCenter) {
+      const r = this.islandMaxR.get(dom) || 200;
+      minX = Math.min(minX, c.x - r); maxX = Math.max(maxX, c.x + r);
+      minY = Math.min(minY, c.y - r); maxY = Math.max(maxY, c.y + r);
+    }
+    const pad = 14, box = { x: 18, y: 104, w: 150, h: 150 };
+    const innerW = box.w - pad * 2, innerH = box.h - pad * 2;
+    const spanX = Math.max(1, maxX - minX), spanY = Math.max(1, maxY - minY);
+    const scaleM = Math.min(innerW / spanX, innerH / spanY);
+    const offX = box.x + pad + (innerW - spanX * scaleM) / 2;
+    const offY = box.y + pad + (innerH - spanY * scaleM) / 2;
+    const toMM = (wx, wy) => ({ x: offX + (wx - minX) * scaleM, y: offY + (wy - minY) * scaleM });
+    this._minimap = { x: box.x, y: box.y, w: box.w, h: box.h, minX, minY, scaleM, offX, offY };
+
+    // which universe is in focus: the one your view sits in (overview) or the home
+    // galaxy of the node you've dived into (sub-cosmos).
+    const inSub = !!this.root;
+    const curDom = inSub ? this._domain(this.graph.get(this.root) || {})
+                         : this._galaxyAt(this.cam.x, this.cam.y, true);
+    ctx.save();
+    roundRect(ctx, box.x, box.y, box.w, box.h, 10);
+    ctx.fillStyle = "rgba(10,16,22,0.62)"; ctx.fill();
+    ctx.strokeStyle = "rgba(255,255,255,0.10)"; ctx.lineWidth = 1; ctx.stroke();
+    ctx.clip();
+    // galaxies
+    for (const [dom, c] of this.islandCenter) {
+      const m = toMM(c.x, c.y);
+      const rr = clamp((this.islandMaxR.get(dom) || 200) * scaleM * 0.5, 2.5, 7);
+      ctx.globalAlpha = dom === curDom ? 1 : (inSub ? 0.4 : 0.92);
+      ctx.fillStyle = DOMAIN_COLOR[dom] || "#e8c07d";
+      ctx.beginPath(); ctx.arc(m.x, m.y, rr, 0, TAU); ctx.fill();
+      if (dom === curDom) {
+        ctx.globalAlpha = 1; ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5;
+        ctx.beginPath(); ctx.arc(m.x, m.y, rr + 3, 0, TAU); ctx.stroke();
+      }
+    }
+    if (!inSub) {
+      // the slice of the cosmos your screen currently shows
+      const vL = this.cam.x - (W / 2) / this.cam.scale, vT = this.cam.y - (H / 2) / this.cam.scale;
+      const vR = this.cam.x + (W / 2) / this.cam.scale, vB = this.cam.y + (H / 2) / this.cam.scale;
+      const a = toMM(vL, vT), b = toMM(vR, vB);
+      ctx.globalAlpha = 1; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
+      ctx.strokeRect(a.x, a.y, Math.max(3, b.x - a.x), Math.max(3, b.y - a.y));
+    } else if (curDom && this.islandCenter.get(curDom)) {
+      // a pulsing beacon on the universe you dived into
+      const c = this.islandCenter.get(curDom), m = toMM(c.x, c.y);
+      const pulse = 5 + 2.4 * Math.sin(performance.now() * 0.004);
+      ctx.globalAlpha = 0.85; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.arc(m.x, m.y, 7 + pulse, 0, TAU); ctx.stroke();
+    }
+    ctx.restore();
+    // caption
+    ctx.save();
+    ctx.textAlign = "left"; ctx.textBaseline = "top";
+    if (inSub) {
+      const rn = this.graph.get(this.root);
+      ctx.font = "600 12px Georgia, serif";
+      ctx.fillStyle = hexA(DOMAIN_COLOR[curDom] || "#e8c07d", 0.95);
+      ctx.fillText("▸ " + (rn ? rn.name : ""), box.x, box.y + box.h + 6);
+      ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.5)";
+      ctx.fillText("in " + (DOMAIN_LABEL[curDom] || curDom) + " · click map to leave", box.x, box.y + box.h + 22);
+    } else {
+      if (curDom) {
+        ctx.font = "600 12px Georgia, serif";
+        ctx.fillStyle = hexA(DOMAIN_COLOR[curDom] || "#e8c07d", 0.95);
+        ctx.fillText("● " + (DOMAIN_LABEL[curDom] || curDom), box.x, box.y + box.h + 6);
+      }
+      ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.42)";
+      ctx.fillText("click the map to travel", box.x, box.y + box.h + 22);
+    }
+    ctx.restore();
+  }
+
+  // a golden ring blossoming outward the moment a node is first beheld
+  bloom(id) { this._blooms.push({ id, start: performance.now() }); }
+  _drawBlooms(ctx) {
+    if (!this._blooms.length) return;
+    const now = performance.now(), pos = this.positions;
+    ctx.save();
+    for (let i = this._blooms.length - 1; i >= 0; i--) {
+      const b = this._blooms[i];
+      const age = (now - b.start) / 950;
+      if (age >= 1 || !pos || !pos.has(b.id)) { this._blooms.splice(i, 1); continue; }
+      const p = pos.get(b.id);
+      const n = this.graph.get(b.id);
+      const r = n ? this._nodeRadius(n) : 6;
+      const rr = r + age * r * 10;
+      ctx.globalAlpha = (1 - age) * 0.85;
+      ctx.strokeStyle = "#ffe9b0";
+      ctx.lineWidth = 2 / this.cam.scale;
+      ctx.beginPath(); ctx.arc(p.x, p.y, rr, 0, TAU); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  _paintBackground(ctx, W, H, t) {
+    // in a sub-cosmos the whole sky takes the hue of the universe you dived into
+    let c0 = "#16242d", c1 = "#0e1820", c2 = "#070c10", rootDom = null;
+    if (this.mode === "cosmos" && this.root) {
+      const rn = this.graph.get(this.root);
+      rootDom = this._domain(rn || {});
+      const dc = DOMAIN_COLOR[rootDom] || "#4a6b8c";
+      c0 = mixHex(dc, "#0a0f15", 0.66);
+      c1 = mixHex(dc, "#070b10", 0.82);
+      c2 = "#05080c";
+    }
+    const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, Math.max(W, H) * 0.8);
+    g.addColorStop(0, c0);
+    g.addColorStop(0.45, c1);
+    g.addColorStop(1, c2);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.save();
+    // three parallax layers of stars drifting very slowly — the living night sky.
+    // Tied to the scene clock, so the drift stills with the orbits when you rest on a body.
+    const drift = t * 0.0045;
+    for (let i = 0; i < 230; i++) {
+      const depth = (i % 3) + 1; // 1..3 — nearer layers drift faster & shine brighter
+      const px = hash("x" + i) * W, py = hash("y" + i) * H;
+      let x = (px + drift * depth * 6) % W; if (x < 0) x += W;
+      let y = (py + drift * depth * 2.1) % H; if (y < 0) y += H;
+      const tw = 0.3 + 0.55 * Math.abs(Math.sin(t / 1500 + i));
+      ctx.globalAlpha = (0.08 + tw * 0.4) * (0.45 + depth * 0.18);
+      ctx.fillStyle = i % 6 === 0 ? "#e8c07d" : "#bcd3d6";
+      const s = 0.8 + depth * 0.3;
+      ctx.fillRect(x, y, s, s);
+    }
+    ctx.restore();
+
+    // a soft luminous bloom of the same hue at the heart of the sub-cosmos
+    if (rootDom) {
+      const dc = DOMAIN_COLOR[rootDom] || "#5a6b8c";
+      const gw = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, Math.max(W, H) * 0.7);
+      gw.addColorStop(0, hexA(dc, 0.16));
+      gw.addColorStop(0.55, hexA(dc, 0.05));
+      gw.addColorStop(1, hexA(dc, 0));
+      ctx.save();
+      ctx.globalCompositeOperation = "screen";
+      ctx.fillStyle = gw; ctx.fillRect(0, 0, W, H);
+      ctx.restore();
+    }
+  }
+
+  // the orbit each family travels — one faint circle per parent, drawn through its children's ring.
+  // Brightens for the lineage under the cursor; hidden until its bodies begin to resolve on zoom.
+  _drawRevealRings(ctx, t) {
+    const pos = this.positions; if (!pos) return;
+    const lit = this._lit;
+    ctx.save();
+    const vb = this._vb;
+    for (const [pid, kids] of this._childrenOf) {
+      if (!kids || !kids.length) continue;
+      const pp = pos.get(pid); if (!pp) continue;
+      const m0 = this.mandala.get(kids[0]); if (!m0 || !m0.localR) continue;
+      const R = m0.localR;
+      if (vb && (pp.x + R < vb.l || pp.x - R > vb.r || pp.y + R < vb.t || pp.y - R > vb.b)) continue; // ring off-screen
+      const ra = this._revealAlpha(kids[0]);
+      if (ra <= 0.04) continue;
+      const onPath = lit && lit.has(pid);
+      ctx.beginPath(); ctx.arc(pp.x, pp.y, m0.localR, 0, TAU);
+      ctx.lineWidth = (onPath ? 1.3 : 0.7) / this.cam.scale;
+      ctx.strokeStyle = hexA(DOMAIN_COLOR[m0.dom] || "#e8c07d", (onPath ? 0.2 : 0.055) * ra);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // the web of light binding the universes — threads that cross from one galaxy to another
+  _drawGalaxyLinks(ctx) {
+    if (!this.galaxyLinks || !this.islandCenter) return;
+    // resting on a body lights the threads running from ITS universe to the others it binds
+    const hoverDom = this.hover ? this._domain(this.graph.get(this.hover) || {}) : null;
+    ctx.save();
+    for (const lk of this.galaxyLinks) {
+      const A = this.islandCenter.get(lk.a), B = this.islandCenter.get(lk.b);
+      if (!A || !B) continue;
+      const w = clamp(lk.count / 14, 0.04, 0.5);
+      const lit = hoverDom && (lk.a === hoverDom || lk.b === hoverDom);
+      if (lit) {
+        ctx.lineWidth = 1.6 / this.cam.scale;
+        ctx.strokeStyle = `rgba(196,228,248,${0.34 + w * 0.42})`;
+      } else {
+        ctx.lineWidth = 1 / this.cam.scale;
+        ctx.strokeStyle = `rgba(150,195,215,${(hoverDom ? 0.03 : 0.04) + w * 0.12})`;
+      }
+      ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(B.x, B.y); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  // a luminous nebula for each universe, glowing around its own galactic centre.
+  _paintDomainAtmospheres(ctx, t) {
+    if (!this.islandCenter) return;
+    ctx.save();
+    ctx.globalCompositeOperation = "screen";
+    for (const [dom, c] of this.islandCenter) {
+      const dc = DOMAIN_COLOR[dom]; if (!dc) continue;
+      const breath = 1 + 0.05 * Math.sin(t * 0.0005 + (ISLAND_ANGLE[dom] || 0));
+      const blobR = ((this.islandMaxR.get(dom) || 140) + 360) * breath;
+      const g = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, blobR);
+      g.addColorStop(0, hexA(dc, 0.17));
+      g.addColorStop(0.5, hexA(dc, 0.06));
+      g.addColorStop(1, hexA(dc, 0));
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(c.x, c.y, blobR, 0, TAU); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // the name of each universe, floating just beyond its galaxy — fades as you dive in.
+  _drawDomainLabels(ctx, t) {
+    if (!this.islandCenter) return;
+    const la = clamp((0.92 - this.cam.scale) / 0.32, 0, 1); // fade out when zoomed into a galaxy
+    if (la <= 0.02) return;
+    ctx.save();
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.font = `600 ${26 / this.cam.scale}px Georgia, serif`;
+    ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 8;
+    for (const [dom, c] of this.islandCenter) {
+      const maxR = this.islandMaxR.get(dom) || 140;
+      let lx = c.x, ly = c.y - (maxR + 90); // centre galaxy: label above
+      const d = Math.hypot(c.x, c.y);
+      if (d > 1) { lx = c.x + (c.x / d) * (maxR + 90); ly = c.y + (c.y / d) * (maxR + 90); }
+      ctx.fillStyle = hexA(DOMAIN_COLOR[dom] || "#e8c07d", 0.72 * la);
+      ctx.fillText(DOMAIN_LABEL[dom], lx, ly);
+    }
+    ctx.restore();
+  }
+
+  _drawTimelineBands(ctx) {
+    const m = this._timelineMeta; if (!m) return;
+    ctx.save();
+    ctx.font = "600 22px Georgia, serif"; ctx.textAlign = "center";
+    m.yugas.forEach((y, i) => {
+      const x = i * m.colW;
+      const on = y.id === this.epoch;
+      ctx.fillStyle = on ? "rgba(232,192,125,0.10)" : (i % 2 ? "rgba(255,255,255,0.025)" : "rgba(255,255,255,0.05)");
+      ctx.fillRect(x - m.colW / 2, -340, m.colW, 1000);
+      ctx.fillStyle = on ? "#f0d9a8" : TYPE_COLOR.yuga; ctx.fillText(y.name, x, -312);
+    });
+    ctx.fillStyle = "rgba(255,255,255,0.03)";
+    ctx.fillRect(m.timelessX - m.colW / 2, -340, m.colW, 1000);
+    ctx.fillStyle = "#8aa0a6"; ctx.fillText("Timeless", m.timelessX, -312);
+    ctx.restore();
+  }
+
+  _drawThreads(ctx) {
+    if (!this.selected) return;
+    const pos = this.positions; if (!pos) return;
+    const from = this._focusPoint(this.selected);
+    const threads = this.mode === "network"
+      ? (this._networkEdges || [])
+      : this.graph.neighbors(this.selected).map((nb) => ({ edge: nb.edge }));
+    for (const { edge } of threads) {
+      let a, b;
+      if (this.mode === "network") { a = pos.get(edge.from); b = pos.get(edge.to); }
+      else {
+        const otherId = edge.from === this.selected ? edge.to : edge.from;
+        a = from; b = pos.get(otherId);
+      }
+      if (!a || !b) continue;
+      if (this.mode === "cosmos" && !this.root) {
+        const otherId = edge.from === this.selected ? edge.to : edge.from;
+        if (this._revealAlpha(otherId) <= 0.05) continue; // don't draw a thread to a hidden node
+      }
+      const folk = edge.tag === "folk";
+      ctx.save();
+      ctx.lineWidth = (folk ? 1.2 : 1.7) / this.cam.scale;
+      ctx.strokeStyle = folk ? "rgba(216,166,87,0.5)" : "rgba(120,210,215,0.6)";
+      ctx.shadowColor = folk ? "rgba(216,166,87,0.6)" : "rgba(120,210,215,0.7)";
+      ctx.shadowBlur = 8;
+      if (folk) ctx.setLineDash([6 / this.cam.scale, 5 / this.cam.scale]);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  _drawNodes(ctx, t) {
+    const pos = this.positions; if (!pos) return;
+    const sc = this.cam.scale;
+    const lit = this._lit;
+    for (const [id, p] of pos) {
+      const n = this.graph.get(id); if (!n) continue;
+      if (!this._passesFilter(n)) continue;
+      const lensHit = this.lens && this._lensMatch(n);
+      let a = lensHit ? 1 : this._revealAlpha(id);     // the lens's theme always resolves, even deep bodies
+      if (this.lens && !lensHit) a *= 0.05;            // ghost everything outside the theme
+      if (this.mode === "timeline" && this.epoch) {
+        a *= (n.yuga === this.epoch || n.id === this.epoch) ? 1 : 0.18; // dim other ages
+      }
+      if (a <= 0.01) continue; // not yet revealed at this zoom
+      const sel = id === this.selected, hov = id === this.hover;
+      const onPath = lit && lit.has(id);
+      if (lit && !onPath && !lensHit) a *= 0.22; // dim everything outside the lineage under the cursor
+      const seen = !this.discoveredFn || this.discoveredFn(id);
+      if (!seen && this.mode !== "network" && !lensHit) a *= 0.4; // undiscovered: a faint unlit silhouette
+      let r = this._nodeRadius(n);
+      if (lensHit) r = Math.max(r, 3.5 / sc); // keep the theme's bodies visible, but crisp (no bloom)
+      const vb = this._vb; // skip anything whose body+glow lies entirely off-screen
+      if (vb) { const m = r * 5; if (p.x + m < vb.l || p.x - m > vb.r || p.y + m < vb.t || p.y - m > vb.b) continue; }
+      const screenR = r * sc;
+      // in a sub-cosmos there are few nodes — label them all; else gate by on-screen size.
+      // the lineage under the cursor is always named; a lens names its theme (hidden only when framed very far out).
+      const label = sel || hov || onPath || (this.mode === "cosmos" && this.root)
+        || (lensHit ? this.cam.scale >= 0.2 : (!this.lens && seen && screenR >= 7));
+      this._drawBody(ctx, n, p, sel, label, r, a);
+    }
+  }
+
+  _drawBody(ctx, n, p, selected, label, r, alpha = 1) {
+    const col = TYPE_COLOR[n.type] || "#ccc";
+    const isCore = n.id === "maha-vishnu";
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    // radiant glow (larger & golden for the core and Trimūrti)
+    const dc = DOMAIN_COLOR[this._domain(n)] || col; // the node's universe hue
+    const glowR = r * (isCore ? 5 : (this.lens ? 2.1 : 3.8)); // tighter halo under a lens — crisp, no bloom
+    const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, glowR);
+    glow.addColorStop(0, (isCore ? "#ffe9b0" : col) + "cc");
+    glow.addColorStop(0.45, col + "55");
+    glow.addColorStop(0.75, hexA(dc, isCore ? 0 : 0.24)); // outer halo leans to the domain colour
+    glow.addColorStop(1, hexA(dc, 0));
+    ctx.fillStyle = glow;
+    ctx.beginPath(); ctx.arc(p.x, p.y, glowR, 0, TAU); ctx.fill();
+    // core — its silhouette says what kind of thing it is:
+    //   deity/avatar/character/figure → a disc · story → a spark · text → a slab
+    //   place/loka → a ring (a realm) · yuga → a spoked wheel (the turning age)
+    const cc = isCore ? "#fff2d4" : col;
+    ctx.fillStyle = cc; ctx.strokeStyle = cc;
+    const ty = n.type;
+    if (ty === "story") {
+      this._spark(ctx, p.x, p.y, r * 1.35, r * 0.44); ctx.fill();
+    } else if (ty === "text") {
+      const s = r * 1.5; roundRect(ctx, p.x - s / 2, p.y - s * 0.6, s, s * 1.2, s * 0.22); ctx.fill();
+    } else if (ty === "place" || ty === "loka") {
+      ctx.lineWidth = Math.max(r * 0.42, 1.1 / this.cam.scale);
+      ctx.beginPath(); ctx.arc(p.x, p.y, r * 0.92, 0, TAU); ctx.stroke();
+      ctx.beginPath(); ctx.arc(p.x, p.y, r * 0.24, 0, TAU); ctx.fill();
+    } else if (ty === "yuga") {
+      ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, TAU); ctx.fill();
+      ctx.strokeStyle = "rgba(28,22,36,0.55)"; ctx.lineWidth = Math.max(0.6, r * 0.12);
+      for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + Math.cos(a) * r, p.y + Math.sin(a) * r); ctx.stroke(); }
+    } else {
+      ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, TAU); ctx.fill();
+    }
+    if (selected) {
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 2 / this.cam.scale;
+      ctx.beginPath(); ctx.arc(p.x, p.y, r + 6 / this.cam.scale, 0, TAU); ctx.stroke();
+    }
+    if (label) {
+      ctx.fillStyle = "#edf2f3";
+      const fs = clamp(13 / this.cam.scale, 9 / this.cam.scale, r * 1.6);
+      ctx.font = `${selected ? 600 : 400} ${fs}px Georgia, serif`;
+      ctx.textAlign = "center"; ctx.textBaseline = "top";
+      ctx.shadowColor = "rgba(0,0,0,0.8)"; ctx.shadowBlur = 4;
+      ctx.fillText(n.name, p.x, p.y + r + 3 / this.cam.scale);
+    }
+    ctx.restore();
+  }
+
+  _passesFilter(n) {
+    const f = this.filter;
+    if (f.traditions && f.traditions.size) {
+      const tr = n.tradition || [];
+      if (!tr.some((t) => f.traditions.has(t))) return false;
+    }
+    return true;
+  }
+
+  // ---------- interaction ----------
+  _bindEvents() {
+    const c = this.canvas;
+    let dragging = false, moved = false, lastX = 0, lastY = 0;
+    c.addEventListener("mousedown", (e) => { dragging = true; moved = false; lastX = e.clientX; lastY = e.clientY; });
+    window.addEventListener("mouseup", () => { dragging = false; });
+    window.addEventListener("mousemove", (e) => {
+      if (dragging) {
+        const dx = (e.clientX - lastX) / this.cam.scale, dy = (e.clientY - lastY) / this.cam.scale;
+        if (Math.abs(e.clientX - lastX) + Math.abs(e.clientY - lastY) > 3) moved = true;
+        this.cam.x -= dx; this.cam.y -= dy;
+        this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y;
+        lastX = e.clientX; lastY = e.clientY;
+      } else {
+        const id = this._hit(e);
+        if (id !== this.hover) { this.hover = id; c.style.cursor = id ? "pointer" : "grab"; if (this.handlers.onHover) this.handlers.onHover(id); }
+      }
+    });
+    c.addEventListener("click", (e) => {
+      if (moved) return;
+      const rect = c.getBoundingClientRect();
+      const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+      // 1) a click on the locator map travels there (even from inside a dived-in node)
+      if (this.mode === "cosmos" && this._minimap) {
+        const mm = this._minimap;
+        if (sx >= mm.x && sx <= mm.x + mm.w && sy >= mm.y && sy <= mm.y + mm.h) {
+          const world = this._minimapToWorld(sx, sy);
+          const dom = this._galaxyAt(world.x, world.y, true);
+          if (this.root) {
+            this.travelTo(dom || this._domain(this.graph.get(this.root) || {}));
+          } else if (dom) {
+            this._flyToGalaxy(dom);
+          } else {
+            this.camTarget.x = world.x; this.camTarget.y = world.y;
+          }
+          return;
+        }
+      }
+      // 2) a click on a body opens it
+      const id = this._hit(e);
+      if (id) { this.focus(id); return; }
+      // 3) a click on empty space within a universe flies in to frame it
+      if (this.mode === "cosmos" && !this.root) {
+        const wx = this.cam.x + (sx - c.clientWidth / 2) / this.cam.scale;
+        const wy = this.cam.y + (sy - c.clientHeight / 2) / this.cam.scale;
+        const dom = this._galaxyAt(wx, wy);
+        if (dom) this._flyToGalaxy(dom);
+      }
+    });
+    c.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      if (this._zoomLock && performance.now() < this._zoomLock) return; // swallow the enter-gesture's trailing wheel
+      const factor = Math.exp(-e.deltaY * 0.0012);
+      const rect = c.getBoundingClientRect();
+      const mx = e.clientX - rect.left - c.clientWidth / 2;
+      const my = e.clientY - rect.top - c.clientHeight / 2;
+      const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
+      const ns = clamp(this.cam.scale * factor, 0.08, 2.6);
+      this.cam.x = wx - mx / ns; this.cam.y = wy - my / ns; this.cam.scale = ns;
+      this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns;
+    }, { passive: false });
+
+    // ---- touch: one finger pans, two fingers pinch-zoom (taps fall through to click) ----
+    let pinchDist = 0;
+    c.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) {
+        dragging = true; moved = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
+      } else if (e.touches.length === 2) {
+        dragging = false;
+        const a = e.touches[0], b = e.touches[1];
+        pinchDist = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+      }
+    }, { passive: false });
+    c.addEventListener("touchmove", (e) => {
+      e.preventDefault();
+      if (e.touches.length === 1 && dragging) {
+        const t = e.touches[0];
+        const dx = (t.clientX - lastX) / this.cam.scale, dy = (t.clientY - lastY) / this.cam.scale;
+        if (Math.abs(t.clientX - lastX) + Math.abs(t.clientY - lastY) > 3) moved = true;
+        this.cam.x -= dx; this.cam.y -= dy;
+        this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y;
+        lastX = t.clientX; lastY = t.clientY;
+      } else if (e.touches.length === 2) {
+        const a = e.touches[0], b = e.touches[1];
+        const dist = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+        if (pinchDist > 0) {
+          const rect = c.getBoundingClientRect();
+          const mx = (a.clientX + b.clientX) / 2 - rect.left - c.clientWidth / 2;
+          const my = (a.clientY + b.clientY) / 2 - rect.top - c.clientHeight / 2;
+          const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
+          const ns = clamp(this.cam.scale * (dist / pinchDist), 0.08, 2.6);
+          this.cam.x = wx - mx / ns; this.cam.y = wy - my / ns; this.cam.scale = ns;
+          this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns;
+        }
+        pinchDist = dist; moved = true;
+      }
+    }, { passive: false });
+    c.addEventListener("touchend", (e) => {
+      if (e.touches.length === 0) { dragging = false; pinchDist = 0; }
+      else if (e.touches.length === 1) { dragging = true; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; pinchDist = 0; }
+    }, { passive: false });
+
+    c.style.cursor = "grab";
+  }
+
+  _hit(e) {
+    const pos = this.positions; if (!pos) return null;
+    const rect = this.canvas.getBoundingClientRect();
+    const mx = e.clientX - rect.left - this.canvas.clientWidth / 2;
+    const my = e.clientY - rect.top - this.canvas.clientHeight / 2;
+    const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
+    let best = null, bestD = Infinity;
+    for (const [id, p] of pos) {
+      const n = this.graph.get(id); if (!n || !this._passesFilter(n)) continue;
+      if (this._revealAlpha(id) < 0.4) continue; // can't click a node that isn't revealed yet
+      const r = this._nodeRadius(n) + 7 / this.cam.scale;
+      const d = (p.x - wx) ** 2 + (p.y - wy) ** 2;
+      if (d < r * r && d < bestD) { bestD = d; best = id; }
+    }
+    return best;
+  }
+
+  _resize() {
+    const c = this.canvas, w = c.clientWidth, h = c.clientHeight;
+    c.width = w * this.dpr; c.height = h * this.dpr;
+  }
+}
+
+// ---------- helpers ----------
+function hash(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return ((h >>> 0) % 10000) / 10000;
+}
+const avg = (arr, k) => arr.reduce((s, p) => s + p[k], 0) / arr.length;
+
+// a rounded rectangle path (used for the "text" node silhouette)
+function roundRect(ctx, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+function dedupeNeighbors(nbrs) {
+  const seen = new Set(); const out = [];
+  for (const nb of nbrs) { if (seen.has(nb.node.id)) continue; seen.add(nb.node.id); out.push(nb); }
+  return out;
+}
+function collectEgoEdges(graph, id, nbrs) {
+  const ids = new Set([id, ...nbrs.map((n) => n.node.id)]);
+  return graph.edges.filter((e) => ids.has(e.from) && ids.has(e.to)).map((edge) => ({ edge }));
+}

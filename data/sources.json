@@ -1,0 +1,197 @@
+{
+  "_comment": "Registry of every citable text. Key = ABBREV used in `sources[]` strings (see SCHEMA.md §6). `node` links the source to its text node in nodes/texts.json so citations and the library view unify. `locusScheme` documents how a locus after the colon is read.",
+  "sources": {
+    "BhP": {
+      "title": "Bhāgavata Purāṇa",
+      "aka": ["Śrīmad Bhāgavatam", "Bhāgavatam"],
+      "category": "smriti-purana",
+      "tradition": ["vaishnava"],
+      "node": "bhagavata-purana",
+      "locusScheme": "Canto.Chapter.Verse (e.g. 7.8.19-22)"
+    },
+    "ViP": {
+      "title": "Viṣṇu Purāṇa",
+      "aka": ["Vishnu Purana"],
+      "category": "smriti-purana",
+      "tradition": ["vaishnava"],
+      "node": "vishnu-purana",
+      "locusScheme": "Book(Aṁśa).Chapter.Verse"
+    },
+    "SiP": {
+      "title": "Śiva Purāṇa",
+      "aka": ["Shiva Purana"],
+      "category": "smriti-purana",
+      "tradition": ["shaiva"],
+      "node": "shiva-purana",
+      "locusScheme": "Saṁhitā.Chapter.Verse (e.g. Rudra.5.x)"
+    },
+    "VaP": {
+      "title": "Vāyu Purāṇa",
+      "aka": ["Vayu Purana"],
+      "category": "smriti-purana",
+      "tradition": ["shaiva", "pan-hindu"],
+      "node": "vayu-purana",
+      "locusScheme": "Chapter.Verse"
+    },
+    "MkP": {
+      "title": "Mārkaṇḍeya Purāṇa",
+      "aka": ["Markandeya Purana"],
+      "category": "smriti-purana",
+      "tradition": ["shakta", "pan-hindu"],
+      "node": "markandeya-purana",
+      "locusScheme": "Chapter.Verse; Devī Māhātmya = DM.Chapter"
+    },
+    "Ram": {
+      "title": "Vālmīki Rāmāyaṇa",
+      "aka": ["Ramayana"],
+      "category": "smriti-itihasa",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "node": "ramayana",
+      "locusScheme": "Kāṇḍa.Sarga (e.g. Kish.17); Kāṇḍas: Bala, Ayodhya, Aranya, Kish(kindha), Sundara, Yuddha, Uttara"
+    },
+    "MBh": {
+      "title": "Mahābhārata",
+      "aka": ["Mahabharata"],
+      "category": "smriti-itihasa",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "node": "mahabharata",
+      "locusScheme": "Parva.Chapter (e.g. Mausala.3); 18 parvas"
+    },
+    "BG": {
+      "title": "Bhagavad Gītā",
+      "aka": ["Gita", "Bhagavad Gita"],
+      "category": "smriti-itihasa",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "node": "bhagavad-gita",
+      "locusScheme": "Chapter.Verse (e.g. 4.7-8); part of MBh Bhīṣma Parva"
+    },
+    "HV": {
+      "title": "Harivaṁśa",
+      "aka": ["Harivamsa"],
+      "category": "smriti-itihasa",
+      "tradition": ["vaishnava"],
+      "node": "harivamsa",
+      "locusScheme": "Parva.Chapter; appendix (khila) to the Mahābhārata"
+    },
+    "DBP": {
+      "title": "Devī Bhāgavata Purāṇa",
+      "aka": ["Devi Bhagavata", "Śrīmad Devī Bhāgavatam"],
+      "category": "smriti-purana",
+      "tradition": ["shakta"],
+      "node": "devi-bhagavata-purana",
+      "locusScheme": "Book(Skandha).Chapter.Verse; classed as a Mahā or Upa Purāṇa by tradition"
+    },
+
+    "RV": { "title": "Ṛgveda", "category": "shruti-veda", "tradition": ["pan-hindu"], "node": "rig-veda", "locusScheme": "Maṇḍala.Sūkta.Verse" },
+    "YV": { "title": "Yajurveda", "category": "shruti-veda", "tradition": ["pan-hindu"], "node": "yajur-veda", "locusScheme": "Kāṇḍa.Chapter.Verse" },
+    "SV": { "title": "Sāmaveda", "category": "shruti-veda", "tradition": ["pan-hindu"], "node": "sama-veda", "locusScheme": "Book.Verse" },
+    "AV": { "title": "Atharvaveda", "category": "shruti-veda", "tradition": ["pan-hindu"], "node": "atharva-veda", "locusScheme": "Kāṇḍa.Sūkta.Verse" },
+
+    "IsU": { "title": "Īśa Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "isha-upanishad", "locusScheme": "Verse" },
+    "KenU": { "title": "Kena Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "kena-upanishad", "locusScheme": "Khaṇḍa.Verse" },
+    "KathU": { "title": "Kaṭha Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "katha-upanishad", "locusScheme": "Vallī.Verse" },
+    "MunU": { "title": "Muṇḍaka Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "mundaka-upanishad", "locusScheme": "Muṇḍaka.Khaṇḍa.Verse" },
+    "ManU": { "title": "Māṇḍūkya Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "mandukya-upanishad", "locusScheme": "Verse" },
+    "ChU": { "title": "Chāndogya Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "chandogya-upanishad", "locusScheme": "Chapter.Section.Verse" },
+    "BrU": { "title": "Bṛhadāraṇyaka Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "brihadaranyaka-upanishad", "locusScheme": "Chapter.Brāhmaṇa.Verse" },
+    "TaiU": { "title": "Taittirīya Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "taittiriya-upanishad", "locusScheme": "Vallī.Anuvāka" },
+    "SvU": { "title": "Śvetāśvatara Upaniṣad", "category": "shruti-upanishad", "tradition": ["shaiva", "pan-hindu"], "node": "shvetashvatara-upanishad", "locusScheme": "Chapter.Verse" },
+    "AitU": { "title": "Aitareya Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "aitareya-upanishad", "locusScheme": "Chapter.Verse" },
+    "PraU": { "title": "Praśna Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu", "advaita"], "node": "prashna-upanishad", "locusScheme": "Praśna.Verse" },
+
+    "Manu": { "title": "Manusmṛti", "category": "smriti-dharmashastra", "tradition": ["pan-hindu"], "node": "manusmriti", "locusScheme": "Chapter.Verse" },
+
+    "BrP": { "title": "Brahma Purāṇa", "category": "smriti-purana", "tradition": ["pan-hindu"], "node": "brahma-purana", "locusScheme": "Chapter.Verse" },
+    "PP": { "title": "Padma Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "padma-purana", "locusScheme": "Khaṇḍa.Chapter" },
+    "BvP": { "title": "Brahmavaivarta Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "brahmavaivarta-purana", "locusScheme": "Khaṇḍa.Chapter" },
+    "LP": { "title": "Liṅga Purāṇa", "category": "smriti-purana", "tradition": ["shaiva"], "node": "linga-purana", "locusScheme": "Part.Chapter" },
+    "VarP": { "title": "Varāha Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "varaha-purana", "locusScheme": "Chapter" },
+    "VamP": { "title": "Vāmana Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "vamana-purana", "locusScheme": "Chapter" },
+    "KuP": { "title": "Kūrma Purāṇa", "category": "smriti-purana", "tradition": ["shaiva", "vaishnava"], "node": "kurma-purana", "locusScheme": "Part.Chapter" },
+    "MsP": { "title": "Matsya Purāṇa", "category": "smriti-purana", "tradition": ["pan-hindu"], "node": "matsya-purana", "locusScheme": "Chapter" },
+    "GP": { "title": "Garuḍa Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "garuda-purana", "locusScheme": "Part.Chapter" },
+    "SkP": { "title": "Skanda Purāṇa", "category": "smriti-purana", "tradition": ["shaiva"], "node": "skanda-purana", "locusScheme": "Khaṇḍa.Chapter" },
+    "AgP": { "title": "Agni Purāṇa", "category": "smriti-purana", "tradition": ["pan-hindu"], "node": "agni-purana", "locusScheme": "Chapter" },
+    "NarP": { "title": "Nārada Purāṇa", "category": "smriti-purana", "tradition": ["vaishnava"], "node": "narada-purana", "locusScheme": "Part.Chapter" },
+    "BhvP": { "title": "Bhaviṣya Purāṇa", "category": "smriti-purana", "tradition": ["pan-hindu"], "node": "bhavishya-purana", "locusScheme": "Parva.Chapter" },
+    "BndP": { "title": "Brahmāṇḍa Purāṇa", "category": "smriti-purana", "tradition": ["pan-hindu"], "node": "brahmanda-purana", "locusScheme": "Part.Chapter" },
+
+    "BrS": { "title": "Brahma Sūtra", "category": "darshana", "tradition": ["advaita", "pan-hindu"], "node": "brahma-sutra", "locusScheme": "Adhyāya.Pāda.Sūtra" },
+    "YS": { "title": "Yoga Sūtras", "category": "darshana", "tradition": ["pan-hindu"], "node": "yoga-sutra", "locusScheme": "Pāda.Sūtra" },
+    "SK": { "title": "Sāṁkhya Kārikā", "category": "darshana", "tradition": ["pan-hindu"], "node": "samkhya-karika", "locusScheme": "Kārikā" },
+    "NyS": { "title": "Nyāya Sūtras", "category": "darshana", "tradition": ["pan-hindu"], "node": "nyaya-sutra", "locusScheme": "Adhyāya.Āhnika.Sūtra" },
+    "VsS": { "title": "Vaiśeṣika Sūtras", "category": "darshana", "tradition": ["pan-hindu"], "node": "vaisheshika-sutra", "locusScheme": "Adhyāya.Āhnika.Sūtra" },
+    "PMS": { "title": "Pūrva Mīmāṁsā Sūtras", "category": "darshana", "tradition": ["pan-hindu"], "node": "mimamsa-sutra", "locusScheme": "Adhyāya.Pāda.Sūtra" },
+
+    "RCM": { "title": "Rāmcaritmānas", "category": "bhakti", "tradition": ["vaishnava"], "node": "ramcharitmanas", "locusScheme": "Kāṇḍa.Dohā" },
+    "DP": { "title": "Divya Prabandham", "category": "bhakti", "tradition": ["vaishnava"], "node": "divya-prabandham", "locusScheme": "Pāsuram" },
+
+    "Muk": { "title": "Muktikā Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu"], "node": "upanishads-108", "locusScheme": "Verse (lists the 108 Upaniṣads)" },
+    "Kaiv": { "title": "Kaivalya Upaniṣad", "category": "shruti-upanishad", "tradition": ["shaiva", "advaita"], "node": "kaivalya-upanishad", "locusScheme": "Verse" },
+    "Maitri": { "title": "Maitrāyaṇīya Upaniṣad", "category": "shruti-upanishad", "tradition": ["pan-hindu"], "node": "maitri-upanishad", "locusScheme": "Prapāṭhaka.Section" },
+
+    "Ash": { "title": "Aṣṭādhyāyī", "aka": ["Pāṇini's grammar"], "category": "vedanga", "tradition": ["pan-hindu"], "node": "ashtadhyayi", "locusScheme": "Adhyāya.Pāda.Sūtra" },
+
+    "KalP": { "title": "Kālikā Purāṇa", "category": "smriti-upapurana", "tradition": ["shakta"], "node": "kalika-purana", "locusScheme": "Chapter" },
+    "VdU": { "title": "Viṣṇudharmottara Purāṇa", "category": "smriti-upapurana", "tradition": ["vaishnava"], "node": "vishnudharmottara", "locusScheme": "Khaṇḍa.Chapter" },
+
+    "SS": { "title": "Śiva Sūtras", "category": "agama", "tradition": ["shaiva"], "node": "shiva-sutras", "locusScheme": "Section.Sūtra" },
+    "VBT": { "title": "Vijñāna Bhairava Tantra", "category": "tantra", "tradition": ["shaiva"], "node": "vijnana-bhairava", "locusScheme": "Verse" },
+    "MNT": { "title": "Mahānirvāṇa Tantra", "category": "tantra", "tradition": ["shakta"], "node": "mahanirvana-tantra", "locusScheme": "Ullāsa.Verse" },
+    "Panc": { "title": "Pāñcarātra Āgama", "category": "agama", "tradition": ["vaishnava"], "node": "pancharatra", "locusScheme": "Saṁhitā" },
+    "Vaikh": { "title": "Vaikhānasa Āgama", "category": "agama", "tradition": ["vaishnava"], "node": "vaikhanasa", "locusScheme": "Section" },
+
+    "VC": { "title": "Vivekacūḍāmaṇi", "category": "vedanta", "tradition": ["advaita"], "node": "vivekachudamani", "locusScheme": "Verse" },
+    "AtmaB": { "title": "Ātma Bodha", "category": "vedanta", "tradition": ["advaita"], "node": "atma-bodha", "locusScheme": "Verse" },
+    "TattvaB": { "title": "Tattva Bodha", "category": "vedanta", "tradition": ["advaita"], "node": "tattva-bodha", "locusScheme": "Section" },
+    "AshtG": { "title": "Aṣṭāvakra Gītā", "category": "vedanta", "tradition": ["advaita"], "node": "ashtavakra-gita", "locusScheme": "Chapter.Verse" },
+    "AvadG": { "title": "Avadhūta Gītā", "category": "vedanta", "tradition": ["advaita"], "node": "avadhuta-gita", "locusScheme": "Chapter.Verse" },
+    "YVas": { "title": "Yoga Vāsiṣṭha", "category": "vedanta", "tradition": ["advaita"], "node": "yoga-vasishtha", "locusScheme": "Prakaraṇa.Sarga" },
+    "Panch": { "title": "Pañcadaśī", "category": "vedanta", "tradition": ["advaita"], "node": "panchadashi", "locusScheme": "Chapter.Verse" },
+    "CC": { "title": "Caitanya Caritāmṛta", "category": "bhakti", "tradition": ["vaishnava"], "node": "caitanya-caritamrita", "locusScheme": "Līlā.Chapter" },
+    "NBS": { "title": "Nārada Bhakti Sūtra", "category": "bhakti", "tradition": ["vaishnava"], "node": "narada-bhakti-sutra", "locusScheme": "Sūtra" },
+
+    "TM": { "title": "Tirumuṟai", "category": "bhakti", "tradition": ["shaiva"], "node": "tirumurai", "locusScheme": "Tirumuṟai.Hymn" },
+    "GG": { "title": "Gītagovinda", "category": "bhakti", "tradition": ["vaishnava"], "node": "gita-govinda", "locusScheme": "Sarga.Song" },
+    "Sur": { "title": "Sūrsāgar", "category": "bhakti", "tradition": ["vaishnava"], "node": "sursagar", "locusScheme": "Pada" },
+    "Kab": { "title": "Bījak of Kabīr", "category": "bhakti", "tradition": ["pan-hindu"], "node": "kabir-bijak", "locusScheme": "Section" },
+    "Mira": { "title": "Padāvalī of Mīrābāī", "category": "bhakti", "tradition": ["vaishnava"], "node": "mirabai-padavali", "locusScheme": "Pada" },
+
+    "VSN": { "title": "Viṣṇu Sahasranāma", "category": "stotra", "tradition": ["vaishnava"], "node": "vishnu-sahasranama", "locusScheme": "Verse (MBh Anuśāsana 149)" },
+    "LSN": { "title": "Lalitā Sahasranāma", "category": "stotra", "tradition": ["shakta"], "node": "lalita-sahasranama", "locusScheme": "Verse (Brahmāṇḍa Purāṇa)" },
+    "DM": { "title": "Devī Māhātmya (Durgā Saptaśatī)", "category": "stotra", "tradition": ["shakta"], "node": "devi-mahatmya", "locusScheme": "Chapter.Verse" },
+    "HC": { "title": "Hanumān Cālīsā", "category": "stotra", "tradition": ["vaishnava"], "node": "hanuman-chalisa", "locusScheme": "Caupāī" },
+    "SL": { "title": "Saundarya Laharī", "category": "stotra", "tradition": ["shakta", "advaita"], "node": "soundarya-lahari", "locusScheme": "Verse" },
+    "BGo": { "title": "Bhaja Govindam", "category": "stotra", "tradition": ["advaita"], "node": "bhaja-govindam", "locusScheme": "Verse" },
+    "STS": { "title": "Śiva Tāṇḍava Stotra", "category": "stotra", "tradition": ["shaiva"], "node": "shiva-tandava-stotra", "locusScheme": "Verse" },
+    "MKar": { "title": "Māṇḍūkya Kārikā", "category": "vedanta", "tradition": ["advaita"], "node": "mandukya-karika", "locusScheme": "Prakaraṇa.Kārikā" },
+    "TanL": { "title": "Tantrāloka", "category": "tantra", "tradition": ["shaiva"], "node": "tantraloka", "locusScheme": "Āhnika.Verse" },
+    "Jni": { "title": "Jñāneśvarī", "category": "bhakti", "tradition": ["vaishnava"], "node": "jnaneshwari", "locusScheme": "Adhyāya.Ovī" },
+    "TukG": { "title": "Tukārām Gāthā", "category": "bhakti", "tradition": ["vaishnava"], "node": "tukaram-gatha", "locusScheme": "Abhaṅga" },
+    "Thev": { "title": "Tēvāram", "category": "bhakti", "tradition": ["shaiva"], "node": "thevaram", "locusScheme": "Patikam" },
+    "TVch": { "title": "Tiruvācakam", "category": "bhakti", "tradition": ["shaiva"], "node": "thiruvasagam", "locusScheme": "Hymn" },
+    "PPur": { "title": "Periya Purāṇam", "category": "bhakti", "tradition": ["shaiva"], "node": "periya-puranam", "locusScheme": "Section" },
+
+    "MP": { "title": "Matsya Purāṇa", "category": "purana", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Chapter.Verse" },
+    "AiB": { "title": "Aitareya Brāhmaṇa", "category": "brahmana", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Pañcikā.Khaṇḍa" },
+    "MbT": { "title": "Mahābhāgavata Purāṇa", "category": "purana", "tradition": ["shakta"], "node": null, "locusScheme": "Chapter" },
+
+    "TB": { "title": "Taittirīya Brāhmaṇa", "category": "brahmana", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Kāṇḍa.Prapāṭhaka.Anuvāka (nakṣatra-sūkta at 3.1)" },
+    "TCM": { "title": "Tantracūḍāmaṇi (Pīṭhanirṇaya)", "category": "tantra", "tradition": ["shakta"], "node": null, "locusScheme": "Pīṭha listing of the Śakti Pīṭhas" },
+
+    "Nir": { "title": "Nirukta", "aka": ["Yāska's Nirukta"], "category": "vedanga", "tradition": ["pan-hindu"], "node": "nirukta", "locusScheme": "Adhyāya.Section" },
+    "Pin": { "title": "Chandaḥśāstra", "aka": ["Piṅgala's Chandaḥsūtra"], "category": "vedanga", "tradition": ["pan-hindu"], "node": "chandas", "locusScheme": "Adhyāya.Sūtra" },
+    "VJ": { "title": "Vedāṅga Jyotiṣa", "aka": ["Lagadha's Jyotiṣa"], "category": "vedanga", "tradition": ["pan-hindu"], "node": "vedanga-jyotisha", "locusScheme": "Verse" },
+    "CS": { "title": "Caraka Saṁhitā", "category": "shastra-ayurveda", "tradition": ["pan-hindu"], "node": "charaka-samhita", "locusScheme": "Sthāna.Chapter.Verse" },
+    "SuS": { "title": "Suśruta Saṁhitā", "category": "shastra-ayurveda", "tradition": ["pan-hindu"], "node": "sushruta-samhita", "locusScheme": "Sthāna.Chapter.Verse" },
+    "NS": { "title": "Nāṭyaśāstra", "category": "shastra", "tradition": ["pan-hindu"], "node": "natyashastra", "locusScheme": "Chapter.Verse" },
+    "AS": { "title": "Arthaśāstra", "aka": ["Kauṭilya's Arthaśāstra"], "category": "shastra", "tradition": ["pan-hindu"], "node": "arthashastra", "locusScheme": "Book.Chapter.Section" },
+    "AB": { "title": "Āryabhaṭīya", "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": "aryabhatiya", "locusScheme": "Pāda.Verse" },
+    "SSi": { "title": "Sūrya Siddhānta", "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": "surya-siddhanta", "locusScheme": "Chapter.Verse" },
+    "BrhS": { "title": "Bṛhat Saṁhitā", "aka": ["Varāhamihira's Bṛhat Saṁhitā"], "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": "brihat-samhita", "locusScheme": "Chapter.Verse" },
+    "BSS": { "title": "Brāhmasphuṭasiddhānta", "aka": ["Brahmagupta's siddhānta"], "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Chapter.Verse" },
+    "Lila": { "title": "Līlāvatī", "aka": ["Bhāskara's Līlāvatī"], "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Verse" },
+
+    "SthP": { "title": "Sthalapurāṇa & regional tradition", "aka": ["local temple legend", "vrata-kathā"], "category": "folk-regional", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Regional temple, vrata and ballad tradition (oral and local texts)" }
+  }
+}

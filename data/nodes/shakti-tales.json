@@ -1,0 +1,6 @@
+{
+  "_comment": "Wave 14 — the Mothers in the great war. type=story; telling.tradition is an ARRAY.",
+  "nodes": [
+    { "id": "saptamatrika-raktabija", "type": "story", "name": "The Mothers and Raktabīja", "aliases": ["The Matrikas in the war", "The drinking of the blood"], "epithets": ["When the gods loosed their powers", "The blood that bred no more demons"], "tradition": ["shakta"], "domain": "devi", "description": "In the war on Śumbha and Niśumbha, the gods send forth their own energies as the Seven Mothers to fight beside the Goddess — and Cāmuṇḍā drinks the blood of Raktabīja so that no clone may rise from a fallen drop.", "sources": ["DM:8"], "tags": ["shakta"], "tellings": [ { "tradition": ["shakta"], "summary": "As the Goddess presses the asuras Śumbha and Niśumbha, the energies of the great gods stream from their bodies in the forms of their own power — Brāhmī on her swan, Vaiṣṇavī on Garuḍa, Māheśvarī on the bull, Kaumārī on the peacock, Vārāhī, Aindrī on the elephant, and dark Cāmuṇḍā — and fall upon the demon host. When Raktabīja comes, from each drop of whose spilt blood a thousand clones spring, Cāmuṇḍā spreads her tongue across the field and drinks every drop before it strikes the earth while the Mothers cut him down, until he bleeds his last and no demon rises again.", "sources": ["DM:8", "DM:10"] } ] }
+  ]
+}

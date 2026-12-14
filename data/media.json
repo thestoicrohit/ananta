@@ -1,0 +1,3449 @@
+{
+  "_credits": "Artwork from Wikimedia Commons under public-domain, CC0, or Creative Commons Attribution (CC BY / CC BY-SA) terms. Each entry links to its Commons source page and names the author and licence.",
+  "art": {
+    "maha-vishnu": {
+      "artist": "Manaku of Guler",
+      "file": "Vishnu_from_Gita_Govinda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/147829123",
+      "license": "Public domain",
+      "image": "assets/art/maha-vishnu.jpg"
+    },
+    "vishnu": {
+      "artist": "Manaku of Guler",
+      "file": "Vishnu_from_Gita_Govinda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/147829123",
+      "license": "Public domain",
+      "image": "assets/art/vishnu.jpg"
+    },
+    "lakshmi": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12864157",
+      "license": "Public domain",
+      "image": "assets/art/lakshmi.jpg"
+    },
+    "brahma": {
+      "artist": "anonymous",
+      "file": "Unidentified - Brahma - 2021.340 - Metropolitan Museum of Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/156784157",
+      "license": "Public domain",
+      "image": "assets/art/brahma.jpg"
+    },
+    "dhanvantari": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Sagar manthan (painting) circa 1820.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9874510",
+      "license": "Public domain",
+      "image": "assets/art/dhanvantari.jpg"
+    },
+    "mohini": {
+      "artist": "anonymous",
+      "file": "India, Calcutta, Kalighat painting, 19th century - Vishnu in Female Form of Mohini Carrying Amrita for the Gods - 2003.122 - Cleveland Museum of Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77346688",
+      "license": "CC0",
+      "image": "assets/art/mohini.jpg"
+    },
+    "shiva": {
+      "artist": "Attributed to Khushala (Indian, active late 18th century)",
+      "file": "Attributed to Khushala, Indian, active late 18th century - The Gods Sing and Dance for Shiva and Parvati - Google Art Project.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21864119",
+      "license": "Public domain",
+      "image": "assets/art/shiva.jpg"
+    },
+    "devi": {
+      "artist": "",
+      "file": "MET_DT4003.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57371861",
+      "license": "CC0",
+      "image": "assets/art/devi.jpg"
+    },
+    "parvati": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Goddess_Parvati_and_her_son_Ganesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/96414642",
+      "license": "Public domain",
+      "image": "assets/art/parvati.jpg"
+    },
+    "ganesha": {
+      "artist": "anonymous",
+      "file": "Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3358417",
+      "license": "Public domain",
+      "image": "assets/art/ganesha.jpg"
+    },
+    "kartikeya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Murugan by Raja Ravi Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/13277149",
+      "license": "Public domain",
+      "image": "assets/art/kartikeya.jpg"
+    },
+    "durga": {
+      "artist": "anonymous",
+      "file": "Unknown (Indian) - Durga - 71.305 - Detroit Institute of Arts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/79675114",
+      "license": "Public domain",
+      "image": "assets/art/durga.jpg"
+    },
+    "kali": {
+      "artist": "Raja Ravi Varma",
+      "file": "Kali_by_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21792915",
+      "license": "Public domain",
+      "image": "assets/art/kali.jpg"
+    },
+    "saraswati": {
+      "artist": "Raja Ravi Varma",
+      "file": "Saraswati.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1338330",
+      "license": "Public domain",
+      "image": "assets/art/saraswati.jpg"
+    },
+    "garuda": {
+      "artist": "anonymous",
+      "file": "India, Rajasthan, Bundi school, 18th century - Vishnu and Lakshmi on Garuda - 1990.38 - Cleveland Museum of Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77337783",
+      "license": "CC0",
+      "image": "assets/art/garuda.jpg"
+    },
+    "hanuman": {
+      "artist": "Kaushlendrapathe",
+      "file": "Hanuman_Statue_at_Sidhheshwar_Temple,_Chhindwara,_MP.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/193651590",
+      "license": "CC0",
+      "image": "assets/art/hanuman.jpg"
+    },
+    "sita": {
+      "artist": "Ravi Varma Press",
+      "file": "Sita_in_exile.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/104685138",
+      "license": "Public domain",
+      "image": "assets/art/sita.jpg"
+    },
+    "radha": {
+      "artist": "UnknownUnknown edit",
+      "file": "Radha and Krishna in the boat of love - Google Art Project.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22587354",
+      "license": "Public domain",
+      "image": "assets/art/radha.jpg"
+    },
+    "indra": {
+      "artist": "",
+      "file": "Indra,_Chief_of_the_Gods_LACMA_M.69.13.4_(1_of_5).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27340449",
+      "license": "Public domain",
+      "image": "assets/art/indra.jpg"
+    },
+    "agni": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Agni_18th_century_miniature.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/619526",
+      "license": "Public domain",
+      "image": "assets/art/agni.jpg"
+    },
+    "vayu": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Vayu_Deva.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9882273",
+      "license": "Public domain",
+      "image": "assets/art/vayu.jpg"
+    },
+    "varuna": {
+      "artist": "anonymous",
+      "file": "Varuna - the god of the Ocean pays homage to Rama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129772575",
+      "license": "Public domain",
+      "image": "assets/art/varuna.jpg"
+    },
+    "yama": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Yama_on_buffalo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9874913",
+      "license": "Public domain",
+      "image": "assets/art/yama.jpg"
+    },
+    "kubera": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Kubera,_God_of_Wealth,_and_His_Consort_Riddhi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152464608",
+      "license": "CC0",
+      "image": "assets/art/kubera.jpg"
+    },
+    "kama": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Kamadeva Hindu God.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/170390513",
+      "license": "Public domain",
+      "image": "assets/art/kama.jpg"
+    },
+    "surya": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Surya_with_Adityas_and_attendants.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107261586",
+      "license": "Public domain",
+      "image": "assets/art/surya.jpg"
+    },
+    "chandra": {
+      "artist": "",
+      "file": "Chandra,_The_Moon_God;_Folio_from_a_Book_of_Dreams_LACMA_M.83.219.2_(2_of_3).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27312708",
+      "license": "Public domain",
+      "image": "assets/art/chandra.jpg"
+    },
+    "matsya": {
+      "artist": "Anant Shivaji Desai, Ravi Varma Press",
+      "file": "Matsya_Avatar_of_Vishnu_Printed_by_Ravi_Varma_Press_-_Vintage_Poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21555371",
+      "license": "Public domain",
+      "image": "assets/art/matsya.jpg"
+    },
+    "kurma": {
+      "artist": "Raja Ravi Varma",
+      "file": "Kurma_Avatar_by_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/114014892",
+      "license": "Public domain",
+      "image": "assets/art/kurma.jpg"
+    },
+    "varaha": {
+      "artist": "The Ravi Udaya Vijaya Press Ghatkoper, Raja Ravi Varma",
+      "file": "Varaha_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/116715388",
+      "license": "Public domain",
+      "image": "assets/art/varaha.jpg"
+    },
+    "narasimha": {
+      "artist": "",
+      "file": "South_India,_late_Chola_Period_-_Yoga_Narashimha,_Vishnu_in_his_Man-Lion_Avatar_-_1973.187_-_Cleveland_Museum_of_Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77315163",
+      "license": "CC0",
+      "image": "assets/art/narasimha.jpg"
+    },
+    "vamana": {
+      "artist": "Raja Ravi Varma",
+      "file": "Vaman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21644860",
+      "license": "Public domain",
+      "image": "assets/art/vamana.jpg"
+    },
+    "parashurama": {
+      "artist": "Raja Ravi Varma",
+      "file": "Parashurama_with_axe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21278669",
+      "license": "Public domain",
+      "image": "assets/art/parashurama.jpg"
+    },
+    "rama": {
+      "artist": "Gita Press Gorakhpur",
+      "file": "Rama_in_Adhyatma_Ramayana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/197147998",
+      "license": "CC0",
+      "image": "assets/art/rama.jpg"
+    },
+    "krishna": {
+      "artist": "Miskin",
+      "file": "Krishna_Holds_Up_Mount_Govardhan_(MET_70694)_cropped.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/173226394",
+      "license": "CC0",
+      "image": "assets/art/krishna.png"
+    },
+    "balarama": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Balarama_Mural.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3413804",
+      "license": "Public domain",
+      "image": "assets/art/balarama.jpg"
+    },
+    "kalki": {
+      "artist": "Raja Ravi Varma",
+      "file": "Kalki_Avatar_by_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/71541511",
+      "license": "Public domain",
+      "image": "assets/art/kalki.jpg"
+    },
+    "nataraja": {
+      "artist": "",
+      "file": "Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14771931",
+      "license": "Public domain",
+      "image": "assets/art/nataraja.jpg"
+    },
+    "jagannatha": {
+      "artist": "Avinashpatra007",
+      "file": "Shri_JagannÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âtha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202534072",
+      "license": "CC0",
+      "image": "assets/art/jagannatha.jpg"
+    },
+    "ganga": {
+      "artist": "anonymous",
+      "file": "India, Calcutta, Kalighat painting, 19th century - The Goddess Ganga - 2003.158 - Cleveland Museum of Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77346692",
+      "license": "CC0",
+      "image": "assets/art/ganga.jpg"
+    },
+    "yamuna": {
+      "artist": "Fowler&amp;fowler at English Wikipedia",
+      "file": "YamunaTerracottaAhichchhatra.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15230596",
+      "license": "Public domain",
+      "image": "assets/art/yamuna.jpg"
+    },
+    "dattatreya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ravi_Varma-Dattatreya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/347225",
+      "license": "Public domain",
+      "image": "assets/art/dattatreya.jpg"
+    },
+    "gayatri": {
+      "artist": "Raja Ravi Varma",
+      "file": "Gayatri1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/5030228",
+      "license": "Public domain",
+      "image": "assets/art/gayatri.jpg"
+    },
+    "kamadhenu": {
+      "artist": "Daderot",
+      "file": "Kamadhenu,_the_Wish-Granting_Cow,_South_India_possibly_Karnataka,_15th_to_17th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09156.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17773032",
+      "license": "CC0",
+      "image": "assets/art/kamadhenu.jpg"
+    },
+    "airavata": {
+      "artist": "Unknown, India, Rajasthan, Amber, South Asia",
+      "file": "Indradeva.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2374784",
+      "license": "Public domain",
+      "image": "assets/art/airavata.jpg"
+    },
+    "ardhanarishvara": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Standing_Ardhanari_c.1800.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12813191",
+      "license": "Public domain",
+      "image": "assets/art/ardhanarishvara.jpg"
+    },
+    "harihara": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Harihara_V&A.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/13402445",
+      "license": "Public domain",
+      "image": "assets/art/harihara.jpg"
+    },
+    "tripura-sundari": {
+      "artist": "Print appears signed in lower right corner, but name illegible.",
+      "file": "Lalita_sm.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2858075",
+      "license": "Public domain",
+      "image": "assets/art/tripura-sundari.jpg"
+    },
+    "meenakshi": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Minakshi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9882508",
+      "license": "Public domain",
+      "image": "assets/art/meenakshi.jpg"
+    },
+    "tara": {
+      "artist": "Unknown artist",
+      "file": "Painting of the Dasa-Mahavidyas and Bhairavas, Kangra school, 1880.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/195207710",
+      "license": "Public domain",
+      "image": "assets/art/tara.jpg"
+    },
+    "bhairava": {
+      "artist": "",
+      "file": "Shiva_as_Bhairava_LACMA_M.70.42.4_(2_of_7).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27303774",
+      "license": "Public domain",
+      "image": "assets/art/bhairava.jpg"
+    },
+    "virabhadra": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Virabhadra_Daksha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9874462",
+      "license": "Public domain",
+      "image": "assets/art/virabhadra.jpg"
+    },
+    "aditi": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Lord_Brahma_and_Adhiti_-_19th_Century_Illustration.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17082400",
+      "license": "Public domain",
+      "image": "assets/art/aditi.jpg"
+    },
+    "vivasvat": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Surya, 11th century.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153263365",
+      "license": "Public domain",
+      "image": "assets/art/vivasvat.jpg"
+    },
+    "holika": {
+      "artist": "Ansh patanker",
+      "file": "Holika dehen 2024.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/146799272",
+      "license": "CC0",
+      "image": "assets/art/holika.jpg"
+    },
+    "kalanemi": {
+      "artist": "Company School",
+      "file": "Kalanemi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22300714",
+      "license": "Public domain",
+      "image": "assets/art/kalanemi.jpg"
+    },
+    "simhika": {
+      "artist": "Andhra Paintings of the Ramayana",
+      "file": "Hanuman_encounters_with_surasa_and_simhika,_hanuman_being_accousted_by_lank9ini.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18323540",
+      "license": "Public domain",
+      "image": "assets/art/simhika.png"
+    },
+    "devayani": {
+      "artist": "P. Shungoonny Menon",
+      "file": "Emperor_Yayati_gray.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95278514",
+      "license": "Public domain",
+      "image": "assets/art/devayani.jpg"
+    },
+    "kacha": {
+      "artist": "AnonymousUnknown author",
+      "file": "Kacha_and_Shukra.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/196076281",
+      "license": "Public domain",
+      "image": "assets/art/kacha.png"
+    },
+    "holika-dahana": {
+      "artist": "Jinhal01",
+      "file": "HolikaDahan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/146728001",
+      "license": "CC0",
+      "image": "assets/art/holika-dahana.jpg"
+    },
+    "sanjivani-vidya": {
+      "artist": "AnonymousUnknown author",
+      "file": "Kacha_and_Shukra.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/196076281",
+      "license": "Public domain",
+      "image": "assets/art/sanjivani-vidya.png"
+    },
+    "shumbha": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Durga_fighting_the_rakshashas_Shunga_and_Nishunga.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18230079",
+      "license": "Public domain",
+      "image": "assets/art/shumbha.jpg"
+    },
+    "nishumbha": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Durga_fighting_the_rakshashas_Shunga_and_Nishunga.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18230079",
+      "license": "Public domain",
+      "image": "assets/art/nishumbha.jpg"
+    },
+    "madhu": {
+      "artist": "Unknown, made in India, Rajasthan, Sirohi",
+      "file": "Vishnu_madhu_kaitabh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2374837",
+      "license": "Public domain",
+      "image": "assets/art/madhu.jpg"
+    },
+    "kaitabha": {
+      "artist": "Unknown, made in India, Rajasthan, Sirohi",
+      "file": "Vishnu_madhu_kaitabh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2374837",
+      "license": "Public domain",
+      "image": "assets/art/kaitabha.jpg"
+    },
+    "andhaka": {
+      "artist": "",
+      "file": "Shiva_kills_the_demon_Andhaka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17091867",
+      "license": "Public domain",
+      "image": "assets/art/andhaka.jpg"
+    },
+    "banasura": {
+      "artist": "Ravi Varma Press",
+      "file": "Banasur_Garva_Parihar.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/67911287",
+      "license": "Public domain",
+      "image": "assets/art/banasura.jpg"
+    },
+    "buddha": {
+      "artist": "by Garde B M Publication date 1928",
+      "file": "Buddha_incarnation_of_Vishnu,_from_Sunari,_Medieval_period.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/121677583",
+      "license": "Public domain",
+      "image": "assets/art/buddha.jpg"
+    },
+    "urvashi": {
+      "artist": "Raja Ravi Varma",
+      "file": "Urvashi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107110714",
+      "license": "Public domain",
+      "image": "assets/art/urvashi.jpg"
+    },
+    "menaka": {
+      "artist": "Raja Ravi Varma",
+      "file": "Menaka_Vishwamitra_by_RRV.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1617839",
+      "license": "Public domain",
+      "image": "assets/art/menaka.jpg"
+    },
+    "rambha": {
+      "artist": "A.K. Joshi &amp; Co.:Bombay/Raja Ravi Varma",
+      "file": "Rambha_and_Shuka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18939915",
+      "license": "Public domain",
+      "image": "assets/art/rambha.jpg"
+    },
+    "tilottama": {
+      "artist": "Raja Ravi Varma",
+      "file": "Half-clothed Tilottama flying in the sky playing with a red Wellcome V0045104.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/36660111",
+      "license": "Public domain",
+      "image": "assets/art/tilottama.jpg"
+    },
+    "tumburu": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Tumbara.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9876241",
+      "license": "Public domain",
+      "image": "assets/art/tumburu.jpg"
+    },
+    "kinnaras": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Kubera,_God_of_Wealth,_and_His_Consort_Riddhi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152464608",
+      "license": "CC0",
+      "image": "assets/art/kinnaras.jpg"
+    },
+    "siddhas": {
+      "artist": "AnonymousUnknown author",
+      "file": "Indian_Adept_(siddha)_-_Virupa_16_century_Private_coll..jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27292196",
+      "license": "Public domain",
+      "image": "assets/art/siddhas.jpg"
+    },
+    "hiranyakashipu": {
+      "artist": "",
+      "file": "Hiranyakasipu_About_to_Decapitate_Prahlada,_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.88.227.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27231566",
+      "license": "Public domain",
+      "image": "assets/art/hiranyakashipu.jpg"
+    },
+    "hiranyaksha": {
+      "artist": "Manaku",
+      "file": "Varaha_and_Hiranyaksha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18138493",
+      "license": "Public domain",
+      "image": "assets/art/hiranyaksha.jpg"
+    },
+    "prahlada": {
+      "artist": "Mughal style",
+      "file": "ViÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¡u_as_Narasimha_tearing_Hiranyakasipu_to_pieces._(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/171049976",
+      "license": "Public domain",
+      "image": "assets/art/prahlada.jpg"
+    },
+    "ravana": {
+      "artist": "19thC(early)",
+      "file": "Ravana_water_painting.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22607270",
+      "license": "Public domain",
+      "image": "assets/art/ravana.jpg"
+    },
+    "kumbhakarna": {
+      "artist": "painter from India (Madhya Pradesh, Malwa)",
+      "file": "The Demon Kumbhakarna Is Defeated by Rama and Lakshmana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17967524",
+      "license": "Public domain",
+      "image": "assets/art/kumbhakarna.jpg"
+    },
+    "shishupala": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Krishna_kills_Shishupala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16998671",
+      "license": "Public domain",
+      "image": "assets/art/shishupala.jpg"
+    },
+    "vali": {
+      "artist": "Company School",
+      "file": "Vali,_the_Monkey_King_killed_by_RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073344",
+      "license": "Public domain",
+      "image": "assets/art/vali.jpg"
+    },
+    "sugriva": {
+      "artist": "Company School",
+      "file": "Vali,_the_Monkey_King_killed_by_RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073344",
+      "license": "Public domain",
+      "image": "assets/art/sugriva.jpg"
+    },
+    "mitra": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Surya, 11th century.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153263365",
+      "license": "Public domain",
+      "image": "assets/art/mitra.jpg"
+    },
+    "aryaman": {
+      "artist": "DaBoyzMate",
+      "file": "Aryaman Pachori.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149718831",
+      "license": "CC0",
+      "image": "assets/art/aryaman.png"
+    },
+    "pushan": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Surya, 11th century.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153263365",
+      "license": "Public domain",
+      "image": "assets/art/pushan.jpg"
+    },
+    "ananta-shesha": {
+      "artist": "E. A. Rodrigues",
+      "file": "Ananta_Shesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/97050548",
+      "license": "Public domain",
+      "image": "assets/art/ananta-shesha.jpg"
+    },
+    "ashvins": {
+      "artist": "Sat Kaeosin (dates of birth &amp; date unknown)",
+      "file": "Thewakamnoet (1959, p. 147).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/98323546",
+      "license": "Public domain",
+      "image": "assets/art/ashvins.jpg"
+    },
+    "navagraha": {
+      "artist": "Daderot",
+      "file": "Navagraha_(anthropomorphic_forms_of_astronomical_bodies),_Bihar,_India,_10th_century_AD,_schist_-_San_Diego_Museum_of_Art_-_DSC06389.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26808602",
+      "license": "CC0",
+      "image": "assets/art/navagraha.jpg"
+    },
+    "budha": {
+      "artist": "E. A. Rodrigues",
+      "file": "Budha_graha.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14498022",
+      "license": "Public domain",
+      "image": "assets/art/budha.jpg"
+    },
+    "shukra": {
+      "artist": "E. A. Rodrigues",
+      "file": "Shukra graha.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14548210",
+      "license": "Public domain",
+      "image": "assets/art/shukra.jpg"
+    },
+    "uttanapada": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja Ravi Varma, Dhruv Narayan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/347229",
+      "license": "Public domain",
+      "image": "assets/art/uttanapada.jpg"
+    },
+    "ikshvaku": {
+      "artist": "Kesu Das (attributed) [Keshavdas/Keshav Das?]",
+      "file": "Painting_of_Manu_and_Ikshvaku,_attributed_to_Kesu_Das,_Yoga_Vashisht,_1602.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/158609793",
+      "license": "Public domain",
+      "image": "assets/art/ikshvaku.jpg"
+    },
+    "pururava": {
+      "artist": "Raja Ravi Varma",
+      "file": "Urvashi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107110714",
+      "license": "Public domain",
+      "image": "assets/art/pururava.jpg"
+    },
+    "dushyanta": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja Ravi Varma - Mahabharata - Shakuntala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10258137",
+      "license": "Public domain",
+      "image": "assets/art/dushyanta.jpg"
+    },
+    "shakuntala": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Sakunthala_Pathralekhan_(another_version).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15006664",
+      "license": "Public domain",
+      "image": "assets/art/shakuntala.jpg"
+    },
+    "bharata-emperor": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Sakunthala_Pathralekhan_(another_version).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15006664",
+      "license": "Public domain",
+      "image": "assets/art/bharata-emperor.jpg"
+    },
+    "shantanu": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ravi_Varma-Shantanu_and_Satyavati.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/347228",
+      "license": "Public domain",
+      "image": "assets/art/shantanu.jpg"
+    },
+    "satyavati": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ravi_Varma-Shantanu_and_Satyavati.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/347228",
+      "license": "Public domain",
+      "image": "assets/art/satyavati.jpg"
+    },
+    "amba": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Parasurama_shoots_Bhima_,_ca._1616.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153813556",
+      "license": "Public domain",
+      "image": "assets/art/amba.jpg"
+    },
+    "shikhandi": {
+      "artist": "Probably Seringapatam, South India, India",
+      "file": "Battle Scene Between Kripa and Shikhandi from a Mahabharata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18037897",
+      "license": "Public domain",
+      "image": "assets/art/shikhandi.jpg"
+    },
+    "nala": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma_-_Mahabharata_-_NalaDamayanti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10258043",
+      "license": "Public domain",
+      "image": "assets/art/nala.jpg"
+    },
+    "bhima": {
+      "artist": "Ravi Varma Press B",
+      "file": "Vintage_Bhim_oleograph_litho_Ravi_Varma_Press_B.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/71872929",
+      "license": "Public domain",
+      "image": "assets/art/bhima.jpg"
+    },
+    "nakula": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Nakula_Pandava.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10174941",
+      "license": "Public domain",
+      "image": "assets/art/nakula.jpg"
+    },
+    "sahadeva": {
+      "artist": "Own work based on: File:Draupadi and Pandavas.jpg, originally published by Ravi Varma Press",
+      "file": "One_of_the_Pandava_twins,_probably_Sahadeva.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103326979",
+      "license": "Public domain",
+      "image": "assets/art/sahadeva.jpg"
+    },
+    "pandu": {
+      "artist": "",
+      "file": "Raja_Pandu_and_Matakunti_LACMA_M.69.13.6.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27303292",
+      "license": "Public domain",
+      "image": "assets/art/pandu.jpg"
+    },
+    "parikshit": {
+      "artist": "Himachal Pradesh, Guler Workshop",
+      "file": "Sage_Sukdeva_and_King_Parikshit.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18850843",
+      "license": "Public domain",
+      "image": "assets/art/parikshit.png"
+    },
+    "gandhari": {
+      "artist": "Purkhu",
+      "file": "Gandhari_with_maids.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/157021690",
+      "license": "Public domain",
+      "image": "assets/art/gandhari.jpg"
+    },
+    "karna": {
+      "artist": "Arjuna_and_His_Charioteer_Krishna_Confront_Karna.jpg: Artist/maker unknown, India, Himachal Pradesh or Jammu and Kashmir derivative work: RajeshUnuppally",
+      "file": "Karna_in_Kurukshetra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16522699",
+      "license": "Public domain",
+      "image": "assets/art/karna.jpg"
+    },
+    "drona": {
+      "artist": "Author Sister Nivedita and Ananda Kentish Coomaraswamy Illustrator Nandalal Bose",
+      "file": "Myths_of_the_Hindus_&_Buddhists_-_The_Trial_of_the_Princes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/81040914",
+      "license": "Public domain",
+      "image": "assets/art/drona.jpg"
+    },
+    "kripa": {
+      "artist": "",
+      "file": "Kurukshetra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/619546",
+      "license": "Public domain",
+      "image": "assets/art/kripa.jpg"
+    },
+    "ashwatthama": {
+      "artist": "",
+      "file": "Kurukshetra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/619546",
+      "license": "Public domain",
+      "image": "assets/art/ashwatthama.jpg"
+    },
+    "shakuni": {
+      "artist": "",
+      "file": "Kurukshetra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/619546",
+      "license": "Public domain",
+      "image": "assets/art/shakuni.jpg"
+    },
+    "devaki": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Kalighat_Krishna_killing_Kansa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15406030",
+      "license": "Public domain",
+      "image": "assets/art/devaki.jpg"
+    },
+    "vasudeva": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Birth_of_Krishna_(1890).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14997236",
+      "license": "Public domain",
+      "image": "assets/art/vasudeva.jpg"
+    },
+    "nanda": {
+      "artist": "Indischer Maler",
+      "file": "Indischer_Maler_um_1755_002.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153100",
+      "license": "Public domain",
+      "image": "assets/art/nanda.jpg"
+    },
+    "yashoda": {
+      "artist": "Raja Ravi Varma",
+      "file": "Yashoda_with_Krishna,_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129084195",
+      "license": "Public domain",
+      "image": "assets/art/yashoda.jpg"
+    },
+    "rukmini": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Rukmini.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/96967914",
+      "license": "Public domain",
+      "image": "assets/art/rukmini.jpg"
+    },
+    "uddhava": {
+      "artist": "Miskin",
+      "file": "Krishna_Holds_Up_Mount_Govardhan_(MET_70694)_cropped.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/173226394",
+      "license": "CC0",
+      "image": "assets/art/uddhava.png"
+    },
+    "putana": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Kalighat_Krishna_kills_Putana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15406110",
+      "license": "Public domain",
+      "image": "assets/art/putana.jpg"
+    },
+    "jarasandha": {
+      "artist": "AnonymousUnknown author",
+      "file": "A_painting_from_the_Mahabharata_Balabhadra_fighting_Jarasandha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17143241",
+      "license": "Public domain",
+      "image": "assets/art/jarasandha.jpg"
+    },
+    "lakshmana": {
+      "artist": "Hemchandra Bhargava Press",
+      "file": "Rama, Lakshmana, and Hanuman MET DP702157.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/110561408",
+      "license": "CC0",
+      "image": "assets/art/lakshmana.jpg"
+    },
+    "bharata": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma_-_Mahabharata_-_Bharata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10257974",
+      "license": "Public domain",
+      "image": "assets/art/bharata.jpg"
+    },
+    "kaikeyi": {
+      "artist": "M. V. Dhurandhar",
+      "file": "Kaikeyi_and_Manthara_-_M._V._Dhurandhar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/97124460",
+      "license": "Public domain",
+      "image": "assets/art/kaikeyi.jpg"
+    },
+    "mandodari": {
+      "artist": "Raja Ravi Varma",
+      "file": "Mandodari_based_on_Raja_Ravi_Varma's_painting_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99214825",
+      "license": "Public domain",
+      "image": "assets/art/mandodari.jpg"
+    },
+    "jatayu": {
+      "artist": "anonymous",
+      "file": "Jatayu_Attacks_Ravana_to_Save_Sita_and_Shatters_his_Chariot_-_early_18th-century.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/116703088",
+      "license": "Public domain",
+      "image": "assets/art/jatayu.jpg"
+    },
+    "surpanakha": {
+      "artist": "Mackenzie, Donald Alexander, 1873-1936; Goble, Warwick",
+      "file": "Rama spurns the demon lover.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/25721276",
+      "license": "Public domain",
+      "image": "assets/art/surpanakha.jpg"
+    },
+    "shabari": {
+      "artist": "Ms Sarah Welch",
+      "file": "0010922 8th century Kharod Maa Shabari Temple Chhattisgarh 036.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/126118328",
+      "license": "CC0",
+      "image": "assets/art/shabari.jpg"
+    },
+    "ahalya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ahalya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12435608",
+      "license": "Public domain",
+      "image": "assets/art/ahalya.jpg"
+    },
+    "tataka": {
+      "artist": "Raja Ravi Press",
+      "file": "Taraka_Ramayana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9763015",
+      "license": "Public domain",
+      "image": "assets/art/tataka.jpg"
+    },
+    "ekalavya": {
+      "artist": "Author Sister Nivedita and Ananda Kentish Coomaraswamy Illustrator Nandalal Bose",
+      "file": "Myths of the Hindus & Buddhists - Ekalavya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/81040809",
+      "license": "Public domain",
+      "image": "assets/art/ekalavya.jpg"
+    },
+    "babhruvahana": {
+      "artist": "sangha , mughal artist",
+      "file": "Battle between Arjuna's son Babhruvahana and the Nagas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17091511",
+      "license": "Public domain",
+      "image": "assets/art/babhruvahana.jpg"
+    },
+    "sanjaya": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "The_blind_king_Dhrtarastra_listens_as_the_visionary_narrator_Sanjaya_relates_the_events_of_the_battle_between_the_Kaurava_and_the_Pandava_clans.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18202300",
+      "license": "Public domain",
+      "image": "assets/art/sanjaya.jpg"
+    },
+    "lava": {
+      "artist": "Company School",
+      "file": "Lava and Kusa, the sons of RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073376",
+      "license": "Public domain",
+      "image": "assets/art/lava.jpg"
+    },
+    "guha": {
+      "artist": "by Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi",
+      "file": "Guha,_King_of_the_hunter_tribe_(Nishadas)_helped_the_rama_and_his_companions_to_cross_the_river.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57413715",
+      "license": "Public domain",
+      "image": "assets/art/guha.jpg"
+    },
+    "sampati": {
+      "artist": "Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi",
+      "file": "Sampati's_Find.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17071269",
+      "license": "Public domain",
+      "image": "assets/art/sampati.jpg"
+    },
+    "ahalya-redemption": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ahalya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12435608",
+      "license": "Public domain",
+      "image": "assets/art/ahalya-redemption.jpg"
+    },
+    "kurukshetra-war": {
+      "artist": "",
+      "file": "Kurukshetra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/619546",
+      "license": "Public domain",
+      "image": "assets/art/kurukshetra-war.jpg"
+    },
+    "govardhana-lila": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Krishna_raising_Mount_Govardhan,_Bhagavata_Purana,ca_1640.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4199729",
+      "license": "Public domain",
+      "image": "assets/art/govardhana-lila.jpg"
+    },
+    "vamana-bali": {
+      "artist": "Raja Ravi Varma",
+      "file": "Vaman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21644860",
+      "license": "Public domain",
+      "image": "assets/art/vamana-bali.jpg"
+    },
+    "harishchandra-satya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Harishchandra_by_RRV.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1617823",
+      "license": "Public domain",
+      "image": "assets/art/harishchandra-satya.jpg"
+    },
+    "amba-shikhandi": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Parasurama_shoots_Bhima_,_ca._1616.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153813556",
+      "license": "Public domain",
+      "image": "assets/art/amba-shikhandi.jpg"
+    },
+    "syamantaka": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Satrajit_Prasena_Syamantaka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/102413961",
+      "license": "Public domain",
+      "image": "assets/art/syamantaka.jpg"
+    },
+    "shibi": {
+      "artist": "Towermega",
+      "file": "Guangzhou Metro Shibi Station.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15093503",
+      "license": "Public domain",
+      "image": "assets/art/shibi.jpg"
+    },
+    "kacha-devayani": {
+      "artist": "AnonymousUnknown author",
+      "file": "Kacha_and_Shukra.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/196076281",
+      "license": "Public domain",
+      "image": "assets/art/kacha-devayani.png"
+    },
+    "ganesha-birth": {
+      "artist": "anonymous",
+      "file": "Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3358417",
+      "license": "Public domain",
+      "image": "assets/art/ganesha-birth.jpg"
+    },
+    "rishyasringa": {
+      "artist": "Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi",
+      "file": "Rishyashringa Lured into Anga Desha by Dancing Girls.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22679303",
+      "license": "Public domain",
+      "image": "assets/art/rishyasringa.jpg"
+    },
+    "kumaras": {
+      "artist": "",
+      "file": "Four_Monks,_Number_Four_of_the_Sanaka_(Ancient)_Suit,_Playing_Card_from_a_32-Suit_Dashavatara_(Ten_Avatars)_Ganjifa_Set_LACMA_M.73.55.8.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27283684",
+      "license": "Public domain",
+      "image": "assets/art/kumaras.jpg"
+    },
+    "narada": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Narad_-_Vintage_Print.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28435600",
+      "license": "Public domain",
+      "image": "assets/art/narada.jpg"
+    },
+    "pulaha": {
+      "artist": "Thamblyok",
+      "file": "Close wing basking position of Neope pulaha (Moore, 1858) - Veined Labyrinth WLB IMG 8863.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/148068122",
+      "license": "CC0",
+      "image": "assets/art/pulaha.jpg"
+    },
+    "bhrigu": {
+      "artist": "Ranjit Studios",
+      "file": "Maharishi_Bhrighuji.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12071315",
+      "license": "Public domain",
+      "image": "assets/art/bhrigu.jpg"
+    },
+    "vishvamitra": {
+      "artist": "Raja Ravi Varma",
+      "file": "Varma_-_Vishvamitra_Meditation.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/104790853",
+      "license": "Public domain",
+      "image": "assets/art/vishvamitra.jpg"
+    },
+    "atri": {
+      "artist": "Unknown artistUnknown artist",
+      "file": "Rama_visits_Atri.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17917458",
+      "license": "Public domain",
+      "image": "assets/art/atri.jpg"
+    },
+    "jamadagni": {
+      "artist": "Ms Sarah Welch",
+      "file": "0052023 Jamadagni group of temples, Thaan Uttarakhand 010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/143039159",
+      "license": "CC0",
+      "image": "assets/art/jamadagni.jpg"
+    },
+    "agastya": {
+      "artist": "Photos Worldwide",
+      "file": "Agastya Lake near Badami Rock Cut Hindu Jain Temples in Karnataka India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/104375497",
+      "license": "CC0",
+      "image": "assets/art/agastya.jpg"
+    },
+    "shukadeva": {
+      "artist": "Gita Press Gorakhpur",
+      "file": "Suka_Dev_and_Parikshit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/66760043",
+      "license": "CC0",
+      "image": "assets/art/shukadeva.jpg"
+    },
+    "madhva": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Vayu_Deva.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9882273",
+      "license": "Public domain",
+      "image": "assets/art/madhva.jpg"
+    },
+    "andal": {
+      "artist": "Raja Ravi Varma",
+      "file": "Vishnu_Avatars.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15947962",
+      "license": "Public domain",
+      "image": "assets/art/andal.jpg"
+    },
+    "jayadeva": {
+      "artist": "Nancystodd",
+      "file": "Icon-religion.svg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/108649282",
+      "license": "Public domain",
+      "image": "assets/art/jayadeva.png"
+    },
+    "tulsidas": {
+      "artist": "Unknown authorUnknown author",
+      "file": "Tulusidas_17th_century.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142175990",
+      "license": "Public domain",
+      "image": "assets/art/tulsidas.jpg"
+    },
+    "surdas": {
+      "artist": "Swami Nigamananda and Durga Charan Mohanty.",
+      "file": "Thakur_nigamananda(bw).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15700969",
+      "license": "Public domain",
+      "image": "assets/art/surdas.jpg"
+    },
+    "mirabai": {
+      "artist": "Raja Ravi Varma",
+      "file": "Parashurama_with_axe.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21278669",
+      "license": "Public domain",
+      "image": "assets/art/mirabai.jpg"
+    },
+    "dwarka": {
+      "artist": "Scalebelow",
+      "file": "Dwarkadheesh temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dwarkadheesh_temple.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/dwarka.jpg"
+    },
+    "setu-bandhana": {
+      "artist": "K. Venkatappa",
+      "file": "Building of Rama's Bridge.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Building_of_Rama%27s_Bridge.jpg",
+      "license": "Public domain",
+      "image": "assets/art/setu-bandhana.jpg"
+    },
+    "ramdevji": {
+      "artist": "KartikMistry",
+      "file": "Ramdev Pir Temple, Majadar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramdev_Pir_Temple,_Majadar.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/ramdevji.jpg"
+    },
+    "jhulelal": {
+      "artist": "Coolross (talk)",
+      "file": "Jhulelal hindu deity.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jhulelal_hindu_deity.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/jhulelal.jpg"
+    },
+    "dharma-thakur": {
+      "artist": "Biswarup Ganguly",
+      "file": "Other Deities - Dharmaraj Mandir - Sibpur - Howrah 2013-07-14 0861.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Other_Deities_-_Dharmaraj_Mandir_-_Sibpur_-_Howrah_2013-07-14_0861.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/dharma-thakur.jpg"
+    },
+    "renuka": {
+      "artist": "V.narsikar",
+      "file": "Renukadevi mahur.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Renukadevi_mahur.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/renuka.jpg"
+    },
+    "aruna": {
+      "artist": "Ms Sarah Welch",
+      "file": "12th-century Surya with Aruna and seven horses chariot below at Shaivism Hindu temple Hoysaleswara arts Halebidu Karnataka India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:12th-century_Surya_with_Aruna_and_seven_horses_chariot_below_at_Shaivism_Hindu_temple_Hoysaleswara_arts_Halebidu_Karnataka_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/aruna.jpg"
+    },
+    "mount-meru": {
+      "artist": "Thunot Duvotenay (1796-1875)",
+      "file": "The cosmic tortoise, and Mount Meru.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_cosmic_tortoise,_and_Mount_Meru.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mount-meru.jpg"
+    },
+    "kaliya": {
+      "artist": "Kshitindranath Mazumdar",
+      "file": "Kaliya damana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaliya_damana.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kaliya.jpg"
+    },
+    "nandi": {
+      "artist": "Ms Sarah Welch",
+      "file": "Shiva on Nandi in the entrance mandala of the Hindu Mahadeva Temple, Ettumanoor Kerala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiva_on_Nandi_in_the_entrance_mandala_of_the_Hindu_Mahadeva_Temple,_Ettumanoor_Kerala.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/nandi.jpg"
+    },
+    "vithoba": {
+      "artist": "Dr. Raju Kasambe",
+      "file": "Vithoba Vitthala Panduranga IMG 20230629 081153 (9) 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vithoba_Vitthala_Panduranga_IMG_20230629_081153_(9)_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/vithoba.jpg"
+    },
+    "ranganatha": {
+      "artist": "Wkacnt",
+      "file": "Madyaranga Ranganatha temple.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Madyaranga_Ranganatha_temple.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/ranganatha.jpg"
+    },
+    "apsaras": {
+      "artist": "Tangopaso",
+      "file": "Apsara looking herself in a mirror.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apsara_looking_herself_in_a_mirror.jpg",
+      "license": "Public domain",
+      "image": "assets/art/apsaras.jpg"
+    },
+    "gandharvas": {
+      "artist": "Prof Ranga Sai",
+      "file": "Gandharvas with hand drums, Hoysaleshwara Temple (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gandharvas_with_hand_drums,_Hoysaleshwara_Temple_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/gandharvas.jpg"
+    },
+    "dvaraka": {
+      "artist": "Scalebelow",
+      "file": "Dwarkadheesh temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dwarkadheesh_temple.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/dvaraka.jpg"
+    },
+    "dakshineswar": {
+      "artist": "Ravi Dwivedi",
+      "file": "Inside the Dakshineswar temple complex, North 24 Parganas district, India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Inside_the_Dakshineswar_temple_complex,_North_24_Parganas_district,_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/dakshineswar.jpg"
+    },
+    "hinglaj": {
+      "artist": "LRBurdak",
+      "file": "Hinglajgarh Mata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hinglajgarh_Mata.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/hinglaj.jpg"
+    },
+    "shringeri": {
+      "artist": "Sangeetha N shet",
+      "file": "Sringeri Sharada Peetham, Sringeri, Karnataka, India (2024).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sringeri_Sharada_Peetham,_Sringeri,_Karnataka,_India_(2024).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/shringeri.jpg"
+    },
+    "udupi": {
+      "artist": "Ashok Prabhakaran from Chennai, India",
+      "file": "Udupi Sri Krishna Matha Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Udupi_Sri_Krishna_Matha_Temple.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/udupi.jpg"
+    },
+    "yajnavalkya": {
+      "artist": "Ms Sarah Welch",
+      "file": "1877 CE manuscript copy of ancient Yajnavalkya Shiksha, Vajasaneyi Siksa, Vedic Traisvarya Laksana, Vedanga, Benares Sanskrit College, Sanskrit, Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1877_CE_manuscript_copy_of_ancient_Yajnavalkya_Shiksha,_Vajasaneyi_Siksa,_Vedic_Traisvarya_Laksana,_Vedanga,_Benares_Sanskrit_College,_Sanskrit,_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/yajnavalkya.jpg"
+    },
+    "saptamatrika": {
+      "artist": "Pavanbareedu",
+      "file": "The Saptamatrikas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Saptamatrikas.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/saptamatrika.jpg"
+    },
+    "brahmani": {
+      "artist": "Marshall Astor",
+      "file": "The Hindu deity Brahmani - 10th Century - Indian Art - Asian Art Museum of San Francisco.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hindu_deity_Brahmani_-_10th_Century_-_Indian_Art_-_Asian_Art_Museum_of_San_Francisco.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/brahmani.jpg"
+    },
+    "sama-veda": {
+      "artist": "Ms Sarah Welch",
+      "file": "An Upanishad embedded in Sama Veda, Sanskrit manuscript in Thrissur Hindu monastery, Malayalam script - 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:An_Upanishad_embedded_in_Sama_Veda,_Sanskrit_manuscript_in_Thrissur_Hindu_monastery,_Malayalam_script_-_1.jpg",
+      "license": "CC0",
+      "image": "assets/art/sama-veda.jpg"
+    },
+    "atharva-veda": {
+      "artist": "Ms Sarah Welch",
+      "file": "Mandukya Upanisad verses 1-3, Atharvaveda, Sanskrit, Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mandukya_Upanisad_verses_1-3,_Atharvaveda,_Sanskrit,_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/atharva-veda.jpg"
+    },
+    "tirupati": {
+      "artist": "Nikhilb239",
+      "file": "Tirumala Venkateswara temple entrance 09062015.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Tirumala_Venkateswara_temple_entrance_09062015.JPG",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/tirupati.jpg"
+    },
+    "srirangam": {
+      "artist": "Sumita Roy Dutta",
+      "file": "Closer look of Entrance of Shri Ranganathaswamy Temple in Srirangam,near Tiruchirappali DSCN8625-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Closer_look_of_Entrance_of_Shri_Ranganathaswamy_Temple_in_Srirangam,near_Tiruchirappali_DSCN8625-1.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/srirangam.jpg"
+    },
+    "mathura": {
+      "artist": "Vishwanath Hawargi",
+      "file": "Govind dev temple mathura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Govind_dev_temple_mathura.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/mathura.jpg"
+    },
+    "vrindavan": {
+      "artist": "Thomas and William Daniell",
+      "file": "Madan Mohan temple, on the Yamuna, Vrindavan, 1789.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Madan_Mohan_temple,_on_the_Yamuna,_Vrindavan,_1789.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vrindavan.jpg"
+    },
+    "govardhan": {
+      "artist": "HPNadig",
+      "file": "Govardhana sculpture on walls, Keshava Temple, Somanathapura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Govardhana_sculpture_on_walls,_Keshava_Temple,_Somanathapura.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/govardhan.jpg"
+    },
+    "jayadratha": {
+      "artist": "anonymous",
+      "file": "India, Popular Mughal School, probably done at Bikaner - A page from the Mahabharata- Bhima fighting with Jayadratha - 2018.189 - Cleveland Museum of Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/76144533",
+      "license": "CC0",
+      "image": "assets/art/jayadratha.jpg"
+    },
+    "manu-smriti": {
+      "artist": "Kesu Das (attributed) [Keshavdas/Keshav Das?]",
+      "file": "Painting of Manu and Ikshvaku, attributed to Kesu Das, Yoga Vashisht, 1602.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/158609793",
+      "license": "Public domain",
+      "image": "assets/art/manu-smriti.jpg"
+    },
+    "manusmriti": {
+      "artist": "Kesu Das (attributed) [Keshavdas/Keshav Das?]",
+      "file": "Painting of Manu and Ikshvaku, attributed to Kesu Das, Yoga Vashisht, 1602.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/158609793",
+      "license": "Public domain",
+      "image": "assets/art/manusmriti.jpg"
+    },
+    "kanyakumari": {
+      "artist": "Ms Sarah Welch",
+      "file": "9th-century Rock Cut Cave Hindu temple and Nandeeswarar temple, Tirunandikkare, Kanyakumari, Tamil Nadu India - 6.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99610584",
+      "license": "CC0",
+      "image": "assets/art/kanyakumari.jpg"
+    },
+    "dyaus": {
+      "artist": "Pruth tells Truth",
+      "file": "Reincarnated Dyaus (Jupiter) with Prithvi (Earth).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/164430638",
+      "license": "CC0",
+      "image": "assets/art/dyaus.jpg"
+    },
+    "bhasmasura": {
+      "artist": "Raja Ravi Varma",
+      "file": "Mohini bhasmasura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9735023",
+      "license": "Public domain",
+      "image": "assets/art/bhasmasura.jpg"
+    },
+    "meru": {
+      "artist": "Thunot Duvotenay (1796-1875)",
+      "file": "The cosmic tortoise, and Mount Meru.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/69973216",
+      "license": "Public domain",
+      "image": "assets/art/meru.jpg"
+    },
+    "durga-birth-tejas": {
+      "artist": "Raja Ravi Varma",
+      "file": "Goddess Durga by Raja Ravi Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/109468319",
+      "license": "Public domain",
+      "image": "assets/art/durga-birth-tejas.jpg"
+    },
+    "abhimanyu": {
+      "artist": "Unknown author",
+      "file": "The Pandavas' nephew Abhimanyu battles the Kauravas and their allies.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/19403437",
+      "license": "Public domain",
+      "image": "assets/art/abhimanyu.jpg"
+    },
+    "ghatotkacha": {
+      "artist": "Unknown",
+      "file": "Karna, one of the Kauravas, slays the Pandavas' nephew Ghatotkacha with a weapon given to him by Indra, the king of the gods, from a manuscript of the Razmnama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17441949",
+      "license": "Public domain",
+      "image": "assets/art/ghatotkacha.jpg"
+    },
+    "vidura": {
+      "artist": "Purkhu",
+      "file": "Vidura confers with Dhritarashtra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/156056031",
+      "license": "Public domain",
+      "image": "assets/art/vidura.jpg"
+    },
+    "janaka": {
+      "artist": "unknown author",
+      "file": "Janaka welcomes Rama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10548061",
+      "license": "Public domain",
+      "image": "assets/art/janaka.jpg"
+    },
+    "indrajit": {
+      "artist": "Unknown",
+      "file": "Indian - Lakshmana Fights Indrajit - Walters W902.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18805574",
+      "license": "Public domain",
+      "image": "assets/art/indrajit.jpg"
+    },
+    "maricha": {
+      "artist": "K. Venkatappa",
+      "file": "The Death of Maricha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/20165977",
+      "license": "Public domain",
+      "image": "assets/art/maricha.jpg"
+    },
+    "manu": {
+      "artist": "Unknown author",
+      "file": "Matsya and Manu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18247012",
+      "license": "Public domain",
+      "image": "assets/art/manu.jpg"
+    },
+    "shankara": {
+      "artist": "Unknown author",
+      "file": "Painting of Adi Shankaracharya, circa 19th century.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202298467",
+      "license": "Public domain",
+      "image": "assets/art/shankara.png"
+    },
+    "caitanya": {
+      "artist": "Calcutta Art Studio",
+      "file": "Chaitanya sankirtan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9770688",
+      "license": "Public domain",
+      "image": "assets/art/caitanya.jpg"
+    },
+    "ayyappa": {
+      "artist": "Unknown author",
+      "file": "Ayyappa Swamy bazaar art, c.1950's.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/63976971",
+      "license": "Public domain",
+      "image": "assets/art/ayyappa.jpg"
+    },
+    "khandoba": {
+      "artist": "unknown Pune artist",
+      "file": "Khandoba Poona painting 1800-05.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14662761",
+      "license": "Public domain",
+      "image": "assets/art/khandoba.jpg"
+    },
+    "revanta": {
+      "artist": "Unknown",
+      "file": "The Hindu God Revanta LACMA M.86.61.1 (1 of 2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27309450",
+      "license": "Public domain",
+      "image": "assets/art/revanta.jpg"
+    },
+    "kala-samhara": {
+      "artist": "Unknown author",
+      "file": "Kalantaka - Shiva killed Kala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/177912394",
+      "license": "Public domain",
+      "image": "assets/art/kala-samhara.jpg"
+    },
+    "satyabhama": {
+      "artist": "unknown, India, Rajasthan, probably Bikaner",
+      "file": "The Wedding of Satyabhama and Krishna from Bhagavata Purana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17189638",
+      "license": "Public domain",
+      "image": "assets/art/satyabhama.jpg"
+    },
+    "mitravinda": {
+      "artist": "Unknown",
+      "file": "Krishna Abducts Mitravinda, Folio from a Bhagavata Purana (Ancient Stories of the Lord) LACMA AC1999.127.2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27261036",
+      "license": "Public domain",
+      "image": "assets/art/mitravinda.jpg"
+    },
+    "rukmi": {
+      "artist": "Miniature Painting Guler Painting",
+      "file": "Miniature Painting, Krishna releases the defeated Rukmi, Guler style, 1770, Chamba Museum, Himachal Pradesh, India.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17441842",
+      "license": "Public domain",
+      "image": "assets/art/rukmi.jpg"
+    },
+    "trishira": {
+      "artist": "Mughal India, 1594 AD",
+      "file": "Rama slays the demon Trishiras.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/19160956",
+      "license": "Public domain",
+      "image": "assets/art/trishira.jpg"
+    },
+    "pururavas": {
+      "artist": "Raja Ravi Varma",
+      "file": "Urvashi-Pururavas by RRV.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1617856",
+      "license": "Public domain",
+      "image": "assets/art/pururavas.jpg"
+    },
+    "pururavas-urvashi": {
+      "artist": "Raja Ravi Varma",
+      "file": "Urvashi-Pururavas by RRV.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1617856",
+      "license": "Public domain",
+      "image": "assets/art/pururavas-urvashi.jpg"
+    },
+    "sarpa-satra": {
+      "artist": "Unknown artist",
+      "file": "Snake sacrifice of jamanjeya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/61906783",
+      "license": "Public domain",
+      "image": "assets/art/sarpa-satra.jpg"
+    },
+    "garuda-amrita": {
+      "artist": "Unknown (production)",
+      "file": "Garuda returning with the vase of Amrita.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18763292",
+      "license": "Public domain",
+      "image": "assets/art/garuda-amrita.jpg"
+    },
+    "shesha": {
+      "artist": "Unknown artist",
+      "file": "Hindu deity Vishnu sitting on Shesha - Unknown - 128 1998 6.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/182525309",
+      "license": "Public domain",
+      "image": "assets/art/shesha.png"
+    },
+    "janamejaya": {
+      "artist": "Paithan Style",
+      "file": "The sage Vyasa and the king Janamejaya..jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/19435359",
+      "license": "Public domain",
+      "image": "assets/art/janamejaya.jpg"
+    },
+    "chhinnamasta": {
+      "artist": "Calcutta art studio",
+      "file": "Calcutta art studio Chinnamasta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/49702069",
+      "license": "Public domain",
+      "image": "assets/art/chhinnamasta.jpg"
+    },
+    "annapurna": {
+      "artist": "Unknown author",
+      "file": "Annapurna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9477404",
+      "license": "Public domain",
+      "image": "assets/art/annapurna.jpg"
+    },
+    "tripureshwari-pitha": {
+      "artist": "Apurv013",
+      "file": "Tripura Sundari Temple or Tripureswari Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/89279161",
+      "license": "CC0",
+      "image": "assets/art/tripureshwari-pitha.jpg"
+    },
+    "jogulamba-pitha": {
+      "artist": "A.Murali",
+      "file": "Sri Jogulamba Balabrahmendra Swamy Devasthanam, Alampur, Telangana 10.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/146204298",
+      "license": "CC0",
+      "image": "assets/art/jogulamba-pitha.jpg"
+    },
+    "satyaloka": {
+      "artist": "Unknown author",
+      "file": "Brahmaloka.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/33706182",
+      "license": "Public domain",
+      "image": "assets/art/satyaloka.jpg"
+    },
+    "kurukshetra": {
+      "artist": "Vjdchauhan",
+      "file": "Bhishma Kund-Kurukshetra.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2449712",
+      "license": "Public domain",
+      "image": "assets/art/kurukshetra.jpg"
+    },
+    "govardhana": {
+      "artist": "Unattributed",
+      "file": "Krishna as Giridhari, lifter of the Govardhana Hill.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/141670525",
+      "license": "Public domain",
+      "image": "assets/art/govardhana.jpg"
+    },
+    "nachiketa": {
+      "artist": "Author Sister Nivedita and Ananda Kentish Coomaraswamy Illustrator Nandalal Bose",
+      "file": "Myths of the Hindus & Buddhists - Yama and Nachiketas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/81345310",
+      "license": "Public domain",
+      "image": "assets/art/nachiketa.jpg"
+    },
+    "kapila": {
+      "artist": "Unknown author",
+      "file": "Kapila muni.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/31546524",
+      "license": "Public domain",
+      "image": "assets/art/kapila.jpg"
+    },
+    "jaimini": {
+      "artist": "Charles Freegrove Winzer",
+      "file": "Jaimini and the birds.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18054078",
+      "license": "Public domain",
+      "image": "assets/art/jaimini.jpg"
+    },
+    "chyavana": {
+      "artist": "Kripal of Nurpur",
+      "file": "Chyavana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17500383",
+      "license": "Public domain",
+      "image": "assets/art/chyavana.jpg"
+    },
+    "sundarar": {
+      "artist": "MaduraiSelvam",
+      "file": "Sundarar Tholar Sathiram.png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/187579795",
+      "license": "CC0",
+      "image": "assets/art/sundarar.png"
+    },
+    "narsinh-mehta": {
+      "artist": "Sagar Movi-tone",
+      "file": "Narshinh Mehta 1932 the first Gujarati film poster.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41572931",
+      "license": "Public domain",
+      "image": "assets/art/narsinh-mehta.jpg"
+    },
+    "ravidas": {
+      "artist": "Unknown author",
+      "file": "Painting of Kabir with Ravidas, Mughal, 1625.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/192824133",
+      "license": "Public domain",
+      "image": "assets/art/ravidas.jpg"
+    },
+    "vishnu-sahasranama": {
+      "artist": "AnonymousUnknown author",
+      "file": "Vishnu sahasranama manuscript, c1690.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4199319",
+      "license": "Public domain",
+      "image": "assets/art/vishnu-sahasranama.jpg"
+    },
+    "periya-puranam": {
+      "artist": "Unknown",
+      "file": "Periya Purāṇam (preceded by Tiruttoṇṭattokai) - btv1b52512560q (390 of 564).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/199778070",
+      "license": "Public domain",
+      "image": "assets/art/periya-puranam.jpg"
+    },
+    "yoginis": {
+      "artist": "Ms Sarah Welch",
+      "file": "0112421 Gadarmal 42-Yogini Hindu temples complex, Badoh Pathari, Madhya Pradesh 142.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127069687",
+      "license": "CC0",
+      "image": "assets/art/yoginis.jpg"
+    },
+    "sushruta-samhita": {
+      "artist": "Unknown",
+      "file": "The Susruta-Samhita or Sahottara-Tantra (A Treatise on Ayurvedic Medicine) LACMA M.87.271a-g (1 of 8).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32452002",
+      "license": "Public domain",
+      "image": "assets/art/sushruta-samhita.jpg"
+    },
+    "natyashastra": {
+      "artist": "Jagajjyoti Malla",
+      "file": "Sangita Chandra of Jagajjyoti Malla, a Newar commentary in Natyashastra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202764041",
+      "license": "Public domain",
+      "image": "assets/art/natyashastra.jpg"
+    },
+    "arthashastra": {
+      "artist": "Unknown scribe",
+      "file": "Rediscovered circa 16th century Arthashastra manuscript in Grantha script from the Oriental Research Institute (ORI) which was found in 1905 03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129544809",
+      "license": "Public domain",
+      "image": "assets/art/arthashastra.jpg"
+    },
+    "bharata-muni": {
+      "artist": "Pur 0 0",
+      "file": "Bas-relief of Bharata Muni.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152280251",
+      "license": "CC0",
+      "image": "assets/art/bharata-muni.jpg"
+    },
+    "brahmagupta": {
+      "artist": "Pur 0 0",
+      "file": "Bas-relief of Brahmagupta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152280231",
+      "license": "CC0",
+      "image": "assets/art/brahmagupta.jpg"
+    },
+    "devasena": {
+      "artist": "A print, based on Raja Ravi Varma's painting, published by Ravi Udaya fal press",
+      "file": "Devasenapati.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/100775950",
+      "license": "Public domain",
+      "image": "assets/art/devasena.jpg"
+    },
+    "samudra-manthan": {
+      "artist": "Unknown (1801)",
+      "file": "1801 sketch of Samudra Manthan with Vishnu avatar Kurma supporting the cosmos at Madurai Shaiva Meenakshi temple 04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64245733",
+      "license": "Public domain",
+      "image": "assets/art/samudra-manthan.jpg"
+    },
+    "ramayana": {
+      "artist": "Unknown (Original text creator: Bhanubhakta Acharya)",
+      "file": "Bhanubhakta Ramayana manuscript (cropped).png",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129646554",
+      "license": "Public domain",
+      "image": "assets/art/ramayana.png"
+    },
+    "mahabharata": {
+      "artist": "Unknown author",
+      "file": "Brahma, Vishnu, and Shiva within an OM, in a Mahabharata manuscript from 1795.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45419230",
+      "license": "Public domain",
+      "image": "assets/art/mahabharata.jpg"
+    },
+    "harivamsa": {
+      "artist": "Unknown",
+      "file": "\"Krishna Holds Up Mount Govardhan to Shelter the Villagers of Braj\", Folio from a Harivamsa (The Legend of Hari (Krishna)) MET DP231327.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57854986",
+      "license": "CC0",
+      "image": "assets/art/harivamsa.jpg"
+    },
+    "rig-veda": {
+      "artist": "Unknown author",
+      "file": "The Rig Veda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/14610763",
+      "license": "Public domain",
+      "image": "assets/art/rig-veda.jpg"
+    },
+    "yajur-veda": {
+      "artist": "Unknown",
+      "file": "Yajurveda taittirīyasaṃhitā. Yajurveda taittirīyasaṃhitā. - btv1b10083202t (048 of 246).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/200991458",
+      "license": "Public domain",
+      "image": "assets/art/yajur-veda.jpg"
+    },
+    "varanasi": {
+      "artist": "Unknown author",
+      "file": "Benares- The Golden Temple, India, ca. 1915 (IMP-CSCNWW33-OS14-66).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30895506",
+      "license": "Public domain",
+      "image": "assets/art/varanasi.jpg"
+    },
+    "somnath": {
+      "artist": "D.H. Sykes",
+      "file": "Somnath temple ruins (1869).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15900534",
+      "license": "Public domain",
+      "image": "assets/art/somnath.jpg"
+    },
+    "mallikarjuna": {
+      "artist": "Chintohere",
+      "file": "Srisailam-temple-entrance.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2559765",
+      "license": "Public domain",
+      "image": "assets/art/mallikarjuna.jpg"
+    },
+    "mahakaleshwar": {
+      "artist": "Unknown",
+      "file": "Mahakaleshwar Ujjain.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53322960",
+      "license": "Public domain",
+      "image": "assets/art/mahakaleshwar.jpg"
+    },
+    "kedarnath": {
+      "artist": "Shaq774 at en.wikipedia",
+      "file": "Kedarnath Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4624438",
+      "license": "Public domain",
+      "image": "assets/art/kedarnath.jpg"
+    },
+    "bhimashankar": {
+      "artist": "Ms Sarah Welch",
+      "file": "0011823 Markandi temples, Bhimashankar mandir, Markanda Maharastra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131737424",
+      "license": "CC0",
+      "image": "assets/art/bhimashankar.jpg"
+    },
+    "grishneshwar": {
+      "artist": "ప్రశాంతి",
+      "file": "Grishneshwar Temple ( Jyotirlinga temple).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/144886441",
+      "license": "CC0",
+      "image": "assets/art/grishneshwar.jpg"
+    },
+    "chidambaram": {
+      "artist": "Anonymous0006",
+      "file": "Thillai Nataraja Temple (Chidambaram Nataraja Temple).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/153913636",
+      "license": "CC0",
+      "image": "assets/art/chidambaram.jpg"
+    },
+    "puri": {
+      "artist": "Rajendralala Mitra",
+      "file": "Puri Jagannath Temple 1895.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113501437",
+      "license": "Public domain",
+      "image": "assets/art/puri.jpg"
+    },
+    "vaishno-devi": {
+      "artist": "Jyoti Chiring",
+      "file": "The Mata Vaishno Devi Mandir Bhawan.Katra,Jammu and Kashmir, India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/204657525",
+      "license": "CC0",
+      "image": "assets/art/vaishno-devi.jpg"
+    },
+    "jwalamukhi": {
+      "artist": "Ms Sarah Welch",
+      "file": "0051223 Jwalamukhi temple, Jvala ji Himachal Pradesh 011.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/143689674",
+      "license": "CC0",
+      "image": "assets/art/jwalamukhi.jpg"
+    },
+    "haridwar": {
+      "artist": "Unknown",
+      "file": "Pawan Dham, Haridwar DSC01672.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/120934772",
+      "license": "Public domain",
+      "image": "assets/art/haridwar.jpg"
+    },
+    "prayag": {
+      "artist": "Ms Sarah Welch",
+      "file": "Panch Prayag Hindu tirtha sites, Uttarakhand India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142970825",
+      "license": "CC0",
+      "image": "assets/art/prayag.jpg"
+    },
+    "pushkar": {
+      "artist": "Pierre André Leclercq",
+      "file": "Ghats oni Pushkar's lake being dredged Rajasthan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/159909331",
+      "license": "CC0",
+      "image": "assets/art/pushkar.jpg"
+    },
+    "godavari": {
+      "artist": "P. Madhusudan",
+      "file": "Godavari river at Manthani, Telangana - 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/107358269",
+      "license": "CC0",
+      "image": "assets/art/godavari.jpg"
+    },
+    "vyakarana": {
+      "artist": "Unknown",
+      "file": "Vyākaraṇa - btv1b100839441 (059 of 170).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/199232420",
+      "license": "Public domain",
+      "image": "assets/art/vyakarana.jpg"
+    },
+    "chandas": {
+      "artist": "Unknown",
+      "file": "Chandas - btv1b10468631b (124 of 148).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/200000948",
+      "license": "Public domain",
+      "image": "assets/art/chandas.jpg"
+    },
+    "nirukta": {
+      "artist": "Unknown",
+      "file": "Nirukta-vṛtti. - btv1b10083166q (189 of 261).jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/197271205",
+      "license": "Public domain",
+      "image": "assets/art/nirukta.jpg"
+    },
+    "kalpa": {
+      "artist": "anonymous",
+      "file": "Unknown artist - Kalpa-sutra Manuscript with 24 Miniatures, Manuscript page - 1932.119.36 - Cleveland Museum of Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/128211728",
+      "license": "Public domain",
+      "image": "assets/art/kalpa.jpg"
+    },
+    "anala": {
+      "artist": "Unknown artist Unknown artist",
+      "file": "Agni_18th_century_miniature.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Agni_18th_century_miniature.jpg",
+      "license": "Public domain",
+      "image": "assets/art/anala.jpg"
+    },
+    "shukracharya": {
+      "artist": "derivative work: BillC ( talk ) Shukra.jpg : Redtigerxyz",
+      "file": "Shukra_cropped.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shukra_cropped.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/shukracharya.jpg"
+    },
+    "mahishasura": {
+      "artist": "anonymous",
+      "file": "Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull,_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull%2C_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mahishasura.jpg"
+    },
+    "namuchi": {
+      "artist": "Unknown author Unknown author",
+      "file": "Namuchi.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Namuchi.webp",
+      "license": "CC BY 3.0",
+      "image": "assets/art/namuchi.jpg"
+    },
+    "mahabali": {
+      "artist": "Unknown author Unknown author",
+      "file": "Vamana_Bali_Shukra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vamana_Bali_Shukra.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mahabali.jpg"
+    },
+    "yakshas": {
+      "artist": "Statue: Biswarup Ganguly Background: Gary Todd",
+      "file": "Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/yakshas.jpg"
+    },
+    "vetala": {
+      "artist": "Harshadpd at English Wikipedia",
+      "file": "Vetal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vetal.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vetala.jpg"
+    },
+    "arjuna": {
+      "artist": "Ilussion",
+      "file": "Arjuna_statue.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Arjuna_statue.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/arjuna.jpg"
+    },
+    "one-universe": {
+      "artist": "Ms Sarah Welch",
+      "file": "Adhyatma_Ramayana_verses_1.1_–_1.14,_Brahmanda_Purana_Raghunath_Hindu_temple_library,_Sanskrit,_Devanagari_lipi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adhyatma_Ramayana_verses_1.1_%E2%80%93_1.14%2C_Brahmanda_Purana_Raghunath_Hindu_temple_library%2C_Sanskrit%2C_Devanagari_lipi.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/one-universe.jpg"
+    },
+    "trimurti": {
+      "artist": "Saileshpat",
+      "file": "UgrataraTemple2.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:UgrataraTemple2.jpeg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/trimurti.jpg"
+    },
+    "vivasvan": {
+      "artist": "Unknown author Unknown author",
+      "file": "Surya_with_Adityas_and_attendants.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Surya_with_Adityas_and_attendants.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vivasvan.jpg"
+    },
+    "kshira-sagara": {
+      "artist": "Anonymous Unknown author",
+      "file": "Vishnu_and_Lakshmi_on_Shesha_Naga,_ca_1870.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vishnu_and_Lakshmi_on_Shesha_Naga%2C_ca_1870.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kshira-sagara.jpg"
+    },
+    "goloka": {
+      "artist": "The Kota Master",
+      "file": "4a1_Radha_and_Krishna_Walk_in_a_Flowering_Grove._Kota,_1720,_Metmuseum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:4a1_Radha_and_Krishna_Walk_in_a_Flowering_Grove._Kota%2C_1720%2C_Metmuseum.jpg",
+      "license": "Public domain",
+      "image": "assets/art/goloka.jpg"
+    },
+    "brihaspati": {
+      "artist": "E. A. Rodrigues",
+      "file": "Brihaspati_graha.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Brihaspati_graha.JPG",
+      "license": "Public domain",
+      "image": "assets/art/brihaspati.jpg"
+    },
+    "shani": {
+      "artist": "Vaikoovery",
+      "file": "Bennanje_Sri_Shaneeswara_23_feet_Statue_Udupi_(cropped).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bennanje_Sri_Shaneeswara_23_feet_Statue_Udupi_(cropped).JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/shani.jpg"
+    },
+    "rahu": {
+      "artist": "Mahesh of Chamba",
+      "file": "The_Planet_Rahu_and_other_Astral_Figures.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Planet_Rahu_and_other_Astral_Figures.jpg",
+      "license": "Public domain",
+      "image": "assets/art/rahu.jpg"
+    },
+    "gokul": {
+      "artist": "Hidden_macy ( talk ) ( Uploads )",
+      "file": "Gokul_temple.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Gokul_temple.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/gokul.jpg"
+    },
+    "indraprastha": {
+      "artist": "Michael Gunther",
+      "file": "Indra's_Rain_Banteay_Srei_1264.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indra's_Rain_Banteay_Srei_1264.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/indraprastha.jpg"
+    },
+    "mithila": {
+      "artist": "Abhishek Dutta (https://abhishekdutta.org)",
+      "file": "Janki_Mandir.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Janki_Mandir.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/mithila.jpg"
+    },
+    "vaivasvata-manu": {
+      "artist": "Unknown author Unknown author",
+      "file": "Manu_and_Saptarishi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manu_and_Saptarishi.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vaivasvata-manu.jpg"
+    },
+    "bhagiratha": {
+      "artist": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I would",
+      "file": "Bhagiratha_Yoga_Arjuna_Penance_Mahabalipuram_Sep22_A7C_02492.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhagiratha_Yoga_Arjuna_Penance_Mahabalipuram_Sep22_A7C_02492.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/bhagiratha.jpg"
+    },
+    "nahusha": {
+      "artist": "Seyamar01",
+      "file": "Fall_of_Nahusha_—_Seyamar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fall_of_Nahusha_%E2%80%94_Seyamar.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/nahusha.jpg"
+    },
+    "yayati": {
+      "artist": "P. Shungoonny Menon",
+      "file": "Emperor_Yayati_gray.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Yayati_gray.jpg",
+      "license": "Public domain",
+      "image": "assets/art/yayati.jpg"
+    },
+    "damayanti": {
+      "artist": "Raja Ravi Varma",
+      "file": "Ravi_Varma-Princess_Damayanthi_talking_with_Royal_Swan_about_Nala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Princess_Damayanthi_talking_with_Royal_Swan_about_Nala.jpg",
+      "license": "Public domain",
+      "image": "assets/art/damayanti.jpg"
+    },
+    "yudhishthira": {
+      "artist": "Nanda Lal Bose",
+      "file": "Yudhisthira_and_His_Dog,_Ascending.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yudhisthira_and_His_Dog%2C_Ascending.jpg",
+      "license": "Public domain",
+      "image": "assets/art/yudhishthira.jpg"
+    },
+    "draupadi": {
+      "artist": "Raja Ravi Varma",
+      "file": "Draupadi,_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Draupadi%2C_Raja_Ravi_Varma.jpg",
+      "license": "Public domain",
+      "image": "assets/art/draupadi.jpg"
+    },
+    "kunti": {
+      "artist": "Artist: Nandalal Bose Editor: Ramananda Chatterjee",
+      "file": "The_Festival_of_Cakes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Festival_of_Cakes.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kunti.jpg"
+    },
+    "subhadra": {
+      "artist": "Unknown",
+      "file": "Subhadra,_the_half_sister_of_Krishna,_drives_a_chariot_away_from_Dwarka_with_Arjuna_and_Krishna_inside_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Subhadra%2C_the_half_sister_of_Krishna%2C_drives_a_chariot_away_from_Dwarka_with_Arjuna_and_Krishna_inside_(cropped).jpg",
+      "license": "Public domain",
+      "image": "assets/art/subhadra.jpg"
+    },
+    "duryodhana": {
+      "artist": "Raja Ravi Varma",
+      "file": "Duryodhana—Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Duryodhana%E2%80%94Raja_Ravi_Varma.jpg",
+      "license": "Public domain",
+      "image": "assets/art/duryodhana.jpg"
+    },
+    "dushasana": {
+      "artist": "M. V. Dhurandhar (1867- 1944)",
+      "file": "Disrobing_of_Draupadi_by_M_V_Dhurandhar_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Disrobing_of_Draupadi_by_M_V_Dhurandhar_(cropped).jpg",
+      "license": "Public domain",
+      "image": "assets/art/dushasana.jpg"
+    },
+    "bhishma": {
+      "artist": "Richard Friederisk",
+      "file": "Statue_of_Bhishma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Bhishma.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/bhishma.jpg"
+    },
+    "narakasura": {
+      "artist": "India (Delhi Agra area)",
+      "file": "Krishna_Narakasura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Krishna_Narakasura.jpg",
+      "license": "Public domain",
+      "image": "assets/art/narakasura.jpg"
+    },
+    "shatrughna": {
+      "artist": "Company School",
+      "file": "Satrughna,_the_youngest_brother_of_Rāma..jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Satrughna%2C_the_youngest_brother_of_R%C4%81ma..jpg",
+      "license": "Public domain",
+      "image": "assets/art/shatrughna.jpg"
+    },
+    "dasharatha": {
+      "artist": "Gita Press Gorakhpur",
+      "file": "King_Dasharatha_Raja_Sabha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:King_Dasharatha_Raja_Sabha.jpg",
+      "license": "CC0",
+      "image": "assets/art/dasharatha.jpg"
+    },
+    "angada": {
+      "artist": "Ravi Varma studio (Life time: It's a studio)",
+      "file": "The_monkey_prince_Angad_is_first_sent_to_give_diplomacy_one_last_chance.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_monkey_prince_Angad_is_first_sent_to_give_diplomacy_one_last_chance.jpg",
+      "license": "Public domain",
+      "image": "assets/art/angada.jpg"
+    },
+    "jambavan": {
+      "artist": "Unknown artist Unknown artist",
+      "file": "Jambavan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jambavan.jpg",
+      "license": "Public domain",
+      "image": "assets/art/jambavan.jpg"
+    },
+    "iravan": {
+      "artist": "Kirk Siang",
+      "file": "Sri_Aravan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Aravan.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/iravan.jpg"
+    },
+    "hidimbi": {
+      "artist": "Unknown artist Unknown artist",
+      "file": "Bhima_and_Hedemba.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhima_and_Hedemba.jpeg",
+      "license": "Public domain",
+      "image": "assets/art/hidimbi.jpg"
+    },
+    "kabandha": {
+      "artist": "Kabandha.jpg : Balaji Srinivasan derivative work: Redtigerxyz ( talk )",
+      "file": "Kabandha1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kabandha1.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/kabandha.jpg"
+    },
+    "trijata": {
+      "artist": "Tropenmuseum",
+      "file": "COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Trijata_TMnr_4283-4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Houten_wajangpop_voorstellende_Trijata_TMnr_4283-4.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/trijata.jpg"
+    },
+    "savitri-satyavan": {
+      "artist": "The Calcutta Art Studio",
+      "file": "Savitri's_defeat_of_the_god_of_death,_Yama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Savitri's_defeat_of_the_god_of_death%2C_Yama.jpg",
+      "license": "Public domain",
+      "image": "assets/art/savitri-satyavan.jpg"
+    },
+    "sudama-krishna": {
+      "artist": "Anonymous Unknown author",
+      "file": "Sudama_bows_at_the_glimpse_of_Krishna's_golden_palace_in_Dwarka._ca_1775-1790_painting.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sudama_bows_at_the_glimpse_of_Krishna's_golden_palace_in_Dwarka._ca_1775-1790_painting.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sudama-krishna.jpg"
+    },
+    "nala-damayanti": {
+      "artist": "Unknown",
+      "file": "Nala_Damayanti.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nala_Damayanti.jpg",
+      "license": "Public domain",
+      "image": "assets/art/nala-damayanti.jpg"
+    },
+    "shakuntala-ring": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Mahabharata_-_Shakuntala.jpg",
+      "license": "Public domain",
+      "image": "assets/art/shakuntala-ring.jpg"
+    },
+    "kiratarjuniya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Kiratarjuniya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiratarjuniya.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kiratarjuniya.jpg"
+    },
+    "trishanku": {
+      "artist": "Ghulam 'Ali , (Indian, Mughal dynasty)",
+      "file": "Indra_prevents_Trisanku_from_ascending_to_Heaven_in_physical_form.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indra_prevents_Trisanku_from_ascending_to_Heaven_in_physical_form.jpg",
+      "license": "Public domain",
+      "image": "assets/art/trishanku.jpg"
+    },
+    "vyasa": {
+      "artist": "Yogesa",
+      "file": "Sculpture_of_Vyasa.jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Vyasa.jpeg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/vyasa.jpg"
+    },
+    "angiras": {
+      "artist": "Unknown author Unknown author",
+      "file": "Angiras.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Angiras.jpg",
+      "license": "Public domain",
+      "image": "assets/art/angiras.jpg"
+    },
+    "vasishtha": {
+      "artist": "Unknown author Unknown author",
+      "file": "Vasishtha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vasishtha.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vasishtha.jpg"
+    },
+    "gautama": {
+      "artist": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0) ผู้สร้างส",
+      "file": "Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/gautama.jpg"
+    },
+    "kashyapa": {
+      "artist": "Srikar Kashyap",
+      "file": "Kashyapa_muni_statue_in_Andhra_Pradesh.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Kashyapa_muni_statue_in_Andhra_Pradesh.JPG",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kashyapa.jpg"
+    },
+    "valmiki": {
+      "artist": "Unknown",
+      "file": "Valmiki_Ramayana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Valmiki_Ramayana.jpg",
+      "license": "Public domain",
+      "image": "assets/art/valmiki.jpg"
+    },
+    "parashara": {
+      "artist": "Dipu Sharma123",
+      "file": "पराशर_ऋषि.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%B6%E0%A4%B0_%E0%A4%8B%E0%A4%B7%E0%A4%BF.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/parashara.jpg"
+    },
+    "markandeya": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Markandeya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma%2C_Markandeya.jpg",
+      "license": "Public domain",
+      "image": "assets/art/markandeya.jpg"
+    },
+    "ramanuja": {
+      "artist": "Todayindian",
+      "file": "Shri_Ramanujar_pics_2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Ramanujar_pics_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/ramanuja.jpg"
+    },
+    "nimbarka": {
+      "artist": "BodBeral",
+      "file": "Nimbarka_Symbol.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nimbarka_Symbol.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/nimbarka.jpg"
+    },
+    "vallabha": {
+      "artist": "User:Madhurtanwani",
+      "file": "Shri_mahaprabhuji.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_mahaprabhuji.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/vallabha.jpg"
+    },
+    "nammalvar": {
+      "artist": "Ssriram mt",
+      "file": "Manavala_mamunigal_03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manavala_mamunigal_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/nammalvar.jpg"
+    },
+    "kabir": {
+      "artist": "Unknown author Unknown author",
+      "file": "Kabir004.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kabir004.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kabir.jpg"
+    },
+    "santoshi-ma": {
+      "artist": "Nishu0246",
+      "file": "Shree_Santoshi_Mata_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shree_Santoshi_Mata_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/santoshi-ma.jpg"
+    },
+    "aiyanar": {
+      "artist": "Sailko",
+      "file": "Tardo_periodo_chola,_ayyanar,_prov._sconosciuta,_1100-1350_ca.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tardo_periodo_chola%2C_ayyanar%2C_prov._sconosciuta%2C_1100-1350_ca.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/aiyanar.jpg"
+    },
+    "madurai-veeran": {
+      "artist": "Karanthaijayakumar",
+      "file": "Madurai_veeran.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Madurai_veeran.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/madurai-veeran.jpg"
+    },
+    "gugga": {
+      "artist": "Ishant9",
+      "file": "Jaharveer_baba_idol_at_Dadrewa_Gogaji.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaharveer_baba_idol_at_Dadrewa_Gogaji.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/gugga.jpg"
+    },
+    "hayagriva": {
+      "artist": "Jean-Pierre Dalbéra",
+      "file": "Hayagreeva.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hayagreeva.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/hayagriva.jpg"
+    },
+    "sudarshana": {
+      "artist": "Rajasekhar1961",
+      "file": "Chakra_at_Ashta_Laxmi_Devalayam_01_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chakra_at_Ashta_Laxmi_Devalayam_01_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/sudarshana.jpg"
+    },
+    "chamunda": {
+      "artist": "Unknown",
+      "file": "The_Hindu_Goddess_Chamunda_LACMA_M.80.3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hindu_Goddess_Chamunda_LACMA_M.80.3.jpg",
+      "license": "Public domain",
+      "image": "assets/art/chamunda.jpg"
+    },
+    "bhadrakali": {
+      "artist": "Unknown author Unknown author",
+      "file": "Goddess_Bhadrakali.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Goddess_Bhadrakali.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhadrakali.jpg"
+    },
+    "vindhyavasini": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Kamsa_maya_(1890).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma%2C_Kamsa_maya_(1890).jpg",
+      "license": "Public domain",
+      "image": "assets/art/vindhyavasini.jpg"
+    },
+    "shakambhari": {
+      "artist": "Ckvicky1992",
+      "file": "Shakambari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shakambari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/shakambhari.jpg"
+    },
+    "manasa": {
+      "artist": "Jonoikobangali ( talk )",
+      "file": "Manasa-popular.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Manasa-popular.JPG",
+      "license": "Public domain",
+      "image": "assets/art/manasa.jpg"
+    },
+    "mariamman": {
+      "artist": "Unknown author Unknown author",
+      "file": "Mariamman.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mariamman.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mariamman.jpg"
+    },
+    "rati": {
+      "artist": "Philip Larson from McLean, VA, US",
+      "file": "Rati_sculpture_at_the_group_of_monuments_at_Belur,_Hassan,_Karnataka,_India_(2009)_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rati_sculpture_at_the_group_of_monuments_at_Belur%2C_Hassan%2C_Karnataka%2C_India_(2009)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/rati.jpg"
+    },
+    "sharabha": {
+      "artist": "Rajtatra",
+      "file": "Sharabh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sharabh.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/sharabha.jpg"
+    },
+    "vishvarupa": {
+      "artist": "bazaar art",
+      "file": "Bazaar_art_print_of_Bhavadgita,_c._mid-1900's.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bazaar_art_print_of_Bhavadgita%2C_c._mid-1900's.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vishvarupa.jpg"
+    },
+    "rishabha": {
+      "artist": "Tithayaramepasiyantu",
+      "file": "Rishabhdev.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Rishabhdev.png",
+      "license": "CC0",
+      "image": "assets/art/rishabha.png"
+    },
+    "prithu": {
+      "artist": "Attributed to: Manaku, Indian,",
+      "file": "Prithu_-_Crop.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Prithu_-_Crop.jpg",
+      "license": "Public domain",
+      "image": "assets/art/prithu.jpg"
+    },
+    "nara-narayana": {
+      "artist": "http://picasaweb.google.com/injamaven",
+      "file": "Nara_narayana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nara_narayana.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/nara-narayana.jpg"
+    },
+    "yajna": {
+      "artist": "Srkris at English Wikipedia",
+      "file": "Yajna1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yajna1.jpg",
+      "license": "Public domain",
+      "image": "assets/art/yajna.jpg"
+    },
+    "jambavati": {
+      "artist": "Javagal Narasimhayya",
+      "file": "Mysore_painting.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mysore_painting.jpg",
+      "license": "Public domain",
+      "image": "assets/art/jambavati.jpg"
+    },
+    "kalindi": {
+      "artist": "Fowler&fowler at English Wikipedia",
+      "file": "YamunaTerracottaAhichchhatra.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:YamunaTerracottaAhichchhatra.JPG",
+      "license": "Public domain",
+      "image": "assets/art/kalindi.jpg"
+    },
+    "nagnajiti": {
+      "artist": "Unknown author Unknown author",
+      "file": "Rigveda_MS2097.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+      "license": "Public domain",
+      "image": "assets/art/nagnajiti.jpg"
+    },
+    "lakshmana-queen": {
+      "artist": "sowrirajan s",
+      "file": "Lakshmana_at_Srivaikundam.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakshmana_at_Srivaikundam.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/lakshmana-queen.jpg"
+    },
+    "pradyumna": {
+      "artist": "anonymous",
+      "file": "India,_Pahari,_Basholi,_18th_century_-_Pradyumna_and_Samvara_fight_with_maces-_Leaf_from_the_\"Large_Basohli_Bhagav_-_1960.184_-_Cleveland_Museum_of_Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/File:India%2C_Pahari%2C_Basholi%2C_18th_century_-_Pradyumna_and_Samvara_fight_with_maces-_Leaf_from_the_%22Large_Basohli_Bhagav_-_1960.184_-_Cleveland_Museum_of_Art.tif",
+      "license": "CC0",
+      "image": "assets/art/pradyumna.jpg"
+    },
+    "usha": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma,_Usha's_Dream_(oleographic_print).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma%2C_Usha's_Dream_(oleographic_print).jpg",
+      "license": "Public domain",
+      "image": "assets/art/usha.jpg"
+    },
+    "ugrasena": {
+      "artist": "Unknown author Unknown author",
+      "file": "Rama_and_Krishna_being_received_at_the_Court_of_the_King_Ugrasena_at_Mathura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Krishna_being_received_at_the_Court_of_the_King_Ugrasena_at_Mathura.jpg",
+      "license": "Public domain",
+      "image": "assets/art/ugrasena.jpg"
+    },
+    "akrura": {
+      "artist": "Unknown",
+      "file": "Krishna_and_Balarama_Being_Driven_by_Akrura_to_Mathura,_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.71.49.1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Krishna_and_Balarama_Being_Driven_by_Akrura_to_Mathura%2C_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.71.49.1.jpg",
+      "license": "Public domain",
+      "image": "assets/art/akrura.jpg"
+    },
+    "shalya": {
+      "artist": "Arjuna_and_His_Charioteer_Krishna_Confront_Karna.jpg : Artist/maker unknown, India, Himachal Pradesh or Jammu and Kashmi",
+      "file": "Shalya_in_Kurukshetra_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shalya_in_Kurukshetra_(cropped).jpg",
+      "license": "Public domain",
+      "image": "assets/art/shalya.jpg"
+    },
+    "dhrishtadyumna": {
+      "artist": "Bilal Habshi",
+      "file": "Bilal_Habshi_-_Yaja_and_Upayaja_perform_a_sacrifice_for_the_emergence_of_Dhrishtadyumna_fr_-_2013.305_-_Cleveland_Museum_of_Art_(cropped).tif",
+      "source": "https://commons.wikimedia.org/wiki/File:Bilal_Habshi_-_Yaja_and_Upayaja_perform_a_sacrifice_for_the_emergence_of_Dhrishtadyumna_fr_-_2013.305_-_Cleveland_Museum_of_Art_(cropped).tif",
+      "license": "CC0",
+      "image": "assets/art/dhrishtadyumna.jpg"
+    },
+    "satyaki": {
+      "artist": "Raja Ravi Varma",
+      "file": "Sri_Krishna_as_Envoy_(cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Krishna_as_Envoy_(cropped).jpg",
+      "license": "Public domain",
+      "image": "assets/art/satyaki.jpg"
+    },
+    "bhagadatta": {
+      "artist": "Bhoomi",
+      "file": "Bhagadatta_fighting_with_Bhima.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhagadatta_fighting_with_Bhima.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/bhagadatta.jpg"
+    },
+    "kaikasi": {
+      "artist": "Marcin Konsek",
+      "file": "2016_Singapur,_Rochor,_Świątynia_Sri_Krishnan_(21).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur%2C_Rochor%2C_%C5%9Awi%C4%85tynia_Sri_Krishnan_(21).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kaikasi.jpg"
+    },
+    "sumali": {
+      "artist": "Marcin Konsek",
+      "file": "2016_Singapur,_Rochor,_Świątynia_Sri_Krishnan_(21).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur%2C_Rochor%2C_%C5%9Awi%C4%85tynia_Sri_Krishnan_(21).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/sumali.jpg"
+    },
+    "malyavan": {
+      "artist": "Photo Dharma from Sadao, Thailand",
+      "file": "124_Ramakien_Murals_(9150249068).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:124_Ramakien_Murals_(9150249068).jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/malyavan.jpg"
+    },
+    "dushana": {
+      "artist": "Marcin Konsek",
+      "file": "2016_Singapur,_Rochor,_Świątynia_Sri_Krishnan_(21).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur%2C_Rochor%2C_%C5%9Awi%C4%85tynia_Sri_Krishnan_(21).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/dushana.jpg"
+    },
+    "akampana": {
+      "artist": "Marcin Konsek",
+      "file": "2016_Singapur,_Rochor,_Świątynia_Sri_Krishnan_(21).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2016_Singapur%2C_Rochor%2C_%C5%9Awi%C4%85tynia_Sri_Krishnan_(21).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/akampana.jpg"
+    },
+    "kumbha": {
+      "artist": "Fowler&fowler «Talk» 14:07, 15 May 2011 (UTC) Uploaded by Fowler&fowler at en.wikipedia",
+      "file": "GangaTerracottaAhichchhatra.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:GangaTerracottaAhichchhatra.JPG",
+      "license": "Public domain",
+      "image": "assets/art/kumbha.jpg"
+    },
+    "mahar-loka": {
+      "artist": "M. V. Dhurandhar",
+      "file": "Mahar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahar.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mahar-loka.jpg"
+    },
+    "talatala": {
+      "artist": "Unknown author Unknown author",
+      "file": "Patala_Shesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Patala_Shesha.jpg",
+      "license": "Public domain",
+      "image": "assets/art/talatala.jpg"
+    },
+    "mahatala": {
+      "artist": "Unknown author Unknown author",
+      "file": "Patala_Shesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Patala_Shesha.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mahatala.jpg"
+    },
+    "rasatala": {
+      "artist": "Unknown author Unknown author",
+      "file": "Patala_Shesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Patala_Shesha.jpg",
+      "license": "Public domain",
+      "image": "assets/art/rasatala.jpg"
+    },
+    "patala": {
+      "artist": "Unknown author Unknown author",
+      "file": "Patala_Shesha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Patala_Shesha.jpg",
+      "license": "Public domain",
+      "image": "assets/art/patala.jpg"
+    },
+    "ayus": {
+      "artist": "Unknown author Unknown author",
+      "file": "The_Humiliation_of_Draupadi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Humiliation_of_Draupadi.jpg",
+      "license": "Public domain",
+      "image": "assets/art/ayus.jpg"
+    },
+    "vasuki": {
+      "artist": "Foliate08",
+      "file": "Shiva_01.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiva_01.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/vasuki.jpg"
+    },
+    "takshaka": {
+      "artist": "LRBurdak",
+      "file": "Taxaka_Statue.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Taxaka_Statue.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/takshaka.jpg"
+    },
+    "ashvini": {
+      "artist": "RIG VEDA. Dhumavati. los diez mahavydas de la Mitologia Hindu",
+      "file": "Ashwini_Kumaras-L.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashwini_Kumaras-L.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/ashvini.jpg"
+    },
+    "vishakha": {
+      "artist": "กสิณธร ราชโอรส",
+      "file": "(2023)_Visakha,_Pathum_Wanaram_Temple,_Bangkok.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:(2023)_Visakha%2C_Pathum_Wanaram_Temple%2C_Bangkok.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/vishakha.jpg"
+    },
+    "revati": {
+      "artist": "Unknown author Unknown author",
+      "file": "Revati_Hindu_Lady.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Revati_Hindu_Lady.jpg",
+      "license": "Public domain",
+      "image": "assets/art/revati.jpg"
+    },
+    "brahmacharini": {
+      "artist": "Silver_door_in_Amber_Fort,_Rajasthan.jpg : Adamina derivative work: Redtigerxyz ( talk )",
+      "file": "Brahmacharini.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brahmacharini.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/brahmacharini.jpg"
+    },
+    "chandraghanta": {
+      "artist": "Jonoikobangali",
+      "file": "Chandraghanta_Sanghasri_2010_Arnab_Dutta.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandraghanta_Sanghasri_2010_Arnab_Dutta.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/chandraghanta.jpg"
+    },
+    "skandamata": {
+      "artist": "Jonoikobangali",
+      "file": "Skandamata_Sanghasri_2010_Arnab_Dutta.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Skandamata_Sanghasri_2010_Arnab_Dutta.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/skandamata.jpg"
+    },
+    "katyayani": {
+      "artist": "Jonoikobangali",
+      "file": "Katyayani_Sanghasri_2010_Arnab_Dutta.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Katyayani_Sanghasri_2010_Arnab_Dutta.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/katyayani.jpg"
+    },
+    "kalaratri": {
+      "artist": "Jonoikobangali",
+      "file": "Kalratri_Sanghasri_2010_Arnab_Dutta.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalratri_Sanghasri_2010_Arnab_Dutta.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/kalaratri.jpg"
+    },
+    "mahagauri": {
+      "artist": "Jonoikobangali",
+      "file": "Mahagauri_Sanghasri_2010_Arnab_Dutta.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Mahagauri_Sanghasri_2010_Arnab_Dutta.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/mahagauri.jpg"
+    },
+    "dakshinamurti": {
+      "artist": "Indiancorrector at English Wikipedia",
+      "file": "MaduraiTempleLordShiva.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:MaduraiTempleLordShiva.JPG",
+      "license": "Public domain",
+      "image": "assets/art/dakshinamurti.jpg"
+    },
+    "lingodbhava": {
+      "artist": "Ssriram mt",
+      "file": "Lingothbhavar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lingothbhavar.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/lingodbhava.jpg"
+    },
+    "tripurantaka": {
+      "artist": "E. A. Rodrigues",
+      "file": "Tripuranthaka.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Tripuranthaka.JPG",
+      "license": "Public domain",
+      "image": "assets/art/tripurantaka.jpg"
+    },
+    "venkateshwara": {
+      "artist": "Karsolene",
+      "file": "Malekallu_Tirupathi-balaji,_Arsikere.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Malekallu_Tirupathi-balaji%2C_Arsikere.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/venkateshwara.jpg"
+    },
+    "bhuvaneshwari": {
+      "artist": "Ckvicky1992",
+      "file": "Bhuvaneshvari_Devi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhuvaneshvari_Devi.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/bhuvaneshwari.jpg"
+    },
+    "dhumavati": {
+      "artist": "Unknown author Unknown author",
+      "file": "Goddess_Dhumavati,_One_of_the_Mahavidya_-_Vintage_Print.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Goddess_Dhumavati%2C_One_of_the_Mahavidya_-_Vintage_Print.jpg",
+      "license": "Public domain",
+      "image": "assets/art/dhumavati.jpg"
+    },
+    "bagalamukhi": {
+      "artist": "calcutta art studio",
+      "file": "Bagala.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bagala.JPG",
+      "license": "Public domain",
+      "image": "assets/art/bagalamukhi.jpg"
+    },
+    "matangi": {
+      "artist": "Ghoshal",
+      "file": "Goddess_Matangi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Goddess_Matangi.jpg",
+      "license": "Public domain",
+      "image": "assets/art/matangi.jpg"
+    },
+    "kamala": {
+      "artist": "Unknown author Unknown author",
+      "file": "Kalighat_Kamala.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Kamala.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kamala.jpg"
+    },
+    "vishwakarma": {
+      "artist": "Photo Dharma from Sadao, Thailand",
+      "file": "058_Visvakarman,_13c,_Lopburi_(34865435730).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:058_Visvakarman%2C_13c%2C_Lopburi_(34865435730).jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/vishwakarma.jpg"
+    },
+    "adityas": {
+      "artist": "Unknown author Unknown author",
+      "file": "Surya_with_Adityas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Surya_with_Adityas.jpg",
+      "license": "Public domain",
+      "image": "assets/art/adityas.jpg"
+    },
+    "maruts": {
+      "artist": "Vassil",
+      "file": "Musée_Guimet_897_04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Guimet_897_04.jpg",
+      "license": "Public domain",
+      "image": "assets/art/maruts.jpg"
+    },
+    "uchchaihshravas": {
+      "artist": "unknown author",
+      "file": "Uchchaihshravas1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Uchchaihshravas1.jpg",
+      "license": "Public domain",
+      "image": "assets/art/uchchaihshravas.jpg"
+    },
+    "sharada-pitha": {
+      "artist": "Umar Jamshaid",
+      "file": "Sharda_Fort,_Azad_Jammu_&_Kashmir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sharda_Fort%2C_Azad_Jammu_%26_Kashmir.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/sharada-pitha.jpg"
+    },
+    "naina-devi-pitha": {
+      "artist": "https://www.flickr.com/photos/ramansharma/",
+      "file": "Naina_Devi_Temple,_Himachal.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Naina_Devi_Temple%2C_Himachal.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/naina-devi-pitha.jpg"
+    },
+    "kailasa": {
+      "artist": "Ondřej Žváček",
+      "file": "Kailash_north.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Kailash_north.JPG",
+      "license": "CC BY 2.5",
+      "image": "assets/art/kailasa.jpg"
+    },
+    "lanka": {
+      "artist": "Unknown author Unknown author",
+      "file": "The_golden_abode_of_King_Ravana_India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_golden_abode_of_King_Ravana_India.jpg",
+      "license": "Public domain",
+      "image": "assets/art/lanka.jpg"
+    },
+    "kishkindha": {
+      "artist": "Balasaheb Pandit Pant Pratinidh",
+      "file": "The_Signet_Ring.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Signet_Ring.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kishkindha.jpg"
+    },
+    "kalighat": {
+      "artist": "Unknown author Unknown author",
+      "file": "Kalighat_Temple,_1887.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Temple%2C_1887.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kalighat.jpg"
+    },
+    "ahiravana": {
+      "artist": "Sodacan",
+      "file": "Maiyarap_at_Wat_Phra_Kaew.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maiyarap_at_Wat_Phra_Kaew.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/ahiravana.jpg"
+    },
+    "atikaya": {
+      "artist": "Unknown",
+      "file": "Atikaya,_a_son_of_Ravana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Atikaya%2C_a_son_of_Ravana.jpg",
+      "license": "Public domain",
+      "image": "assets/art/atikaya.jpg"
+    },
+    "prahasta": {
+      "artist": "Tropenmuseum",
+      "file": "COLLECTIE_TROPENMUSEUM_Wajangpop_van_karbouwenhuid_voorstellende_Prahasta_TMnr_809-165s.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Wajangpop_van_karbouwenhuid_voorstellende_Prahasta_TMnr_809-165s.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/prahasta.jpg"
+    },
+    "mandara": {
+      "artist": "Unknown artist Unknown artist",
+      "file": "Kurma,_the_tortoise_incarnation_of_Vishnu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurma%2C_the_tortoise_incarnation_of_Vishnu.jpg",
+      "license": "Public domain",
+      "image": "assets/art/mandara.jpg"
+    },
+    "himavan": {
+      "artist": "Luca Galuzzi ( Lucag )",
+      "file": "Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006_edit_1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006_edit_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/himavan.jpg"
+    },
+    "trikuta": {
+      "artist": "KuShahrukh Tendulkar",
+      "file": "Trikuta_Mountains.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Trikuta_Mountains.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/trikuta.jpg"
+    },
+    "chitrakuta": {
+      "artist": "Biswarup Ganguly",
+      "file": "Government_Polytechnic_-_Bargarh_-_Chitrakoot_2014-07-06_7257.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Government_Polytechnic_-_Bargarh_-_Chitrakoot_2014-07-06_7257.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/chitrakuta.jpg"
+    },
+    "sindhu": {
+      "artist": "Heavyrunner",
+      "file": "Nanga_Parbat_Indus_Gorge.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nanga_Parbat_Indus_Gorge.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/sindhu.jpg"
+    },
+    "tapti": {
+      "artist": "Pravega",
+      "file": "Tapti_River,_Cable_bridge,_Surat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tapti_River%2C_Cable_bridge%2C_Surat.jpg",
+      "license": "CC0",
+      "image": "assets/art/tapti.jpg"
+    },
+    "gargi": {
+      "artist": "Sntshkumar750",
+      "file": "Gargi_Vachaknavi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gargi_Vachaknavi.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/gargi.jpg"
+    },
+    "kanada": {
+      "artist": "Sntshkumar750",
+      "file": "Kaṇāda_Rishi_statue.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ka%E1%B9%87%C4%81da_Rishi_statue.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kanada.jpg"
+    },
+    "ashtavakra": {
+      "artist": "Unknown author Unknown author",
+      "file": "Ashtavakra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ashtavakra.jpg",
+      "license": "Public domain",
+      "image": "assets/art/ashtavakra.jpg"
+    },
+    "lopamudra": {
+      "artist": "Chaemba",
+      "file": "Sri_Lobamudra_Sameda_Agasthiyar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Lobamudra_Sameda_Agasthiyar.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/lopamudra.jpg"
+    },
+    "sanatkumara": {
+      "artist": "Unknown",
+      "file": "Four_Monks,_Number_Four_of_the_Sanaka_(Ancient)_Suit,_Playing_Card_from_a_32-Suit_Dashavatara_(Ten_Avatars)_Ganjifa_Set_LACMA_M.73.55.8.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Four_Monks%2C_Number_Four_of_the_Sanaka_(Ancient)_Suit%2C_Playing_Card_from_a_32-Suit_Dashavatara_(Ten_Avatars)_Ganjifa_Set_LACMA_M.73.55.8.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sanatkumara.jpg"
+    },
+    "shaunaka": {
+      "artist": "mughal artists.",
+      "file": "Sauti_recites_the_slokas_of_the_Mahabharata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sauti_recites_the_slokas_of_the_Mahabharata.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/shaunaka.jpg"
+    },
+    "panini": {
+      "artist": "Jameela P.",
+      "file": "Panini_1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Panini_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/panini.jpg"
+    },
+    "sushruta": {
+      "artist": "Unknown",
+      "file": "Susruta._Pen_drawing._Wellcome_V0006619.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Susruta._Pen_drawing._Wellcome_V0006619.jpg",
+      "license": "CC BY 4.0",
+      "image": "assets/art/sushruta.jpg"
+    },
+    "periyalvar": {
+      "artist": "Ssriram mt",
+      "file": "Periazhwar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Periazhwar.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/periyalvar.jpg"
+    },
+    "appar": {
+      "artist": "Leenarp",
+      "file": "Thirunavukkarasar_Drawing_(Transparent_BG).png",
+      "source": "https://commons.wikimedia.org/wiki/File:Thirunavukkarasar_Drawing_(Transparent_BG).png",
+      "license": "CC BY 4.0",
+      "image": "assets/art/appar.png"
+    },
+    "sambandar": {
+      "artist": "Unknown (late 14th century artist)",
+      "file": "The_Hindu_Saint_Sambandar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hindu_Saint_Sambandar.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sambandar.jpg"
+    },
+    "karaikkal-ammaiyar": {
+      "artist": "Unknown",
+      "file": "MET_DT7391.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MET_DT7391.jpg",
+      "license": "CC0",
+      "image": "assets/art/karaikkal-ammaiyar.jpg"
+    },
+    "sekkizhar": {
+      "artist": "SakthiG1977",
+      "file": "Sekizhar1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sekizhar1.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/sekkizhar.jpg"
+    },
+    "basava": {
+      "artist": "Sscheral",
+      "file": "Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Basava_Gaint_Statue_108_feet%2C_Basava_Kalyana.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/basava.jpg"
+    },
+    "abhinavagupta": {
+      "artist": "Narayan Dikshit",
+      "file": "Abhinavagupta-5.BluMLhEy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Abhinavagupta-5.BluMLhEy.jpg",
+      "license": "CC0",
+      "image": "assets/art/abhinavagupta.jpg"
+    },
+    "jnaneshwar": {
+      "artist": "Swapniladitya",
+      "file": "Dnyaneshwar2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dnyaneshwar2.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/jnaneshwar.jpg"
+    },
+    "tukaram": {
+      "artist": "Anant Shivaji Desai, Ravi Varma Press",
+      "file": "Tukaram_by_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tukaram_by_Raja_Ravi_Varma.jpg",
+      "license": "Public domain",
+      "image": "assets/art/tukaram.jpg"
+    },
+    "ramdas": {
+      "artist": "Kalyandasdomgaon",
+      "file": "Samarth_ramdas_swami_original.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Samarth_ramdas_swami_original.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/ramdas.jpg"
+    },
+    "ramakrishna": {
+      "artist": "Abinash Chandra Dna",
+      "file": "Ramakrishna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg",
+      "license": "Public domain",
+      "image": "assets/art/ramakrishna.jpg"
+    },
+    "vivekananda": {
+      "artist": "The original uploader was Dziewa at English Wikipedia .",
+      "file": "Swami_Vivekananda-1893-09-signed.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg",
+      "license": "Public domain",
+      "image": "assets/art/vivekananda.jpg"
+    },
+    "ramana-maharshi": {
+      "artist": "G. G. Welling",
+      "file": "Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg",
+      "license": "Public domain",
+      "image": "assets/art/ramana-maharshi.jpg"
+    },
+    "peyalvar": {
+      "artist": "Sri PB Annangarachariar",
+      "file": "Pey_Alvar_PBA.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pey_Alvar_PBA.jpg",
+      "license": "Public domain",
+      "image": "assets/art/peyalvar.jpg"
+    },
+    "tirumazhisai": {
+      "artist": "Sri PB Annangarachariar",
+      "file": "Thirumazhsai_Alvar_cropped.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thirumazhsai_Alvar_cropped.jpg",
+      "license": "Public domain",
+      "image": "assets/art/tirumazhisai.jpg"
+    },
+    "madhurakavi": {
+      "artist": "Sri PB Annangarachariar Swami",
+      "file": "Madurakavi_Alvar_PBA.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Madurakavi_Alvar_PBA.jpg",
+      "license": "Public domain",
+      "image": "assets/art/madhurakavi.jpg"
+    },
+    "annamacharya": {
+      "artist": "Tallapragada sriram",
+      "file": "Annamacharya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Annamacharya.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/annamacharya.jpg"
+    },
+    "bhadrachala-ramadas": {
+      "artist": "Srikar Kashyap",
+      "file": "Bhakta_Ramadasu_statue_in_Bhadrachalam.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhakta_Ramadasu_statue_in_Bhadrachalam.JPG",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/bhadrachala-ramadas.jpg"
+    },
+    "purandara-dasa": {
+      "artist": "Music and dance on stamps",
+      "file": "481_Purandardasa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:481_Purandardasa.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/purandara-dasa.jpg"
+    },
+    "devi-mahatmya": {
+      "artist": "Unknown",
+      "file": "Devimahatmya_(Glory_of_the_Goddess)_manuscript_LACMA_M.88.134.7.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Devimahatmya_(Glory_of_the_Goddess)_manuscript_LACMA_M.88.134.7.jpg",
+      "license": "Public domain",
+      "image": "assets/art/devi-mahatmya.jpg"
+    },
+    "hanuman-chalisa": {
+      "artist": "Ashish.akm",
+      "file": "Hanuman_Chalisa_img.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanuman_Chalisa_img.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/hanuman-chalisa.jpg"
+    },
+    "soundarya-lahari": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "license": "Public domain",
+      "image": "assets/art/soundarya-lahari.jpg"
+    },
+    "bhaja-govindam": {
+      "artist": "Raja Ravi Varma",
+      "file": "Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhaja-govindam.jpg"
+    },
+    "mandukya-karika": {
+      "artist": "Ashok Prabhu",
+      "file": "Shri_Gaudapadacharya_Statue.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shri_Gaudapadacharya_Statue.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/mandukya-karika.jpg"
+    },
+    "jnaneshwari": {
+      "artist": "Ms Sarah Welch",
+      "file": "1765_Saka,_1843_CE,_Jnanesvari_Jnandeva_Dnyaneshwar_manuscript_page_1_and_2,_Devanagari_Marathi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1765_Saka%2C_1843_CE%2C_Jnanesvari_Jnandeva_Dnyaneshwar_manuscript_page_1_and_2%2C_Devanagari_Marathi.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/jnaneshwari.jpg"
+    },
+    "indrani": {
+      "artist": "Rijksmuseum",
+      "file": "Indrani,_AK-RAK-1995-6.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Indrani%2C_AK-RAK-1995-6.jpg",
+      "license": "CC0",
+      "image": "assets/art/indrani.jpg"
+    },
+    "vinayaki": {
+      "artist": "Biswarup Ganguly",
+      "file": "Ganeshani_-_Black_Stone_-_Circa_10th_Century_CE_-_Bihar_-_ACCN_3919_-_Indian_Museum_-_Kolkata_2015-09-26_3894.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ganeshani_-_Black_Stone_-_Circa_10th_Century_CE_-_Bihar_-_ACCN_3919_-_Indian_Museum_-_Kolkata_2015-09-26_3894.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/vinayaki.jpg"
+    },
+    "bhringi": {
+      "artist": "Rijksmuseum",
+      "file": "Bhringi,_AK-MAK-305.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhringi%2C_AK-MAK-305.jpg",
+      "license": "CC0",
+      "image": "assets/art/bhringi.jpg"
+    },
+    "charaka-samhita": {
+      "artist": "Unknown",
+      "file": "A_section_of_the_Carakasamhita_-_sutrasthana_Wellcome_L0040423.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A_section_of_the_Carakasamhita_-_sutrasthana_Wellcome_L0040423.jpg",
+      "license": "CC BY 4.0",
+      "image": "assets/art/charaka-samhita.jpg"
+    },
+    "aryabhatiya": {
+      "artist": "Sntshkumar750",
+      "file": "Aryabhatta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aryabhatta.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/aryabhatiya.jpg"
+    },
+    "charaka": {
+      "artist": "Alokprasad , Balajijagadesh",
+      "file": "Charak.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Charak.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/charaka.jpg"
+    },
+    "bhaskara-ii": {
+      "artist": "Unknown",
+      "file": "भास्कराचार्य.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhaskara-ii.jpg"
+    },
+    "valli": {
+      "artist": "Raja Ravi Varma",
+      "file": "Murugan_by_Raja_Ravi_Varma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Murugan_by_Raja_Ravi_Varma.jpg",
+      "license": "Public domain",
+      "image": "assets/art/valli.jpg"
+    },
+    "amshuman": {
+      "artist": "Mahadev Vishwanath Dhurandhar",
+      "file": "Tales_from_the_Indian_Epics_FP.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tales_from_the_Indian_Epics_FP.jpg",
+      "license": "Public domain",
+      "image": "assets/art/amshuman.jpg"
+    },
+    "kaushalya": {
+      "artist": "Mughal artist Keshava and Keshava khurd",
+      "file": "The_Birth_of_rama.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Birth_of_rama.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kaushalya.jpg"
+    },
+    "sumitra": {
+      "artist": "Raja Ravi Varma",
+      "file": "Dasharatha_give_Payasa_to_his_wives.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dasharatha_give_Payasa_to_his_wives.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sumitra.jpg"
+    },
+    "bhagavata-purana": {
+      "artist": "anonymous",
+      "file": "Rajasthan_manuscript_page_of_Bhagavata_Purana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rajasthan_manuscript_page_of_Bhagavata_Purana.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhagavata-purana.jpg"
+    },
+    "markandeya-purana": {
+      "artist": "Anonymous Unknown author",
+      "file": "Devimahatmya_Sanskrit_MS_Nepal_11c.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Devimahatmya_Sanskrit_MS_Nepal_11c.jpg",
+      "license": "Public domain",
+      "image": "assets/art/markandeya-purana.jpg"
+    },
+    "bhagavad-gita": {
+      "artist": "Unknown artist Unknown artist",
+      "file": "BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter_1.20.21.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BhagavadGita-19th-century-Illustrated-Sanskrit-Chapter_1.20.21.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhagavad-gita.jpg"
+    },
+    "devi-bhagavata-purana": {
+      "artist": "Mili977",
+      "file": "Devi_bhagavata.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Devi_bhagavata.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/devi-bhagavata-purana.jpg"
+    },
+    "katha-upanishad": {
+      "artist": "Ms Sarah Welch",
+      "file": "Katha_Upanishad_1.1.1_to_1.1.3_verses,_Krishna_Yajurveda.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Katha_Upanishad_1.1.1_to_1.1.3_verses%2C_Krishna_Yajurveda.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/katha-upanishad.jpg"
+    },
+    "chandogya-upanishad": {
+      "artist": "Ms Sarah Welch",
+      "file": "Chandogya_Upanishad_verses_1.1.1-1.1.9,_Samaveda,_Sanskrit,_Devanagari_script,_1849_CE_manuscript.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chandogya_Upanishad_verses_1.1.1-1.1.9%2C_Samaveda%2C_Sanskrit%2C_Devanagari_script%2C_1849_CE_manuscript.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/chandogya-upanishad.jpg"
+    },
+    "shvetashvatara-upanishad": {
+      "artist": "Ms Sarah Welch",
+      "file": "Shvetashvatara_Upanishad_verse_1.1,_Sanskrit,_Devanagari_script.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shvetashvatara_Upanishad_verse_1.1%2C_Sanskrit%2C_Devanagari_script.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/shvetashvatara-upanishad.jpg"
+    },
+    "brahmavaivarta-purana": {
+      "artist": "Durgaram Betha",
+      "file": "Brahmavaivarta_Purana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brahmavaivarta_Purana.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/brahmavaivarta-purana.jpg"
+    },
+    "linga-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Linga_Purana,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Linga_Purana%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/linga-purana.jpg"
+    },
+    "varaha-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Varaha_Purana,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Varaha_Purana%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/varaha-purana.jpg"
+    },
+    "kurma-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Kurma_Purana,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kurma_Purana%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kurma-purana.jpg"
+    },
+    "matsya-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Matsya_Purana,_Chapters_13–14,_page_1_front,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Matsya_Purana%2C_Chapters_13%E2%80%9314%2C_page_1_front%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/matsya-purana.jpg"
+    },
+    "garuda-purana": {
+      "artist": "Ravutta Mohan Simharam",
+      "file": "Manuscript_of_Garuda_Purana,_Sanskrit_language,_Newar_script,_1712_CE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manuscript_of_Garuda_Purana%2C_Sanskrit_language%2C_Newar_script%2C_1712_CE.jpg",
+      "license": "CC0",
+      "image": "assets/art/garuda-purana.jpg"
+    },
+    "agni-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Agni_Purana,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Agni_Purana%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/agni-purana.jpg"
+    },
+    "bhavishya-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Bhavishya_Purana,_Bhavishyottara,_Sanskrit,_Devanagari.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhavishya_Purana%2C_Bhavishyottara%2C_Sanskrit%2C_Devanagari.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/bhavishya-purana.jpg"
+    },
+    "brahmanda-purana": {
+      "artist": "Ms Sarah Welch",
+      "file": "Adhyatma_Ramayana_verses_1.1_–_1.14,_Brahmanda_Purana_Raghunath_Hindu_temple_library,_Sanskrit,_Devanagari_lipi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Adhyatma_Ramayana_verses_1.1_%E2%80%93_1.14%2C_Brahmanda_Purana_Raghunath_Hindu_temple_library%2C_Sanskrit%2C_Devanagari_lipi.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/brahmanda-purana.jpg"
+    },
+    "yoga-sutra": {
+      "artist": "Ms Sarah Welch",
+      "file": "Yogasutra_with_Patanjali's_bhasya,_Sanskrit,_Devanagari_script,_random_sample_pages_f1v_f2r_f3v.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yogasutra_with_Patanjali's_bhasya%2C_Sanskrit%2C_Devanagari_script%2C_random_sample_pages_f1v_f2r_f3v.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/yoga-sutra.jpg"
+    },
+    "ramcharitmanas": {
+      "artist": "Jānak De (scribe)",
+      "file": "Rāmacaritamānasa_manuscript_(19th_century).png",
+      "source": "https://commons.wikimedia.org/wiki/File:R%C4%81macaritam%C4%81nasa_manuscript_(19th_century).png",
+      "license": "Public domain",
+      "image": "assets/art/ramcharitmanas.png"
+    },
+    "divya-prabandham": {
+      "artist": "Ssriram mt",
+      "file": "Manavala_mamunigal_03.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Manavala_mamunigal_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/divya-prabandham.jpg"
+    },
+    "tirumurai": {
+      "artist": "https://www.google.com/profiles/trshash84",
+      "file": "Nalvar.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Nalvar.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/tirumurai.jpg"
+    },
+    "gita-govinda": {
+      "artist": "Subhashish Panigrahi",
+      "file": "Original_palm_leaf_manuscript_of_Gita_Gobinda_(Gita_Govinda)_written_by_Jayadeba_(Jayadeva),_Odisha_state_museum,_Bhubaneswar_2013.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Original_palm_leaf_manuscript_of_Gita_Gobinda_(Gita_Govinda)_written_by_Jayadeba_(Jayadeva)%2C_Odisha_state_museum%2C_Bhubaneswar_2013.JPG",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/gita-govinda.jpg"
+    },
+    "omkareshwar": {
+      "artist": "Deveshc92",
+      "file": "Omkareswar_Jyotirlinga.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Omkareswar_Jyotirlinga.jpg",
+      "license": "CC BY 4.0",
+      "image": "assets/art/omkareshwar.jpg"
+    },
+    "vaidyanath": {
+      "artist": "Pinakpani",
+      "file": "Baidyanath_temple_and_temple_complex,_Deoghar_04.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baidyanath_temple_and_temple_complex%2C_Deoghar_04.jpg",
+      "license": "CC BY 4.0",
+      "image": "assets/art/vaidyanath.jpg"
+    },
+    "rameshwaram": {
+      "artist": "Prasanth C7",
+      "file": "Rameswaram_Morning.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rameswaram_Morning.jpg",
+      "license": "CC0",
+      "image": "assets/art/rameshwaram.jpg"
+    },
+    "badrinath": {
+      "artist": "Arpita Tripathy",
+      "file": "Badrinath_Temple-_Uttarakhand.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple-_Uttarakhand.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/badrinath.jpg"
+    },
+    "pandharpur": {
+      "artist": "Parag Mahalley",
+      "file": "Pandharpur_Vithoba_temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pandharpur_Vithoba_temple.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/pandharpur.jpg"
+    },
+    "kamakhya": {
+      "artist": "Unknown",
+      "file": "Kamakhya_yoni.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kamakhya_yoni.jpg",
+      "license": "CC0",
+      "image": "assets/art/kamakhya.jpg"
+    },
+    "naimisharanya": {
+      "artist": "T.sujatha",
+      "file": "Naimisanatha_mandir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Naimisanatha_mandir.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/naimisharanya.jpg"
+    },
+    "narmada": {
+      "artist": "Aksveer",
+      "file": "Narmada_River_Jabalpur_India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Narmada_River_Jabalpur_India.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/narmada.jpg"
+    },
+    "kaveri": {
+      "artist": "Magentic Manifestations",
+      "file": "Shivanasamudra_Falls_on_Kaveri.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shivanasamudra_Falls_on_Kaveri.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kaveri.jpg"
+    },
+    "panchavati": {
+      "artist": "Pradeep717",
+      "file": "Kalaram_Temple_Nashik_Corner_View.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalaram_Temple_Nashik_Corner_View.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/panchavati.jpg"
+    },
+    "anjana": {
+      "artist": "Biswarup Ganguly",
+      "file": "Anjani_with_Child_Hanuman_-_Bronze_-_Pallava_Period_-_ACCN_15-524_-_Government_Museum_-_Mathura_2013-02-24_6603.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Anjani_with_Child_Hanuman_-_Bronze_-_Pallava_Period_-_ACCN_15-524_-_Government_Museum_-_Mathura_2013-02-24_6603.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/anjana.jpg"
+    },
+    "sushena": {
+      "artist": "Raja Ravi Varma",
+      "file": "Rama-Varuna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rama-Varuna.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sushena.jpg"
+    },
+    "dvivida": {
+      "artist": "Mughal Painters",
+      "file": "Dvivida_hurls_an_uprooted_mountain_at_Kumbhakarna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dvivida_hurls_an_uprooted_mountain_at_Kumbhakarna.jpg",
+      "license": "Public domain",
+      "image": "assets/art/dvivida.jpg"
+    },
+    "ayurveda": {
+      "artist": "HPNadig",
+      "file": "Dhanvantari-at-Ayurveda-expo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dhanvantari-at-Ayurveda-expo.jpg",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/ayurveda.jpg"
+    },
+    "gandharvaveda": {
+      "artist": "Unknown",
+      "file": "Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shiva_as_the_Lord_of_Dance_LACMA_edit.jpg",
+      "license": "Public domain",
+      "image": "assets/art/gandharvaveda.jpg"
+    },
+    "sthapatyaveda": {
+      "artist": "Paul Mannix",
+      "file": "Khajuraho_-_Kandariya_Mahadeo_Temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Khajuraho_-_Kandariya_Mahadeo_Temple.jpg",
+      "license": "CC BY-SA 2.0",
+      "image": "assets/art/sthapatyaveda.jpg"
+    }
+  }
+}
