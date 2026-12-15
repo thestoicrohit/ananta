@@ -7,6 +7,8 @@ orbiting universes.
 **801 nodes · 1133 relationships · 105 cited sources.** Zero dependencies, no build step, pure
 vanilla JavaScript + HTML5 Canvas. (Three.js is lazy-loaded from a CDN for the optional 3D view.)
 
+**🔗 [Live Demo](https://thestoicrohit.github.io/ananta/engine/)** — explore the interactive cosmos in your browser.
+
 ## Run locally
 
 ```
