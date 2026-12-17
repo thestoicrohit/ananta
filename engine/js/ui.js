@@ -388,6 +388,17 @@ export class UI {
       lb.onclick = () => this.handlers.onLifeline(id);
       acts.appendChild(lb);
     }
+    if (this.atlasFn?.hasPlace(id) && this.handlers.onAtlas) {
+      const ab = el("button", "node-act node-atlas", "📍 Atlas");
+      ab.title = `See ${n.name} on the Sacred Atlas, with what happened there`;
+      ab.onclick = () => this.handlers.onAtlas({ place: id });
+      acts.appendChild(ab);
+    } else if (this.atlasFn?.hasJourney(id) && this.handlers.onAtlas) {
+      const ab = el("button", "node-act node-atlas", "🗺 Journey");
+      ab.title = `Follow ${n.name}'s journey across the land, stop by stop`;
+      ab.onclick = () => this.handlers.onAtlas({ journey: id });
+      acts.appendChild(ab);
+    }
     if (this.handlers.onCompare) {
       const cb = el("button", "node-act", "⇄ Compare");
       cb.title = `Compare ${n.name} with another being — how they're linked and where they met`;

@@ -99,6 +99,7 @@ export async function loadGraph() {
   graph.tours = tours;
   try { graph.lives = buildLives(await fetchJson(`${DATA_BASE}/lives.json`), nodes, edges); }
   catch { graph.lives = null; } // no timeline data yet — the timeline dock stays hidden
+  try { graph.geo = await fetchJson(`${DATA_BASE}/geo.json`); } catch { graph.geo = null; } // the Sacred Atlas (optional)
   return graph;
 }
 

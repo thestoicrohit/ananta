@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v3";
+const CACHE = "ananta-cache-v6";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
@@ -10,14 +10,14 @@ self.addEventListener("install", (e) => {
     // the whole engine and every data file, so the map works offline from the first visit;
     // artwork is cached as it is viewed (each fetch below). Missing files are skipped, never fatal.
     caches.open(CACHE).then((c) => Promise.all([
-      "./", "./index.html", "./css/app.css", "./manifest.webmanifest",
+      "./", "./index.html", "./css/app.css", "./css/glass.css", "./js/chronicle.js", "./js/atlas.js", "./manifest.webmanifest",
       "./icon.svg", "./js/ambient.js", "./js/app.js", "./js/ask.js",
       "./js/compare.js", "./js/cosmos.js", "./js/cosmos3d.js", "./js/data.js",
       "./js/deeptime.js", "./js/intro.js", "./js/journey.js", "./js/lifeline.js",
       "./js/pathfinder.js", "./js/preview.js", "./js/quiz.js", "./js/story.js", "./js/sky.js", "./js/script.js",
       "./js/translit.js", "./js/ui.js", "./js/voice.js", "./js/welcome.js",
       "../data/sources.json", "../data/edges/edges.json", "../data/verses.json", "../data/media.json",
-      "../data/tours.json", "../data/lives.json", "../data/nodes/aditi-host.json", "../data/nodes/asura-dynasty.json",
+      "../data/tours.json", "../data/lives.json", "../data/geo.json", "../data/nodes/aditi-host.json", "../data/nodes/asura-dynasty.json",
       "../data/nodes/asura-tales.json", "../data/nodes/asuras.json", "../data/nodes/avatars.json", "../data/nodes/celestials.json",
       "../data/nodes/characters.json", "../data/nodes/cosmology.json", "../data/nodes/cosmos3.json", "../data/nodes/deities.json",
       "../data/nodes/devas.json", "../data/nodes/devi-episodes.json", "../data/nodes/dham.json", "../data/nodes/dynasties.json",

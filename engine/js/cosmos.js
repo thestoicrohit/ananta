@@ -943,7 +943,7 @@ export class ViewEngine {
   _drawMinimap(ctx, W, H) {
     if (!this.islandCenter || this.islandCenter.size === 0) return;
     // on phones the header wraps into this corner — the trail breadcrumb orients you instead
-    if (W <= 760) { this._minimap = null; return; }
+    if (W <= 760 || document.body.classList.contains("chron-open")) { this._minimap = null; return; }
     let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
     for (const [dom, c] of this.islandCenter) {
       const r = this.islandMaxR.get(dom) || 200;

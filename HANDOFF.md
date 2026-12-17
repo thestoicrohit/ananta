@@ -1,5 +1,55 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **The Sacred Atlas (2026-12-17, verified live desktop + phone):**
+> - New data file `data/geo.json` (validated by validate.mjs): lat/lon for **62 earthly places** (+4 duplicate nodes via
+>   `same`), each `kind` site / trad (traditional identification — must carry a `note`, e.g. Laṅkā = Sri Lanka,
+>   Kiṣkindhā = Hampi, Pañcavaṭī = Nashik, Mithilā = Janakpur) / region / mountain; schematic `land` (soft fill, inland
+>   edges fade) + `coast` (drawn shoreline) + 7 rivers (Gaṅgā, Yamunā, Sindhu, Narmadā, Tāpī, Godāvarī, Kāverī) +
+>   3 ranges. Not survey data, not political boundaries — the map says so.
+> - `engine/js/atlas.js`: SVG map (equirectangular, cos 22° scaling), wheel / drag / pinch / keys, smooth log-zoom
+>   flights, collision-avoided labels, pins coloured by Jyotirliṅga / Śakti Pīṭha / Dhām / epic site / mountain / tīrtha.
+>   Glass side panel (bottom sheet on phones): **Follow a life** — every being whose cited moments touch ≥3 plotted
+>   places (16: Kṛṣṇa, Rāma 10 places, Lakṣmaṇa, Sītā, Śiva, Arjuna…) as numbered stops + curved route; ▶ Travel it
+>   (a glowing traveller runs each leg; narrated if Narrate is on; ←/→ step); **circuits** — 12 Jyotirliṅgas, Char
+>   Dhām (loop), Śakti Pīṭhas, Mokṣa-purīs, the land of the Mahābhārata / Rāmāyaṇa; **places** — picture, note,
+>   sources and "What happened here" (every cited moment at that place, with its beings).
+> - Doors: "Atlas" in the views capsule, key **M**, `#/atlas`, `#/atlas/<place>`, `#/atlas/j/<being>`,
+>   `#/atlas/c/<circuit>`; card button 📍 Atlas (places) / 🗺 Journey (beings); Ask actions "📍 On the Sacred Atlas" /
+>   "🗺 Follow the journey"; Chronicle moments "📍 On the atlas". Opening atlas/chronicle cancels any map tour.
+> - Gotcha fixed: atlas.open() is idempotent (`_state()`), otherwise its own setHash bounced through the router forever.
+> - sw cache → v6 (adds atlas.js, geo.json).
+
+> **Glass redesign + The Chronicle (2026-12-17):**
+> - `engine/css/glass.css` (loaded after app.css; presentation only — delete it to get the old look): translucent
+>   blur+saturate surfaces with a lit top rim, hairline edges, 999px capsules, system font stack (SF / Segoe UI
+>   Variable), spring/ease-out-quint motion, thin scrollbars. Desktop card now floats (10px margins, rounded; the
+>   timeline dock makes room at right:400px). Desktop toolbar is icons-only (labels live in the tooltips) except the
+>   headline ✦ Chronicle button. Fallbacks: no backdrop-filter support → solid; `prefers-reduced-transparency`;
+>   `body.lite-glass` set by app.js when two 2.5s samples run under 30fps with the tab visible (ignores paused frames).
+> - **The Chronicle** (`engine/js/chronicle.js`): the cosmos told as one scroll. Glass column (left; bottom sheet on
+>   phones) of scroll-snapped chapters — opening, 8 age cards (era colour numeral, blurb, yuga) each followed by 4–7
+>   defining moments picked from lives.json (score = cast degree + has-picture − verify-flag; derived story events
+>   excluded), and a closing. IntersectionObserver → map frames + event-lights the chapter's beings (scattered casts
+>   fall back to the lead's cluster so the map stays readable). ▶ plays it as a film (narrated if Narrate is on);
+>   keys ↑↓/PgUp/PgDn/Space/Home/End/Esc; progress rail with age dots; chips open beings; "⏳ In the timeline".
+>   Entry: toolbar ✦ Chronicle, key **H**, `#/chronicle[/<eventId>]`, and "✦ or begin with The Chronicle" on the
+>   opening screen (the first-run tour waits until the Chronicle closes). Minimap hidden while it is open.
+> - sw cache → v5 (adds glass.css, chronicle.js).
+
+> **Ask: groups, titles, teachers, who-came-first · wave 8 (2026-12-17, verified live):**
+> - Ask now answers **named groups** from journey.js `COLLECTIONS` (now exported): "who are the Pāṇḍavas", "list the
+>   jyotirliṅgas", "the nine Durgās", "the navagrahas", "seven sages", "ten avatars" (+ "show them all on the map");
+>   a group wins only when no being is named, the question asks for a list, or every named being is a member.
+>   **Titles** via node epithets ("god of fire" → Agni, "goddess of wealth" → Lakṣmī, small synonym map);
+>   **teachers** ("who taught Arjuna" → guru-epithet neighbours + learning moments); **who came first** (first
+>   timeline moment, else yuga — labelled as the traditions' own chronology); "The War of Kurukṣetra" is also indexed
+>   as "Kurukṣetra War"; Gītagovinda alias "Gita Govinda". Earlier moment-title shortcut now yields to groups/titles.
+> - **Wave 8** (`wave_more2.txt`, 20 moments → **324 events**): Brahmā's mind-born sons, Priyavrata's oceans, Yajña,
+>   the twelve Ādityas, Vipracitti, Viśvarūpa, Hayagrīva, Śarabha (LP, verify), Vindhyavāsinī, Lalitā (BndP),
+>   Śākambharī (DM:11), Ṛṣabha, Aṣṭāvakra, Kālanemi (RCM), the Buddha avatāra, and the learned cited to their own
+>   works — Suśruta (SuS), Caraka (CS), Āryabhaṭa (AB), Varāhamihira (BrhS), Abhinavagupta (TanL), Tirumaṅkai (GPP).
+> - sw cache → v4. Testing note: navigating the browser to a new `#/…` on the same page does NOT reload modules.
+
 > **Image pass #5 · card moments · share links (2026-12-17, verified live desktop + phone):**
 > - Why ~150 nodes had no candidates in passes #1–4: stories have English titles ("The Liberation of Gajendra")
 >   and some places alternative names ("Lake Mānasa"), so the exact-title lookup never reached their article.

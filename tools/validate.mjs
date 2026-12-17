@@ -138,6 +138,22 @@ for (const f of edgeFiles) {
   }
 }
 
+// --- geography for the Sacred Atlas (data/geo.json) ---
+try {
+  const geo = JSON.parse(readFileSync(join(DATA, "geo.json"), "utf8"));
+  for (const [id, g] of Object.entries(geo.places || {})) {
+    if (!nodes.has(id)) { err(`geo.json place "${id}": not an existing node`); continue; }
+    if (g.same) { if (!geo.places[g.same] || geo.places[g.same].same) err(`geo.json place "${id}": "same" must name a plotted place`); continue; }
+    if (typeof g.lat !== "number" || typeof g.lon !== "number" || g.lat < 0 || g.lat > 45 || g.lon < 55 || g.lon > 100) err(`geo.json place "${id}": lat/lon missing or off the map`);
+    if (!["site", "trad", "region", "mountain"].includes(g.kind)) err(`geo.json place "${id}": unknown kind "${g.kind}"`);
+    if (g.kind === "trad" && !g.note) warn(`geo.json place "${id}": a traditional identification should say so in a note`);
+  }
+  for (const r of geo.rivers || []) {
+    if (!nodes.has(r.id)) err(`geo.json river "${r.id}": not an existing node`);
+    if (!Array.isArray(r.pts) || r.pts.length < 2) err(`geo.json river "${r.id}": needs at least two points`);
+  }
+} catch (e) { if (e.code !== "ENOENT") err(`geo.json: ${e.message}`); }
+
 // --- lives / timeline (data/lives.json) ---
 let lifeEvents = 0;
 const LIVES_PATH = join(DATA, "lives.json");

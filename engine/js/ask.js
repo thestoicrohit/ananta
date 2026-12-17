@@ -8,6 +8,7 @@
 // Honest by design: it reasons only over the authored data, never invents facts.
 
 import { FORWARD_LABEL, INVERSE_LABEL, foldText } from "./data.js";
+import { COLLECTIONS } from "./journey.js";
 
 function norm(s) {
   return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "")
@@ -37,6 +38,8 @@ const CURSE = ["curse", "cursed", "curses", "cursing"];
 const REBIRTH = ["reborn", "rebirth", "previous life", "past life", "next life", "earlier birth"];
 const LIFE = ["life", "lifetime", "when", "timeline", "what happened", "what did", "biography", "journey", "deeds", "events", "story of", "tell me about", "history", "did"];
 const WHERE = ["where", "place", "places", "abode", "live", "lives", "lived", "dwell", "dwells", "go", "went", "travel"];
+const OLDER = ["older", "elder", "younger", "earlier", "later", "came first", "comes first", "who first", "before", "after"];
+const TEACH = ["teacher", "teachers", "guru", "gurus", "taught", "teach", "teaches", "mentor", "student", "students", "disciple", "disciples", "pupil", "learn", "learned", "learnt", "studied", "trained"];
 const BIRTH = ["born", "birth", "birthplace", "origin", "came to be", "created"];
 const SKY = ["today", "tithi", "nakshatra", "moon", "tonight", "panchang", "panchanga", "ekadashi", "purnima", "amavasya"];
 const SURPRISE = ["surprise", "random", "anything", "something"];
@@ -55,11 +58,26 @@ export class AskEngine {
     this.index = [];
     for (const n of graph.all()) {
       const variants = new Set([n.name, ...(n.aliases || [])]);
+      const m = /^The (\S+) of (.+)$/.exec(n.name);
+      if (m) variants.add(`${m[2]} ${m[1]}`);          // "The War of Kurukṣetra" → "Kurukṣetra War"
+      if (/^The /.test(n.name)) variants.add(n.name.slice(4));
       for (const v of variants) {
         const nv = fold(v);
         if (nv.length >= 3) this.index.push({ phrase: nv, id: n.id, words: nv.split(" ").length, own: v === n.name ? 1 : 0 });
       }
     }
+    // named groups ("the Pāṇḍavas", "the twelve jyotirliṅgas") from the journey collections
+    this.groups = COLLECTIONS.map((c) => {
+      const ids = c.ids ? c.ids.filter((id) => graph.get(id)) : graph.all().filter(c.pred).map((n) => n.id);
+      const words = new Set([fold(c.key.replace(/-/g, " ")), fold(c.name.replace(/^The /, ""))]);
+      for (const w of [...words]) { words.add(w.replace(/s$/, "")); words.add(w + "s"); }
+      return { ...c, ids, words: [...words].filter((w) => w.length >= 4) };
+    }).filter((g) => g.ids.length);
+    const extra = { dashavatara: ["ten avatars", "ten avataras", "dasavatara", "avatars of visnu"], navadurga: ["nine durgas", "navadurgas", "nine forms of durga"],
+      saptarishi: ["seven rishis", "seven sages", "saptarsis", "saptarishis"], jyotirlinga: ["jyotirlingas", "jyotirlingam"], vedas: ["four vedas", "vedas"],
+      matrikas: ["seven mothers", "saptamatrikas", "matrkas"], "char-dham": ["char dham", "four dhams", "four dhamas"], navagraha: ["nine planets", "navagrahas", "grahas"],
+      nayanmars: ["nayanars", "nayanmars"], alvars: ["alvars", "azhvars", "alwars"], "rama-house": ["rama's family", "house of rama"], trimurti: ["trinity", "trimurti"] };
+    for (const g of this.groups) for (const w of extra[g.key] || []) g.words.push(fold(w));
     this.index.sort((a, b) => b.words - a.words || b.phrase.length - a.phrase.length || b.own - a.own); // a being's own name beats another's alias
   }
 
@@ -106,11 +124,12 @@ export class AskEngine {
     for (const [s, e] of covered) for (const w of padded.slice(s, e).trim().split(" ")) nameWords.add(w);
     // no name at all: a well-matched moment ("the dice game") beats guessing at a misspelt name
     const sky = !ents.length && (has(q, SKY) || /\bsky\b/.test(q));
-    if (!ents.length && !sky && !has(q, SURPRISE)) {
+    const titled = /\b(god|goddess|lord|deity|king|queen|mother|father|teacher|guardian|keeper)s?\s+of\b/.test(q);
+    if (!ents.length && !sky && !has(q, SURPRISE) && !titled && !this._groupIn(fq)) {
       const m = this._moments(fq, null, nameWords);
       if (m && m.strong) { m.question = raw; this.last = m.subject; m.follow = (m.follow || []).slice(0, 4); return m; }
     }
-    if (!ents.length && !sky) {
+    if (!ents.length && !sky && !titled && !this._groupIn(fq)) {
       const g = this._guess(q, nameWords);
       // only trust a guess when the question has no other clear subject
       if (g.length) { ents = g.map((x) => x.id); guessed = g; }
@@ -129,6 +148,12 @@ export class AskEngine {
   }
 
   _route(q, fq, ents, nameWords, raw) {
+    const grp = this._groupIn(fq);
+    if (grp && (!ents.length || has(q, ["who are", "list", "all", "name", "which are", "what are"]) || this._groupBeatsEntity(grp, fq, ents))) return this._group(grp);
+    if (!ents.length || has(q, ["god of", "goddess of", "lord of", "deity of", "king of", "queen of"])) {
+      const t = this._byTitle(q);
+      if (t) return t;
+    }
     if (!ents.length) {
       if (has(q, SKY) || /\bsky\b/.test(q)) { const s = this._sky(); if (s) return s; }
       if (has(q, SURPRISE)) return this._surprise();
@@ -143,6 +168,8 @@ export class AskEngine {
       if (has(q, CONNECT)) { const p = this._path(a, b); if (p) return p; }
     }
     const count = has(q, COUNT);
+    if (b && has(q, OLDER)) { const o = this._older(a, b); if (o) return o; }
+    if (has(q, TEACH)) { const t = this._teachers(a); if (t) return t; }
     const n = this.graph.get(a);
     if (has(q, REBIRTH)) { const r = this._relations(a, [["rebirth_of", "both"]], "births", "has no other birth recorded", count); if (r) return r; }
     if (has(q, FAMILY)) return this._family(a);
@@ -480,12 +507,119 @@ export class AskEngine {
     };
   }
 
+  // ---------- groups, titles, teachers, who came first ----------
+
+  _groupIn(fq) {
+    const padded = ` ${fq} `;
+    let best = null;
+    for (const g of this.groups) for (const w of g.words) if (padded.includes(` ${w} `) && (!best || w.length > best.len)) best = { g, len: w.length };
+    return best?.g || null;
+  }
+  // "the Pāṇḍavas" names a group even though "Pāṇḍu" also matches a being
+  _groupBeatsEntity(g, fq, ents) { return ents.every((id) => g.ids.includes(id)); }
+
+  _group(g) {
+    const lines = g.ids.map((id) => {
+      const n = this.graph.get(id);
+      return { nodeId: id, text: n.name, note: (n.epithets && n.epithets[0]) || null, cites: n.sources?.slice(0, 1) || [] };
+    });
+    return {
+      kind: "relation", subject: g.ids[0], headline: g.key === "dashavatara" ? `The avatāras of Viṣṇu (${lines.length})` : `${g.name} (${lines.length})`,
+      lead: null, lines, path: g.ids.slice(0, 12),
+      actions: [{ label: "◎ Show them all on the map", type: "frame", ids: g.ids }],
+      follow: g.ids.slice(0, 3).map((id) => `Who is ${this._name(id)}?`),
+    };
+  }
+
+  // "god of fire", "goddess of wealth", "teacher of the princes" → the being whose title says so
+  _byTitle(q) {
+    const m = /\b(god|goddess|lord|deity|king|queen|mother|father|teacher|guardian|keeper)s?\s+of\s+(?:the\s+)?([a-z ]+)/.exec(q);
+    if (!m) return null;
+    const role = m[1], topicW = m[2].split(" ").filter((w) => w.length >= 3 && !STOP.has(w)).slice(0, 3);
+    if (!topicW.length) return null;
+    const SYN = { wealth: ["wealth", "fortune", "prosperity", "abundance"], fortune: ["fortune", "wealth", "prosperity"], knowledge: ["knowledge", "learning", "wisdom", "speech"],
+      learning: ["learning", "knowledge", "wisdom"], wisdom: ["wisdom", "knowledge", "learning"], death: ["death", "dead", "dharma"], war: ["war", "battle"], rain: ["rain", "storm", "thunder"],
+      love: ["love", "desire"], wind: ["wind", "air"], sea: ["sea", "ocean", "waters"], water: ["water", "waters", "ocean"], beginnings: ["beginnings", "obstacles"], obstacles: ["obstacles", "beginnings"],
+      destruction: ["destruction", "destroyer", "dissolution"], creation: ["creation", "creator"], preservation: ["preservation", "preserver", "sustainer"], sun: ["sun"], moon: ["moon"], snakes: ["serpents", "snakes", "nagas"] };
+    const topics = topicW.flatMap((w) => SYN[w] || [w.replace(/s$/, ""), w]);
+    const female = role === "goddess" || role === "queen" || role === "mother";
+    const scored = [];
+    for (const n of this.graph.all()) {
+      if (!PERSON.has(n.type)) continue;
+      const ep = (n.epithets || []).map((e) => e.toLowerCase());
+      const d0 = (n.description || "").split(/(?<=[.!?])\s+/)[0].toLowerCase();
+      let s = 0;
+      for (const t of topics) {
+        if (ep.some((e) => new RegExp(`\\b(god|goddess|lord|deity|king|queen|mother|father|teacher|keeper|guardian|ruler|master)\\w* of (the )?${t}`).test(e))) s += 6;
+        else if (ep.some((e) => e.includes(t))) s += 3;
+        else if (d0.includes(t)) s += 1;
+      }
+      if (!s) continue;
+      if (female && /\b(goddess|she|her|consort)\b/.test(d0 + " " + ep.join(" "))) s += 2;
+      if (!female && role === "god" && /\bgoddess\b/.test(d0)) s -= 2;
+      s += Math.min(this._weight(n.id), 30) / 30;
+      scored.push({ n, s });
+    }
+    scored.sort((a, b) => b.s - a.s);
+    if (!scored.length || scored[0].s < 3) return null;
+    const top = scored[0].n;
+    const ans = this._summary(top.id);
+    ans.headline = `${top.name} — ${(top.epithets || [])[0] || role + " of " + m[2]}`;
+    const others = scored.slice(1, 4).filter((x) => x.s >= 3);
+    if (others.length) ans.suggestions = others.map((x) => x.n.id);
+    return ans;
+  }
+
+  _teachers(id) {
+    const RE = /\b(teach|teaches|taught|teacher|guru|preceptor|disciple|pupil|student|learns?|learned|instruct|instructs|instructed|lesson|initiat\w*|weapons? from|trains?|trained)\b/i;
+    const lines = [];
+    const seen = new Set();
+    for (const nb of this.graph.neighbors(id)) {
+      const ep = (nb.node.epithets || []).join(" ") + " " + (nb.edge.note || "");
+      if (/\b(teacher|guru|preceptor|instructor)\b/i.test(ep) && !seen.has(nb.node.id)) { seen.add(nb.node.id); lines.push({ nodeId: nb.node.id, text: nb.node.name, note: (nb.node.epithets || []).find((e) => /teacher|guru|preceptor/i.test(e)) || nb.edge.note, cites: nb.edge.sources || [] }); }
+    }
+    const evs = this._life(id).filter((ev) => RE.test(ev.title + " " + (ev.summary || "")));
+    for (const ev of evs) lines.push({ ...this._evLine(ev, id), group: "Moments of learning" });
+    if (!lines.length) return null;
+    return {
+      kind: "relation", subject: id, headline: `${this._name(id)}: teachers & lessons`,
+      lead: "From the cited threads and timeline:", lines,
+      path: [id, ...lines.filter((l) => l.nodeId).map((l) => l.nodeId).slice(0, 5)],
+      actions: this._actionsFor(id, true), follow: this._followFor(id, "teachers"),
+    };
+  }
+
+  _older(a, b) {
+    const YUGA = { "satya-yuga": 0, "treta-yuga": 1, "dvapara-yuga": 2, "kali-yuga": 3 };
+    const when = (id) => {
+      const life = this._life(id);
+      if (life.length) return { t: life[0].t, label: this._era(life[0])?.name, ev: life[0] };
+      const y = this.graph.get(id)?.yuga;
+      return y in YUGA ? { t: YUGA[y] * 2, label: this._name(y) } : null;
+    };
+    const wa = when(a), wb = when(b);
+    if (!wa || !wb) return null;
+    const [first, second] = wa.t <= wb.t ? [[a, wa], [b, wb]] : [[b, wb], [a, wa]];
+    const same = Math.abs(wa.t - wb.t) < 0.02;
+    const lines = [first, second].map(([id, w]) => w.ev ? { ...this._evLine(w.ev, id), group: this._name(id) + " first appears" } : { nodeId: id, text: this._name(id), sub: w.label });
+    return {
+      kind: "moments", subject: first[0],
+      headline: same ? `${this._name(a)} and ${this._name(b)} appear together` : `${this._name(first[0])} comes first`,
+      lead: same ? `Both first appear in ${first[1].label}.` : `${this._name(first[0])} first appears in ${first[1].label}; ${this._name(second[0])} in ${second[1].label}. (By the order of the cited timeline — the traditions' own chronology, not history.)`,
+      lines, path: [first[0], second[0]],
+      actions: [{ label: "⇄ Compare them", type: "compare", a, b }],
+      follow: [`How is ${this._name(a)} connected to ${this._name(b)}?`, `Life of ${this._name(first[0])}`],
+    };
+  }
+
   // ---------- helpers ----------
 
   _actionsFor(id, withTimeline) {
     const out = [];
     const life = this._life(id);
     if (withTimeline && life.length) out.push({ label: `⏳ Timeline · ${life.length}`, type: "lifeline", id });
+    if (this.atlas?.hasJourney(id)) out.push({ label: "🗺 Follow the journey", type: "atlas-journey", id });
+    if (this.atlas?.hasPlace(id)) out.push({ label: "📍 On the Sacred Atlas", type: "atlas", id });
     out.push({ label: "◎ Open on the map", type: "open", id });
     return out;
   }
@@ -521,7 +655,7 @@ function pickSpread(arr, k) {
   return out;
 }
 
-const ALL_INTENT = new Set([AVATAR, CHILD, PARENT, SIBLING, CONSORT, FAMILY, DEVOTEE, AUTHOR, CONNECT, MEET, COMPARE, SLAINBY, SLAYS, ENEMY, APPEARS, BOON, CURSE, REBIRTH, LIFE, WHERE, BIRTH, SKY, SURPRISE, COUNT]
+const ALL_INTENT = new Set([AVATAR, CHILD, PARENT, SIBLING, CONSORT, FAMILY, DEVOTEE, AUTHOR, CONNECT, MEET, COMPARE, SLAINBY, SLAYS, ENEMY, APPEARS, BOON, CURSE, REBIRTH, LIFE, WHERE, BIRTH, OLDER, TEACH, SKY, SURPRISE, COUNT]
   .flat().filter((w) => !w.includes(" ")));
 const ALL_INTENT_F = new Set([...ALL_INTENT].map(fold));
 const STOP_F = new Set([...STOP].map(fold).concat([...STOP]));

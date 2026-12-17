@@ -14,6 +14,8 @@ import { Quiz } from "./quiz.js";
 import { Preview } from "./preview.js";
 import { Lifeline, shareLink } from "./lifeline.js";
 import { Compare } from "./compare.js";
+import { Chronicle } from "./chronicle.js";
+import { Atlas } from "./atlas.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
 import { devaName } from "./translit.js";
@@ -46,6 +48,8 @@ async function boot() {
   const syncLensButtons = (active) => { for (const [k, btn] of lensButtons) btn.classList.toggle("on", k === active); };
   const ui = new UI(graph, { onNavigate: (id) => navigate(id), onHome: () => goHome(), onLocate: (id) => engine.locate(id), onUniverse: (dom) => engine.travelTo(dom) });
   let lifeline = null;
+  let atlas = null; // the Sacred Atlas
+  let chronicle = null; // the scroll-told Chronicle of the cosmos
   let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
   let preview = null; // glance card (hover / long-press) — created once the engine exists
   const engine = new ViewEngine(canvas, graph, {
@@ -76,6 +80,8 @@ async function boot() {
     const ll = document.getElementById("lifeline")?.getBoundingClientRect();
     const pn = document.getElementById("panel");
     const phone = innerWidth <= 760;
+    const ch = document.body.classList.contains("chron-open") ? document.querySelector(".chron-col")?.getBoundingClientRect() : null;
+    if (ch) return phone ? { top: 10, bottom: innerHeight - ch.top + 10, left: 0, right: 0 } : { top: 20, bottom: 20, left: ch.right + 10, right: 20 };
     return { top: tb ? tb.bottom : 0, bottom: ll ? innerHeight - ll.top : 0, left: phone ? 0 : 120,
       right: !phone && pn && pn.classList.contains("open") ? pn.getBoundingClientRect().width : 0 };
   };
@@ -97,6 +103,21 @@ async function boot() {
     };
   }
   ui.handlers.onDismiss = () => { engine.selected = null; engine.hover = null; ui.hide(); setHash(""); };
+  // glass costs GPU: if this machine can't hold ~30fps with it (twice running, tab visible), keep the look but drop the blur
+  (() => {
+    let low = 0;
+    const sample = () => {
+      let n = 0; const t0 = performance.now();
+      const tick = () => {
+        n++;
+        if (performance.now() - t0 < 2500) return requestAnimationFrame(tick);
+        if (document.hidden || n < 5) return setTimeout(sample, 4000); // paused, not slow
+        if (n / 2.5 < 30) { if (++low >= 2) document.body.classList.add("lite-glass"); else setTimeout(sample, 1500); }
+      };
+      requestAnimationFrame(tick);
+    };
+    setTimeout(sample, 5000);
+  })();
   window.__ananta = engine; // debug handle (console inspection only)
 
   function navigate(id) { engine.focus(id); }
@@ -121,6 +142,19 @@ async function boot() {
   }
   function applyHashString(h) {
     const p = parseHash(h);
+    const chronHash = p && (p.kind === "chronicle" || (p.kind === "n" && p.val === "chronicle"));
+    if (chronicle?.isOpen() && !chronHash) chronicle.close();
+    const atlasHash = p && (p.kind === "atlas" || (p.kind === "n" && p.val === "atlas"));
+    if (atlas?.isOpen() && !atlasHash) atlas.close();
+    if (atlasHash && atlas?.ready) {
+      ui.close();
+      const v = p.kind === "atlas" ? p.val : "";
+      if (v.startsWith("j/")) atlas.open({ journey: v.slice(2) });
+      else if (v.startsWith("c/")) atlas.open({ circuit: v.slice(2) });
+      else atlas.open(v ? { place: v } : null);
+      return;
+    }
+    if (chronHash && chronicle?.ready) { ui.close(); chronicle.open(p.kind === "chronicle" ? p.val : null); return; }
     if (!p) { engine.home(); ui.close(); return; }
     if (p.kind === "c") { engine.home(); ui.close(); savedView.open(p.val.split(",")); return; }
     if (p.kind === "m" && lifeline?.ready) { // a shared timeline moment: #/m/<event>[/<person>]
@@ -189,6 +223,49 @@ async function boot() {
     engine.locate(n.id);
   };
   organizeToolbar(utility, { saved, onSaved: () => savedView.open(), onGuide: () => onboarding.start(null, true), onSurprise: surprise });
+
+  // ---------- The Chronicle: the whole cosmos told as one scroll ----------
+  chronicle = new Chronicle(graph, engine, ui, {
+    voice,
+    onOpenBeing: (id) => engine.locate(id),
+    onMoment: (ev) => ui.handlers.onMoment?.(ev),
+    onClose: () => { if (/^#\/chronicle/.test(location.hash)) setHash(""); },
+    setHash: (f) => setHash(f),
+  });
+  atlas = new Atlas(graph, ui, {
+    voice,
+    onOpenBeing: (id) => engine.locate(id),
+    onClose: () => { if (/^#\/atlas/.test(location.hash)) setHash(""); },
+    setHash: (f) => setHash(f),
+  });
+  // a full-screen story (atlas / chronicle) stops any map tour still playing underneath
+  for (const o of [atlas, chronicle]) { const op = o.open.bind(o); o.open = (arg) => { engine.cancelTour(); return op(arg); }; }
+  if (atlas.ready) {
+    ui.atlasFn = atlas;
+    chronicle.atlas = atlas;
+    ui.handlers.onAtlas = (arg) => { if (matchMedia("(max-width: 760px)").matches) ui.handlers.onDismiss(); atlas.open(arg); };
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "m" || e.key === "M") && !atlas.isOpen() && !chronicle?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) atlas.open();
+    });
+  } else document.querySelector('[data-view="atlas"]')?.remove();
+  if (chronicle.ready) {
+    const cb = document.createElement("button");
+    cb.className = "tool tool-chronicle";
+    cb.innerHTML = `<span class="tool-ico">✦</span><span class="tool-label">Chronicle</span>`;
+    cb.dataset.tip = "The Chronicle — the whole cosmos told as one scroll, the map following along (H)";
+    cb.setAttribute("aria-label", "Open the Chronicle — the story of the cosmos as one scroll");
+    cb.onclick = () => chronicle.open();
+    utility.querySelector(".tg-play")?.prepend(cb);
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "h" || e.key === "H") && !chronicle.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) chronicle.open();
+    });
+    const ic = document.getElementById("enter-chron");
+    if (ic) ic.addEventListener("click", (e) => { e.stopPropagation(); window.__wantChron = true; document.getElementById("enter")?.click(); setTimeout(() => { chronicle.open(); window.__wantChron = false; }, 900); });
+  } else document.getElementById("enter-chron")?.remove();
 
 
   // let the info panel read itself aloud and launch a story of the open node
@@ -284,6 +361,7 @@ async function boot() {
   // view toggles
   document.querySelectorAll("[data-view]").forEach((btn) => {
     btn.onclick = () => {
+      if (btn.dataset.view === "atlas") { atlas?.open(); return; }
       document.querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("on", b === btn));
       const v = btn.dataset.view;
       if (v === "3d") { enter3D(btn); return; }
@@ -385,6 +463,7 @@ async function boot() {
 
   // Ask the cosmos
   const ask = new AskEngine(graph, { sky: () => skyAt(new Date()) });
+  if (atlas?.ready) ask.atlas = atlas;
   buildAsk();
 
   function buildAsk() {
@@ -396,6 +475,7 @@ async function boot() {
       "How is Hanumān connected to Bhīma?", "Family of Kṛṣṇa", "Who slew Rāvaṇa?", "The dice game",
       "How was Gaṇeśa born?", "Where did Rāma go?", "Avatāras of Viṣṇu", "What is today's tithi?",
       "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me",
+      "Who is the goddess of wealth?", "Who taught Arjuna?", "List the twelve jyotirliṅgas", "Who came first, Rāma or Kṛṣṇa?", "Who are the Pāṇḍavas?",
     ];
     const recent = () => { try { return JSON.parse(localStorage.getItem("ananta.askHistory") || "[]"); } catch (e) { return []; } };
     const remember = (q) => { try { localStorage.setItem("ananta.askHistory", JSON.stringify([q, ...recent().filter((x) => x !== q)].slice(0, 6))); } catch (e) {} };
@@ -456,6 +536,8 @@ async function boot() {
       else if (a.type === "moment" && lifeline?.ready) { lifeline.setPerson(a.id, a.ev); lifeline.open(); const ev = graph.lives.events.find((e) => e.id === a.ev); if (ev) engine.frame(ev.who); }
       else if (a.type === "compare") compare.open(a.a, a.b);
       else if (a.type === "frame") engine.frame(a.ids);
+      else if (a.type === "atlas" && atlas?.ready) atlas.open({ place: a.id });
+      else if (a.type === "atlas-journey" && atlas?.ready) atlas.open({ journey: a.id });
       else if (a.type === "open") navigate(a.id);
     }
 
@@ -561,7 +643,12 @@ async function boot() {
     engine.home();
     if (deepLink) applyHashString(initialHash);
     // first visit: a short guided walkthrough, then the darśana of the day
-    else setTimeout(() => onboarding.start(() => setTimeout(() => journey.showDarsana(false), 600)), 900);
+    else {
+      // (held back while the Chronicle is being told — it starts once that closes)
+      const firstRun = () => (chronicle?.isOpen() || window.__wantChron) ? setTimeout(firstRun, 1500)
+        : onboarding.start(() => setTimeout(() => journey.showDarsana(false), 600));
+      setTimeout(firstRun, 900);
+    }
   });
   if (deepLink) document.getElementById("enter")?.click();
 }

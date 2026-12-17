@@ -5,7 +5,7 @@
 
 const KEY = "satmos.journey.v2";
 
-const COLLECTIONS = [
+export const COLLECTIONS = [
   { key: "trimurti", name: "The Trimūrti", ids: ["brahma", "vishnu", "shiva"] },
   { key: "dashavatara", name: "The Ten Descents", pred: (n) => n.type === "avatar" },
   { key: "yugas", name: "The Four Ages", pred: (n) => n.type === "yuga" },

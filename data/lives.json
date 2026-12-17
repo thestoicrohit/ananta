@@ -492,6 +492,27 @@
       ]
     },
     {
+      "id": "c-mind-sons",
+      "era": "creation",
+      "at": 28,
+      "title": "Brahmā's mind-born sons",
+      "who": [
+        "brahma",
+        "marichi",
+        "atri",
+        "angiras",
+        "pulastya",
+        "pulaha",
+        "kratu",
+        "vasishtha",
+        "narada"
+      ],
+      "summary": "From Brahmā's mind spring the great sages — Marīci, Atri, Aṅgiras, Pulastya, Pulaha, Kratu, Vasiṣṭha — and Nārada from his lap, to people and teach the worlds.",
+      "sources": [
+        "BhP:3.12"
+      ]
+    },
+    {
       "id": "c-daksha-daughters",
       "era": "creation",
       "at": 30,
@@ -560,6 +581,37 @@
       ]
     },
     {
+      "id": "c-priyavrata",
+      "era": "creation",
+      "at": 60,
+      "title": "Priyavrata's seven oceans",
+      "who": [
+        "priyavrata",
+        "svayambhuva-manu",
+        "brahma"
+      ],
+      "summary": "Svāyambhuva Manu's son drives his blazing chariot seven times around the earth behind the Sun; the ruts of its wheels become the seven oceans that ring the seven continents.",
+      "sources": [
+        "BhP:5.1"
+      ]
+    },
+    {
+      "id": "c-yajna",
+      "era": "creation",
+      "at": 64,
+      "title": "Yajña, the sacrifice made flesh",
+      "who": [
+        "yajna",
+        "vishnu",
+        "svayambhuva-manu"
+      ],
+      "summary": "In the first Manu's age, Viṣṇu is born to Ruci and Ākūti as Yajña, and with the gods his sons he protects that age.",
+      "sources": [
+        "BhP:2.7",
+        "BhP:1.3"
+      ]
+    },
+    {
       "id": "c-prithu",
       "era": "creation",
       "at": 80,
@@ -590,6 +642,23 @@
       "summary": "Granted boons by Kaśyapa, Kadru asks for a thousand serpent sons — Śeṣa, Vāsuki, Takṣaka among them — and Vinatā for two sons mightier than all of them.",
       "sources": [
         "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-hayagriva",
+      "era": "devasura",
+      "at": 3,
+      "title": "Hayagrīva recovers the Vedas",
+      "who": [
+        "hayagriva",
+        "vishnu",
+        "madhu",
+        "kaitabha",
+        "brahma"
+      ],
+      "summary": "When Madhu and Kaiṭabha steal the Vedas from Brahmā, Viṣṇu takes a horse-headed form, Hayagrīva, chants them back from the depths and returns them.",
+      "sources": [
+        "MBh:Shanti"
       ]
     },
     {
@@ -681,6 +750,32 @@
       ]
     },
     {
+      "id": "d-adityas",
+      "era": "devasura",
+      "at": 12,
+      "title": "The twelve Ādityas",
+      "who": [
+        "aditi",
+        "kashyapa",
+        "vivasvan",
+        "vivasvat",
+        "varuna",
+        "mitra",
+        "aryaman",
+        "bhaga",
+        "pushan",
+        "savitr",
+        "dhatri",
+        "tvashtr",
+        "indra",
+        "vamana"
+      ],
+      "summary": "Aditi's sons by Kaśyapa, the shining Ādityas: Vivasvān, Aryamā, Pūṣā, Tvaṣṭā, Savitā, Bhaga, Dhātā, Vidhātā, Varuṇa, Mitra, Indra — and last Urukrama, Viṣṇu as Vāmana.",
+      "sources": [
+        "BhP:6.6"
+      ]
+    },
+    {
       "id": "d-sati-pithas",
       "era": "devasura",
       "at": 13,
@@ -730,6 +825,22 @@
       "summary": "Reborn as Himavān's daughter, Pārvatī serves the meditating Śiva; Kāma's arrow wakes him and his third eye burns Kāma. Her austerities win him.",
       "sources": [
         "SiP:Rudra.Parvati"
+      ]
+    },
+    {
+      "id": "d-viprachitti",
+      "era": "devasura",
+      "at": 16,
+      "title": "Vipracitti and Siṁhikā",
+      "who": [
+        "viprachitti",
+        "simhika",
+        "rahu",
+        "danu"
+      ],
+      "summary": "Vipracitti, chief of Danu's sons, weds Siṁhikā, daughter of Diti; among their sons is Rāhu, who will one day swallow the Sun and Moon.",
+      "sources": [
+        "BhP:6.18"
       ]
     },
     {
@@ -870,6 +981,23 @@
       ]
     },
     {
+      "id": "d-sharabha",
+      "era": "devasura",
+      "at": 31,
+      "title": "Śarabha calms Narasiṁha",
+      "who": [
+        "sharabha",
+        "shiva",
+        "narasimha",
+        "vishnu"
+      ],
+      "summary": "When Narasiṁha's fury cannot be calmed after Hiraṇyakaśipu's death, Śiva takes the form of the winged Śarabha and subdues him — a Śaiva telling of the story.",
+      "sources": [
+        "LP:1.95-96"
+      ],
+      "verify": true
+    },
+    {
       "id": "d-andhaka",
       "era": "devasura",
       "at": 32,
@@ -883,6 +1011,21 @@
       "summary": "The blind asura, desiring Pārvatī, is impaled on Śiva's trident and becomes his devotee Bhṛṅgī.",
       "sources": [
         "SiP:Rudra.Yuddha"
+      ]
+    },
+    {
+      "id": "d-vishvarupa",
+      "era": "devasura",
+      "at": 32,
+      "title": "Viśvarūpa, the three-headed priest",
+      "who": [
+        "vishvarupa",
+        "tvashtr",
+        "indra"
+      ],
+      "summary": "Abandoned by Bṛhaspati, the gods take Tvaṣṭṛ's three-headed son Viśvarūpa as their priest; he secretly feeds the asuras too, and Indra cuts off his heads — the sin that begets Vṛtra.",
+      "sources": [
+        "BhP:6.7-9"
       ]
     },
     {
@@ -1341,6 +1484,20 @@
       ]
     },
     {
+      "id": "d-lalita",
+      "era": "devasura",
+      "at": 72,
+      "title": "Lalitā rises from the fire",
+      "who": [
+        "tripura-sundari",
+        "shiva"
+      ],
+      "summary": "From the gods' sacrificial fire rises Lalitā Tripurasundarī, radiant as a thousand suns; she weds Kāmeśvara and destroys the demon Bhaṇḍa.",
+      "sources": [
+        "BndP:Lalitopakhyana"
+      ]
+    },
+    {
       "id": "d-vamana",
       "era": "devasura",
       "at": 80,
@@ -1357,6 +1514,20 @@
       "summary": "Born to Aditi as a dwarf, Viṣṇu asks Bali for three steps of land; despite Śukra's warning Bali gives, and is sent to Sutala.",
       "sources": [
         "BhP:8.18-23"
+      ]
+    },
+    {
+      "id": "d-shakambhari",
+      "era": "devasura",
+      "at": 90,
+      "title": "Śākambharī feeds the world",
+      "who": [
+        "shakambhari",
+        "devi"
+      ],
+      "summary": "The Goddess foretells that in a hundred-year drought she will be born not of a womb and feed the world with vegetables from her own body — as Śākambharī.",
+      "sources": [
+        "DM:11"
       ]
     },
     {
@@ -1562,6 +1733,20 @@
       ]
     },
     {
+      "id": "v-rishabha",
+      "era": "vedic",
+      "at": 52,
+      "title": "Ṛṣabha renounces",
+      "who": [
+        "rishabha",
+        "vishnu"
+      ],
+      "summary": "Viṣṇu born as King Ṛṣabha teaches his hundred sons the path of renunciation, crowns the eldest, Bharata, and wanders as an avadhūta until his body is consumed in a forest fire.",
+      "sources": [
+        "BhP:5.3-6"
+      ]
+    },
+    {
       "id": "v-markandeya",
       "era": "vedic",
       "at": 60,
@@ -1593,6 +1778,21 @@
       "sources": [
         "BrU:3",
         "BrU:4"
+      ]
+    },
+    {
+      "id": "v-ashtavakra",
+      "era": "vedic",
+      "at": 70,
+      "title": "Aṣṭāvakra at Janaka's court",
+      "who": [
+        "ashtavakra",
+        "janaka"
+      ],
+      "place": "mithila",
+      "summary": "Bent in eight places by his father's curse while still in the womb, the boy Aṣṭāvakra comes to Janaka's sacrifice, defeats the court debater Bandin, and frees his drowned father.",
+      "sources": [
+        "MBh:Vana"
       ]
     },
     {
@@ -2928,6 +3128,22 @@
       ]
     },
     {
+      "id": "r-kalanemi",
+      "era": "ramayana",
+      "at": 85,
+      "title": "Kālanemi the false sage",
+      "who": [
+        "kalanemi",
+        "hanuman",
+        "ravana"
+      ],
+      "story": "sanjivani-parvata",
+      "summary": "Sent by Rāvaṇa to delay Hanumān on his errand for the herb, Kālanemi waits by the path disguised as a hermit; Hanumān sees through him and kills him.",
+      "sources": [
+        "RCM:Lanka"
+      ]
+    },
+    {
       "id": "r-agni",
       "era": "ramayana",
       "at": 86,
@@ -3927,6 +4143,24 @@
       ]
     },
     {
+      "id": "d-vindhyavasini",
+      "era": "mahabharata",
+      "at": 20,
+      "title": "The Goddess slips from Kaṁsa's grasp",
+      "who": [
+        "vindhyavasini",
+        "kamsa",
+        "devaki",
+        "vasudeva",
+        "krishna"
+      ],
+      "place": "mathura",
+      "summary": "Kaṁsa dashes the infant he thinks is Devakī's eighth child, but she rises into the sky as the eight-armed Goddess, warns him his slayer is already born, and comes to dwell on the Vindhya.",
+      "sources": [
+        "BhP:10.4"
+      ]
+    },
+    {
       "id": "m-indraprastha",
       "era": "mahabharata",
       "at": 21,
@@ -4784,6 +5018,20 @@
       ]
     },
     {
+      "id": "k-buddha",
+      "era": "kali",
+      "at": 8,
+      "title": "Viṣṇu as the Buddha",
+      "who": [
+        "buddha",
+        "vishnu"
+      ],
+      "summary": "At the start of the Kali age, the Bhāgavata says, the Lord will be born in Kīkaṭa as the Buddha, son of Añjana, to bewilder those hostile to the gods.",
+      "sources": [
+        "BhP:1.3"
+      ]
+    },
+    {
       "id": "k-bhagavata",
       "era": "kali",
       "at": 10,
@@ -4797,6 +5045,34 @@
       "sources": [
         "BhP:1.19",
         "BhP:12.6"
+      ]
+    },
+    {
+      "id": "k-sushruta",
+      "era": "kali",
+      "at": 22,
+      "title": "Suśruta learns surgery",
+      "who": [
+        "sushruta",
+        "dhanvantari"
+      ],
+      "place": "varanasi",
+      "summary": "Suśruta and his fellow students approach Divodāsa, king of Kāśī — Dhanvantari come again — and ask to be taught the art of healing; he teaches them surgery first.",
+      "sources": [
+        "SuS:Sutra"
+      ]
+    },
+    {
+      "id": "k-charaka",
+      "era": "kali",
+      "at": 25,
+      "title": "The physicians' council in the Himālaya",
+      "who": [
+        "charaka"
+      ],
+      "summary": "Seeing disease obstruct human life, the sages gather in the Himālaya and send Bharadvāja to learn medicine from Indra; Ātreya's teaching, set down by Agniveśa, is the work Caraka redacts.",
+      "sources": [
+        "CS:Sutra"
       ]
     },
     {
@@ -4815,6 +5091,32 @@
         "SkP:2"
       ],
       "tag": "regional"
+    },
+    {
+      "id": "k-aryabhata",
+      "era": "kali",
+      "at": 36,
+      "title": "Āryabhaṭa at twenty-three",
+      "who": [
+        "aryabhata"
+      ],
+      "summary": "Āryabhaṭa records that when 3,600 years of the Kali age had passed he was twenty-three — and sets out a sky in which the Earth turns on its axis.",
+      "sources": [
+        "AB:Kalakriya"
+      ]
+    },
+    {
+      "id": "k-varahamihira",
+      "era": "kali",
+      "at": 38,
+      "title": "Varāhamihira's great compendium",
+      "who": [
+        "varahamihira"
+      ],
+      "summary": "In Ujjayinī Varāhamihira gathers the sciences of the sky — planets, omens, rain, gems, architecture — into the Bṛhat Saṁhitā.",
+      "sources": [
+        "BrhS:1"
+      ]
     },
     {
       "id": "k-sarpa-satra",
@@ -4915,6 +5217,22 @@
       ]
     },
     {
+      "id": "k-tirumangai",
+      "era": "kali",
+      "at": 49,
+      "title": "Tirumaṅkai, the robber Āḻvār",
+      "who": [
+        "tirumangai-alvar",
+        "vishnu"
+      ],
+      "summary": "A chieftain who turns highway robber to feed Vaiṣṇavas, Tirumaṅkai waylays a wedding party that proves to be Viṣṇu and Lakṣmī; the Lord whispers the eight-syllable mantra to him, and he becomes the last of the Āḻvārs.",
+      "sources": [
+        "GPP:Tirumangai",
+        "DP:Periya-Tirumoli"
+      ],
+      "tag": "regional"
+    },
+    {
       "id": "k-kulasekhara",
       "era": "kali",
       "at": 49,
@@ -4927,6 +5245,20 @@
       "sources": [
         "GPP:Kulasekhara",
         "DP:Perumal-Tirumoli"
+      ]
+    },
+    {
+      "id": "k-abhinavagupta",
+      "era": "kali",
+      "at": 50,
+      "title": "Abhinavagupta's Light on the Tantras",
+      "who": [
+        "abhinavagupta",
+        "shiva"
+      ],
+      "summary": "In Kashmir, Abhinavagupta gathers the Śaiva scriptures into a single vast work, the Tantrāloka, and teaches that the world is Śiva's own free self-expression.",
+      "sources": [
+        "TanL:1"
       ]
     },
     {

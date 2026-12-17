@@ -607,7 +607,7 @@ export function showShortcuts() {
   const rows = [
     ["/", "Search"], ["Esc", "Step back / close"], ["← ↑ → ↓", "Travel"], ["+  −", "Zoom"],
     ["R", "Surprise me — a random being"], ["S", "Save the open being"], ["Z", "Zen — hide all controls"],
-    ["T", "Timeline — history / a being's life"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
+    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["M", "The Sacred Atlas — the cosmos on the land"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
     ["G", "Guided tour"], ["?", "This sheet"],
   ];
   const list = h("div", "keys");
