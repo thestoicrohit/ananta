@@ -138,9 +138,46 @@ for (const f of edgeFiles) {
   }
 }
 
+// --- lives / timeline (data/lives.json) ---
+let lifeEvents = 0;
+const LIVES_PATH = join(DATA, "lives.json");
+let livesDoc = null;
+try { livesDoc = JSON.parse(readFileSync(LIVES_PATH, "utf8")); } catch (e) { if (e.code !== "ENOENT") err(`lives.json: ${e.message}`); }
+if (livesDoc) {
+  const eras = new Map();
+  for (const er of livesDoc.eras || []) {
+    if (!er.id || eras.has(er.id)) err(`lives.json era "${er.id}": missing or duplicate id`);
+    eras.set(er.id, er);
+    if (er.yuga && !nodes.has(er.yuga)) err(`lives.json era "${er.id}": yuga "${er.yuga}" is not a node`);
+  }
+  for (const [sid, at] of Object.entries(livesDoc.storyAt || {})) {
+    if (!nodes.has(sid)) err(`lives.json storyAt "${sid}": not an existing node`);
+    else if (nodes.get(sid).type !== "story") warn(`lives.json storyAt "${sid}": not a story node`);
+    if (!Array.isArray(at) || !eras.has(at[0]) || typeof at[1] !== "number" || at[1] < 0 || at[1] > 100) err(`lives.json storyAt "${sid}": expected ["<era>", 0..100]`);
+  }
+  const evIds = new Set();
+  for (const ev of livesDoc.events || []) {
+    lifeEvents++;
+    const where = `lives.json event "${ev.id}"`;
+    if (!ev.id || evIds.has(ev.id)) err(`${where}: missing or duplicate id`);
+    evIds.add(ev.id);
+    if (!eras.has(ev.era)) err(`${where}: unknown era "${ev.era}"`);
+    if (typeof ev.at !== "number" || ev.at < 0 || ev.at > 100) err(`${where}: "at" must be 0..100`);
+    if (!ev.title) err(`${where}: missing title`);
+    if (!Array.isArray(ev.who) || !ev.who.length) err(`${where}: needs who[]`);
+    for (const w of ev.who || []) if (!nodes.has(w)) err(`${where}: who "${w}" is not an existing node`);
+    if (ev.place && !nodes.has(ev.place)) err(`${where}: place "${ev.place}" is not an existing node`);
+    if (ev.story && !nodes.has(ev.story)) err(`${where}: story "${ev.story}" is not an existing node`);
+    if (ev.tag && !TAGS.has(ev.tag)) err(`${where}: unknown tag "${ev.tag}"`);
+    if (!ev.sources?.length) err(`${where}: every event must cite a source`);
+    checkCitations(ev.sources, where);
+    if (ev.verify) verifyList.push(`${where}: ${ev.title}`);
+  }
+}
+
 // --- report ---
 console.log(`\nSanātana Cosmos — graph validation`);
-console.log(`  nodes: ${nodes.size}   edges: ${edgeCount}   sources: ${SOURCE_KEYS.size}`);
+console.log(`  nodes: ${nodes.size}   edges: ${edgeCount}   sources: ${SOURCE_KEYS.size}   life-events: ${lifeEvents}`);
 
 if (warnings.length) {
   console.log(`\n⚠  ${warnings.length} warning(s):`);

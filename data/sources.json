@@ -193,5 +193,13 @@
     "Lila": { "title": "Līlāvatī", "aka": ["Bhāskara's Līlāvatī"], "category": "shastra-jyotisha", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Verse" },
 
     "SthP": { "title": "Sthalapurāṇa & regional tradition", "aka": ["local temple legend", "vrata-kathā"], "category": "folk-regional", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Regional temple, vrata and ballad tradition (oral and local texts)" }
+,
+
+    "SDV": { "title": "Śaṅkara-digvijaya (Mādhavīya)", "aka": ["Saṅkṣepa-śaṅkara-jaya"], "category": "hagiography", "tradition": ["advaita"], "node": null, "locusScheme": "Sarga" },
+    "GPP": { "title": "Guruparamparā-prabhāvam", "aka": ["6000-padi"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Āḻvār / ācārya section" },
+    "MVj": { "title": "Madhva-vijaya", "aka": ["Sumadhva-vijaya of Nārāyaṇa Paṇḍitācārya"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Sarga" },
+    "BhM": { "title": "Bhaktamāla", "aka": ["Nābhādās's garland of devotees"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Devotee" },
+    "BhV": { "title": "Bhaktavijaya", "aka": ["Mahīpati's lives of the Vārkarī saints"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Devotee" },
+    "TVP": { "title": "Tiruviḷaiyāṭal Purāṇam", "aka": ["The sacred games of Śiva at Madurai"], "category": "folk-regional", "tradition": ["shaiva"], "node": null, "locusScheme": "Paṭalam" }
   }
 }

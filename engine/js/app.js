@@ -11,6 +11,13 @@ import { Voice } from "./voice.js";
 import { Story } from "./story.js";
 import { Pathfinder } from "./pathfinder.js";
 import { Quiz } from "./quiz.js";
+import { Preview } from "./preview.js";
+import { Lifeline } from "./lifeline.js";
+import { Compare } from "./compare.js";
+import { skyAt, moonSVG } from "./sky.js";
+import { Script } from "./script.js";
+import { devaName } from "./translit.js";
+import { Saved, SavedView, Sharer, Onboarding, organizeToolbar, setupCalm, pickSurprise, toast, closeShareModal } from "./welcome.js";
 
 // top-bar thematic lenses — click to isolate & frame a major theme across the cosmos
 const LENSES = [
@@ -38,13 +45,55 @@ async function boot() {
   const lensButtons = new Map(); // theme-lens buttons, kept in sync with the engine's active lens
   const syncLensButtons = (active) => { for (const [k, btn] of lensButtons) btn.classList.toggle("on", k === active); };
   const ui = new UI(graph, { onNavigate: (id) => navigate(id), onHome: () => goHome(), onLocate: (id) => engine.locate(id), onUniverse: (dom) => engine.travelTo(dom) });
+  let lifeline = null; // the timeline dock (history of the cosmos / a being's life)
+  let preview = null; // glance card (hover / long-press) — created once the engine exists
   const engine = new ViewEngine(canvas, graph, {
-    onSelect: (id) => { ui.show(id); setHash("n/" + id); },
-    onHover: () => {},
+    onSelect: (id) => { ui.show(id); setHash("n/" + id); if (lifeline) lifeline.follow(id); },
+    onHover: (id) => preview && preview.onHover(id),
     onExit: () => ui.close(),
+    onDismiss: () => { ui.hide(); setHash(""); },
     onGalaxy: (dom) => setHash("u/" + dom),
     onLens: (active) => syncLensButtons(active), // keep the top-bar buttons lit with the active lens
   });
+  engine.isPanelOpen = () => ui.isOpen();
+  preview = new Preview(graph, engine, ui);
+  lifeline = new Lifeline(graph, engine, ui, { onOpen: (id) => engine.locate(id) });
+  const compare = new Compare(graph, engine, ui, {
+    onOpen: (id) => engine.locate(id),
+    onMoment: (id, evId) => { if (lifeline.ready) { lifeline.setPerson(id, evId); lifeline.open(); } },
+    closeModal: closeShareModal,
+  });
+  ui.handlers.onCompare = (id) => compare.open(id);
+  window.addEventListener("keydown", (e) => {
+    const tag = e.target?.tagName || "";
+    if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (document.querySelector(".coach, .share-modal.open")) return;
+    if (e.key === "c" || e.key === "C") compare.open(engine.selected);
+  });
+  engine.insetsFn = () => {
+    const tb = document.querySelector(".topbar")?.getBoundingClientRect();
+    const ll = document.getElementById("lifeline")?.getBoundingClientRect();
+    const pn = document.getElementById("panel");
+    const phone = innerWidth <= 760;
+    return { top: tb ? tb.bottom : 0, bottom: ll ? innerHeight - ll.top : 0, left: phone ? 0 : 120,
+      right: !phone && pn && pn.classList.contains("open") ? pn.getBoundingClientRect().width : 0 };
+  };
+  if (lifeline.ready) {
+    ui.lifeCount = (id) => graph.lives.of(id).length;
+    ui.handlers.onMoment = (ev) => {
+      const who = ev.who[0];
+      lifeline.setPerson(who, ev.id);
+      lifeline.open();
+      engine.frame(ev.who);
+    };
+    ui.handlers.onLifeline = (id) => {
+      lifeline.setPerson(id);
+      if (matchMedia("(max-width: 760px)").matches) ui.handlers.onDismiss();
+      lifeline.open();
+    };
+  }
+  ui.handlers.onDismiss = () => { engine.selected = null; engine.hover = null; ui.hide(); setHash(""); };
+  window.__ananta = engine; // debug handle (console inspection only)
 
   function navigate(id) { engine.focus(id); }
   function goHome() { engine.home(); ui.close(); setHash(""); }
@@ -69,6 +118,7 @@ async function boot() {
   function applyHashString(h) {
     const p = parseHash(h);
     if (!p) { engine.home(); ui.close(); return; }
+    if (p.kind === "c") { engine.home(); ui.close(); savedView.open(p.val.split(",")); return; }
     if (p.kind === "u" && engine.islandCenter && engine.islandCenter.has(p.val)) engine.travelTo(p.val);
     else if (graph.get(p.val)) engine.locate(p.val);   // node: fly to it in context, open panel
     else { engine.home(); ui.close(); }
@@ -88,9 +138,12 @@ async function boot() {
   ui.universeFn = (id) => engine.universeOf(id); // the trail's "Cosmos › <Universe> › …" step
   ui.handlers.onReveal = (id) => { journey.markNode(id); journey.recordVisit(id); };
   ui.handlers.onVerse = (cite) => journey.markVerse(cite);
+  ui.discoveredFn = (id) => journey.isDiscovered(id);
+  ui.handlers.onUniverse = (dom) => { ui.hide(); engine.travelTo(dom); };
 
   const ambient = new Ambient();
   const voice = new Voice();
+  if (lifeline) lifeline.voice = voice; // ▶ on the timeline reads each moment aloud when Narrate is on
   const story = new Story(graph, engine, ui, voice, {
     onOpen: () => { ui.close(); engine.home(); document.body.classList.add("story-on"); },
     onClose: () => document.body.classList.remove("story-on"),
@@ -110,11 +163,44 @@ async function boot() {
   voice.mountButton(utility);
   ambient.mountButton(utility);
 
+  // ---------- reactions: save beings to your own constellation, share any one ----------
+  const saved = new Saved(graph);
+  const savedView = new SavedView(graph, saved, ui, { onNavigate: (id) => navigate(id) });
+  const sharer = new Sharer(graph, ui);
+  ui.savedFn = (id) => saved.has(id);
+  ui.handlers.onSave = (id) => saved.toggle(id);
+  ui.handlers.onShare = (id) => sharer.open(id);
+  engine.savedFn = (id) => saved.has(id);
+  const onboarding = new Onboarding(engine);
+  const surprise = () => {
+    const n = pickSurprise(graph, (id) => journey.isDiscovered(id));
+    if (!n) return;
+    toast(`⚄ ${n.name}`);
+    engine.locate(n.id);
+  };
+  organizeToolbar(utility, { saved, onSaved: () => savedView.open(), onGuide: () => onboarding.start(null, true), onSurprise: surprise });
+
+
   // let the info panel read itself aloud and launch a story of the open node
   ui.handlers.onSpeak = (text) => voice.speak(text, { force: true });
   ui.handlers.onStory = (id) => story.tellNode(id);
   ui.voiceFn = () => voice;
   quiz._uiEmblem = (n) => ui._emblem(n); // reuse the rich emblem art (no initial → no spoiler)
+
+  // keep the chrome stacked cleanly whatever the header wraps to: crumb trail under the
+  // header, the minimap under the trail, the legend under the minimap
+  const topbarEl = document.querySelector(".topbar"), crumbEl = document.querySelector(".crumbbar");
+  function layoutChrome() {
+    const rs = document.documentElement.style;
+    rs.setProperty("--topbar-h", Math.round(topbarEl.getBoundingClientRect().bottom) + "px");
+    const cb = crumbEl.getBoundingClientRect();
+    const mmTop = Math.round(cb.bottom + 10);
+    engine.minimapTop = mmTop;
+    rs.setProperty("--legend-top", (window.innerWidth > 760 ? mmTop + 150 + 30 : 120) + "px");
+  }
+  if (window.ResizeObserver) new ResizeObserver(layoutChrome).observe(topbarEl);
+  window.addEventListener("resize", layoutChrome);
+  layoutChrome();
 
   const brand = document.querySelector(".brand");
   if (brand) { brand.style.cursor = "pointer"; brand.title = "Back to the cosmos"; brand.onclick = goHome; }
@@ -124,6 +210,16 @@ async function boot() {
     const tag = (e.target && e.target.tagName) || "";
     const typing = tag === "INPUT" || tag === "TEXTAREA";
     if (e.key === "/" && !typing) { e.preventDefault(); ui.$search.focus(); return; }
+    if (document.querySelector(".coach, .share-modal.open")) return; // a dialog owns the keys
+    // keyboard travel across the canvas: arrows pan, + / − zoom
+    const onCanvas = !typing && (e.target === document.body || e.target === canvas);
+    if (onCanvas && !e.ctrlKey && !e.metaKey) {
+      const pan = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+      if (pan) { e.preventDefault(); engine.nudge(pan[0], pan[1]); return; }
+      if (e.key === "+" || e.key === "=") { e.preventDefault(); engine.nudge(0, 0, 1.35); return; }
+      if (e.key === "-" || e.key === "_") { e.preventDefault(); engine.nudge(0, 0, 1 / 1.35); return; }
+    }
+    if (e.key === "Escape" && lifeline?.isOpen()) return; // Esc first folds the timeline away (lifeline.js handles it)
     if ((e.key === "Escape" || e.key === "Backspace") && !typing) {
       if (e.key === "Backspace") e.preventDefault();
       const t = ui.trail;
@@ -206,6 +302,60 @@ async function boot() {
 
   // legend
   buildLegend();
+  // the living sky: today's tithi and the Moon's nakṣatra, at the head of the side bar
+  const mountSky = () => {
+    const lg = document.getElementById("legend"); if (!lg) return;
+    let box = lg.querySelector(".sky"); if (!box) { box = document.createElement("div"); box.className = "sky"; lg.insertBefore(box, lg.children[1] || null); }
+    const s = skyAt(new Date());
+    const nk = graph.get(s.nakshatra);
+    box.innerHTML = "";
+    const top = document.createElement("div"); top.className = "sky-top";
+    top.innerHTML = moonSVG(s, 26);
+    const txt = document.createElement("div"); txt.className = "sky-txt";
+    const t1 = document.createElement("b"); t1.textContent = `${s.paksha} ${s.tithi}`;
+    const t2 = document.createElement("button"); t2.className = "sky-nk";
+    t2.textContent = `Moon in ${nk ? nk.name : s.nakshatra}`;
+    t2.title = "Tonight's lunar mansion — open it on the map";
+    t2.onclick = () => engine.locate(s.nakshatra);
+    txt.append(t1, t2); top.appendChild(txt); box.appendChild(top);
+    if (s.observance) { const o = document.createElement("div"); o.className = "sky-obs"; o.textContent = s.observance; box.appendChild(o); }
+    box.title = `Tithi ${s.tithiIndex} of 30 · computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours`;
+    // phones: the side bar is hidden, so the moon rides in the timeline bar
+    const bar = document.querySelector(".ll-bar");
+    if (bar) {
+      let mb = bar.querySelector(".ll-moon");
+      if (!mb) { mb = document.createElement("button"); mb.className = "ll-moon"; bar.insertBefore(mb, bar.querySelector(".ll-ctrl")); }
+      mb.innerHTML = moonSVG(s, 22);
+      const label = `${s.paksha} ${s.tithi} · Moon in ${nk ? nk.name : s.nakshatra}${s.observance ? " · " + s.observance : ""}`;
+      mb.title = label; mb.setAttribute("aria-label", label);
+      mb.onclick = () => { toast("☾ " + label); engine.locate(s.nakshatra); };
+    }
+  };
+  mountSky(); setInterval(mountSky, 10 * 60 * 1000);
+  // Roman ⇄ Devanāgarī: map labels transliterate, the interface's fixed words switch to Hindi
+  engine.devaFn = devaName;
+  const scriptBtn = document.createElement("button");
+  scriptBtn.className = "tool tool-script";
+  const script = new Script(engine, { onChange: (m) => {
+    scriptBtn.innerHTML = `<span class="tool-ico">${m === "deva" ? "A" : "अ"}</span>`;
+    scriptBtn.dataset.tip = m === "deva" ? "Show names in Roman letters (D)" : "देवनागरी — names in Devanāgarī, menus in Hindi (D)";
+    scriptBtn.setAttribute("aria-label", scriptBtn.dataset.tip);
+  } });
+  scriptBtn.onclick = () => script.toggle();
+  script.onChange(script.mode);
+  const guideBtn = document.querySelector(".utility .tool-guide");
+  if (guideBtn) guideBtn.before(scriptBtn); else document.querySelector(".utility")?.appendChild(scriptBtn);
+  window.addEventListener("keydown", (e) => {
+    const tag = e.target?.tagName || "";
+    if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "d" || e.key === "D") script.toggle();
+  });
+  setupCalm({ engine, journey, graph, onSurprise: surprise, onGuide: () => onboarding.start(null, true),
+    onSave: (id) => {
+      const b = document.querySelector("#panel.open .node-save");
+      if (b) b.click(); else saved.toggle(id);
+      toast(saved.has(id) ? "★ Saved to your constellation" : "Removed from your constellation");
+    } });
   // image-credits link (lives in scope where `ui` is available)
   const _legendEl = document.getElementById("legend");
   if (_legendEl) {
@@ -224,41 +374,121 @@ async function boot() {
   ui.voiceFn = ui.voiceFn || (() => null);
 
   // Ask the cosmos
-  const ask = new AskEngine(graph);
+  const ask = new AskEngine(graph, { sky: () => skyAt(new Date()) });
   buildAsk();
 
   function buildAsk() {
     const form = document.getElementById("ask-form");
     const input = document.getElementById("ask-input");
     const box = document.getElementById("ask-answer");
+    const EXAMPLES = [
+      "Who are Śiva's children?", "When did Arjuna win Draupadī?", "Where did Rāma and Hanumān meet?",
+      "How is Hanumān connected to Bhīma?", "Family of Kṛṣṇa", "Who slew Rāvaṇa?", "The dice game",
+      "How was Gaṇeśa born?", "Where did Rāma go?", "Avatāras of Viṣṇu", "What is today's tithi?",
+      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me",
+    ];
+    const recent = () => { try { return JSON.parse(localStorage.getItem("ananta.askHistory") || "[]"); } catch (e) { return []; } };
+    const remember = (q) => { try { localStorage.setItem("ananta.askHistory", JSON.stringify([q, ...recent().filter((x) => x !== q)].slice(0, 6))); } catch (e) {} };
 
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const q = input.value.trim();
+    // the box teaches by example: a new suggestion in the placeholder every few seconds
+    let exI = Math.floor(Math.random() * EXAMPLES.length);
+    setInterval(() => { if (document.activeElement !== input && !input.value && !document.getElementById("ask").classList.contains("mini")) { exI = (exI + 1) % EXAMPLES.length; input.placeholder = `Ask the cosmos — e.g. ${EXAMPLES[exI]}`; } }, 6000);
+
+    const run = (q) => {
+      q = (q || "").trim();
       if (!q) return;
+      input.value = q;
+      remember(q);
       const ans = ask.ask(q);
       renderAnswer(ans);
-      if (ans.path.length > 1) engine.tour(ans.path);
+      if (ans.autoAction) doAction(ans.autoAction);
+      else if (ans.kind === "moments" && ans.actions[0]?.type === "moment") engine.frame(ans.path);
+      else if (ans.path.length > 1) engine.tour(ans.path);
       else if (ans.path.length === 1) navigate(ans.path[0]);
-    });
+      if (voice.enabled) voice.speak([ans.headline, ans.lead].filter(Boolean).join(". ").slice(0, 400));
+    };
+    form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); });
 
-    function renderAnswer(ans) {
+    // an empty box shows things to try, and what you asked before
+    input.addEventListener("focus", () => { if (!input.value.trim() && !box.classList.contains("open")) renderStarter(); });
+    input.addEventListener("input", () => { if (!input.value.trim() && box.dataset.mode === "starter") renderStarter(); });
+
+    function shell(title) {
       box.innerHTML = "";
       const head = ael("div", "ask-head");
-      head.appendChild(ael("div", "ask-title", ans.headline));
+      head.appendChild(ael("div", "ask-title", title));
       const x = ael("button", "ask-x", "✕");
-      x.onclick = () => { box.classList.remove("open"); engine.cancelTour(); };
+      x.title = "Close"; x.onclick = () => { box.classList.remove("open"); engine.cancelTour(); voice.cancel?.(); };
       head.appendChild(x);
       box.appendChild(head);
+    }
+    function chips(list, cls = "ask-chip ask-q") {
+      const s = ael("div", "ask-sugg");
+      for (const q of list) { const c = ael("button", cls, q); c.onclick = () => run(q); s.appendChild(c); }
+      return s;
+    }
+    function renderStarter() {
+      shell("Ask anything about the cosmos");
+      box.dataset.mode = "starter";
+      box.appendChild(ael("div", "ask-lead", "Family, lives, meetings, slayings, avatāras, how two beings connect, a moment by name, today's sky — every answer cited."));
+      const r = recent();
+      if (r.length) { box.appendChild(ael("div", "ask-group", "You asked")); box.appendChild(chips(r.slice(0, 4), "ask-chip ask-q ask-recent")); }
+      box.appendChild(ael("div", "ask-group", "Try"));
+      const pick = [...EXAMPLES].sort(() => Math.random() - 0.5).slice(0, 6);
+      box.appendChild(chips(pick));
+      box.classList.add("open");
+      document.getElementById("ask").classList.remove("mini");
+    }
 
+    function doAction(a) {
+      if (a.type === "lifeline" && lifeline?.ready) { lifeline.setPerson(a.id); lifeline.open(); engine.locate(a.id); }
+      else if (a.type === "moment" && lifeline?.ready) { lifeline.setPerson(a.id, a.ev); lifeline.open(); const ev = graph.lives.events.find((e) => e.id === a.ev); if (ev) engine.frame(ev.who); }
+      else if (a.type === "compare") compare.open(a.a, a.b);
+      else if (a.type === "frame") engine.frame(a.ids);
+      else if (a.type === "open") navigate(a.id);
+    }
+
+    function thumb(id) {
+      const n = graph.get(id);
+      const t = ael("span", "ask-thumb");
+      if (n?.media?.image) { const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = ""; im.loading = "lazy"; t.appendChild(im); }
+      else t.textContent = (n?.name || "?").replace(/[^A-Za-zĀ-ž]/g, "").charAt(0);
+      return t;
+    }
+
+    function renderAnswer(ans) {
+      shell(ans.headline);
+      box.dataset.mode = "answer";
+      if (ans.note) box.appendChild(ael("div", "ask-note ask-reading", ans.note));
+      if (ans.kind === "summary" && ans.image) {
+        const fig = ael("div", "ask-hero");
+        const im = document.createElement("img"); im.src = "../" + ans.image; im.alt = ans.headline; im.loading = "lazy";
+        fig.appendChild(im); box.appendChild(fig);
+      }
+      if (ans.facts && ans.facts.length) box.appendChild(ael("div", "ask-facts", ans.facts.join(" · ")));
       if (ans.lead) box.appendChild(ael("div", "ask-lead", ans.lead));
       if (ans.cites && ans.cites.length) box.appendChild(citeRow(ans.cites));
+      if (ans.actions && ans.actions.length) {
+        const row = ael("div", "ask-actions");
+        for (const a of ans.actions) { const b = ael("button", "ask-act", a.label); b.onclick = () => doAction(a); row.appendChild(b); }
+        box.appendChild(row);
+      }
 
+      let lastGroup = null;
       for (const ln of ans.lines) {
-        const row = ael("div", "ask-line");
-        const b = ael("button", "ask-node", ln.text);
-        if (ln.nodeId && graph.get(ln.nodeId)) b.onclick = () => navigate(ln.nodeId);
-        else b.disabled = true;
+        if (ln.group && ln.group !== lastGroup) { box.appendChild(ael("div", "ask-group", ln.group)); lastGroup = ln.group; }
+        const row = ael("div", "ask-line" + (ln.eventId ? " ask-ev" : ""));
+        const b = ael("button", "ask-node");
+        if (ln.eventId) {
+          b.appendChild(ael("span", "ask-evmark", "⏳"));
+          const t = ael("span", "ask-ntext"); t.appendChild(ael("span", "", ln.text)); if (ln.sub) t.appendChild(ael("span", "ask-sub", ln.sub)); b.appendChild(t);
+          b.title = "Open this moment in the timeline";
+          b.onclick = () => doAction({ type: "moment", id: ln.person, ev: ln.eventId });
+        } else {
+          if (ln.nodeId) b.appendChild(thumb(ln.nodeId));
+          const t = ael("span", "ask-ntext"); t.appendChild(ael("span", "", ln.text)); if (ln.sub) t.appendChild(ael("span", "ask-sub", ln.sub)); b.appendChild(t);
+          if (ln.nodeId && graph.get(ln.nodeId)) b.onclick = () => navigate(ln.nodeId); else b.disabled = true;
+        }
         row.appendChild(b);
         if (ln.note) row.appendChild(ael("div", "ask-note", ln.note));
         if (ln.cites && ln.cites.length) row.appendChild(citeRow(ln.cites));
@@ -275,13 +505,18 @@ async function boot() {
         }
         box.appendChild(s);
       }
-
-      if (ans.path.length > 1) {
+      if (ans.follow && ans.follow.length) {
+        box.appendChild(ael("div", "ask-group", "Ask next"));
+        box.appendChild(chips(ans.follow));
+      }
+      if (ans.path.length > 1 && ans.kind === "path") {
         const r = ael("button", "ask-replay", "↻ Replay the tour");
         r.onclick = () => engine.tour(ans.path);
         box.appendChild(r);
       }
+      box.scrollTop = 0;
       box.classList.add("open");
+      document.getElementById("ask").classList.remove("mini"); document.body.classList.remove("calm");
     }
 
     function citeRow(cites) {
@@ -308,7 +543,8 @@ async function boot() {
   initIntro(() => {
     engine.home();
     if (deepLink) applyHashString(initialHash);
-    else setTimeout(() => journey.showDarsana(false), 1500);
+    // first visit: a short guided walkthrough, then the darśana of the day
+    else setTimeout(() => onboarding.start(() => setTimeout(() => journey.showDarsana(false), 600)), 900);
   });
   if (deepLink) document.getElementById("enter")?.click();
 }
@@ -338,24 +574,6 @@ function buildLegend() {
     item.appendChild(dot);
     item.appendChild(document.createTextNode(typeLabel(t)));
     legend.appendChild(item);
-  }
-  // the onboarding guide is a DISMISSIBLE hint, so it never sits over the cosmos for long
-  let dismissed = false;
-  try { dismissed = localStorage.getItem("ananta.guideDismissed") === "1"; } catch (e) {}
-  if (!dismissed) {
-    const guide = document.createElement("div");
-    guide.className = "guide-hint";
-    const txt = document.createElement("p");
-    txt.className = "guide-hint-text";
-    txt.textContent = "Each galaxy is a tradition · its bright sun a great deity · the bodies orbiting it are that deity's avatāras, kin & tales. Zoom to reveal more; click a universe to fly in, or use the map (top-left) to travel. The buttons up top are lenses — isolate the Yugas, Lokas, sacred places or the nine Grahas. Press / to search · Esc to go back.";
-    const close = document.createElement("button");
-    close.className = "guide-hint-close";
-    close.setAttribute("aria-label", "Dismiss hint");
-    close.textContent = "✕";
-    close.onclick = () => { guide.remove(); try { localStorage.setItem("ananta.guideDismissed", "1"); } catch (e) {} };
-    guide.appendChild(close);
-    guide.appendChild(txt);
-    document.body.appendChild(guide);
   }
 }
 

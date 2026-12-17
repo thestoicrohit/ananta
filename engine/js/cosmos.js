@@ -126,6 +126,13 @@ export class ViewEngine {
     this.filter = { traditions: null };
     this.lens = null;      // active thematic lens: "yuga" | "loka" | "place" | "graha" | null
     this.t0 = performance.now();
+    // accessibility / input: honour reduced-motion, and give fingers a bigger target than a cursor
+    const mq = (q) => (window.matchMedia ? window.matchMedia(q) : { matches: false, addEventListener() {} });
+    const rm = mq("(prefers-reduced-motion: reduce)");
+    this.reducedMotion = rm.matches; rm.addEventListener?.("change", (e) => { this.reducedMotion = e.matches; });
+    this.coarse = mq("(pointer: coarse)").matches;
+    this.savedFn = null;   // (id) => bool — draws a small marker on bodies the viewer has saved
+    this._labelBoxes = []; // screen-space label rects from the last frame (names are tappable too)
     this.dpr = Math.max(1, window.devicePixelRatio || 1);
 
     this.cam = { x: 0, y: 0, scale: START_SCALE };
@@ -318,8 +325,43 @@ export class ViewEngine {
     if (this.hover && this.mandala.has(this.hover)) {
       const s = new Set(this._ancestryOf(this.hover));
       for (const kid of (this._childrenOf.get(this.hover) || [])) s.add(kid);
+      // its story-web too: every being it is directly related to, in any galaxy
+      for (const nb of this.graph.neighbors(this.hover)) s.add(nb.node.id);
       this._lit = s;
+    } else if (this.eventLight && this.eventLight.ids.length) {
+      this._lit = new Set(this.eventLight.ids); // the beings of the timeline's current event
     } else this._lit = null;
+  }
+
+  // timeline → map: light everyone who took part in an event, joined to its protagonist
+  setEventLight(ids, center, label) {
+    this.eventLight = ids && ids.length ? { ids: ids.filter((i) => this.graph.get(i)), center, label, since: performance.now() } : null;
+    this._computeLit();
+  }
+
+  _drawEventLight(ctx) {
+    const sp = this.eventLight; if (!sp || this.mode !== "cosmos" || this.lens) return;
+    const pos = this.positions; const a = pos && pos.get(sp.center); if (!a) return;
+    const age = Math.min(1, (performance.now() - sp.since) / 400);
+    const s = this.cam.scale;
+    ctx.save();
+    ctx.lineWidth = 1.4 / s;
+    ctx.setLineDash([6 / s, 5 / s]);
+    ctx.lineDashOffset = -((performance.now() / 60) % 11) / s; // a slow march along the thread
+    for (const o of sp.ids) {
+      if (o === sp.center) continue;
+      const b = pos.get(o); if (!b) continue;
+      ctx.strokeStyle = `rgba(255,214,140,${0.55 * age})`;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    ctx.setLineDash([]);
+    for (const o of sp.ids) {
+      const b = pos.get(o); if (!b) continue;
+      const nn = this.graph.get(o); const r = Math.max(nn ? this._nodeRadius(nn) : 6, 5 / s);
+      ctx.strokeStyle = `rgba(255,214,140,${0.7 * age})`;
+      ctx.beginPath(); ctx.arc(b.x, b.y, r + 7 / s, 0, Math.PI * 2); ctx.stroke();
+    }
+    ctx.restore();
   }
 
   // the faint lines that show what orbits what — the "path" you follow as you zoom in.
@@ -340,11 +382,11 @@ export class ViewEngine {
       if (ra <= 0.05) continue;
       const onPath = lit && lit.has(id) && lit.has(m.parent);
       if (onPath) {
-        ctx.globalAlpha = 0.85 * ra;
-        ctx.strokeStyle = "#ffe4a8";
-        ctx.lineWidth = 2.2 / this.cam.scale;
+        ctx.globalAlpha = 0.5 * ra;
+        ctx.strokeStyle = "#e9cf98";
+        ctx.lineWidth = 1.4 / this.cam.scale;
       } else {
-        ctx.globalAlpha = (lit ? 0.045 : 0.16) * ra;
+        ctx.globalAlpha = (lit ? 0.07 : 0.16) * ra;
         ctx.strokeStyle = DOMAIN_COLOR[m.dom] || "#8899aa";
         ctx.lineWidth = 1 / this.cam.scale;
       }
@@ -623,10 +665,22 @@ export class ViewEngine {
     this._exitLens();
     this.selected = id;
     if (this.mode === "cosmos") {
+      // remember where the body sits on screen, so the new sub-cosmos can grow out of that very point
+      const W = this.canvas.clientWidth, H = this.canvas.clientHeight;
+      const was = this.positions && this.positions.get(id);
+      const sx = was ? (was.x - this.cam.x) * this.cam.scale + W / 2 : W / 2;
+      const sy = was ? (was.y - this.cam.y) * this.cam.scale + H / 2 : H / 2;
       this.root = id;
       this._local = this._localLayout(id);
       this.positions = this._localPositions(performance.now() - this.t0);
       this._fitCamera();
+      const pr = this.positions.get(id);
+      if (pr && !this.reducedMotion && sx > -50 && sx < W + 50 && sy > -50 && sy < H + 50) {
+        this.cam.scale = this.camTarget.scale * 0.12;
+        this.cam.x = pr.x - (sx - W / 2) / this.cam.scale;
+        this.cam.y = pr.y - (sy - H / 2) / this.cam.scale;
+        this._diveAt = performance.now();
+      }
     } else if (this.mode === "network") {
       this.positions = this._layoutNetwork(id);
       this._fitCamera();
@@ -680,7 +734,7 @@ export class ViewEngine {
     const dt = Math.min(now - this._lastFrame, 60); this._lastFrame = now;
     // Resting the cursor on a body nearly stills the heavens so you can trace its lineage;
     // move away and the gentle revolution resumes.
-    const want = (this.hover && this.mode === "cosmos") ? 0.07 : 1;
+    const want = (this.hover && this.mode === "cosmos") ? 0.07 : (this.reducedMotion ? 0.12 : 1);
     this._timeScale = lerp(this._timeScale, want, 0.08);
     this._clock += dt * this._timeScale;
     const t = this._clock;
@@ -688,9 +742,10 @@ export class ViewEngine {
       this._applyGalaxyDrift(t);
       this.positions = this.root ? this._localPositions(t) : this._mandalaPositions(t);
     }
-    this.cam.x = lerp(this.cam.x, this.camTarget.x, 0.075);
-    this.cam.y = lerp(this.cam.y, this.camTarget.y, 0.075);
-    this.cam.scale = lerp(this.cam.scale, this.camTarget.scale, 0.075);
+    const ck = this.reducedMotion ? 0.3 : 0.075;
+    this.cam.x = lerp(this.cam.x, this.camTarget.x, ck);
+    this.cam.y = lerp(this.cam.y, this.camTarget.y, ck);
+    this.cam.scale = lerp(this.cam.scale, this.camTarget.scale, ck);
     this._render(t);
   }
 
@@ -719,11 +774,20 @@ export class ViewEngine {
     } else { this._lit = null; }
     if (this.mode === "timeline") this._drawTimelineBands(ctx);
 
+    this._drawHoverWeb(ctx);
+    this._drawEventLight(ctx);
+    this._drawComets(ctx);
     this._drawThreads(ctx);
     this._drawNodes(ctx, t);
     this._drawBlooms(ctx);
     if (this.mode === "cosmos" && !this.root && !this.lens) this._drawDomainLabels(ctx, t);
     ctx.restore();
+    if (this._diveAt) { // a sub-cosmos emerges out of the dark as the camera dives into it
+      const k = (performance.now() - this._diveAt) / 700;
+      if (k >= 1) this._diveAt = null;
+      else { ctx.fillStyle = `rgba(6,9,14,${0.85 * Math.pow(1 - k, 1.6)})`; ctx.fillRect(0, 0, W, H); }
+    }
+    this._drawLabels(ctx, W, H);
 
     // the locator map floats in screen space, on top of everything — in the overview AND
     // after you dive into a node, so you always know which universe you're inside.
@@ -779,6 +843,75 @@ export class ViewEngine {
     if (this.handlers.onSelect) this.handlers.onSelect(id);
   }
 
+  // a comet that flies from one being to another (story steps, timeline play)
+  comet(fromId, toId) {
+    if (!fromId || !toId || fromId === toId || this.reducedMotion) return;
+    (this._comets ||= []).push({ a: fromId, b: toId, t0: performance.now() });
+  }
+
+  _drawComets(ctx) {
+    const list = this._comets; if (!list || !list.length) return;
+    const pos = this.positions; if (!pos) return;
+    const now = performance.now(), D = 1500, s = this.cam.scale;
+    this._comets = list.filter((c) => now - c.t0 < D + 600);
+    ctx.save();
+    ctx.globalCompositeOperation = "lighter";
+    for (const c of this._comets) {
+      const a = pos.get(c.a), b = pos.get(c.b); if (!a || !b) continue;
+      const k = Math.min(1, (now - c.t0) / D);
+      const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; // ease in-out
+      const fade = k < 1 ? 1 : Math.max(0, 1 - (now - c.t0 - D) / 600);
+      // a gentle arc rather than a straight line
+      const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y;
+      const cx = mx - dy * 0.18, cy = my + dx * 0.18;
+      const at = (u) => ({ x: (1 - u) * (1 - u) * a.x + 2 * (1 - u) * u * cx + u * u * b.x, y: (1 - u) * (1 - u) * a.y + 2 * (1 - u) * u * cy + u * u * b.y });
+      // trail
+      ctx.lineCap = "round";
+      for (let i = 0; i < 14; i++) {
+        const u0 = Math.max(0, e - (i + 1) * 0.025), u1 = Math.max(0, e - i * 0.025);
+        const p0 = at(u0), p1 = at(u1);
+        ctx.strokeStyle = `rgba(255,214,140,${(0.55 * (1 - i / 14)) * fade})`;
+        ctx.lineWidth = (3.2 * (1 - i / 14) + 0.4) / s;
+        ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
+      }
+      // head
+      const h = at(e);
+      const g = ctx.createRadialGradient(h.x, h.y, 0, h.x, h.y, 14 / s);
+      g.addColorStop(0, `rgba(255,246,220,${0.95 * fade})`); g.addColorStop(0.35, `rgba(255,205,120,${0.55 * fade})`); g.addColorStop(1, "rgba(255,190,90,0)");
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(h.x, h.y, 14 / s, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // Devanāgarī names for map labels (cached — transliteration runs once per body)
+  _deva(n) {
+    const c = (this._devaCache ||= new Map());
+    if (!c.has(n.id)) c.set(n.id, this.devaFn ? this.devaFn(n) : n.name);
+    return c.get(n.id);
+  }
+
+  // fit the overview camera around a set of beings (a timeline event's cast)
+  frame(ids) {
+    if (this.mode !== "cosmos") return;
+    this._exitLens();
+    this.root = null; this._local = null;
+    const t = this._clock != null ? this._clock : (performance.now() - this.t0);
+    this.positions = this._mandalaPositions(t);
+    const pts = ids.map((i) => this.positions.get(i)).filter(Boolean);
+    if (!pts.length) return;
+    let l = Infinity, r = -Infinity, tp = Infinity, b = -Infinity;
+    for (const p of pts) { l = Math.min(l, p.x); r = Math.max(r, p.x); tp = Math.min(tp, p.y); b = Math.max(b, p.y); }
+    // what the chrome covers (top bar, timeline dock, card) — frame inside what is actually visible
+    const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
+    const w = (this.canvas.clientWidth || 1200) - ins.left - ins.right, h = (this.canvas.clientHeight || 800) - ins.top - ins.bottom;
+    const pw = Math.max(r - l, 260), ph = Math.max(b - tp, 200);
+    const sc = clamp(Math.min(w * 0.8 / pw, h * 0.72 / ph), 0.03, 1.2);
+    this.camTarget.scale = sc;
+    this.camTarget.x = (l + r) / 2 - ((ins.left - ins.right) / 2) / sc;
+    this.camTarget.y = (tp + b) / 2 - ((ins.top - ins.bottom) / 2) / sc;
+    this._zoomLock = performance.now() + 550;
+  }
+
   // cinematic spotlight: fly to a node in the overview and light its lineage, WITHOUT
   // diving in or opening the side panel — used by Story Mode so the camera glides across
   // the living cosmos while narration plays.
@@ -817,7 +950,7 @@ export class ViewEngine {
       minX = Math.min(minX, c.x - r); maxX = Math.max(maxX, c.x + r);
       minY = Math.min(minY, c.y - r); maxY = Math.max(maxY, c.y + r);
     }
-    const pad = 14, box = { x: 18, y: 104, w: 150, h: 150 };
+    const pad = 14, box = { x: 18, y: this.minimapTop || 104, w: 150, h: 150 };
     const innerW = box.w - pad * 2, innerH = box.h - pad * 2;
     const spanX = Math.max(1, maxX - minX), spanY = Math.max(1, maxY - minY);
     const scaleM = Math.min(innerW / spanX, innerH / spanY);
@@ -1057,6 +1190,32 @@ export class ViewEngine {
     ctx.restore();
   }
 
+  // hovering a body draws its relationships across the cosmos, each thread labelled
+  _drawHoverWeb(ctx) {
+    this._relLabels = [];
+    const h = this.hover;
+    if (!h || h === this.selected || this.mode !== "cosmos" || this.root || this.lens) { this._hoverSince = null; return; }
+    if (this._hoverId !== h) { this._hoverId = h; this._hoverSince = performance.now(); }
+    const pos = this.positions; const a = pos && pos.get(h); if (!a) return;
+    const age = Math.min(1, (performance.now() - this._hoverSince) / 250); // fade in, no flicker
+    const nbs = this.graph.neighbors(h);
+    const seenOther = new Set();
+    const k = Math.min(1, Math.sqrt(8 / Math.max(8, nbs.length))); // many threads → each fainter
+    ctx.save();
+    ctx.lineWidth = 1.1 / this.cam.scale;
+    for (const nb of nbs) {
+      const o = nb.node.id; if (seenOther.has(o)) continue; seenOther.add(o);
+      const b = pos.get(o); if (!b) continue;
+      if (this._revealAlpha(o) <= 0.05 && !this.mandala.get(o)?.isRoot) continue;
+      const folk = nb.edge.tag === "folk";
+      ctx.strokeStyle = folk ? `rgba(216,166,87,${0.4 * k * age})` : `rgba(240,214,160,${0.4 * k * age})`;
+      ctx.setLineDash(folk ? [5 / this.cam.scale, 4 / this.cam.scale] : []);
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      if (nb.label) this._relLabels.push({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, text: nb.label, d: Math.hypot(b.x - a.x, b.y - a.y), age });
+    }
+    ctx.restore();
+  }
+
   _drawThreads(ctx) {
     if (!this.selected) return;
     const pos = this.positions; if (!pos) return;
@@ -1078,10 +1237,12 @@ export class ViewEngine {
       }
       const folk = edge.tag === "folk";
       ctx.save();
-      ctx.lineWidth = (folk ? 1.2 : 1.7) / this.cam.scale;
-      ctx.strokeStyle = folk ? "rgba(216,166,87,0.5)" : "rgba(120,210,215,0.6)";
-      ctx.shadowColor = folk ? "rgba(216,166,87,0.6)" : "rgba(120,210,215,0.7)";
-      ctx.shadowBlur = 8;
+      ctx.lineWidth = (folk ? 1 : 1.2) / this.cam.scale;
+      // soft, not blazing: a heavily-connected being (Śiva, Viṣṇu…) has dozens of threads,
+      // so each one stays faint and they add up to a gentle web rather than a starburst
+      const many = threads.length > 24 ? 0.6 : 1;
+      ctx.strokeStyle = folk ? `rgba(216,166,87,${0.26 * many})` : `rgba(120,210,215,${0.24 * many})`;
+      ctx.shadowBlur = 0;
       if (folk) ctx.setLineDash([6 / this.cam.scale, 5 / this.cam.scale]);
       ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
       ctx.restore();
@@ -1092,32 +1253,102 @@ export class ViewEngine {
     const pos = this.positions; if (!pos) return;
     const sc = this.cam.scale;
     const lit = this._lit;
+    const lq = this._labelQ = [];
     for (const [id, p] of pos) {
       const n = this.graph.get(id); if (!n) continue;
       if (!this._passesFilter(n)) continue;
       const lensHit = this.lens && this._lensMatch(n);
       let a = lensHit ? 1 : this._revealAlpha(id);     // the lens's theme always resolves, even deep bodies
       if (this.lens && !lensHit) a *= 0.05;            // ghost everything outside the theme
+      const evHit = this.eventLight && this.mode === "cosmos" && this.eventLight.ids.includes(id);
+      if (evHit) a = Math.max(a, 0.95);                // a timeline moment's cast always shows
       if (this.mode === "timeline" && this.epoch) {
         a *= (n.yuga === this.epoch || n.id === this.epoch) ? 1 : 0.18; // dim other ages
       }
       if (a <= 0.01) continue; // not yet revealed at this zoom
       const sel = id === this.selected, hov = id === this.hover;
       const onPath = lit && lit.has(id);
-      if (lit && !onPath && !lensHit) a *= 0.22; // dim everything outside the lineage under the cursor
+      if (lit && !onPath && !lensHit) a *= 0.4; // dim everything outside the lineage under the cursor
       const seen = !this.discoveredFn || this.discoveredFn(id);
-      if (!seen && this.mode !== "network" && !lensHit) a *= 0.4; // undiscovered: a faint unlit silhouette
+      if (!seen && this.mode !== "network" && !lensHit && !evHit) a *= 0.4; // undiscovered: a faint unlit silhouette
       let r = this._nodeRadius(n);
       if (lensHit) r = Math.max(r, 3.5 / sc); // keep the theme's bodies visible, but crisp (no bloom)
+      if (evHit) r = Math.max(r, 5 / sc);       // and a timeline moment's cast stays visible when framed far out
       const vb = this._vb; // skip anything whose body+glow lies entirely off-screen
       if (vb) { const m = r * 5; if (p.x + m < vb.l || p.x - m > vb.r || p.y + m < vb.t || p.y - m > vb.b) continue; }
       const screenR = r * sc;
       // in a sub-cosmos there are few nodes — label them all; else gate by on-screen size.
       // the lineage under the cursor is always named; a lens names its theme (hidden only when framed very far out).
-      const label = sel || hov || onPath || (this.mode === "cosmos" && this.root)
-        || (lensHit ? this.cam.scale >= 0.2 : (!this.lens && seen && screenR >= 7));
-      this._drawBody(ctx, n, p, sel, label, r, a);
+      // labels are placed later in screen space, by priority, with collision avoidance —
+      // so names appear as soon as there's room on screen for them (zoom-aware), never piled up.
+      const mm = this.mandala.get(id), mmRl = mm?.rl ?? 3;
+      const force = sel || hov || onPath || (this.mode === "cosmos" && this.root);
+      const eligible = force || (lensHit ? this.cam.scale >= 0.2 : (!this.lens && a > 0.12 && screenR >= (mm?.isRoot ? 0.5 : mmRl <= 2 ? 0.8 : 1.15)));
+      if (eligible) {
+        const rl = mmRl;
+        const pri = (sel ? 1e6 : 0) + (hov ? 5e5 : 0) + (onPath ? 1e5 : 0) + (lensHit ? 1e4 : 0) + (mm?.isRoot ? 400 : 0) + (5 - rl) * 40 + screenR * 3 + a * 10;
+        lq.push({ n, p, r, a, sel, force: sel || hov, pri, rl });
+      }
+      this._drawBody(ctx, n, p, sel, false, r, a);
     }
+  }
+
+  // ---------- zoom-aware node names (screen space) ----------
+  // Every visible body competes for a name; higher-priority ones (selected, hovered, lineage,
+  // big/central bodies) claim space first and anything that would overlap is skipped. As you zoom
+  // in, bodies spread apart and more names fit — no need to zoom all the way or tap to read them.
+  _drawLabels(ctx, W, H) {
+    const q = this._labelQ; if (!q || !q.length) return;
+    q.sort((x, y) => y.pri - x.pri);
+    const sc = this.cam.scale, cx = this.cam.x, cy = this.cam.y;
+    const small = W < 640;
+    const cap = small ? 70 : 160;
+    const placed = [];
+    this._labelBoxes = [];
+    const hit = (b) => { for (const o of placed) if (b.l < o.r && b.r > o.l && b.t < o.b && b.b > o.t) return true; return false; };
+    ctx.save();
+    ctx.textAlign = "center"; ctx.textBaseline = "top";
+    ctx.lineJoin = "round";
+    let count = 0;
+    // relation pills on the hover web (only once the eye has settled on a body)
+    const rels = (this._relLabels || []).filter((r) => r.age > 0.6).sort((x, y) => x.d - y.d).slice(0, small ? 6 : 14);
+    const pills = [];
+    ctx.font = "italic 11px Georgia, serif";
+    for (const r of rels) {
+      const sx = (r.x - cx) * sc + W / 2, sy = (r.y - cy) * sc + H / 2;
+      if (sx < 0 || sx > W || sy < 0 || sy > H) continue;
+      const tw = ctx.measureText(r.text).width + 12;
+      const box = { l: sx - tw / 2, r: sx + tw / 2, t: sy - 9, b: sy + 9 };
+      if (hit(box)) continue;
+      placed.push(box); pills.push({ box, sx, sy, text: r.text });
+    }
+    for (const L of q) {
+      if (!L.force && count >= cap) break;
+      const sx = (L.p.x - cx) * sc + W / 2, sy = (L.p.y - cy) * sc + H / 2;
+      if (sx < -80 || sx > W + 80 || sy < -30 || sy > H + 30) continue;
+      const big = L.sel || L.rl <= 1;
+      const fs = L.sel ? 14 : big ? 12.5 : (small ? 11 : 11.5);
+      ctx.font = `${L.sel ? 600 : (big ? 500 : 400)} ${fs}px Georgia, serif`;
+      const name = this.script === "deva" ? this._deva(L.n) : L.n.name;
+      const tw = ctx.measureText(name).width;
+      const top = sy + L.r * sc + 3;
+      const box = { l: sx - tw / 2 - 2, r: sx + tw / 2 + 2, t: top - 1, b: top + fs + 2 };
+      if (!L.force && hit(box)) continue;
+      placed.push(box); count++;
+      this._labelBoxes.push({ id: L.n.id, l: box.l, r: box.r, t: box.t, b: box.b });
+      ctx.globalAlpha = Math.min(1, L.force ? 1 : 0.35 + L.a * 0.65);
+      ctx.strokeStyle = "rgba(6,8,14,0.85)"; ctx.lineWidth = 3;
+      ctx.strokeText(name, sx, top);
+      ctx.fillStyle = L.sel ? "#fff4d6" : (big ? "#f1e6cc" : "#dfe8ea");
+      ctx.fillText(name, sx, top);
+    }
+    ctx.globalAlpha = 1; ctx.font = "italic 11px Georgia, serif"; ctx.textBaseline = "middle";
+    for (const p of pills) {
+      ctx.fillStyle = "rgba(14,20,27,0.88)"; ctx.strokeStyle = "rgba(240,214,160,0.45)"; ctx.lineWidth = 1;
+      roundRect(ctx, p.box.l, p.box.t, p.box.r - p.box.l, p.box.b - p.box.t, 9); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#f0d9a8"; ctx.fillText(p.text, p.sx, p.sy + 0.5);
+    }
+    ctx.restore();
   }
 
   _drawBody(ctx, n, p, selected, label, r, alpha = 1) {
@@ -1155,6 +1386,15 @@ export class ViewEngine {
       for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + Math.cos(a) * r, p.y + Math.sin(a) * r); ctx.stroke(); }
     } else {
       ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, TAU); ctx.fill();
+    }
+    if (this.savedFn && this.savedFn(n.id)) { // saved to "My constellation": a small gold star-ring
+      ctx.save(); ctx.strokeStyle = "#f3d18c"; ctx.globalAlpha = alpha * 0.85;
+      ctx.lineWidth = 1.2 / this.cam.scale; ctx.setLineDash([3 / this.cam.scale, 3 / this.cam.scale]);
+      ctx.beginPath(); ctx.arc(p.x, p.y, r + 4 / this.cam.scale, 0, TAU); ctx.stroke(); ctx.restore();
+    }
+    if (!selected && n.id === this.hover) { // "this is clickable" — a soft ring under the cursor
+      ctx.save(); ctx.strokeStyle = "rgba(255,244,214,0.7)"; ctx.lineWidth = 1.2 / this.cam.scale;
+      ctx.beginPath(); ctx.arc(p.x, p.y, r + 5 / this.cam.scale, 0, TAU); ctx.stroke(); ctx.restore();
     }
     if (selected) {
       ctx.strokeStyle = "#fff"; ctx.lineWidth = 2 / this.cam.scale;
@@ -1200,6 +1440,7 @@ export class ViewEngine {
     });
     c.addEventListener("click", (e) => {
       if (moved) return;
+      if (this._suppressClick && performance.now() < this._suppressClick) return; // a long-press peek just ended
       const rect = c.getBoundingClientRect();
       const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
       // 1) a click on the locator map travels there (even from inside a dived-in node)
@@ -1221,7 +1462,13 @@ export class ViewEngine {
       // 2) a click on a body opens it
       const id = this._hit(e);
       if (id) { this.focus(id); return; }
-      // 3) a click on empty space within a universe flies in to frame it
+      // 3) a click on empty space while a card is open just closes the card (stays where you are)
+      if (this.selected || (this.isPanelOpen && this.isPanelOpen())) {
+        this.selected = null; this.hover = null; this._computeLit();
+        if (this.handlers.onDismiss) this.handlers.onDismiss();
+        return;
+      }
+      // 4) a click on empty space within a universe flies in to frame it
       if (this.mode === "cosmos" && !this.root) {
         const wx = this.cam.x + (sx - c.clientWidth / 2) / this.cam.scale;
         const wy = this.cam.y + (sy - c.clientHeight / 2) / this.cam.scale;
@@ -1285,6 +1532,13 @@ export class ViewEngine {
     c.style.cursor = "grab";
   }
 
+  // keyboard navigation: arrows pan, +/- zoom (called from app.js)
+  nudge(dx, dy, zoom = 1) {
+    const step = 120 / this.cam.scale;
+    this.camTarget.x += dx * step; this.camTarget.y += dy * step;
+    this.camTarget.scale = clamp(this.camTarget.scale * zoom, 0.08, 2.6);
+  }
+
   _hit(e) {
     const pos = this.positions; if (!pos) return null;
     const rect = this.canvas.getBoundingClientRect();
@@ -1292,14 +1546,19 @@ export class ViewEngine {
     const my = e.clientY - rect.top - this.canvas.clientHeight / 2;
     const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
     let best = null, bestD = Infinity;
+    const slop = (this.coarse || e._touch ? 18 : 8) / this.cam.scale; // fingers get a generous target
     for (const [id, p] of pos) {
       const n = this.graph.get(id); if (!n || !this._passesFilter(n)) continue;
       if (this._revealAlpha(id) < 0.4) continue; // can't click a node that isn't revealed yet
-      const r = this._nodeRadius(n) + 7 / this.cam.scale;
+      const r = this._nodeRadius(n) + slop;
       const d = (p.x - wx) ** 2 + (p.y - wy) ** 2;
       if (d < r * r && d < bestD) { bestD = d; best = id; }
     }
-    return best;
+    if (best) return best;
+    // a visible name is a target too — tap the word, open the being
+    const sx = e.clientX - rect.left, sy = e.clientY - rect.top;
+    for (const b of this._labelBoxes) if (sx >= b.l && sx <= b.r && sy >= b.t && sy <= b.b) return b.id;
+    return null;
   }
 
   _resize() {

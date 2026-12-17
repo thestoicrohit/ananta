@@ -61,7 +61,7 @@ export class Quiz {
     m.innerHTML = "";
     const card = qel("div", "quiz-card");
     const top = qel("div", "quiz-top");
-    top.appendChild(qel("div", "quiz-score", `Score ${this.score} · Streak ${this.streak}${this.best ? " · Best " + this.best : ""}`));
+    top.appendChild(qel("div", "quiz-score", `Score ${this.score} · Streak ${this.streak}${this.best ? " · Best " + this.best : ""}${this._dayLabel()}`));
     const x = qel("button", "quiz-x", "✕"); x.onclick = () => this.close();
     top.appendChild(x);
     card.appendChild(top);
@@ -98,7 +98,7 @@ export class Quiz {
       b.disabled = true;
       if (b.textContent === answer.name) b.classList.add("right");
     }
-    if (correct) { btn.classList.add("right"); this.score++; this.streak++; this.best = Math.max(this.best, this.streak); }
+    if (correct) { btn.classList.add("right"); this.score++; this.streak++; this.best = Math.max(this.best, this.streak); this._dayStreak(); }
     else { btn.classList.add("wrong"); this.streak = 0; }
 
     const foot = btn.closest(".quiz-card").querySelector(".quiz-foot");
@@ -119,6 +119,27 @@ export class Quiz {
   }
 
   // use the shared emblem generator if the UI exposed it, else a minimal disc
+  // a daily streak: answer at least one right each day to keep it alive (kept in localStorage)
+  _days() { try { return JSON.parse(localStorage.getItem("ananta.quizDays")) || { last: null, days: 0, best: 0 }; } catch { return { last: null, days: 0, best: 0 }; } }
+  _dayStreak() {
+    const key = (d) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+    const today = key(new Date()), y = new Date(); y.setDate(y.getDate() - 1);
+    const st = this._days();
+    if (st.last === today) return;
+    st.days = st.last === key(y) ? st.days + 1 : 1;
+    st.best = Math.max(st.best || 0, st.days); st.last = today;
+    try { localStorage.setItem("ananta.quizDays", JSON.stringify(st)); } catch {}
+    const sc = document.querySelector("#quiz-modal .quiz-score");
+    if (sc) sc.textContent += ` · 🔥 ${st.days}-day streak`;
+  }
+  _dayLabel() {
+    const st = this._days();
+    const key = (d) => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+    const y = new Date(); y.setDate(y.getDate() - 1);
+    const alive = st.last === key(new Date()) || st.last === key(y);
+    return alive && st.days ? ` · 🔥 ${st.days}-day streak${st.last === key(new Date()) ? "" : " — answer one today to keep it"}` : "";
+  }
+
   _emblemFor(n) {
     if (this._uiEmblem) return this._uiEmblem(n);
     const d = document.createElement("div"); d.className = "hero-emblem"; d.textContent = (n.name || "?")[0]; return d;

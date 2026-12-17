@@ -1,0 +1,5395 @@
+{
+  "eras": [
+    {
+      "id": "creation",
+      "name": "Dawn of Creation",
+      "yuga": "satya-yuga",
+      "blurb": "Brahmā wakes on the lotus; the Prajāpatis, Manu and the first kings."
+    },
+    {
+      "id": "devasura",
+      "name": "Devas & Asuras",
+      "yuga": null,
+      "blurb": "The long wars of gods and titans — Varāha, Narasiṁha, the Churning, Vāmana — and the Goddess's battles."
+    },
+    {
+      "id": "vedic",
+      "name": "The Vedic Seers",
+      "yuga": null,
+      "blurb": "Ṛṣis, their hermitages and their questions — told in the Vedas, Brāhmaṇas and Upaniṣads."
+    },
+    {
+      "id": "solar",
+      "name": "Kings of the Sun",
+      "yuga": "treta-yuga",
+      "blurb": "The Ikṣvāku line of Ayodhyā — Māndhātā, Hariścandra, Sagara, Bhagīratha, Raghu."
+    },
+    {
+      "id": "ramayana",
+      "name": "The Rāmāyaṇa",
+      "yuga": "treta-yuga",
+      "blurb": "Rāma's life as Vālmīki tells it, kāṇḍa by kāṇḍa."
+    },
+    {
+      "id": "lunar",
+      "name": "Kings of the Moon",
+      "yuga": null,
+      "blurb": "Purūravas to Śantanu — Yayāti, Duṣyanta, Bharata, Kuru: the line that leads to the Kurus."
+    },
+    {
+      "id": "mahabharata",
+      "name": "The Mahābhārata",
+      "yuga": "dvapara-yuga",
+      "blurb": "Kṛṣṇa's life and the Kuru war, parva by parva."
+    },
+    {
+      "id": "kali",
+      "name": "Dawn of Kali",
+      "yuga": "kali-yuga",
+      "blurb": "After Kṛṣṇa departs: Parīkṣit, the Bhāgavata's telling, Janamejaya's snake sacrifice."
+    }
+  ],
+  "storyAt": {
+    "creation-sequence": [
+      "creation",
+      8
+    ],
+    "prajapati-creation": [
+      "creation",
+      30
+    ],
+    "dhruva-tapasya": [
+      "creation",
+      60
+    ],
+    "garuda-amrita": [
+      "devasura",
+      6
+    ],
+    "daksha-yajna": [
+      "devasura",
+      12
+    ],
+    "dasha-mahavidya-origin": [
+      "devasura",
+      11
+    ],
+    "shiva-parvati-vivaha": [
+      "devasura",
+      18
+    ],
+    "kartikeya-birth": [
+      "devasura",
+      20
+    ],
+    "tarakasura-vadha": [
+      "devasura",
+      21
+    ],
+    "ganesha-birth": [
+      "devasura",
+      23
+    ],
+    "mango-race": [
+      "devasura",
+      24
+    ],
+    "sanjivani-vidya": [
+      "devasura",
+      27
+    ],
+    "kacha-devayani": [
+      "devasura",
+      27
+    ],
+    "tripura-dahana": [
+      "devasura",
+      30
+    ],
+    "holika-dahana": [
+      "devasura",
+      38
+    ],
+    "prahlada-narasimha": [
+      "devasura",
+      40
+    ],
+    "gajendra-moksha": [
+      "devasura",
+      46
+    ],
+    "samudra-manthan": [
+      "devasura",
+      50
+    ],
+    "durga-birth-tejas": [
+      "devasura",
+      58
+    ],
+    "mahishasura-mardini": [
+      "devasura",
+      59
+    ],
+    "shumbha-nishumbha-war": [
+      "devasura",
+      62
+    ],
+    "saptamatrika-raktabija": [
+      "devasura",
+      63
+    ],
+    "chinnamasta-origin": [
+      "devasura",
+      64
+    ],
+    "vamana-bali": [
+      "devasura",
+      80
+    ],
+    "nachiketa-yama": [
+      "vedic",
+      40
+    ],
+    "markandeya-immortal": [
+      "vedic",
+      60
+    ],
+    "trishanku": [
+      "solar",
+      18
+    ],
+    "harishchandra-satya": [
+      "solar",
+      24
+    ],
+    "harishchandra-trial": [
+      "solar",
+      25
+    ],
+    "vishvamitra-menaka": [
+      "solar",
+      30
+    ],
+    "ambarisha": [
+      "solar",
+      36
+    ],
+    "ganga-avatarana": [
+      "solar",
+      60
+    ],
+    "gangavatarana": [
+      "solar",
+      60
+    ],
+    "ravana-boon": [
+      "solar",
+      85
+    ],
+    "rishyasringa": [
+      "ramayana",
+      2
+    ],
+    "ahalya-redemption": [
+      "ramayana",
+      8
+    ],
+    "setu-bandhana": [
+      "ramayana",
+      72
+    ],
+    "setu-bandha": [
+      "ramayana",
+      72
+    ],
+    "sanjivani-parvata": [
+      "ramayana",
+      79
+    ],
+    "ramayana-war": [
+      "ramayana",
+      82
+    ],
+    "lava-kusha-ashvamedha": [
+      "ramayana",
+      95
+    ],
+    "pururavas-urvashi": [
+      "lunar",
+      5
+    ],
+    "yayati-curse": [
+      "lunar",
+      13
+    ],
+    "yayati-youth": [
+      "lunar",
+      15
+    ],
+    "shibi": [
+      "lunar",
+      22
+    ],
+    "shakuntala-ring": [
+      "lunar",
+      30
+    ],
+    "savitri-satyavan": [
+      "lunar",
+      38
+    ],
+    "nala-damayanti": [
+      "lunar",
+      44
+    ],
+    "vasu-curse": [
+      "lunar",
+      70
+    ],
+    "amba-shikhandi": [
+      "mahabharata",
+      3
+    ],
+    "kaliya-mardana": [
+      "mahabharata",
+      7
+    ],
+    "govardhana-lila": [
+      "mahabharata",
+      8
+    ],
+    "rasa-lila": [
+      "mahabharata",
+      9
+    ],
+    "ekalavya-dakshina": [
+      "mahabharata",
+      13
+    ],
+    "rukmini-harana": [
+      "mahabharata",
+      18
+    ],
+    "draupadi-vastraharana": [
+      "mahabharata",
+      29
+    ],
+    "game-of-dice": [
+      "mahabharata",
+      28
+    ],
+    "syamantaka": [
+      "mahabharata",
+      22
+    ],
+    "nagnajiti-bulls": [
+      "mahabharata",
+      23
+    ],
+    "kiratarjuniya": [
+      "mahabharata",
+      37
+    ],
+    "sudama-krishna": [
+      "mahabharata",
+      40
+    ],
+    "usha-aniruddha": [
+      "mahabharata",
+      44
+    ],
+    "barbarika-shishdaan": [
+      "mahabharata",
+      54
+    ],
+    "aravan-sacrifice": [
+      "mahabharata",
+      55
+    ],
+    "gita-upadesha": [
+      "mahabharata",
+      56
+    ],
+    "kurukshetra-war": [
+      "mahabharata",
+      64
+    ],
+    "abhimanyu-chakravyuha": [
+      "mahabharata",
+      68
+    ],
+    "ajamila-moksha": [
+      "kali",
+      15
+    ],
+    "sarpa-satra": [
+      "kali",
+      40
+    ]
+  },
+  "events": [
+    {
+      "id": "c-lotus",
+      "era": "creation",
+      "at": 2,
+      "title": "Brahmā wakes on the lotus",
+      "who": [
+        "brahma",
+        "vishnu",
+        "maha-vishnu"
+      ],
+      "place": "causal-ocean",
+      "story": "creation-sequence",
+      "summary": "From Viṣṇu's navel a lotus rises; Brahmā, finding no origin, performs penance and is shown how to create.",
+      "sources": [
+        "BhP:3.8-10"
+      ]
+    },
+    {
+      "id": "c-madhu",
+      "era": "creation",
+      "at": 4,
+      "title": "Madhu and Kaiṭabha",
+      "who": [
+        "vishnu",
+        "madhu",
+        "kaitabha",
+        "brahma",
+        "devi"
+      ],
+      "place": "causal-ocean",
+      "summary": "Two demons born from Viṣṇu's ear-wax threaten Brahmā; when the Goddess of sleep releases Viṣṇu, he slays them on his thigh.",
+      "sources": [
+        "DM:1",
+        "BhP:7.9"
+      ]
+    },
+    {
+      "id": "c-lingodbhava",
+      "era": "creation",
+      "at": 6,
+      "title": "The pillar of light",
+      "who": [
+        "shiva",
+        "brahma",
+        "vishnu",
+        "lingodbhava"
+      ],
+      "summary": "Brahmā and Viṣṇu quarrel over who is greater; an endless pillar of fire appears. Viṣṇu dives as a boar and Brahmā flies as a swan; neither finds its end, and Śiva emerges from it.",
+      "sources": [
+        "LP:1.17",
+        "SiP:1"
+      ]
+    },
+    {
+      "id": "c-kumaras",
+      "era": "creation",
+      "at": 10,
+      "title": "The four Kumāras refuse",
+      "who": [
+        "kumaras",
+        "brahma",
+        "rudras"
+      ],
+      "summary": "Brahmā's first mind-born sons decline to procreate; his anger at them becomes Rudra.",
+      "sources": [
+        "BhP:3.12"
+      ]
+    },
+    {
+      "id": "c-ardhanari",
+      "era": "creation",
+      "at": 12,
+      "title": "Half-woman Lord",
+      "who": [
+        "ardhanarishvara",
+        "shiva",
+        "brahma",
+        "parvati"
+      ],
+      "summary": "When Brahmā's creatures do not multiply, Śiva appears as half man, half woman, and divides, so that creation can proceed through male and female.",
+      "sources": [
+        "SiP:Shatarudra"
+      ]
+    },
+    {
+      "id": "c-saraswati",
+      "era": "creation",
+      "at": 13,
+      "title": "Sarasvatī, Brahmā's speech",
+      "who": [
+        "saraswati",
+        "brahma"
+      ],
+      "place": "satyaloka",
+      "summary": "From Brahmā's own body comes Sarasvatī, goddess of speech and learning, and she becomes his consort.",
+      "sources": [
+        "MsP:3"
+      ]
+    },
+    {
+      "id": "c-manu",
+      "era": "creation",
+      "at": 15,
+      "title": "Svāyambhuva Manu and the first couple",
+      "who": [
+        "svayambhuva-manu",
+        "brahma"
+      ],
+      "story": "prajapati-creation",
+      "summary": "From Brahmā's body come the first man Svāyambhuva Manu and his wife Śatarūpā, to people the earth.",
+      "sources": [
+        "BhP:3.12",
+        "Manu:1"
+      ]
+    },
+    {
+      "id": "c-varaha",
+      "era": "creation",
+      "at": 18,
+      "title": "Varāha lifts the Earth",
+      "who": [
+        "varaha",
+        "prithvi",
+        "hiranyaksha",
+        "brahma"
+      ],
+      "summary": "The Boar rises from Brahmā's nostril, dives into the flood, kills Hiraṇyākṣa and raises the Earth on his tusk.",
+      "sources": [
+        "BhP:3.13",
+        "BhP:3.18-19"
+      ]
+    },
+    {
+      "id": "c-jaya-vijaya",
+      "era": "creation",
+      "at": 20,
+      "title": "The gatekeepers cursed",
+      "who": [
+        "jaya",
+        "vijaya",
+        "kumaras",
+        "vishnu"
+      ],
+      "place": "vaikuntha",
+      "summary": "Jaya and Vijaya bar the child-sages at Vaikuṇṭha's gate; cursed to fall, they choose three births as the Lord's enemies to return sooner.",
+      "sources": [
+        "BhP:3.15-16"
+      ]
+    },
+    {
+      "id": "c-kapila",
+      "era": "creation",
+      "at": 25,
+      "title": "Kapila teaches his mother",
+      "who": [
+        "kapila",
+        "svayambhuva-manu"
+      ],
+      "summary": "Born to Kardama and Devahūti, Kapila teaches his mother Sāṅkhya and devotion, then departs.",
+      "sources": [
+        "BhP:3.24-33"
+      ]
+    },
+    {
+      "id": "c-daksha-daughters",
+      "era": "creation",
+      "at": 30,
+      "title": "Dakṣa's daughters married",
+      "who": [
+        "daksha",
+        "kashyapa",
+        "aditi",
+        "diti",
+        "danu",
+        "kadru",
+        "vinata",
+        "chandra"
+      ],
+      "summary": "Dakṣa gives his daughters in marriage: to Kaśyapa (mother of gods, titans, serpents and birds), to the Moon as the nakṣatras, and Satī to Śiva.",
+      "sources": [
+        "BhP:6.6",
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "c-daksha-born",
+      "era": "creation",
+      "at": 30,
+      "title": "Dakṣa is born from Brahmā's thumb",
+      "who": [
+        "daksha",
+        "brahma"
+      ],
+      "summary": "Among the mind-born sons, Dakṣa springs from Brahmā's right thumb, and becomes the great progenitor of creatures.",
+      "sources": [
+        "BhP:3.12",
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "c-varaha-born",
+      "era": "creation",
+      "at": 50,
+      "title": "Varāha emerges from Brahmā's nostril",
+      "who": [
+        "varaha",
+        "brahma",
+        "prithvi"
+      ],
+      "summary": "As Brahmā wonders how to raise the sunken Earth, a boar no bigger than a thumb springs from his nostril and swells to the size of a mountain.",
+      "sources": [
+        "BhP:3.13"
+      ]
+    },
+    {
+      "id": "c-dhruva",
+      "era": "creation",
+      "at": 60,
+      "title": "Dhruva's penance",
+      "who": [
+        "uttanapada",
+        "narada",
+        "vishnu"
+      ],
+      "story": "dhruva-tapasya",
+      "summary": "Spurned from his father Uttānapāda's lap, the child Dhruva does fierce penance on Nārada's advice; Viṣṇu gives him the Pole Star.",
+      "sources": [
+        "BhP:4.8-12",
+        "ViP:1.11-12"
+      ]
+    },
+    {
+      "id": "c-prithu",
+      "era": "creation",
+      "at": 80,
+      "title": "Pṛthu milks the Earth",
+      "who": [
+        "prithu",
+        "prithvi"
+      ],
+      "place": "bhu-loka",
+      "summary": "The first consecrated king chases the Earth as she flees as a cow, then milks from her every food and treasure; the land is named Pṛthvī for him.",
+      "sources": [
+        "BhP:4.15-23"
+      ]
+    },
+    {
+      "id": "d-kadru-vinata",
+      "era": "devasura",
+      "at": 2,
+      "title": "Kadru's serpents and Vinatā's eggs",
+      "who": [
+        "kadru",
+        "vinata",
+        "kashyapa",
+        "ananta-shesha",
+        "vasuki",
+        "takshaka"
+      ],
+      "summary": "Granted boons by Kaśyapa, Kadru asks for a thousand serpent sons — Śeṣa, Vāsuki, Takṣaka among them — and Vinatā for two sons mightier than all of them.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-aruna-garuda",
+      "era": "devasura",
+      "at": 4,
+      "title": "Aruṇa and Garuḍa hatch",
+      "who": [
+        "aruna",
+        "garuda",
+        "vinata"
+      ],
+      "story": "garuda-amrita",
+      "summary": "Impatient, Vinatā breaks one egg early: Aruṇa emerges half-formed and curses her to slavery, then rises to drive the Sun's chariot. From the second, in time, Garuḍa bursts out blazing like fire.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-garuda",
+      "era": "devasura",
+      "at": 6,
+      "title": "Garuḍa steals the amṛta",
+      "who": [
+        "garuda",
+        "vinata",
+        "kadru",
+        "indra",
+        "vishnu"
+      ],
+      "place": "svarga",
+      "story": "garuda-amrita",
+      "summary": "To free his mother from Kadrū's bondage, Garuḍa takes the nectar from the gods; Viṣṇu makes him his mount.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-bhairava",
+      "era": "devasura",
+      "at": 9,
+      "title": "Brahmā's fifth head",
+      "who": [
+        "bhairava",
+        "shiva",
+        "brahma"
+      ],
+      "place": "varanasi",
+      "summary": "For Brahmā's pride Śiva's Bhairava form cuts off his fifth head; the skull clings to Bhairava's hand until he reaches Kāśī, where it falls.",
+      "sources": [
+        "SiP:Shatarudra",
+        "KuP:2"
+      ]
+    },
+    {
+      "id": "d-sati",
+      "era": "devasura",
+      "at": 11,
+      "title": "Satī marries Śiva",
+      "who": [
+        "sati",
+        "shiva",
+        "daksha"
+      ],
+      "place": "kailasa",
+      "summary": "Dakṣa's daughter Satī weds Śiva against her father's wishes; the quarrel between Dakṣa and Śiva begins.",
+      "sources": [
+        "SiP:Rudra.Sati",
+        "BhP:4.2"
+      ]
+    },
+    {
+      "id": "d-daksha-yajna",
+      "era": "devasura",
+      "at": 12,
+      "title": "Dakṣa's sacrifice destroyed",
+      "who": [
+        "sati",
+        "shiva",
+        "daksha",
+        "virabhadra",
+        "bhrigu"
+      ],
+      "story": "daksha-yajna",
+      "summary": "Insulted at her father's rite, Satī gives up her body; Śiva's Vīrabhadra wrecks the sacrifice and beheads Dakṣa, later restored with a goat's head.",
+      "sources": [
+        "BhP:4.4-7",
+        "SiP:Rudra.Sati"
+      ]
+    },
+    {
+      "id": "d-sati-pithas",
+      "era": "devasura",
+      "at": 13,
+      "title": "The pīṭhas of the Goddess",
+      "who": [
+        "sati",
+        "shiva",
+        "vishnu",
+        "sudarshana"
+      ],
+      "summary": "Śiva wanders the worlds carrying Satī's body; Viṣṇu's discus parts it, and wherever a part falls a seat of the Goddess, a śakti-pīṭha, arises.",
+      "sources": [
+        "DBP:7.30"
+      ]
+    },
+    {
+      "id": "d-diti-twins",
+      "era": "devasura",
+      "at": 14,
+      "title": "Diti's twilight sons",
+      "who": [
+        "diti",
+        "kashyapa",
+        "hiranyaksha",
+        "hiranyakashipu",
+        "jaya",
+        "vijaya"
+      ],
+      "summary": "Diti insists on conceiving at the inauspicious hour of dusk; Kaśyapa foretells sons who will trouble the worlds. Hiraṇyākṣa and Hiraṇyakaśipu are born — the gatekeepers Jaya and Vijaya in their first demon birth.",
+      "sources": [
+        "BhP:3.14-17"
+      ]
+    },
+    {
+      "id": "d-parvati-tapas",
+      "era": "devasura",
+      "at": 16,
+      "title": "Pārvatī's penance; Kāma burned",
+      "who": [
+        "parvati",
+        "shiva",
+        "kama",
+        "rati",
+        "himavan"
+      ],
+      "place": "himavan",
+      "summary": "Reborn as Himavān's daughter, Pārvatī serves the meditating Śiva; Kāma's arrow wakes him and his third eye burns Kāma. Her austerities win him.",
+      "sources": [
+        "SiP:Rudra.Parvati"
+      ]
+    },
+    {
+      "id": "d-wedding",
+      "era": "devasura",
+      "at": 18,
+      "title": "Śiva and Pārvatī wed",
+      "who": [
+        "shiva",
+        "parvati",
+        "brahma",
+        "vishnu",
+        "himavan"
+      ],
+      "place": "himavan",
+      "story": "shiva-parvati-vivaha",
+      "summary": "The ascetic god comes as a bridegroom with his wild host; all the gods attend.",
+      "sources": [
+        "SiP:Rudra.Parvati"
+      ]
+    },
+    {
+      "id": "d-skanda",
+      "era": "devasura",
+      "at": 20,
+      "title": "Kārttikeya is born",
+      "who": [
+        "kartikeya",
+        "shiva",
+        "parvati",
+        "agni",
+        "ganga"
+      ],
+      "story": "kartikeya-birth",
+      "summary": "Śiva's seed passes through Agni and Gaṅgā; the six Kṛttikās nurse the child, who becomes six-faced.",
+      "sources": [
+        "SiP:Rudra.Kumara",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "d-taraka",
+      "era": "devasura",
+      "at": 21,
+      "title": "Tāraka slain",
+      "who": [
+        "kartikeya",
+        "tarakasura",
+        "indra"
+      ],
+      "story": "tarakasura-vadha",
+      "summary": "Made commander of the gods, the boy Skanda kills Tāraka, whom only a son of Śiva could defeat.",
+      "sources": [
+        "SiP:Rudra.Kumara"
+      ]
+    },
+    {
+      "id": "d-devasena",
+      "era": "devasura",
+      "at": 21,
+      "title": "Skanda weds Devasenā",
+      "who": [
+        "kartikeya",
+        "devasena",
+        "indra"
+      ],
+      "summary": "After his victory Indra gives his daughter Devasenā, the army of the gods, to Skanda as his wife.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "d-valli",
+      "era": "devasura",
+      "at": 22,
+      "title": "Valli of the hills",
+      "who": [
+        "kartikeya",
+        "valli",
+        "ganesha"
+      ],
+      "summary": "In the Tamil telling, Murugaṉ woos the hunter-girl Valli in disguise; Gaṇeśa, appearing as an elephant, frightens her into his arms.",
+      "sources": [
+        "SthP:Murugan"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "d-ganesha",
+      "era": "devasura",
+      "at": 23,
+      "title": "Gaṇeśa at the door",
+      "who": [
+        "ganesha",
+        "parvati",
+        "shiva"
+      ],
+      "place": "kailasa",
+      "story": "ganesha-birth",
+      "summary": "Pārvatī shapes a son to guard her door; Śiva, refused entry, beheads him and restores him with an elephant's head, chief of the gaṇas.",
+      "sources": [
+        "SiP:Rudra.Kumara"
+      ]
+    },
+    {
+      "id": "d-kacha",
+      "era": "devasura",
+      "at": 27,
+      "title": "Kaca learns the life-spell",
+      "who": [
+        "kacha",
+        "devayani",
+        "shukracharya",
+        "brihaspati"
+      ],
+      "story": "sanjivani-vidya",
+      "summary": "Bṛhaspati's son serves Śukra to learn the spell that revives the dead; killed thrice by the asuras, he is revived for Devayānī's sake.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-tripura",
+      "era": "devasura",
+      "at": 30,
+      "title": "The three cities burn",
+      "who": [
+        "shiva",
+        "tripurantaka",
+        "brahma",
+        "vishnu"
+      ],
+      "story": "tripura-dahana",
+      "summary": "With the earth as chariot and Viṣṇu as arrow, Śiva burns the asuras' three flying cities with one shot.",
+      "sources": [
+        "SiP:Rudra.Yuddha",
+        "MBh:Karna"
+      ]
+    },
+    {
+      "id": "d-andhaka",
+      "era": "devasura",
+      "at": 32,
+      "title": "Andhaka subdued",
+      "who": [
+        "shiva",
+        "andhaka",
+        "parvati",
+        "bhringi"
+      ],
+      "summary": "The blind asura, desiring Pārvatī, is impaled on Śiva's trident and becomes his devotee Bhṛṅgī.",
+      "sources": [
+        "SiP:Rudra.Yuddha"
+      ]
+    },
+    {
+      "id": "d-bhikshatana",
+      "era": "devasura",
+      "at": 33,
+      "title": "The beggar in the pine forest",
+      "who": [
+        "bhikshatana",
+        "shiva",
+        "vishnu",
+        "mohini"
+      ],
+      "summary": "Śiva wanders naked as a beggar into the Dāruvana forest; the sages' wives follow him, the sages curse him, and come to know whom they cursed.",
+      "sources": [
+        "KuP:2"
+      ]
+    },
+    {
+      "id": "d-jalandhara",
+      "era": "devasura",
+      "at": 34,
+      "title": "Jalandhara",
+      "who": [
+        "shiva",
+        "jalandhara",
+        "vishnu"
+      ],
+      "summary": "Born of Śiva's fire, the asura Jalandhara wars with the gods and is slain by Śiva's discus.",
+      "sources": [
+        "SiP:Rudra.Yuddha"
+      ]
+    },
+    {
+      "id": "d-vritra-born",
+      "era": "devasura",
+      "at": 34,
+      "title": "Vṛtra rises from Tvaṣṭṛ's fire",
+      "who": [
+        "vritra",
+        "tvashtr",
+        "indra"
+      ],
+      "summary": "To avenge his son slain by Indra, Tvaṣṭṛ pours an oblation into the fire, and from it rises Vṛtra, a demon growing each day like the dark of doom.",
+      "sources": [
+        "BhP:6.9"
+      ]
+    },
+    {
+      "id": "d-hiranyakashipu-boon",
+      "era": "devasura",
+      "at": 36,
+      "title": "Hiraṇyakaśipu's boon",
+      "who": [
+        "hiranyakashipu",
+        "brahma",
+        "diti"
+      ],
+      "summary": "Avenging his brother, Hiraṇyakaśipu wins from Brahmā a boon that no man, beast or god can kill him, inside or out, by day or night.",
+      "sources": [
+        "BhP:7.3"
+      ]
+    },
+    {
+      "id": "d-prahlada",
+      "era": "devasura",
+      "at": 38,
+      "title": "Prahlāda will not stop",
+      "who": [
+        "prahlada",
+        "hiranyakashipu",
+        "kayadhu",
+        "holika",
+        "narada",
+        "shukracharya"
+      ],
+      "story": "holika-dahana",
+      "summary": "Taught devotion by Nārada in his mother's womb, the boy praises Viṣṇu; his father tries poison, elephants, cliffs and fire, and he survives them all.",
+      "sources": [
+        "BhP:7.4-5"
+      ]
+    },
+    {
+      "id": "d-narasimha",
+      "era": "devasura",
+      "at": 40,
+      "title": "The pillar breaks",
+      "who": [
+        "narasimha",
+        "hiranyakashipu",
+        "prahlada",
+        "brahma"
+      ],
+      "story": "prahlada-narasimha",
+      "summary": "At dusk, on the threshold, on his lap, with claws, the Man-Lion kills Hiraṇyakaśipu; only Prahlāda can calm him.",
+      "sources": [
+        "BhP:7.8-10"
+      ]
+    },
+    {
+      "id": "d-namuchi",
+      "era": "devasura",
+      "at": 42,
+      "title": "Namuci and the foam",
+      "who": [
+        "indra",
+        "namuchi"
+      ],
+      "summary": "Sworn not to kill Namuci by anything wet or dry, Indra slays him with the foam of the sea.",
+      "sources": [
+        "MBh:Shalya"
+      ]
+    },
+    {
+      "id": "d-vritra",
+      "era": "devasura",
+      "at": 44,
+      "title": "Vṛtra and Dadhīci's bones",
+      "who": [
+        "indra",
+        "vritra",
+        "dadhichi",
+        "tvashtr",
+        "vishwakarma"
+      ],
+      "summary": "Tvaṣṭṛ makes Vṛtra to kill Indra; the sage Dadhīci gives his bones for the thunderbolt that slays him.",
+      "sources": [
+        "BhP:6.9-12",
+        "RV:1.32"
+      ]
+    },
+    {
+      "id": "d-sunda",
+      "era": "devasura",
+      "at": 44,
+      "title": "Tilottamā and the two brothers",
+      "who": [
+        "tilottama",
+        "brahma"
+      ],
+      "summary": "Brahmā has Tilottamā fashioned from the best of everything; the inseparable asuras Sunda and Upasunda kill each other over her.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-gajendra",
+      "era": "devasura",
+      "at": 46,
+      "title": "Gajendra calls",
+      "who": [
+        "vishnu",
+        "garuda"
+      ],
+      "story": "gajendra-moksha",
+      "summary": "Seized by a crocodile, the elephant king calls on the Lord with a lotus; Viṣṇu comes on Garuḍa and frees him.",
+      "sources": [
+        "BhP:8.2-4"
+      ]
+    },
+    {
+      "id": "d-durvasa-curse",
+      "era": "devasura",
+      "at": 48,
+      "title": "Durvāsas curses Indra",
+      "who": [
+        "durvasa",
+        "indra",
+        "airavata"
+      ],
+      "place": "svarga",
+      "summary": "Indra's elephant tramples Durvāsas's garland; cursed, the gods lose their fortune and Lakṣmī withdraws.",
+      "sources": [
+        "ViP:1.9"
+      ]
+    },
+    {
+      "id": "d-churning",
+      "era": "devasura",
+      "at": 50,
+      "title": "The Ocean is churned",
+      "who": [
+        "vishnu",
+        "kurma",
+        "vasuki",
+        "indra",
+        "mahabali",
+        "shiva",
+        "lakshmi",
+        "dhanvantari",
+        "airavata",
+        "uchchaihshravas",
+        "kamadhenu"
+      ],
+      "place": "kshira-sagara",
+      "story": "samudra-manthan",
+      "summary": "Gods and asuras churn the milk-ocean with Mandara on Kūrma's back and Vāsuki as rope; Śiva drinks the poison; treasures, Lakṣmī and the nectar rise.",
+      "sources": [
+        "BhP:8.5-8",
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "d-kalakuta",
+      "era": "devasura",
+      "at": 51,
+      "title": "Śiva drinks the poison",
+      "who": [
+        "shiva",
+        "parvati",
+        "vasuki"
+      ],
+      "place": "kshira-sagara",
+      "summary": "The first thing the churning yields is the poison Hālāhala; Śiva drinks it to save the worlds, Pārvatī holds his throat, and it stays there — he becomes Nīlakaṇṭha.",
+      "sources": [
+        "BhP:8.7"
+      ]
+    },
+    {
+      "id": "d-mohini",
+      "era": "devasura",
+      "at": 52,
+      "title": "Mohinī and Rāhu",
+      "who": [
+        "mohini",
+        "vishnu",
+        "rahu",
+        "ketu",
+        "surya",
+        "chandra"
+      ],
+      "summary": "As Mohinī, Viṣṇu serves nectar only to the gods; the Sun and Moon expose Rāhu, beheaded after one sip — head and tail live on as Rāhu and Ketu.",
+      "sources": [
+        "BhP:8.9"
+      ]
+    },
+    {
+      "id": "d-lakshmi-choice",
+      "era": "devasura",
+      "at": 52,
+      "title": "Lakṣmī chooses Viṣṇu",
+      "who": [
+        "lakshmi",
+        "vishnu",
+        "indra"
+      ],
+      "place": "kshira-sagara",
+      "summary": "Rising from the ocean on a lotus, Lakṣmī looks over gods and sages and garlands Viṣṇu; fortune returns to the gods.",
+      "sources": [
+        "BhP:8.8",
+        "ViP:1.9"
+      ]
+    },
+    {
+      "id": "d-bhasmasura",
+      "era": "devasura",
+      "at": 54,
+      "title": "Bhasmāsura",
+      "who": [
+        "bhasmasura",
+        "shiva",
+        "vishnu",
+        "mohini"
+      ],
+      "summary": "The asura Vṛka wins the boon to burn anyone he touches on the head and chases Śiva; Viṣṇu tricks him into touching his own head.",
+      "sources": [
+        "BhP:10.88"
+      ]
+    },
+    {
+      "id": "d-ayyappa",
+      "era": "devasura",
+      "at": 56,
+      "title": "Hariharaputra",
+      "who": [
+        "ayyappa",
+        "shiva",
+        "mohini",
+        "vishnu"
+      ],
+      "summary": "In the Kerala telling, the son of Śiva and Viṣṇu-as-Mohinī is raised by the Pandalam king and slays the buffalo-demoness Mahiṣī.",
+      "sources": [
+        "SthP:Sabarimala"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "d-durga",
+      "era": "devasura",
+      "at": 58,
+      "title": "Durgā is born of the gods' fire",
+      "who": [
+        "durga",
+        "brahma",
+        "vishnu",
+        "shiva",
+        "indra"
+      ],
+      "story": "durga-birth-tejas",
+      "summary": "When Mahiṣa drives out the gods, their blazing anger comes together as the Goddess, armed by each.",
+      "sources": [
+        "DM:2"
+      ]
+    },
+    {
+      "id": "d-mahisha",
+      "era": "devasura",
+      "at": 59,
+      "title": "Mahiṣa slain",
+      "who": [
+        "durga",
+        "mahishasura"
+      ],
+      "story": "mahishasura-mardini",
+      "summary": "After a great battle she pins the buffalo-demon with her foot and beheads him as he comes out of the buffalo.",
+      "sources": [
+        "DM:2-4"
+      ]
+    },
+    {
+      "id": "d-kaushiki",
+      "era": "devasura",
+      "at": 61,
+      "title": "Kauśikī from Pārvatī's body",
+      "who": [
+        "parvati",
+        "durga"
+      ],
+      "place": "himavan",
+      "summary": "When the gods praise her, the radiant Kauśikī comes out of Pārvatī's body, and Pārvatī, dark now, is called Kālikā.",
+      "sources": [
+        "DM:5"
+      ]
+    },
+    {
+      "id": "d-shumbha",
+      "era": "devasura",
+      "at": 62,
+      "title": "Śumbha's proposal",
+      "who": [
+        "durga",
+        "shumbha",
+        "nishumbha"
+      ],
+      "place": "himavan",
+      "story": "shumbha-nishumbha-war",
+      "summary": "Told of the Goddess's beauty, Śumbha asks for her hand; she will marry only one who defeats her in battle.",
+      "sources": [
+        "DM:5-10"
+      ]
+    },
+    {
+      "id": "d-churning-gifts",
+      "era": "devasura",
+      "at": 62,
+      "title": "What the churning brings forth",
+      "who": [
+        "dhanvantari",
+        "airavata",
+        "uchchaihshravas",
+        "kamadhenu",
+        "apsaras",
+        "lakshmi"
+      ],
+      "place": "kshira-sagara",
+      "story": "samudra-manthan",
+      "summary": "Out of the churned ocean come treasure after treasure — the wish-cow, the white horse Uccaiḥśravas, the elephant Airāvata, the apsarases, Lakṣmī herself, and last Dhanvantari rises carrying the pot of amṛta.",
+      "sources": [
+        "BhP:8.8"
+      ]
+    },
+    {
+      "id": "d-chanda-munda",
+      "era": "devasura",
+      "at": 62,
+      "title": "Cāmuṇḍā",
+      "who": [
+        "chamunda",
+        "kali",
+        "durga"
+      ],
+      "summary": "From the Goddess's frown springs Kālī, who beheads Caṇḍa and Muṇḍa and is named Cāmuṇḍā.",
+      "sources": [
+        "DM:7"
+      ]
+    },
+    {
+      "id": "d-raktabija",
+      "era": "devasura",
+      "at": 63,
+      "title": "Raktabīja and the Mothers",
+      "who": [
+        "kali",
+        "chamunda",
+        "raktabija",
+        "saptamatrikas",
+        "durga"
+      ],
+      "story": "saptamatrika-raktabija",
+      "summary": "Every drop of Raktabīja's blood becomes a new demon until Kālī drinks it; the Mothers fight at her side.",
+      "sources": [
+        "DM:7-8"
+      ]
+    },
+    {
+      "id": "d-mohini-born",
+      "era": "devasura",
+      "at": 64,
+      "title": "Viṣṇu becomes Mohinī",
+      "who": [
+        "mohini",
+        "vishnu",
+        "mahabali"
+      ],
+      "story": "samudra-manthan",
+      "summary": "When the asuras seize the amṛta, Viṣṇu takes the form of Mohinī, an enchantress, and charms them into letting her share it out — to the gods alone.",
+      "sources": [
+        "BhP:8.8-9"
+      ]
+    },
+    {
+      "id": "d-shumbha-end",
+      "era": "devasura",
+      "at": 65,
+      "title": "Śumbha and Niśumbha fall",
+      "who": [
+        "durga",
+        "shumbha",
+        "nishumbha"
+      ],
+      "summary": "Taking back her many forms into herself, the Goddess kills Niśumbha and then Śumbha; she promises to return whenever needed.",
+      "sources": [
+        "DM:9-10"
+      ]
+    },
+    {
+      "id": "d-navadurga",
+      "era": "devasura",
+      "at": 67,
+      "title": "The nine forms named",
+      "who": [
+        "durga",
+        "shailaputri",
+        "brahmacharini",
+        "chandraghanta",
+        "kushmanda",
+        "skandamata",
+        "katyayani",
+        "kalaratri",
+        "mahagauri",
+        "siddhidatri"
+      ],
+      "summary": "The Devī Kavaca names the Goddess's nine forms — Śailaputrī to Siddhidātrī — honoured night by night at Navarātri.",
+      "sources": [
+        "DM:Kavaca"
+      ]
+    },
+    {
+      "id": "d-vamana",
+      "era": "devasura",
+      "at": 80,
+      "title": "Three steps",
+      "who": [
+        "vamana",
+        "mahabali",
+        "shukracharya",
+        "aditi",
+        "kashyapa",
+        "prahlada"
+      ],
+      "story": "vamana-bali",
+      "summary": "Born to Aditi as a dwarf, Viṣṇu asks Bali for three steps of land; despite Śukra's warning Bali gives, and is sent to Sutala.",
+      "sources": [
+        "BhP:8.18-23"
+      ]
+    },
+    {
+      "id": "d-matsya",
+      "era": "devasura",
+      "at": 95,
+      "title": "The Fish and the flood",
+      "who": [
+        "matsya",
+        "vaivasvata-manu"
+      ],
+      "summary": "A tiny fish asks King Satyavrata for protection, grows to fill the ocean, and tows his ship through the deluge; he becomes Vaivasvata Manu.",
+      "sources": [
+        "BhP:8.24",
+        "MsP:1-2"
+      ]
+    },
+    {
+      "id": "v-vaivasvata",
+      "era": "vedic",
+      "at": 6,
+      "title": "The children of the Sun",
+      "who": [
+        "vivasvat",
+        "vaivasvata-manu",
+        "yama",
+        "yamuna",
+        "shani",
+        "ashvins"
+      ],
+      "summary": "From Vivasvān and Saṁjñā come Manu Vaivasvata, Yama and Yamunā; from her shadow Chāyā, Śani; and when Saṁjñā flees as a mare, the twin Aśvins are born.",
+      "sources": [
+        "BhP:6.6",
+        "BhP:8.13"
+      ]
+    },
+    {
+      "id": "v-matsya-born",
+      "era": "vedic",
+      "at": 10,
+      "title": "The little fish in Manu's hands",
+      "who": [
+        "matsya",
+        "vaivasvata-manu"
+      ],
+      "summary": "As the king offers water at the river, a tiny fish swims into his cupped palms and begs protection; it outgrows every pot, pond and river — Viṣṇu as Matsya.",
+      "sources": [
+        "BhP:8.24",
+        "MP:1"
+      ]
+    },
+    {
+      "id": "v-dattatreya",
+      "era": "vedic",
+      "at": 20,
+      "title": "Dattātreya, Durvāsas and Candra",
+      "who": [
+        "dattatreya",
+        "atri",
+        "durvasa",
+        "chandra",
+        "brahma",
+        "vishnu",
+        "shiva"
+      ],
+      "summary": "Pleased by Atri's penance, the three gods are born to him and Anasūyā as Dattātreya, Durvāsas and the Moon.",
+      "sources": [
+        "BhP:4.1"
+      ]
+    },
+    {
+      "id": "v-narada-birth",
+      "era": "vedic",
+      "at": 22,
+      "title": "Nārada's earlier life",
+      "who": [
+        "narada"
+      ],
+      "summary": "Nārada tells Vyāsa how, as a maid's son, he served visiting sages, glimpsed the Lord in meditation, and was reborn as the wandering sage.",
+      "sources": [
+        "BhP:1.5-6"
+      ]
+    },
+    {
+      "id": "v-budha-born",
+      "era": "vedic",
+      "at": 30,
+      "title": "Budha, son of the Moon",
+      "who": [
+        "budha",
+        "chandra",
+        "brihaspati"
+      ],
+      "summary": "The Moon carries off Tārā, wife of Bṛhaspati; war follows until Brahmā returns her. The child she bears is so radiant that both claim him: Tārā names the Moon, and the boy is Budha.",
+      "sources": [
+        "BhP:9.14"
+      ]
+    },
+    {
+      "id": "v-vindhya",
+      "era": "vedic",
+      "at": 30,
+      "title": "Agastya bends the Vindhya",
+      "who": [
+        "agastya",
+        "lopamudra"
+      ],
+      "place": "vindhya",
+      "summary": "The Vindhya mountain grows to block the sun; Agastya asks it to bow until he returns from the south — and never returns.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "v-vatapi",
+      "era": "vedic",
+      "at": 32,
+      "title": "Vātāpi digested",
+      "who": [
+        "agastya"
+      ],
+      "summary": "The asura Ilvala cooks his brother Vātāpi and calls him out of his guests' bellies; Agastya digests him first.",
+      "sources": [
+        "MBh:Vana",
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "v-ocean",
+      "era": "vedic",
+      "at": 34,
+      "title": "Agastya drinks the ocean",
+      "who": [
+        "agastya",
+        "indra"
+      ],
+      "summary": "The Kālakeya demons hide in the sea; at the gods' request Agastya drinks the ocean dry so they can be found.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "v-urvashi-born",
+      "era": "vedic",
+      "at": 36,
+      "title": "Urvaśī born from a sage's thigh",
+      "who": [
+        "urvashi",
+        "nara-narayana",
+        "indra"
+      ],
+      "place": "badrinath",
+      "summary": "When Indra sends apsarases to break the penance of Nara-Nārāyaṇa at Badarī, the sage draws a lovelier woman from his own thigh — Urvaśī — and sends her back to heaven as a gift.",
+      "sources": [
+        "BhP:11.4"
+      ]
+    },
+    {
+      "id": "v-nachiketa",
+      "era": "vedic",
+      "at": 40,
+      "title": "Naciketas at Death's door",
+      "who": [
+        "nachiketa",
+        "yama"
+      ],
+      "story": "nachiketa-yama",
+      "summary": "Given to Death by his angry father, the boy waits three days at Yama's house and asks what happens after death.",
+      "sources": [
+        "KathU:1.1"
+      ]
+    },
+    {
+      "id": "v-virochana",
+      "era": "vedic",
+      "at": 45,
+      "title": "Indra and Virocana ask about the Self",
+      "who": [
+        "indra",
+        "virochana",
+        "brahma"
+      ],
+      "summary": "Both study with Prajāpati; Virocana leaves content that the body is the Self, Indra returns again and again until he learns the deathless Self.",
+      "sources": [
+        "ChU:8.7-12"
+      ]
+    },
+    {
+      "id": "v-bhrigu",
+      "era": "vedic",
+      "at": 50,
+      "title": "Bhṛgu tests the three gods",
+      "who": [
+        "bhrigu",
+        "brahma",
+        "shiva",
+        "vishnu",
+        "lakshmi"
+      ],
+      "summary": "Sent to find the greatest, Bhṛgu insults Brahmā and Śiva, then kicks the sleeping Viṣṇu — who only asks whether the sage's foot is hurt.",
+      "sources": [
+        "BhP:10.89"
+      ]
+    },
+    {
+      "id": "v-markandeya",
+      "era": "vedic",
+      "at": 60,
+      "title": "Mārkaṇḍeya and Death",
+      "who": [
+        "markandeya",
+        "yama",
+        "shiva",
+        "kala-samhara"
+      ],
+      "story": "markandeya-immortal",
+      "summary": "Fated to die at sixteen, the boy clings to the liṅga; Śiva bursts out and strikes down Death.",
+      "sources": [
+        "LP:1",
+        "SkP:1"
+      ]
+    },
+    {
+      "id": "v-yajnavalkya",
+      "era": "vedic",
+      "at": 70,
+      "title": "Yājñavalkya's debate",
+      "who": [
+        "yajnavalkya",
+        "gargi",
+        "maitreyi"
+      ],
+      "summary": "At King Janaka's court Yājñavalkya answers every brahmin, Gārgī pressing hardest; leaving home, he teaches Maitreyī about the Self.",
+      "sources": [
+        "BrU:3",
+        "BrU:4"
+      ]
+    },
+    {
+      "id": "v-satyakama",
+      "era": "vedic",
+      "at": 72,
+      "title": "Satyakāma's truth",
+      "who": [
+        "satyakama",
+        "gautama"
+      ],
+      "summary": "Not knowing his father, the boy tells the teacher the plain truth, and is accepted as a brahmin for his honesty.",
+      "sources": [
+        "ChU:4.4"
+      ]
+    },
+    {
+      "id": "v-uddalaka",
+      "era": "vedic",
+      "at": 75,
+      "title": "\"You are that\"",
+      "who": [
+        "uddalaka",
+        "shvetaketu"
+      ],
+      "summary": "Uddālaka teaches his proud son Śvetaketu, with salt in water and a seed, that the subtle essence of all is the Self — tat tvam asi.",
+      "sources": [
+        "ChU:6"
+      ]
+    },
+    {
+      "id": "s-ikshvaku",
+      "era": "solar",
+      "at": 2,
+      "title": "Ikṣvāku, first king of Ayodhyā",
+      "who": [
+        "ikshvaku",
+        "vaivasvata-manu"
+      ],
+      "place": "ayodhya",
+      "summary": "Manu's son founds the line that will give its name to Rāma's house.",
+      "sources": [
+        "BhP:9.6",
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-ila",
+      "era": "solar",
+      "at": 4,
+      "title": "Ila becomes Ilā",
+      "who": [
+        "ila",
+        "budha",
+        "pururavas"
+      ],
+      "summary": "King Ila strays into a grove where all become female; as Ilā she marries Budha and bears Purūravas, founder of the Moon line.",
+      "sources": [
+        "BhP:9.1"
+      ]
+    },
+    {
+      "id": "s-mandhata",
+      "era": "solar",
+      "at": 10,
+      "title": "Māndhātā the world-king",
+      "who": [
+        "mandhata",
+        "ikshvaku",
+        "indra"
+      ],
+      "place": "ayodhya",
+      "summary": "Born from his father's side and nursed on Indra's finger, Māndhātā rules from sunrise to sunset.",
+      "sources": [
+        "BhP:9.6",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "s-trishanku",
+      "era": "solar",
+      "at": 18,
+      "title": "Triśaṅku's heaven",
+      "who": [
+        "trishanku",
+        "vishvamitra",
+        "vasishtha",
+        "indra"
+      ],
+      "story": "trishanku",
+      "summary": "Refused by Vasiṣṭha, the king is sent bodily to heaven by Viśvāmitra; cast down by Indra, he hangs upside-down in a heaven of his own.",
+      "sources": [
+        "Ram:Bala",
+        "BhP:9.7"
+      ]
+    },
+    {
+      "id": "s-harishchandra",
+      "era": "solar",
+      "at": 24,
+      "title": "Hariścandra's truth",
+      "who": [
+        "harishchandra",
+        "vishvamitra",
+        "rohitashva"
+      ],
+      "place": "varanasi",
+      "story": "harishchandra-satya",
+      "summary": "Bound by a promise to Viśvāmitra, the king gives up his kingdom, sells his wife and son, and serves at a cremation ground — but does not lie.",
+      "sources": [
+        "MkP:7-8",
+        "BhP:9.7"
+      ]
+    },
+    {
+      "id": "s-vasishtha-cow",
+      "era": "solar",
+      "at": 28,
+      "title": "The wish-cow of Vasiṣṭha",
+      "who": [
+        "vishvamitra",
+        "vasishtha",
+        "kamadhenu"
+      ],
+      "summary": "King Viśvāmitra tries to take Vasiṣṭha's cow by force; her armies and the sage's staff defeat him, and he turns to penance.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-menaka",
+      "era": "solar",
+      "at": 30,
+      "title": "Menakā and Viśvāmitra",
+      "who": [
+        "vishvamitra",
+        "menaka",
+        "indra",
+        "shakuntala"
+      ],
+      "story": "vishvamitra-menaka",
+      "summary": "Indra sends Menakā to break the king-turned-sage's penance; their daughter is Śakuntalā.",
+      "sources": [
+        "MBh:Adi",
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-rambha",
+      "era": "solar",
+      "at": 32,
+      "title": "Rambhā turned to stone",
+      "who": [
+        "rambha",
+        "vishvamitra",
+        "indra"
+      ],
+      "summary": "Sent to tempt him again, Rambhā is cursed by Viśvāmitra to stand as stone a thousand years.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-brahmarshi",
+      "era": "solar",
+      "at": 33,
+      "title": "Viśvāmitra becomes a brahmarṣi",
+      "who": [
+        "vishvamitra",
+        "vasishtha"
+      ],
+      "summary": "After many falls to anger and desire, Viśvāmitra's penance makes Vasiṣṭha himself call him brahmarṣi.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-ambarisha",
+      "era": "solar",
+      "at": 36,
+      "title": "Ambarīṣa and Durvāsas",
+      "who": [
+        "ambarisha",
+        "durvasa",
+        "sudarshana",
+        "vishnu"
+      ],
+      "story": "ambarisha",
+      "summary": "When Durvāsas sends a fury at the devout king, Viṣṇu's discus chases the sage through the worlds until he begs Ambarīṣa's forgiveness.",
+      "sources": [
+        "BhP:9.4-5"
+      ]
+    },
+    {
+      "id": "s-sagara-born",
+      "era": "solar",
+      "at": 40,
+      "title": "Sagara, born with poison",
+      "who": [
+        "sagara"
+      ],
+      "summary": "A jealous co-wife poisons the pregnant queen, but the child is born alive with the poison (gara) — and is named Sagara.",
+      "sources": [
+        "BhP:9.8"
+      ]
+    },
+    {
+      "id": "s-parashurama",
+      "era": "solar",
+      "at": 45,
+      "title": "Paraśurāma's vow",
+      "who": [
+        "parashurama",
+        "jamadagni",
+        "renuka"
+      ],
+      "summary": "When King Kārtavīrya's sons kill his father Jamadagni, Paraśurāma clears the earth of kṣatriyas twenty-one times.",
+      "sources": [
+        "BhP:9.15-16",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "s-rcika-caru",
+      "era": "solar",
+      "at": 46,
+      "title": "The swapped rice of Ṛcīka",
+      "who": [
+        "vishvamitra",
+        "jamadagni",
+        "parashurama"
+      ],
+      "summary": "Sage Ṛcīka prepares two sacred rice-offerings — one for a warrior son, one for a sage. The mothers swap them: so Viśvāmitra, born a kṣatriya, becomes a brahmarṣi, and Jamadagni's son Paraśurāma, born a brahmin, takes up the axe.",
+      "sources": [
+        "BhP:9.15-16",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "s-parashurama-ganesha",
+      "era": "solar",
+      "at": 46,
+      "title": "Paraśurāma and Gaṇeśa",
+      "who": [
+        "parashurama",
+        "ganesha",
+        "shiva"
+      ],
+      "place": "kailasa",
+      "summary": "Barred from Śiva's door by Gaṇeśa, Paraśurāma throws his axe; Gaṇeśa takes it on his tusk out of respect for his father's gift, and the tusk breaks.",
+      "sources": [
+        "BndP:3"
+      ],
+      "verify": true
+    },
+    {
+      "id": "s-janaka-born",
+      "era": "solar",
+      "at": 50,
+      "title": "The first Janaka from a churned body",
+      "who": [
+        "janaka",
+        "vasishtha"
+      ],
+      "place": "mithila",
+      "summary": "King Nimi, cursed by Vasiṣṭha, leaves his body; the sages churn it and a son is born — Janaka, 'born of the father', also Mithi, who founds Mithilā.",
+      "sources": [
+        "BhP:9.13"
+      ]
+    },
+    {
+      "id": "s-sagara",
+      "era": "solar",
+      "at": 52,
+      "title": "Sagara's sixty thousand",
+      "who": [
+        "sagara",
+        "asamanjas",
+        "amshuman",
+        "kapila"
+      ],
+      "summary": "Searching for the sacrificial horse, Sagara's sons dig to the underworld, accuse Kapila, and are burned to ash by his gaze.",
+      "sources": [
+        "Ram:Bala",
+        "BhP:9.8"
+      ]
+    },
+    {
+      "id": "s-bhagiratha",
+      "era": "solar",
+      "at": 60,
+      "title": "Gaṅgā descends",
+      "who": [
+        "bhagiratha",
+        "ganga",
+        "shiva",
+        "brahma"
+      ],
+      "place": "himavan",
+      "story": "ganga-avatarana",
+      "summary": "Bhagīratha's penance brings Gaṅgā from heaven; Śiva catches her in his locks, and she flows over the ashes and frees Sagara's sons.",
+      "sources": [
+        "Ram:Bala",
+        "BhP:9.9"
+      ]
+    },
+    {
+      "id": "s-kubera-born",
+      "era": "solar",
+      "at": 66,
+      "title": "Kubera, eldest son of Viśravas",
+      "who": [
+        "kubera",
+        "vishravas"
+      ],
+      "summary": "Viśravas' first son, by Devavarṇinī, is Vaiśravaṇa — Kubera, who by penance becomes lord of wealth and first holds Laṅkā.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-ravana-born",
+      "era": "solar",
+      "at": 70,
+      "title": "Viśravas' children",
+      "who": [
+        "ravana",
+        "kumbhakarna",
+        "vibhishana",
+        "surpanakha",
+        "kaikasi",
+        "vishravas",
+        "sumali"
+      ],
+      "summary": "Sent by her father Sumālī, Kaikasī approaches the sage Viśravas at dusk; he foretells fierce sons. Ten-headed Rāvaṇa, giant Kumbhakarṇa and Śūrpaṇakhā are born — and last the gentle Vibhīṣaṇa.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-raghu",
+      "era": "solar",
+      "at": 72,
+      "title": "King Raghu",
+      "who": [
+        "raghu",
+        "kakutstha"
+      ],
+      "place": "ayodhya",
+      "summary": "Raghu reigns in the Ikṣvāku line; from him the house of Rāma takes the name Rāghava.",
+      "sources": [
+        "Ram:Bala",
+        "BhP:9.10"
+      ]
+    },
+    {
+      "id": "s-vanaras-born",
+      "era": "solar",
+      "at": 77,
+      "title": "The gods father the vānaras",
+      "who": [
+        "vali",
+        "sugriva",
+        "hanuman",
+        "nila",
+        "dvivida",
+        "mainda",
+        "jambavan",
+        "indra",
+        "surya",
+        "vayu",
+        "agni",
+        "ashvins",
+        "brahma"
+      ],
+      "summary": "To help Viṣṇu's descent, Brahmā bids the gods father heroes: Vālī is born of Indra, Sugrīva of Sūrya, Hanumān of Vāyu, Nīla of Agni, Dvivida and Mainda of the Aśvins — and Jāmbavān has already sprung from Brahmā's yawn.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "s-hanuman-birth",
+      "era": "solar",
+      "at": 78,
+      "title": "Hanumān is born, and leaps at the Sun",
+      "who": [
+        "hanuman",
+        "anjana",
+        "kesari",
+        "vayu",
+        "indra",
+        "surya"
+      ],
+      "summary": "Born to Añjanā by the Wind, the infant leaps for the Sun thinking it a fruit; Indra's bolt strikes his jaw, and the gods give boons.",
+      "sources": [
+        "Ram:Kish",
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-mali",
+      "era": "solar",
+      "at": 80,
+      "title": "Viṣṇu routs Mālī",
+      "who": [
+        "vishnu",
+        "mali",
+        "sumali",
+        "malyavan"
+      ],
+      "place": "lanka",
+      "summary": "The rākṣasa brothers storm the gods; Viṣṇu kills Mālī and drives Sumālī and Mālyavān to the underworld — Laṅkā stands empty for Kubera.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-ravana-boon",
+      "era": "solar",
+      "at": 85,
+      "title": "Rāvaṇa's penance",
+      "who": [
+        "ravana",
+        "kumbhakarna",
+        "vibhishana",
+        "brahma",
+        "kaikasi",
+        "saraswati"
+      ],
+      "story": "ravana-boon",
+      "summary": "The three sons of Viśravas do penance: Rāvaṇa wins near-invincibility, Vibhīṣaṇa a righteous mind, and Kumbhakarṇa — through Sarasvatī's trick — sleep.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-kubera",
+      "era": "solar",
+      "at": 88,
+      "title": "Laṅkā taken from Kubera",
+      "who": [
+        "ravana",
+        "kubera",
+        "vishravas"
+      ],
+      "place": "lanka",
+      "summary": "Rāvaṇa drives his half-brother Kubera out of Laṅkā and takes the Puṣpaka chariot.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-kailasa",
+      "era": "solar",
+      "at": 90,
+      "title": "Rāvaṇa lifts Kailāsa",
+      "who": [
+        "ravana",
+        "shiva",
+        "nandi"
+      ],
+      "place": "kailasa",
+      "summary": "Rāvaṇa tries to uproot the mountain; Śiva presses it down with a toe, and Rāvaṇa's cry gives him his name.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "s-vali-ravana",
+      "era": "solar",
+      "at": 93,
+      "title": "Vālī carries Rāvaṇa",
+      "who": [
+        "vali",
+        "ravana"
+      ],
+      "place": "kishkindha",
+      "summary": "Attacking Vālī at his prayers, Rāvaṇa is tucked under the vānara's arm and carried over four oceans; the two become friends.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-narada-valmiki",
+      "era": "ramayana",
+      "at": 0,
+      "title": "Nārada tells Vālmīki",
+      "who": [
+        "valmiki",
+        "narada"
+      ],
+      "summary": "Asked whether any man is truly virtuous, Nārada tells Vālmīki the story of Rāma in brief.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-first-shloka",
+      "era": "ramayana",
+      "at": 1,
+      "title": "The first verse",
+      "who": [
+        "valmiki",
+        "brahma"
+      ],
+      "summary": "Grieving for a krauñca bird shot by a hunter, Vālmīki speaks in measured verse; Brahmā tells him to tell Rāma's story in that metre.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-putrakameshti",
+      "era": "ramayana",
+      "at": 3,
+      "title": "The sacrifice for sons",
+      "who": [
+        "dasharatha",
+        "rishyasringa",
+        "vasishtha",
+        "kaushalya",
+        "kaikeyi",
+        "sumitra"
+      ],
+      "place": "ayodhya",
+      "summary": "Childless Daśaratha has the sage Ṛṣyaśṛṅga perform the putrakāmeṣṭi rite; the divine pāyasa is shared among his three queens.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-birth",
+      "era": "ramayana",
+      "at": 5,
+      "title": "Birth of the four princes",
+      "who": [
+        "rama",
+        "bharata",
+        "lakshmana",
+        "shatrughna",
+        "dasharatha",
+        "kaushalya",
+        "kaikeyi",
+        "sumitra"
+      ],
+      "place": "ayodhya",
+      "summary": "Rāma is born to Kausalyā, Bharata to Kaikeyī, and the twins Lakṣmaṇa and Śatrughna to Sumitrā.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-vishvamitra",
+      "era": "ramayana",
+      "at": 7,
+      "title": "Viśvāmitra asks for Rāma",
+      "who": [
+        "vishvamitra",
+        "rama",
+        "lakshmana",
+        "dasharatha",
+        "vasishtha"
+      ],
+      "place": "ayodhya",
+      "summary": "The sage asks the king for the boy Rāma to guard his sacrifice; Vasiṣṭha persuades the reluctant Daśaratha.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-tataka",
+      "era": "ramayana",
+      "at": 8,
+      "title": "The slaying of Tāṭakā",
+      "who": [
+        "rama",
+        "tataka",
+        "vishvamitra",
+        "lakshmana"
+      ],
+      "summary": "On Viśvāmitra's word Rāma kills the yakṣī Tāṭakā, and receives divine weapons from the sage.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-maricha1",
+      "era": "ramayana",
+      "at": 9,
+      "title": "Guarding the sacrifice",
+      "who": [
+        "rama",
+        "lakshmana",
+        "maricha",
+        "vishvamitra"
+      ],
+      "summary": "Rāma's arrow hurls Mārīca a hundred yojanas into the sea and kills Subāhu; the rite is completed.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-ahalya",
+      "era": "ramayana",
+      "at": 10,
+      "title": "Ahalyā released",
+      "who": [
+        "ahalya",
+        "rama",
+        "gautama",
+        "vishvamitra",
+        "lakshmana"
+      ],
+      "story": "ahalya-redemption",
+      "summary": "At Gautama's empty hermitage Rāma's visit ends Ahalyā's long penance and restores her to her husband.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-bow",
+      "era": "ramayana",
+      "at": 12,
+      "title": "The bow of Śiva breaks",
+      "who": [
+        "rama",
+        "janaka",
+        "sita",
+        "vishvamitra",
+        "lakshmana",
+        "shiva"
+      ],
+      "place": "mithila",
+      "summary": "In Janaka's court Rāma lifts and breaks Śiva's great bow, winning Sītā.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-wedding",
+      "era": "ramayana",
+      "at": 13,
+      "title": "Four weddings in Mithilā",
+      "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "bharata",
+        "shatrughna",
+        "janaka",
+        "dasharatha",
+        "vasishtha"
+      ],
+      "place": "mithila",
+      "summary": "Rāma weds Sītā, and his three brothers wed Ūrmilā and Janaka's nieces Māṇḍavī and Śrutakīrti.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-parashurama",
+      "era": "ramayana",
+      "at": 14,
+      "title": "Paraśurāma meets Rāma",
+      "who": [
+        "parashurama",
+        "rama",
+        "dasharatha"
+      ],
+      "summary": "On the road home Paraśurāma challenges Rāma with Viṣṇu's bow; Rāma strings it and Paraśurāma withdraws.",
+      "sources": [
+        "Ram:Bala"
+      ]
+    },
+    {
+      "id": "r-boons",
+      "era": "ramayana",
+      "at": 18,
+      "title": "Kaikeyī's two boons",
+      "who": [
+        "kaikeyi",
+        "dasharatha",
+        "rama",
+        "bharata"
+      ],
+      "place": "ayodhya",
+      "summary": "Stirred by her maid Mantharā, Kaikeyī claims old boons: Bharata to be crowned, Rāma exiled fourteen years.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-exile",
+      "era": "ramayana",
+      "at": 20,
+      "title": "Into exile",
+      "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "kaushalya",
+        "sumitra",
+        "dasharatha"
+      ],
+      "place": "ayodhya",
+      "summary": "Rāma leaves Ayodhyā in bark garments; Sītā and Lakṣmaṇa insist on going with him.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-guha",
+      "era": "ramayana",
+      "at": 22,
+      "title": "Guha ferries them over the Gaṅgā",
+      "who": [
+        "guha",
+        "rama",
+        "sita",
+        "lakshmana"
+      ],
+      "summary": "The Niṣāda chief Guha welcomes his friend Rāma and carries the exiles across the river.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-bharadvaja",
+      "era": "ramayana",
+      "at": 23,
+      "title": "At Bharadvāja's hermitage",
+      "who": [
+        "bharadvaja",
+        "rama",
+        "sita",
+        "lakshmana"
+      ],
+      "place": "prayaga",
+      "summary": "At the confluence the sage receives them and directs them to Citrakūṭa.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-dasharatha-death",
+      "era": "ramayana",
+      "at": 25,
+      "title": "Death of Daśaratha",
+      "who": [
+        "dasharatha",
+        "kaushalya"
+      ],
+      "place": "ayodhya",
+      "summary": "Grieving for Rāma, the king remembers the curse of the blind ascetic's parents and dies.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-paduka",
+      "era": "ramayana",
+      "at": 28,
+      "title": "Bharata takes the sandals",
+      "who": [
+        "bharata",
+        "rama",
+        "sita",
+        "lakshmana",
+        "shatrughna",
+        "vasishtha",
+        "kaushalya"
+      ],
+      "place": "chitrakuta",
+      "summary": "Bharata refuses the throne and begs Rāma to return; he goes back carrying Rāma's sandals to rule in his name.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-atri",
+      "era": "ramayana",
+      "at": 30,
+      "title": "With Atri and Anasūyā",
+      "who": [
+        "atri",
+        "rama",
+        "sita",
+        "lakshmana"
+      ],
+      "summary": "The sage's wife Anasūyā blesses Sītā with garments and ornaments that never fade.",
+      "sources": [
+        "Ram:Ayodhya"
+      ]
+    },
+    {
+      "id": "r-dandaka",
+      "era": "ramayana",
+      "at": 33,
+      "title": "Ten years in Daṇḍaka",
+      "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "agastya"
+      ],
+      "place": "dandaka",
+      "summary": "Rāma promises the forest sages protection, and Agastya gives him celestial weapons.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-jatayu-meet",
+      "era": "ramayana",
+      "at": 36,
+      "title": "Jaṭāyu, the old friend",
+      "who": [
+        "jatayu",
+        "rama",
+        "sita",
+        "lakshmana",
+        "dasharatha"
+      ],
+      "place": "panchavati",
+      "summary": "The vulture-king, a friend of Daśaratha, offers to guard Sītā at Pañcavaṭī.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-surpanakha",
+      "era": "ramayana",
+      "at": 38,
+      "title": "Śūrpaṇakhā",
+      "who": [
+        "surpanakha",
+        "rama",
+        "lakshmana",
+        "sita"
+      ],
+      "place": "panchavati",
+      "summary": "Rāvaṇa's sister courts Rāma, attacks Sītā, and Lakṣmaṇa cuts off her nose and ears.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-khara",
+      "era": "ramayana",
+      "at": 39,
+      "title": "Khara, Dūṣaṇa and Triśiras fall",
+      "who": [
+        "rama",
+        "khara",
+        "dushana",
+        "trishira",
+        "lakshmana",
+        "sita"
+      ],
+      "place": "panchavati",
+      "summary": "Alone, Rāma destroys the fourteen thousand rākṣasas of Janasthāna and their three commanders.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-akampana",
+      "era": "ramayana",
+      "at": 40,
+      "title": "Akampana carries the news",
+      "who": [
+        "akampana",
+        "ravana"
+      ],
+      "place": "lanka",
+      "summary": "The lone survivor of Janasthāna tells Rāvaṇa of Rāma, and first suggests stealing Sītā.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-golden-deer",
+      "era": "ramayana",
+      "at": 41,
+      "title": "The golden deer",
+      "who": [
+        "maricha",
+        "ravana",
+        "rama",
+        "sita",
+        "lakshmana"
+      ],
+      "place": "panchavati",
+      "summary": "Mārīca, forced by Rāvaṇa, takes the form of a golden deer; dying, he cries out in Rāma's voice.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-abduction",
+      "era": "ramayana",
+      "at": 42,
+      "title": "Sītā is taken",
+      "who": [
+        "ravana",
+        "sita",
+        "lakshmana"
+      ],
+      "place": "panchavati",
+      "summary": "Disguised as a mendicant, Rāvaṇa seizes Sītā and flies south in his chariot.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-jatayu-fall",
+      "era": "ramayana",
+      "at": 43,
+      "title": "Jaṭāyu's last fight",
+      "who": [
+        "jatayu",
+        "ravana",
+        "sita",
+        "rama",
+        "lakshmana"
+      ],
+      "place": "dandaka",
+      "summary": "The old vulture wrecks Rāvaṇa's chariot and is cut down; he lives only to tell Rāma, who performs his funeral rites.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-kabandha",
+      "era": "ramayana",
+      "at": 45,
+      "title": "Kabandha",
+      "who": [
+        "kabandha",
+        "rama",
+        "lakshmana"
+      ],
+      "place": "dandaka",
+      "summary": "Freed from his headless form, Kabandha tells the brothers to seek Sugrīva.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-shabari",
+      "era": "ramayana",
+      "at": 47,
+      "title": "Śabarī's welcome",
+      "who": [
+        "shabari",
+        "rama",
+        "lakshmana"
+      ],
+      "summary": "The aged ascetic woman Śabarī, who waited for Rāma, honours him and passes into the higher worlds.",
+      "sources": [
+        "Ram:Aranya"
+      ]
+    },
+    {
+      "id": "r-ruma",
+      "era": "ramayana",
+      "at": 48,
+      "title": "Sugrīva's wife taken",
+      "who": [
+        "sugriva",
+        "vali",
+        "ruma"
+      ],
+      "place": "kishkindha",
+      "summary": "Driven out by Vālī, Sugrīva loses his kingdom and his wife Rumā; Rāma's anger at this wrong seals his promise.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-hanuman-meet",
+      "era": "ramayana",
+      "at": 49,
+      "title": "Hanumān meets Rāma",
+      "who": [
+        "hanuman",
+        "rama",
+        "lakshmana",
+        "sugriva"
+      ],
+      "place": "kishkindha",
+      "summary": "Sent by Sugrīva in disguise, Hanumān speaks so well that Rāma marvels; he carries the brothers to Sugrīva.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-alliance",
+      "era": "ramayana",
+      "at": 50,
+      "title": "The fire-witnessed friendship",
+      "who": [
+        "sugriva",
+        "rama",
+        "hanuman",
+        "lakshmana"
+      ],
+      "place": "kishkindha",
+      "summary": "Rāma and Sugrīva swear friendship before a fire; Rāma proves his strength by piercing seven sāla trees.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-vali",
+      "era": "ramayana",
+      "at": 53,
+      "title": "The death of Vālī",
+      "who": [
+        "vali",
+        "rama",
+        "sugriva",
+        "tara-kishkindha",
+        "angada"
+      ],
+      "place": "kishkindha",
+      "summary": "As Vālī and Sugrīva wrestle, Rāma shoots Vālī from cover; dying, Vālī entrusts Aṅgada to him.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-search",
+      "era": "ramayana",
+      "at": 57,
+      "title": "The search parties go out",
+      "who": [
+        "sugriva",
+        "hanuman",
+        "angada",
+        "jambavan",
+        "nila",
+        "lakshmana",
+        "tara-kishkindha",
+        "shatabali"
+      ],
+      "place": "kishkindha",
+      "summary": "After the monsoon, Lakṣmaṇa's anger stirs Sugrīva; vānara armies are sent to the four quarters, Hanumān with Rāma's ring.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-svayamprabha",
+      "era": "ramayana",
+      "at": 58,
+      "title": "Svayamprabhā's cave",
+      "who": [
+        "svayamprabha",
+        "hanuman",
+        "angada",
+        "jambavan"
+      ],
+      "summary": "Lost and starving in a magic cave, the southern party is fed and led out by the ascetic Svayamprabhā.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-sampati",
+      "era": "ramayana",
+      "at": 59,
+      "title": "Sampāti sees Laṅkā",
+      "who": [
+        "sampati",
+        "angada",
+        "hanuman",
+        "jambavan",
+        "jatayu"
+      ],
+      "summary": "Jaṭāyu's wingless elder brother tells them Sītā is in Laṅkā, a hundred yojanas over the sea.",
+      "sources": [
+        "Ram:Kish"
+      ]
+    },
+    {
+      "id": "r-leap",
+      "era": "ramayana",
+      "at": 62,
+      "title": "The leap over the ocean",
+      "who": [
+        "hanuman",
+        "jambavan"
+      ],
+      "summary": "Reminded of his strength by Jāmbavān, Hanumān leaps from Mount Mahendra across the sea.",
+      "sources": [
+        "Ram:Sundara"
+      ]
+    },
+    {
+      "id": "r-simhika",
+      "era": "ramayana",
+      "at": 63,
+      "title": "Siṁhikā in the sea",
+      "who": [
+        "hanuman",
+        "simhika"
+      ],
+      "summary": "Mid-leap, the shadow-seizing demoness Siṁhikā drags at Hanumān; he enters her mouth and tears his way out.",
+      "sources": [
+        "Ram:Sundara"
+      ]
+    },
+    {
+      "id": "r-ashoka",
+      "era": "ramayana",
+      "at": 64,
+      "title": "Hanumān finds Sītā",
+      "who": [
+        "hanuman",
+        "sita",
+        "ravana",
+        "trijata"
+      ],
+      "place": "lanka",
+      "summary": "In the aśoka grove he watches Rāvaṇa threaten Sītā, then gives her Rāma's ring and takes her jewel as a token.",
+      "sources": [
+        "Ram:Sundara"
+      ]
+    },
+    {
+      "id": "r-lanka-burn",
+      "era": "ramayana",
+      "at": 66,
+      "title": "Laṅkā burns",
+      "who": [
+        "hanuman",
+        "ravana",
+        "indrajit",
+        "vibhishana"
+      ],
+      "place": "lanka",
+      "summary": "Bound by Indrajit's weapon and brought to court, Hanumān has his tail set alight and fires the city.",
+      "sources": [
+        "Ram:Sundara"
+      ]
+    },
+    {
+      "id": "r-vibhishana",
+      "era": "ramayana",
+      "at": 70,
+      "title": "Vibhīṣaṇa crosses over",
+      "who": [
+        "vibhishana",
+        "rama",
+        "ravana",
+        "sugriva",
+        "hanuman"
+      ],
+      "summary": "Spurned for urging Sītā's return, Vibhīṣaṇa seeks refuge with Rāma, who receives him despite the vānaras' doubts.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-setu",
+      "era": "ramayana",
+      "at": 72,
+      "title": "The bridge to Laṅkā",
+      "who": [
+        "rama",
+        "nala-vanara",
+        "sugriva",
+        "hanuman"
+      ],
+      "place": "rameshwaram",
+      "story": "setu-bandhana",
+      "summary": "When the Ocean yields, the vānara Nala builds the causeway and the army crosses.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-angada-envoy",
+      "era": "ramayana",
+      "at": 74,
+      "title": "Aṅgada's embassy",
+      "who": [
+        "angada",
+        "ravana",
+        "rama"
+      ],
+      "place": "lanka",
+      "summary": "Rāma sends Aṅgada to offer Rāvaṇa a last chance at peace.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-nagapasha",
+      "era": "ramayana",
+      "at": 76,
+      "title": "Bound by serpent-arrows",
+      "who": [
+        "indrajit",
+        "rama",
+        "lakshmana",
+        "garuda"
+      ],
+      "place": "lanka",
+      "summary": "Indrajit fells the brothers with serpent arrows; Garuḍa's arrival frees them.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-prahasta",
+      "era": "ramayana",
+      "at": 77,
+      "title": "Prahasta falls",
+      "who": [
+        "prahasta",
+        "nila",
+        "ravana"
+      ],
+      "place": "lanka",
+      "summary": "Rāvaṇa's commander-in-chief leads a sortie and is killed by the vānara general Nīla.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-kumbhakarna",
+      "era": "ramayana",
+      "at": 78,
+      "title": "Kumbhakarṇa woken",
+      "who": [
+        "kumbhakarna",
+        "rama",
+        "ravana",
+        "sugriva"
+      ],
+      "place": "lanka",
+      "summary": "The giant is roused from sleep, devours vānaras, and is slain by Rāma.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-herb",
+      "era": "ramayana",
+      "at": 79,
+      "title": "The mountain of herbs",
+      "who": [
+        "hanuman",
+        "lakshmana",
+        "sushena",
+        "jambavan"
+      ],
+      "place": "lanka",
+      "story": "sanjivani-parvata",
+      "summary": "When the brothers and army lie stricken, Hanumān brings the whole herb-mountain from the Himālaya.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-atikaya",
+      "era": "ramayana",
+      "at": 80,
+      "title": "Atikāya slain",
+      "who": [
+        "atikaya",
+        "lakshmana",
+        "vayu"
+      ],
+      "place": "lanka",
+      "summary": "Armour-proof Atikāya is struck down by Lakṣmaṇa with the Brahmā weapon, at Vāyu's whispered advice.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-kumbha",
+      "era": "ramayana",
+      "at": 80,
+      "title": "Kumbha and Nikumbha",
+      "who": [
+        "kumbha",
+        "nikumbha",
+        "sugriva",
+        "hanuman"
+      ],
+      "place": "lanka",
+      "summary": "Kumbhakarṇa's sons fall — Kumbha to Sugrīva, Nikumbha to Hanumān.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-indrajit",
+      "era": "ramayana",
+      "at": 81,
+      "title": "Indrajit falls",
+      "who": [
+        "lakshmana",
+        "indrajit",
+        "vibhishana",
+        "hanuman"
+      ],
+      "place": "lanka",
+      "summary": "Guided by Vibhīṣaṇa to Indrajit's secret rite, Lakṣmaṇa kills him.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-ravana",
+      "era": "ramayana",
+      "at": 84,
+      "title": "Rāvaṇa slain",
+      "who": [
+        "rama",
+        "ravana",
+        "agastya",
+        "mandodari",
+        "vibhishana"
+      ],
+      "place": "lanka",
+      "story": "ramayana-war",
+      "summary": "Strengthened by Agastya's hymn to the Sun, Rāma kills Rāvaṇa with the Brahmā weapon; Mandodarī mourns.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-agni",
+      "era": "ramayana",
+      "at": 86,
+      "title": "Sītā's ordeal by fire",
+      "who": [
+        "sita",
+        "rama",
+        "agni",
+        "lakshmana"
+      ],
+      "place": "lanka",
+      "summary": "Before the army Sītā enters the fire; Agni returns her unharmed and the gods proclaim her purity.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-coronation",
+      "era": "ramayana",
+      "at": 88,
+      "title": "Rāma crowned",
+      "who": [
+        "rama",
+        "sita",
+        "bharata",
+        "lakshmana",
+        "shatrughna",
+        "hanuman",
+        "sugriva",
+        "vibhishana",
+        "vasishtha"
+      ],
+      "place": "ayodhya",
+      "summary": "Returning in the Puṣpaka, Rāma is consecrated king of Ayodhyā; Hanumān receives Sītā's pearls.",
+      "sources": [
+        "Ram:Yuddha"
+      ]
+    },
+    {
+      "id": "r-sita-exile",
+      "era": "ramayana",
+      "at": 92,
+      "title": "Sītā sent to the forest",
+      "who": [
+        "sita",
+        "rama",
+        "lakshmana",
+        "valmiki"
+      ],
+      "place": "ayodhya",
+      "summary": "Hearing that citizens doubt the queen, Rāma has Lakṣmaṇa leave the pregnant Sītā near Vālmīki's hermitage.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-twins",
+      "era": "ramayana",
+      "at": 93,
+      "title": "Lava and Kuśa born",
+      "who": [
+        "lava",
+        "kusha",
+        "sita",
+        "valmiki"
+      ],
+      "summary": "Sītā bears twins in Vālmīki's hermitage; the sage teaches them his poem.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-ashvamedha",
+      "era": "ramayana",
+      "at": 95,
+      "title": "The twins sing the Rāmāyaṇa",
+      "who": [
+        "lava",
+        "kusha",
+        "rama",
+        "valmiki",
+        "sita"
+      ],
+      "place": "ayodhya",
+      "story": "lava-kusha-ashvamedha",
+      "summary": "At Rāma's horse sacrifice the boys sing the epic; Rāma learns they are his sons.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-earth",
+      "era": "ramayana",
+      "at": 97,
+      "title": "Sītā returns to the Earth",
+      "who": [
+        "sita",
+        "rama",
+        "valmiki",
+        "prithvi",
+        "lava",
+        "kusha"
+      ],
+      "place": "ayodhya",
+      "summary": "Asked for a public oath, Sītā calls on the Earth, who rises on a throne and takes her in.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-lakshmana-end",
+      "era": "ramayana",
+      "at": 98,
+      "title": "Lakṣmaṇa's departure",
+      "who": [
+        "lakshmana",
+        "rama",
+        "durvasa"
+      ],
+      "place": "ayodhya",
+      "summary": "Bound by Rāma's vow during Time's visit, Lakṣmaṇa lets Durvāsas in, is banished, and gives up his body at the Sarayū.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "r-ascent",
+      "era": "ramayana",
+      "at": 100,
+      "title": "Rāma returns to Viṣṇu",
+      "who": [
+        "rama",
+        "bharata",
+        "shatrughna",
+        "hanuman",
+        "vibhishana",
+        "sugriva"
+      ],
+      "place": "ayodhya",
+      "summary": "Rāma walks into the Sarayū with his people and returns to his Vaiṣṇava form; Hanumān and Vibhīṣaṇa are told to stay on earth.",
+      "sources": [
+        "Ram:Uttara"
+      ]
+    },
+    {
+      "id": "l-pururavas",
+      "era": "lunar",
+      "at": 5,
+      "title": "Purūravas and Urvaśī",
+      "who": [
+        "pururavas",
+        "urvashi",
+        "ayus"
+      ],
+      "story": "pururavas-urvashi",
+      "summary": "The first Moon king loves the apsaras Urvaśī; their son Āyus continues the lunar line.",
+      "sources": [
+        "RV:10.95",
+        "MBh:Adi",
+        "BhP:9.14"
+      ]
+    },
+    {
+      "id": "l-nahusha",
+      "era": "lunar",
+      "at": 9,
+      "title": "Nahuṣa becomes Indra — and falls",
+      "who": [
+        "nahusha",
+        "indra",
+        "agastya"
+      ],
+      "place": "svarga",
+      "summary": "Raised to Indra's throne while Indra hides, Nahuṣa grows arrogant, kicks Agastya and is cursed to become a serpent.",
+      "sources": [
+        "MBh:Udyoga",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "l-devayani-well",
+      "era": "lunar",
+      "at": 11,
+      "title": "Devayānī in the well",
+      "who": [
+        "devayani",
+        "sharmishtha",
+        "yayati",
+        "shukracharya",
+        "vrishaparvan"
+      ],
+      "summary": "Princess Śarmiṣṭhā pushes Devayānī into a well; King Yayāti pulls her out, and Śarmiṣṭhā is made her servant.",
+      "sources": [
+        "MBh:Adi",
+        "BhP:9.18"
+      ]
+    },
+    {
+      "id": "l-yayati-curse",
+      "era": "lunar",
+      "at": 13,
+      "title": "Śukra's curse on Yayāti",
+      "who": [
+        "yayati",
+        "shukracharya",
+        "devayani",
+        "sharmishtha"
+      ],
+      "story": "yayati-curse",
+      "summary": "Learning Yayāti fathered sons on Śarmiṣṭhā, Śukra curses him with old age.",
+      "sources": [
+        "MBh:Adi",
+        "BhP:9.18"
+      ]
+    },
+    {
+      "id": "l-yayati-puru",
+      "era": "lunar",
+      "at": 15,
+      "title": "Puru gives his youth",
+      "who": [
+        "yayati",
+        "puru",
+        "yadu",
+        "turvasu",
+        "druhyu",
+        "anu"
+      ],
+      "story": "yayati-youth",
+      "summary": "Only the youngest son Puru takes his father's old age; Yayāti later returns it and makes Puru heir. Yadu's line becomes the Yādavas.",
+      "sources": [
+        "MBh:Adi",
+        "BhP:9.18-19"
+      ]
+    },
+    {
+      "id": "l-shakuntala",
+      "era": "lunar",
+      "at": 30,
+      "title": "Duṣyanta and Śakuntalā",
+      "who": [
+        "dushyanta",
+        "shakuntala",
+        "bharata-emperor"
+      ],
+      "story": "shakuntala-ring",
+      "summary": "King Duṣyanta marries Śakuntalā in Kaṇva's hermitage; their son Bharata gives the land its name.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-karkotaka",
+      "era": "lunar",
+      "at": 45,
+      "title": "Karkoṭaka bites Nala",
+      "who": [
+        "karkotaka",
+        "nala",
+        "damayanti"
+      ],
+      "story": "nala-damayanti",
+      "summary": "Nala saves the serpent from fire; its bite changes his form so he can hide, and gives him a robe to regain it.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "l-kuru",
+      "era": "lunar",
+      "at": 50,
+      "title": "Kuru ploughs the field",
+      "who": [
+        "kuru"
+      ],
+      "place": "kurukshetra",
+      "summary": "King Kuru's austerities sanctify the field that will bear his name — Kurukṣetra.",
+      "sources": [
+        "MBh:Shalya"
+      ]
+    },
+    {
+      "id": "l-shakuntala-born",
+      "era": "lunar",
+      "at": 54,
+      "title": "Śakuntalā, child of the birds",
+      "who": [
+        "shakuntala",
+        "vishvamitra",
+        "menaka"
+      ],
+      "story": "vishvamitra-menaka",
+      "summary": "Born of Menakā and Viśvāmitra and left by a river, the infant is sheltered by birds (śakunta) until the sage Kaṇva finds her and names her Śakuntalā.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-bharata-born",
+      "era": "lunar",
+      "at": 58,
+      "title": "Bharata, the boy who counted lions' teeth",
+      "who": [
+        "bharata-emperor",
+        "shakuntala",
+        "dushyanta"
+      ],
+      "story": "shakuntala-ring",
+      "summary": "Born in Kaṇva's hermitage, Śakuntalā's son plays with lion cubs; brought to court, he is acknowledged by Duṣyanta and becomes Bharata, the emperor India is named for.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-vasus",
+      "era": "lunar",
+      "at": 70,
+      "title": "The Vasus are cursed to be born",
+      "who": [
+        "vasus",
+        "vasishtha",
+        "ganga",
+        "shantanu"
+      ],
+      "story": "vasu-curse",
+      "summary": "For stealing Vasiṣṭha's cow the eight Vasus must be born as men; Gaṅgā agrees to be their mother.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-shantanu-ganga",
+      "era": "lunar",
+      "at": 75,
+      "title": "Śantanu and Gaṅgā",
+      "who": [
+        "shantanu",
+        "ganga",
+        "bhishma"
+      ],
+      "place": "hastinapura",
+      "summary": "Gaṅgā drowns seven newborn sons, freeing the Vasus; Śantanu stops her at the eighth, Devavrata, and she leaves.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-satyavati",
+      "era": "lunar",
+      "at": 80,
+      "title": "Satyavatī, the ferry-girl",
+      "who": [
+        "satyavati",
+        "parashara",
+        "vyasa"
+      ],
+      "summary": "The sage Parāśara fathers Vyāsa on Satyavatī, born of a fish, on an island in the Yamunā.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-bhishma-vow",
+      "era": "mahabharata",
+      "at": 1,
+      "title": "Devavrata's terrible vow",
+      "who": [
+        "bhishma",
+        "shantanu",
+        "satyavati"
+      ],
+      "place": "hastinapura",
+      "summary": "So his father may marry Satyavatī, Devavrata renounces the throne and marriage for life, and is named Bhīṣma.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-bhishma-born",
+      "era": "mahabharata",
+      "at": 2,
+      "title": "Bhīṣma born, Gaṅgā's eighth son",
+      "who": [
+        "bhishma",
+        "ganga",
+        "shantanu",
+        "vasus"
+      ],
+      "story": "vasu-curse",
+      "summary": "Gaṅgā drowns seven newborns — the cursed Vasus, set free at once. Śāntanu stops her at the eighth; she leaves, and the child Devavrata, later Bhīṣma, stays to live out the curse.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-amba",
+      "era": "mahabharata",
+      "at": 3,
+      "title": "Ambā's abduction",
+      "who": [
+        "amba",
+        "bhishma",
+        "shikhandi",
+        "parashurama"
+      ],
+      "place": "hastinapura",
+      "story": "amba-shikhandi",
+      "summary": "Bhīṣma seizes the three Kāśī princesses; rejected by all, Ambā vows his death and is reborn as Śikhaṇḍī.",
+      "sources": [
+        "MBh:Adi",
+        "MBh:Udyoga"
+      ]
+    },
+    {
+      "id": "m-vyasa-born",
+      "era": "mahabharata",
+      "at": 4,
+      "title": "Vyāsa born on an island",
+      "who": [
+        "vyasa",
+        "satyavati",
+        "parashara"
+      ],
+      "summary": "The sage Parāśara meets the ferry-maiden Satyavatī on the Yamunā; their son is born on a river island — Kṛṣṇa Dvaipāyana, Vyāsa — and goes at once to the forest.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-drona-born",
+      "era": "mahabharata",
+      "at": 5,
+      "title": "Droṇa, born in a vessel",
+      "who": [
+        "drona",
+        "bharadvaja"
+      ],
+      "summary": "Seeing the apsaras Ghṛtācī, the sage Bharadvāja lets fall his seed, which he keeps in a vessel (droṇa); from it is born Droṇa, the future teacher of the princes.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-niyoga",
+      "era": "mahabharata",
+      "at": 5,
+      "title": "Vyāsa's three sons",
+      "who": [
+        "vyasa",
+        "satyavati",
+        "dhritarashtra",
+        "pandu",
+        "vidura"
+      ],
+      "place": "hastinapura",
+      "summary": "At his mother's call Vyāsa fathers blind Dhṛtarāṣṭra, pale Pāṇḍu, and Vidura on a maid.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-karna-birth",
+      "era": "mahabharata",
+      "at": 6,
+      "title": "Kuntī's secret son",
+      "who": [
+        "karna",
+        "kunti",
+        "surya",
+        "durvasa"
+      ],
+      "summary": "Testing Durvāsas's mantra, the girl Kuntī calls the Sun and bears Karṇa, born with armour and earrings; she sets him adrift.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-birth",
+      "era": "mahabharata",
+      "at": 6,
+      "title": "Kṛṣṇa born in Kaṁsa's prison",
+      "who": [
+        "krishna",
+        "devaki",
+        "vasudeva",
+        "kamsa",
+        "nanda",
+        "yashoda"
+      ],
+      "place": "mathura",
+      "summary": "At midnight Kṛṣṇa is born as the eighth child; Vasudeva carries him across the Yamunā to Nanda's house in Gokula.",
+      "sources": [
+        "BhP:10.3",
+        "HV:47"
+      ]
+    },
+    {
+      "id": "k-damodara",
+      "era": "mahabharata",
+      "at": 7,
+      "title": "Bound with a rope",
+      "who": [
+        "krishna",
+        "yashoda"
+      ],
+      "place": "gokul",
+      "summary": "Yaśodā ties the butter-thief to a mortar; every rope falls two fingers short until he lets himself be bound.",
+      "sources": [
+        "BhP:10.9-10"
+      ]
+    },
+    {
+      "id": "k-universe-mouth",
+      "era": "mahabharata",
+      "at": 7,
+      "title": "The universe in his mouth",
+      "who": [
+        "krishna",
+        "yashoda",
+        "balarama"
+      ],
+      "place": "gokul",
+      "summary": "Told he ate earth, Yaśodā looks in the child's mouth and sees the whole universe, and Vraja in it.",
+      "sources": [
+        "BhP:10.8"
+      ]
+    },
+    {
+      "id": "k-putana",
+      "era": "mahabharata",
+      "at": 7,
+      "title": "Pūtanā",
+      "who": [
+        "putana",
+        "krishna",
+        "kamsa",
+        "yashoda"
+      ],
+      "place": "gokul",
+      "summary": "Sent by Kaṁsa, the demoness Pūtanā nurses the infant with poison and is sucked to death.",
+      "sources": [
+        "BhP:10.6"
+      ]
+    },
+    {
+      "id": "k-kaliya",
+      "era": "mahabharata",
+      "at": 7,
+      "title": "Dancing on Kāliya",
+      "who": [
+        "krishna",
+        "kaliya",
+        "balarama"
+      ],
+      "place": "vrindavan",
+      "story": "kaliya-mardana",
+      "summary": "Kṛṣṇa subdues the serpent poisoning the Yamunā, dancing on his hoods, and sends him to the sea.",
+      "sources": [
+        "BhP:10.16"
+      ]
+    },
+    {
+      "id": "k-brahma-calves",
+      "era": "mahabharata",
+      "at": 8,
+      "title": "Brahmā hides the calves",
+      "who": [
+        "brahma",
+        "krishna"
+      ],
+      "place": "vrindavan",
+      "summary": "Brahmā steals the calves and cowherd boys for a year; Kṛṣṇa becomes all of them, and Brahmā bows and praises him.",
+      "sources": [
+        "BhP:10.13-14"
+      ]
+    },
+    {
+      "id": "k-govardhana",
+      "era": "mahabharata",
+      "at": 8,
+      "title": "Lifting Govardhana",
+      "who": [
+        "krishna",
+        "indra",
+        "nanda",
+        "yashoda"
+      ],
+      "place": "govardhan",
+      "story": "govardhana-lila",
+      "summary": "Kṛṣṇa turns Vraja's worship from Indra to the hill; when Indra sends the storm he holds Govardhana up for seven days.",
+      "sources": [
+        "BhP:10.24-25"
+      ]
+    },
+    {
+      "id": "m-pandava-birth",
+      "era": "mahabharata",
+      "at": 8,
+      "title": "The Pāṇḍavas born",
+      "who": [
+        "pandu",
+        "kunti",
+        "yudhishthira",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva",
+        "yama",
+        "vayu",
+        "indra",
+        "ashvins"
+      ],
+      "summary": "Cursed not to touch his wives, Pāṇḍu has Kuntī and Mādrī call on Dharma, Vāyu, Indra and the Aśvins for five sons.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-kaurava-birth",
+      "era": "mahabharata",
+      "at": 8,
+      "title": "A hundred sons of Gāndhārī",
+      "who": [
+        "gandhari",
+        "dhritarashtra",
+        "duryodhana",
+        "dushasana",
+        "vyasa"
+      ],
+      "place": "hastinapura",
+      "summary": "Gāndhārī's two-year pregnancy yields a mass of flesh that Vyāsa divides into a hundred pots; Duryodhana is born first, with ill omens.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-gitagovinda",
+      "era": "mahabharata",
+      "at": 9,
+      "title": "Rādhā and Kṛṣṇa",
+      "who": [
+        "radha",
+        "krishna"
+      ],
+      "place": "vrindavan",
+      "summary": "Jayadeva's song tells of Rādhā's separation from Kṛṣṇa in the spring groves and their reunion.",
+      "sources": [
+        "GG:1"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-rasa",
+      "era": "mahabharata",
+      "at": 9,
+      "title": "The rāsa dance",
+      "who": [
+        "krishna",
+        "radha"
+      ],
+      "place": "vrindavan",
+      "story": "rasa-lila",
+      "summary": "On an autumn night the gopīs leave everything to dance with Kṛṣṇa by the Yamunā.",
+      "sources": [
+        "BhP:10.29-33"
+      ]
+    },
+    {
+      "id": "m-pandu-death",
+      "era": "mahabharata",
+      "at": 9,
+      "title": "Pāṇḍu's death",
+      "who": [
+        "pandu",
+        "kunti"
+      ],
+      "summary": "Pāṇḍu dies embracing Mādrī, who follows him into the pyre; Kuntī brings the five boys to Hastināpura.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-akrura",
+      "era": "mahabharata",
+      "at": 10,
+      "title": "Akrūra takes him to Mathurā",
+      "who": [
+        "akrura",
+        "krishna",
+        "balarama",
+        "kamsa"
+      ],
+      "place": "vrindavan",
+      "summary": "Kaṁsa's messenger Akrūra drives the brothers to Mathurā; Vraja grieves.",
+      "sources": [
+        "BhP:10.39"
+      ]
+    },
+    {
+      "id": "m-poison",
+      "era": "mahabharata",
+      "at": 10,
+      "title": "Bhīma poisoned",
+      "who": [
+        "bhima",
+        "duryodhana",
+        "vasuki"
+      ],
+      "place": "hastinapura",
+      "summary": "Duryodhana poisons Bhīma and throws him in the river; the nāgas revive him with a draught that gives him great strength.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-kamsa",
+      "era": "mahabharata",
+      "at": 11,
+      "title": "Kaṁsa slain",
+      "who": [
+        "krishna",
+        "kamsa",
+        "balarama",
+        "ugrasena",
+        "devaki",
+        "vasudeva"
+      ],
+      "place": "mathura",
+      "summary": "In the wrestling arena Kṛṣṇa kills Kaṁsa, frees his parents and restores Ugrasena.",
+      "sources": [
+        "BhP:10.44"
+      ]
+    },
+    {
+      "id": "k-sandipani",
+      "era": "mahabharata",
+      "at": 12,
+      "title": "At Sāndīpani's school",
+      "who": [
+        "krishna",
+        "balarama"
+      ],
+      "summary": "The brothers learn all the arts in sixty-four days, and as teacher's fee bring back their guru's dead son from Yama's realm.",
+      "sources": [
+        "BhP:10.45"
+      ]
+    },
+    {
+      "id": "m-drona",
+      "era": "mahabharata",
+      "at": 12,
+      "title": "Droṇa becomes guru",
+      "who": [
+        "drona",
+        "bhishma",
+        "arjuna",
+        "yudhishthira",
+        "duryodhana",
+        "karna",
+        "ashwatthama",
+        "kripa"
+      ],
+      "place": "hastinapura",
+      "summary": "Shamed by his old friend Drupada, Droṇa takes service teaching the princes; Arjuna becomes his finest pupil.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-yajnasena",
+      "era": "mahabharata",
+      "at": 13,
+      "title": "Draupadī and Dhṛṣṭadyumna from the fire",
+      "who": [
+        "draupadi",
+        "dhrishtadyumna",
+        "drupada",
+        "drona"
+      ],
+      "summary": "Seeking a son to kill Droṇa, Drupada holds a sacrifice: from the fire rises Dhṛṣṭadyumna in armour, and from the altar Draupadī, dark and radiant, 'born to change the age'.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-ekalavya",
+      "era": "mahabharata",
+      "at": 13,
+      "title": "Ekalavya's thumb",
+      "who": [
+        "ekalavya",
+        "drona",
+        "arjuna"
+      ],
+      "story": "ekalavya-dakshina",
+      "summary": "The tribal boy who learned archery before Droṇa's image gives his right thumb as the teacher's fee.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-shikhandi-born",
+      "era": "mahabharata",
+      "at": 14,
+      "title": "Śikhaṇḍī, born a daughter",
+      "who": [
+        "shikhandi",
+        "drupada",
+        "amba",
+        "shiva"
+      ],
+      "story": "amba-shikhandi",
+      "summary": "Śiva promises Drupada a child who will be a man; a daughter is born and raised as a son — Ambā reborn, who later gains manhood from a yakṣa.",
+      "sources": [
+        "MBh:Udyoga"
+      ]
+    },
+    {
+      "id": "m-tournament",
+      "era": "mahabharata",
+      "at": 14,
+      "title": "Karṇa enters the arena",
+      "who": [
+        "karna",
+        "arjuna",
+        "duryodhana",
+        "kunti",
+        "drona",
+        "kripa"
+      ],
+      "place": "hastinapura",
+      "summary": "Mocked as a charioteer's son, Karṇa is crowned king of Aṅga by Duryodhana — the start of their bond.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-drupada",
+      "era": "mahabharata",
+      "at": 15,
+      "title": "Drupada captured",
+      "who": [
+        "arjuna",
+        "drupada",
+        "drona"
+      ],
+      "summary": "As Droṇa's fee, Arjuna takes Drupada captive; Drupada performs a rite for a son to kill Droṇa — Dhṛṣṭadyumna and Draupadī rise from the fire.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-lac",
+      "era": "mahabharata",
+      "at": 16,
+      "title": "The house of lac",
+      "who": [
+        "yudhishthira",
+        "bhima",
+        "kunti",
+        "vidura",
+        "duryodhana"
+      ],
+      "summary": "Warned by Vidura, the Pāṇḍavas escape through a tunnel when Duryodhana's flammable palace is set alight.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-ghatotkacha-born",
+      "era": "mahabharata",
+      "at": 17,
+      "title": "Ghaṭotkaca born to Hiḍimbī",
+      "who": [
+        "ghatotkacha",
+        "bhima",
+        "hidimbi"
+      ],
+      "summary": "In the forest Bhīma kills the rākṣasa Hiḍimba and weds his sister Hiḍimbī; their son, bald as a pot (ghaṭa), grows to manhood at once and promises to come whenever called.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "m-hidimba",
+      "era": "mahabharata",
+      "at": 17,
+      "title": "Hiḍimbā and Ghaṭotkaca",
+      "who": [
+        "bhima",
+        "hidimbi",
+        "ghatotkacha"
+      ],
+      "summary": "In the forest Bhīma kills the rākṣasa Hiḍimba and marries his sister; their son is Ghaṭotkaca.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-dvaraka",
+      "era": "mahabharata",
+      "at": 17,
+      "title": "The city in the sea",
+      "who": [
+        "krishna",
+        "jarasandha",
+        "balarama"
+      ],
+      "place": "dvaraka",
+      "summary": "After Jarāsandha's repeated sieges of Mathurā, Kṛṣṇa moves the Yādavas to Dvārakā, built in the ocean.",
+      "sources": [
+        "BhP:10.50",
+        "HV:1"
+      ]
+    },
+    {
+      "id": "k-rukmini",
+      "era": "mahabharata",
+      "at": 18,
+      "title": "Rukmiṇī carried off",
+      "who": [
+        "krishna",
+        "rukmini",
+        "rukmi",
+        "shishupala",
+        "balarama"
+      ],
+      "place": "dvaraka",
+      "story": "rukmini-harana",
+      "summary": "At her letter's plea Kṛṣṇa takes Rukmiṇī from her own wedding to Śiśupāla and defeats her brother Rukmī.",
+      "sources": [
+        "BhP:10.52-54"
+      ]
+    },
+    {
+      "id": "m-chitraratha",
+      "era": "mahabharata",
+      "at": 18,
+      "title": "The gandharva at the river",
+      "who": [
+        "arjuna",
+        "chitraratha"
+      ],
+      "summary": "The gandharva Citraratha blocks the night crossing; Arjuna defeats him, and they become friends — he advises the brothers to take a priest.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-balarama-born",
+      "era": "mahabharata",
+      "at": 19,
+      "title": "Balarāma carried to another womb",
+      "who": [
+        "balarama",
+        "devaki",
+        "rohini",
+        "vishnu"
+      ],
+      "place": "mathura",
+      "summary": "To save him from Kaṁsa, Viṣṇu has Devakī's seventh child drawn from her womb into Rohiṇī's at Gokula — so he is called Saṅkarṣaṇa, 'the one drawn away'.",
+      "sources": [
+        "BhP:10.2"
+      ]
+    },
+    {
+      "id": "m-svayamvara",
+      "era": "mahabharata",
+      "at": 19,
+      "title": "Draupadī's svayaṁvara",
+      "who": [
+        "draupadi",
+        "arjuna",
+        "drupada",
+        "karna",
+        "krishna",
+        "dhrishtadyumna"
+      ],
+      "summary": "Disguised as a brahmin, Arjuna hits the revolving target and wins Draupadī, who becomes wife to all five brothers.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-yamuna-drag",
+      "era": "mahabharata",
+      "at": 20,
+      "title": "Balarāma drags the Yamunā",
+      "who": [
+        "balarama",
+        "yamuna"
+      ],
+      "place": "vrindavan",
+      "summary": "When the river will not come to him, Balarāma pulls her with his plough, and she submits.",
+      "sources": [
+        "BhP:10.65"
+      ]
+    },
+    {
+      "id": "m-indraprastha",
+      "era": "mahabharata",
+      "at": 21,
+      "title": "Indraprastha",
+      "who": [
+        "yudhishthira",
+        "arjuna",
+        "krishna",
+        "dhritarashtra",
+        "mayasura"
+      ],
+      "place": "indraprastha",
+      "summary": "Given the wild Khāṇḍava tract, the Pāṇḍavas build Indraprastha; Maya builds the hall of illusions.",
+      "sources": [
+        "MBh:Adi",
+        "MBh:Sabha"
+      ]
+    },
+    {
+      "id": "k-pradyumna",
+      "era": "mahabharata",
+      "at": 21,
+      "title": "Pradyumna and Śambara",
+      "who": [
+        "pradyumna",
+        "rati",
+        "kama"
+      ],
+      "summary": "Kāma reborn as Kṛṣṇa's son is stolen at birth by Śambara; raised by Rati in disguise, he kills Śambara and returns with her to Dvārakā.",
+      "sources": [
+        "BhP:10.55"
+      ]
+    },
+    {
+      "id": "k-syamantaka",
+      "era": "mahabharata",
+      "at": 22,
+      "title": "The Syamantaka jewel",
+      "who": [
+        "krishna",
+        "satrajit",
+        "jambavan",
+        "jambavati",
+        "satyabhama"
+      ],
+      "place": "dvaraka",
+      "story": "syamantaka",
+      "summary": "Cleared of stealing the jewel after fighting Jāmbavān, Kṛṣṇa marries Jāmbavatī and Satyabhāmā.",
+      "sources": [
+        "BhP:10.56-57"
+      ]
+    },
+    {
+      "id": "m-subhadra",
+      "era": "mahabharata",
+      "at": 23,
+      "title": "Arjuna and Subhadrā",
+      "who": [
+        "arjuna",
+        "subhadra",
+        "krishna",
+        "balarama"
+      ],
+      "place": "dvaraka",
+      "summary": "With Kṛṣṇa's help Arjuna elopes with Subhadrā; their son is Abhimanyu.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-queens",
+      "era": "mahabharata",
+      "at": 23,
+      "title": "The eight principal queens",
+      "who": [
+        "krishna",
+        "kalindi",
+        "mitravinda",
+        "nagnajiti",
+        "bhadra",
+        "lakshmana-queen",
+        "rukmini",
+        "satyabhama",
+        "jambavati"
+      ],
+      "place": "dvaraka",
+      "story": "nagnajiti-bulls",
+      "summary": "Kālindī won by penance, Mitravindā at a svayaṁvara, Nāgnajitī by taming seven bulls, Bhadrā and Lakṣmaṇā — the queens later tell Draupadī how each came to him.",
+      "sources": [
+        "BhP:10.58",
+        "BhP:10.83"
+      ]
+    },
+    {
+      "id": "m-khandava",
+      "era": "mahabharata",
+      "at": 24,
+      "title": "Burning the Khāṇḍava forest",
+      "who": [
+        "arjuna",
+        "krishna",
+        "agni",
+        "indra",
+        "mayasura"
+      ],
+      "place": "indraprastha",
+      "summary": "Arjuna and Kṛṣṇa feed the forest to Agni and hold off Indra; Arjuna receives the Gāṇḍīva bow.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-naraka",
+      "era": "mahabharata",
+      "at": 25,
+      "title": "Naraka slain",
+      "who": [
+        "krishna",
+        "satyabhama",
+        "narakasura",
+        "garuda"
+      ],
+      "summary": "Riding Garuḍa with Satyabhāmā, Kṛṣṇa kills Naraka and frees sixteen thousand captive princesses.",
+      "sources": [
+        "BhP:10.59"
+      ]
+    },
+    {
+      "id": "m-jarasandha",
+      "era": "mahabharata",
+      "at": 26,
+      "title": "Jarāsandha's end",
+      "who": [
+        "bhima",
+        "jarasandha",
+        "krishna",
+        "arjuna"
+      ],
+      "summary": "Kṛṣṇa takes Bhīma and Arjuna to Magadha; Bhīma tears Jarāsandha in two.",
+      "sources": [
+        "MBh:Sabha",
+        "BhP:10.72"
+      ]
+    },
+    {
+      "id": "m-rajasuya",
+      "era": "mahabharata",
+      "at": 27,
+      "title": "The Rājasūya; Śiśupāla slain",
+      "who": [
+        "yudhishthira",
+        "krishna",
+        "shishupala",
+        "bhishma"
+      ],
+      "place": "indraprastha",
+      "summary": "Kṛṣṇa is honoured first; Śiśupāla insults him past the hundred offences Kṛṣṇa had promised to forgive and is beheaded by the discus.",
+      "sources": [
+        "MBh:Sabha",
+        "BhP:10.74"
+      ]
+    },
+    {
+      "id": "m-dice",
+      "era": "mahabharata",
+      "at": 28,
+      "title": "The dice game",
+      "who": [
+        "yudhishthira",
+        "shakuni",
+        "duryodhana",
+        "dhritarashtra",
+        "vidura",
+        "bhishma"
+      ],
+      "place": "hastinapura",
+      "story": "game-of-dice",
+      "summary": "With Śakuni casting, Yudhiṣṭhira loses his kingdom, brothers, himself and Draupadī.",
+      "sources": [
+        "MBh:Sabha"
+      ]
+    },
+    {
+      "id": "m-vastraharana",
+      "era": "mahabharata",
+      "at": 29,
+      "title": "Draupadī in the hall",
+      "who": [
+        "draupadi",
+        "dushasana",
+        "duryodhana",
+        "karna",
+        "bhima",
+        "bhishma",
+        "krishna"
+      ],
+      "place": "hastinapura",
+      "story": "draupadi-vastraharana",
+      "summary": "Dragged into the assembly, Draupadī asks her question no one can answer; her garment does not end. Bhīma vows to drink Duḥśāsana's blood.",
+      "sources": [
+        "MBh:Sabha"
+      ]
+    },
+    {
+      "id": "m-exile",
+      "era": "mahabharata",
+      "at": 31,
+      "title": "Twelve years in the forest",
+      "who": [
+        "yudhishthira",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva",
+        "draupadi"
+      ],
+      "summary": "In the second game the Pāṇḍavas lose again: twelve years' exile and a thirteenth in hiding.",
+      "sources": [
+        "MBh:Sabha",
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "m-akshaya",
+      "era": "mahabharata",
+      "at": 33,
+      "title": "The inexhaustible vessel",
+      "who": [
+        "yudhishthira",
+        "draupadi",
+        "surya"
+      ],
+      "summary": "Yudhiṣṭhira's hymn to the Sun brings a vessel that feeds all their guests each day.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "m-kirata",
+      "era": "mahabharata",
+      "at": 37,
+      "title": "Arjuna fights the hunter",
+      "who": [
+        "arjuna",
+        "shiva",
+        "kirata",
+        "indra"
+      ],
+      "place": "himavan",
+      "story": "kiratarjuniya",
+      "summary": "Śiva as a hunter fights Arjuna to a standstill and gives him the Pāśupata weapon; Arjuna then visits Indra's heaven.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "m-hanuman-bhima",
+      "era": "mahabharata",
+      "at": 39,
+      "title": "Bhīma meets Hanumān",
+      "who": [
+        "bhima",
+        "hanuman",
+        "draupadi"
+      ],
+      "summary": "Seeking a saugandhika flower, Bhīma cannot move an old monkey's tail — his brother Hanumān, who shows his giant form.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "k-dantavakra",
+      "era": "mahabharata",
+      "at": 41,
+      "title": "Dantavakra slain",
+      "who": [
+        "krishna",
+        "dantavakra",
+        "jaya",
+        "vijaya"
+      ],
+      "place": "dvaraka",
+      "summary": "Avenging Śiśupāla, Dantavakra attacks and dies by Kṛṣṇa's mace — the last of Jaya and Vijaya's three enemy-births.",
+      "sources": [
+        "BhP:10.78"
+      ]
+    },
+    {
+      "id": "m-yaksha",
+      "era": "mahabharata",
+      "at": 42,
+      "title": "The yakṣa's questions",
+      "who": [
+        "yudhishthira",
+        "yama",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva"
+      ],
+      "summary": "At the poisoned lake Yudhiṣṭhira answers the yakṣa's riddles; the yakṣa, Dharma (Yama) himself, revives his brothers.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "k-dvivida",
+      "era": "mahabharata",
+      "at": 42,
+      "title": "Balarāma and Dvivida",
+      "who": [
+        "balarama",
+        "dvivida"
+      ],
+      "summary": "The vānara Dvivida, Naraka's friend, harasses the land and mocks Balarāma, who kills him.",
+      "sources": [
+        "BhP:10.67"
+      ]
+    },
+    {
+      "id": "m-karna-armour",
+      "era": "mahabharata",
+      "at": 43,
+      "title": "Karṇa gives away his armour",
+      "who": [
+        "karna",
+        "indra",
+        "surya"
+      ],
+      "summary": "Though warned by the Sun, Karṇa gives his natural armour and earrings to Indra disguised as a brahmin.",
+      "sources": [
+        "MBh:Vana"
+      ]
+    },
+    {
+      "id": "m-virata",
+      "era": "mahabharata",
+      "at": 46,
+      "title": "The year in hiding",
+      "who": [
+        "yudhishthira",
+        "bhima",
+        "arjuna",
+        "draupadi",
+        "nakula",
+        "sahadeva"
+      ],
+      "summary": "Disguised at Virāṭa's court, Bhīma kills Kīcaka and Arjuna as the eunuch Bṛhannalā routs the Kauravas.",
+      "sources": [
+        "MBh:Virata"
+      ]
+    },
+    {
+      "id": "m-abhimanyu-wed",
+      "era": "mahabharata",
+      "at": 48,
+      "title": "Abhimanyu weds Uttarā",
+      "who": [
+        "abhimanyu",
+        "arjuna",
+        "krishna",
+        "subhadra"
+      ],
+      "summary": "The year done, the Pāṇḍavas reveal themselves and Abhimanyu marries Virāṭa's daughter.",
+      "sources": [
+        "MBh:Virata"
+      ]
+    },
+    {
+      "id": "m-embassy",
+      "era": "mahabharata",
+      "at": 51,
+      "title": "Kṛṣṇa's peace mission",
+      "who": [
+        "krishna",
+        "duryodhana",
+        "dhritarashtra",
+        "vidura",
+        "bhishma",
+        "drona",
+        "kunti"
+      ],
+      "place": "hastinapura",
+      "summary": "Kṛṣṇa asks for five villages; Duryodhana tries to seize him and Kṛṣṇa shows his universal form.",
+      "sources": [
+        "MBh:Udyoga"
+      ]
+    },
+    {
+      "id": "m-karna-truth",
+      "era": "mahabharata",
+      "at": 52,
+      "title": "Karṇa learns who he is",
+      "who": [
+        "karna",
+        "krishna",
+        "kunti"
+      ],
+      "summary": "Kṛṣṇa and then Kuntī tell Karṇa he is the eldest Pāṇḍava; he stays loyal to Duryodhana but promises to spare four brothers.",
+      "sources": [
+        "MBh:Udyoga"
+      ]
+    },
+    {
+      "id": "m-choice",
+      "era": "mahabharata",
+      "at": 53,
+      "title": "Arjuna chooses Kṛṣṇa",
+      "who": [
+        "arjuna",
+        "duryodhana",
+        "krishna",
+        "balarama"
+      ],
+      "place": "dvaraka",
+      "summary": "Arjuna chooses the unarmed Kṛṣṇa as charioteer; Duryodhana takes the Nārāyaṇī army. Balarāma goes on pilgrimage.",
+      "sources": [
+        "MBh:Udyoga"
+      ]
+    },
+    {
+      "id": "m-gita",
+      "era": "mahabharata",
+      "at": 56,
+      "title": "The Bhagavad Gītā",
+      "who": [
+        "krishna",
+        "arjuna",
+        "sanjaya",
+        "dhritarashtra"
+      ],
+      "place": "kurukshetra",
+      "story": "gita-upadesha",
+      "summary": "Between the armies Arjuna lays down his bow; Kṛṣṇa teaches him and shows the universal form. Sañjaya narrates it to the blind king.",
+      "sources": [
+        "MBh:Bhishma",
+        "BG:1",
+        "BG:11"
+      ]
+    },
+    {
+      "id": "m-bhishma-fall",
+      "era": "mahabharata",
+      "at": 60,
+      "title": "Bhīṣma falls",
+      "who": [
+        "bhishma",
+        "arjuna",
+        "shikhandi",
+        "yudhishthira"
+      ],
+      "place": "kurukshetra",
+      "summary": "On the tenth day, shielded by Śikhaṇḍī, Arjuna fills Bhīṣma with arrows; he lies on the arrow-bed awaiting the solstice.",
+      "sources": [
+        "MBh:Bhishma"
+      ]
+    },
+    {
+      "id": "m-chakravyuha",
+      "era": "mahabharata",
+      "at": 68,
+      "title": "Abhimanyu in the wheel",
+      "who": [
+        "abhimanyu",
+        "drona",
+        "jayadratha",
+        "karna",
+        "duryodhana"
+      ],
+      "place": "kurukshetra",
+      "story": "abhimanyu-chakravyuha",
+      "summary": "Abhimanyu breaks into the wheel formation but cannot get out, and is killed by many warriors together.",
+      "sources": [
+        "MBh:Drona"
+      ]
+    },
+    {
+      "id": "m-jayadratha",
+      "era": "mahabharata",
+      "at": 70,
+      "title": "Jayadratha by sunset",
+      "who": [
+        "arjuna",
+        "jayadratha",
+        "krishna"
+      ],
+      "place": "kurukshetra",
+      "summary": "Arjuna vows to kill Jayadratha by sunset or die; Kṛṣṇa darkens the sky and Arjuna strikes.",
+      "sources": [
+        "MBh:Drona"
+      ]
+    },
+    {
+      "id": "m-ghatotkacha",
+      "era": "mahabharata",
+      "at": 71,
+      "title": "Ghaṭotkaca's night",
+      "who": [
+        "ghatotkacha",
+        "karna"
+      ],
+      "place": "kurukshetra",
+      "summary": "To stop the rākṣasa's night slaughter, Karṇa spends Indra's never-failing spear meant for Arjuna.",
+      "sources": [
+        "MBh:Drona"
+      ]
+    },
+    {
+      "id": "m-satyaki",
+      "era": "mahabharata",
+      "at": 71,
+      "title": "Sātyaki and Bhūriśravas",
+      "who": [
+        "satyaki",
+        "arjuna"
+      ],
+      "place": "kurukshetra",
+      "summary": "As Bhūriśravas is about to behead the fallen Sātyaki, Arjuna cuts off his arm; Sātyaki then kills him as he sits in prayer.",
+      "sources": [
+        "MBh:Drona"
+      ]
+    },
+    {
+      "id": "m-drona-fall",
+      "era": "mahabharata",
+      "at": 72,
+      "title": "\"Aśvatthāmā is dead\"",
+      "who": [
+        "drona",
+        "yudhishthira",
+        "bhima",
+        "dhrishtadyumna",
+        "ashwatthama"
+      ],
+      "place": "kurukshetra",
+      "summary": "Bhīma kills an elephant named Aśvatthāmā; Yudhiṣṭhira's half-truth makes Droṇa lay down arms, and Dhṛṣṭadyumna beheads him.",
+      "sources": [
+        "MBh:Drona"
+      ]
+    },
+    {
+      "id": "m-dushasana",
+      "era": "mahabharata",
+      "at": 74,
+      "title": "Bhīma keeps his vow",
+      "who": [
+        "bhima",
+        "dushasana"
+      ],
+      "place": "kurukshetra",
+      "summary": "Bhīma kills Duḥśāsana and drinks his blood, as sworn in the dice hall.",
+      "sources": [
+        "MBh:Karna"
+      ]
+    },
+    {
+      "id": "m-karna-fall",
+      "era": "mahabharata",
+      "at": 75,
+      "title": "Karṇa falls",
+      "who": [
+        "karna",
+        "arjuna",
+        "shalya",
+        "krishna"
+      ],
+      "place": "kurukshetra",
+      "summary": "Karṇa's chariot wheel sinks and his learning fails him; at Kṛṣṇa's urging Arjuna kills him.",
+      "sources": [
+        "MBh:Karna"
+      ]
+    },
+    {
+      "id": "m-shalya",
+      "era": "mahabharata",
+      "at": 77,
+      "title": "Śalya and Śakuni",
+      "who": [
+        "yudhishthira",
+        "shalya",
+        "sahadeva",
+        "shakuni"
+      ],
+      "place": "kurukshetra",
+      "summary": "On the last day Yudhiṣṭhira kills Śalya and Sahadeva kills Śakuni.",
+      "sources": [
+        "MBh:Shalya"
+      ]
+    },
+    {
+      "id": "m-duryodhana",
+      "era": "mahabharata",
+      "at": 78,
+      "title": "The mace duel",
+      "who": [
+        "bhima",
+        "duryodhana",
+        "balarama",
+        "krishna"
+      ],
+      "place": "kurukshetra",
+      "summary": "Bhīma breaks Duryodhana's thighs; Balarāma rages at the foul blow.",
+      "sources": [
+        "MBh:Shalya"
+      ]
+    },
+    {
+      "id": "m-sauptika",
+      "era": "mahabharata",
+      "at": 80,
+      "title": "The night raid",
+      "who": [
+        "ashwatthama",
+        "kripa",
+        "dhrishtadyumna",
+        "draupadi"
+      ],
+      "place": "kurukshetra",
+      "summary": "Aśvatthāmā slaughters the sleeping camp, Dhṛṣṭadyumna and Draupadī's sons among them.",
+      "sources": [
+        "MBh:Sauptika"
+      ]
+    },
+    {
+      "id": "m-brahmastra",
+      "era": "mahabharata",
+      "at": 81,
+      "title": "Aśvatthāmā's curse",
+      "who": [
+        "ashwatthama",
+        "krishna",
+        "arjuna",
+        "vyasa",
+        "parikshit"
+      ],
+      "summary": "His weapon turned on the unborn Parīkṣit, Kṛṣṇa revives the child and curses Aśvatthāmā to wander for ages.",
+      "sources": [
+        "MBh:Sauptika",
+        "BhP:1.7-8"
+      ]
+    },
+    {
+      "id": "m-gandhari-curse",
+      "era": "mahabharata",
+      "at": 83,
+      "title": "Gāndhārī's curse",
+      "who": [
+        "gandhari",
+        "krishna",
+        "dhritarashtra"
+      ],
+      "place": "kurukshetra",
+      "summary": "Among the dead, Gāndhārī curses Kṛṣṇa: his own clan will perish in thirty-six years.",
+      "sources": [
+        "MBh:Stri"
+      ]
+    },
+    {
+      "id": "m-bhishma-teaching",
+      "era": "mahabharata",
+      "at": 86,
+      "title": "Bhīṣma's teaching and death",
+      "who": [
+        "bhishma",
+        "yudhishthira",
+        "krishna"
+      ],
+      "place": "kurukshetra",
+      "summary": "From the arrow-bed Bhīṣma teaches Yudhiṣṭhira dharma and the Viṣṇu Sahasranāma, then leaves his body at the solstice.",
+      "sources": [
+        "MBh:Shanti",
+        "MBh:Anushasana"
+      ]
+    },
+    {
+      "id": "m-ashvamedha",
+      "era": "mahabharata",
+      "at": 89,
+      "title": "The horse sacrifice",
+      "who": [
+        "yudhishthira",
+        "arjuna",
+        "babhruvahana"
+      ],
+      "place": "hastinapura",
+      "summary": "Following the horse, Arjuna is killed by his own son Babhruvāhana and revived by Ulūpī's gem.",
+      "sources": [
+        "MBh:Ashvamedhika"
+      ]
+    },
+    {
+      "id": "m-forest-end",
+      "era": "mahabharata",
+      "at": 92,
+      "title": "The elders go to the forest",
+      "who": [
+        "dhritarashtra",
+        "gandhari",
+        "kunti",
+        "vidura",
+        "sanjaya"
+      ],
+      "summary": "Vidura dies in yoga and enters Yudhiṣṭhira; Dhṛtarāṣṭra, Gāndhārī and Kuntī die in a forest fire.",
+      "sources": [
+        "MBh:Ashramavasika"
+      ]
+    },
+    {
+      "id": "k-parikshit-saved",
+      "era": "mahabharata",
+      "at": 93,
+      "title": "Parīkṣit saved in the womb",
+      "who": [
+        "parikshit",
+        "krishna",
+        "ashwatthama",
+        "abhimanyu"
+      ],
+      "place": "hastinapura",
+      "summary": "Aśvatthāmā's weapon burns the unborn child of Abhimanyu's widow; Kṛṣṇa enters the womb and shields him. Born still, the child revives at Kṛṣṇa's touch and searches every face for the one he saw — Parīkṣit, 'the tested'.",
+      "sources": [
+        "BhP:1.8",
+        "BhP:1.12",
+        "MBh:Sauptika"
+      ]
+    },
+    {
+      "id": "k-uddhava",
+      "era": "mahabharata",
+      "at": 94,
+      "title": "Kṛṣṇa's last teaching",
+      "who": [
+        "krishna",
+        "uddhava"
+      ],
+      "place": "dvaraka",
+      "summary": "Before leaving the world Kṛṣṇa teaches Uddhava — the Uddhava Gītā — and sends him to Badarī.",
+      "sources": [
+        "BhP:11.6-29"
+      ]
+    },
+    {
+      "id": "k-mausala",
+      "era": "mahabharata",
+      "at": 95,
+      "title": "The Yādavas destroy themselves",
+      "who": [
+        "krishna",
+        "balarama",
+        "samba",
+        "uddhava"
+      ],
+      "place": "dvaraka",
+      "summary": "Cursed by sages over Sāmba's prank, the drunken Yādavas kill one another with reeds turned to clubs.",
+      "sources": [
+        "MBh:Mausala",
+        "BhP:11.30"
+      ]
+    },
+    {
+      "id": "k-departure",
+      "era": "mahabharata",
+      "at": 96,
+      "title": "Kṛṣṇa leaves the world",
+      "who": [
+        "krishna",
+        "jara",
+        "balarama",
+        "shesha"
+      ],
+      "summary": "Balarāma leaves his body as a serpent; the hunter Jarā's arrow strikes Kṛṣṇa's foot and he returns to his abode.",
+      "sources": [
+        "MBh:Mausala",
+        "BhP:11.30-31"
+      ]
+    },
+    {
+      "id": "m-ganesha-scribe",
+      "era": "mahabharata",
+      "at": 98,
+      "title": "Gaṇeśa writes the epic",
+      "who": [
+        "ganesha",
+        "vyasa"
+      ],
+      "summary": "Vyāsa dictates the Mahābhārata; Gaṇeśa writes without pausing, on the condition that Vyāsa never stops — Vyāsa slows him with knotty verses.",
+      "sources": [
+        "MBh:Adi"
+      ],
+      "verify": true
+    },
+    {
+      "id": "m-narada-vyasa",
+      "era": "mahabharata",
+      "at": 99,
+      "title": "Nārada urges the Bhāgavata",
+      "who": [
+        "narada",
+        "vyasa",
+        "shukadeva"
+      ],
+      "summary": "Still unsatisfied after the epic, Vyāsa is told by Nārada to sing the Lord's own deeds; he composes the Bhāgavata and teaches it to Śuka.",
+      "sources": [
+        "BhP:1.4-7"
+      ]
+    },
+    {
+      "id": "m-ascent",
+      "era": "mahabharata",
+      "at": 99,
+      "title": "The last journey",
+      "who": [
+        "yudhishthira",
+        "draupadi",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva",
+        "parikshit"
+      ],
+      "place": "himavan",
+      "summary": "Crowning Parīkṣit, the brothers walk to the Himālaya; one by one they fall, and Yudhiṣṭhira reaches heaven with his dog.",
+      "sources": [
+        "MBh:Mahaprasthanika",
+        "MBh:Svargarohana"
+      ]
+    },
+    {
+      "id": "k-parikshit-kali",
+      "era": "kali",
+      "at": 5,
+      "title": "Parīkṣit meets Kali",
+      "who": [
+        "parikshit"
+      ],
+      "summary": "The new king catches Kali beating the bull of Dharma and confines him to gambling, drink, lust, slaughter and gold.",
+      "sources": [
+        "BhP:1.16-17"
+      ]
+    },
+    {
+      "id": "k-parikshit-curse",
+      "era": "kali",
+      "at": 8,
+      "title": "The serpent's curse",
+      "who": [
+        "parikshit",
+        "takshaka"
+      ],
+      "place": "hastinapura",
+      "summary": "For draping a dead snake on a silent sage, Parīkṣit is cursed to die by Takṣaka's bite in seven days.",
+      "sources": [
+        "BhP:1.18-19",
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-bhagavata",
+      "era": "kali",
+      "at": 10,
+      "title": "The Bhāgavata told",
+      "who": [
+        "shukadeva",
+        "parikshit",
+        "vyasa"
+      ],
+      "summary": "Fasting by the Gaṅgā, Parīkṣit hears the whole Bhāgavata from Śuka over seven days, then meets his end in peace.",
+      "sources": [
+        "BhP:1.19",
+        "BhP:12.6"
+      ]
+    },
+    {
+      "id": "k-venkatesha",
+      "era": "kali",
+      "at": 30,
+      "title": "The Lord on the seven hills",
+      "who": [
+        "venkateshwara",
+        "lakshmi",
+        "bhrigu"
+      ],
+      "place": "tirupati",
+      "summary": "After Bhṛgu's kick, Lakṣmī leaves Vaikuṇṭha; Viṣṇu follows to earth and stays on the Veṅkaṭa hill as Śrīnivāsa.",
+      "sources": [
+        "SkP:2"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-sarpa-satra",
+      "era": "kali",
+      "at": 40,
+      "title": "Janamejaya's snake sacrifice",
+      "who": [
+        "janamejaya",
+        "takshaka",
+        "astika",
+        "vyasa"
+      ],
+      "story": "sarpa-satra",
+      "summary": "Avenging his father, Janamejaya pours serpents into the fire; the boy Āstīka stops the rite, and the Mahābhārata is first recited there.",
+      "sources": [
+        "MBh:Adi"
+      ]
+    },
+    {
+      "id": "k-karaikkal",
+      "era": "kali",
+      "at": 44,
+      "title": "Kāraikkāl Ammaiyār climbs Kailāsa",
+      "who": [
+        "karaikkal-ammaiyar",
+        "shiva",
+        "parvati"
+      ],
+      "place": "kailasa",
+      "summary": "Leaving home after her husband fears her, she asks Śiva for a ghoul's body and climbs Kailāsa on her hands; Śiva calls her \"Mother\".",
+      "sources": [
+        "PPur:Karaikkal-Ammaiyar"
+      ]
+    },
+    {
+      "id": "k-poygai-trio",
+      "era": "kali",
+      "at": 45,
+      "title": "Three Āḻvārs in the dark",
+      "who": [
+        "poygai-alvar",
+        "bhutattalvar",
+        "peyalvar",
+        "vishnu"
+      ],
+      "summary": "Sheltering from rain in a tiny porch at Tirukkōvalūr, three saints feel a fourth press in among them — Viṣṇu — and sing the first antādis.",
+      "sources": [
+        "GPP:Mudhal-Alvars",
+        "DP:Iyarpa"
+      ]
+    },
+    {
+      "id": "k-nammalvar",
+      "era": "kali",
+      "at": 46,
+      "title": "Nammāḻvār under the tamarind",
+      "who": [
+        "nammalvar",
+        "madhurakavi"
+      ],
+      "summary": "Silent from birth, the child sits sixteen years in a tamarind hollow until Madhurakavi's question makes him speak; his songs become the Tiruvāymoḻi.",
+      "sources": [
+        "GPP:Nammalvar",
+        "DP:Tiruvaymoli"
+      ]
+    },
+    {
+      "id": "k-andal",
+      "era": "kali",
+      "at": 47,
+      "title": "Āṇḍāḷ weds Raṅganātha",
+      "who": [
+        "andal",
+        "periyalvar",
+        "ranganatha"
+      ],
+      "place": "srirangam",
+      "summary": "Periyāḻvār's foundling daughter wears the Lord's garland before offering it; she sings the Tiruppāvai and merges into Raṅganātha at Śrīraṅgam.",
+      "sources": [
+        "GPP:Andal",
+        "DP:Tiruppavai"
+      ]
+    },
+    {
+      "id": "k-tiruppan",
+      "era": "kali",
+      "at": 48,
+      "title": "Tiruppāṇ carried in",
+      "who": [
+        "tiruppan",
+        "ranganatha"
+      ],
+      "place": "srirangam",
+      "summary": "The low-caste singer who would not enter the temple is carried in on a priest's shoulders at the Lord's command, and sings of him head to foot.",
+      "sources": [
+        "GPP:Tiruppan",
+        "DP:Amalanadhipiran"
+      ]
+    },
+    {
+      "id": "k-kulasekhara",
+      "era": "kali",
+      "at": 49,
+      "title": "The king who would be a step",
+      "who": [
+        "kulasekhara",
+        "rama"
+      ],
+      "summary": "The Kerala king, lost in the Rāmāyaṇa, prays to be even a stone step at Veṅkaṭam's shrine.",
+      "sources": [
+        "GPP:Kulasekhara",
+        "DP:Perumal-Tirumoli"
+      ]
+    },
+    {
+      "id": "k-sambandar",
+      "era": "kali",
+      "at": 50,
+      "title": "Milk from the Mother",
+      "who": [
+        "sambandar",
+        "parvati",
+        "shiva",
+        "appar"
+      ],
+      "place": "chidambaram",
+      "summary": "The three-year-old Sambandar is fed milk by Pārvatī at Sīrkāḻi and bursts into the first hymn of the Tēvāram.",
+      "sources": [
+        "PPur:Tirujnanasambandar",
+        "Thev:1"
+      ]
+    },
+    {
+      "id": "k-appar",
+      "era": "kali",
+      "at": 51,
+      "title": "Appar floats on a stone",
+      "who": [
+        "appar",
+        "shiva",
+        "sambandar"
+      ],
+      "summary": "Returned from Jainism, Appar is tied to a stone and thrown in the sea; chanting the five syllables, he floats ashore. Later he and Sambandar sing together.",
+      "sources": [
+        "PPur:Tirunavukkaracar",
+        "Thev:4"
+      ]
+    },
+    {
+      "id": "k-sundarar",
+      "era": "kali",
+      "at": 53,
+      "title": "Sundarar's wedding stopped",
+      "who": [
+        "sundarar",
+        "shiva"
+      ],
+      "summary": "An old man halts Sundarar's wedding with a bond proving him a slave — Śiva himself, claiming his devotee.",
+      "sources": [
+        "PPur:Taduttatkonda",
+        "Thev:7"
+      ]
+    },
+    {
+      "id": "k-manikkavacakar",
+      "era": "kali",
+      "at": 54,
+      "title": "Horses into jackals",
+      "who": [
+        "manikkavacakar",
+        "shiva"
+      ],
+      "place": "madurai",
+      "summary": "Sent to buy horses, the Pāṇḍya minister spends the gold on a temple; Śiva turns jackals into horses for the king, and back again.",
+      "sources": [
+        "TVP:Narinari",
+        "TVch:1"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-gaudapada",
+      "era": "kali",
+      "at": 56,
+      "title": "Gauḍapāda's Kārikā",
+      "who": [
+        "gaudapada"
+      ],
+      "summary": "Gauḍapāda's verses on the Māṇḍūkya teach that the world was never truly born — the root of Advaita.",
+      "sources": [
+        "MKar:1"
+      ]
+    },
+    {
+      "id": "k-shankara-sannyasa",
+      "era": "kali",
+      "at": 58,
+      "title": "Śaṅkara and the crocodile",
+      "who": [
+        "shankara"
+      ],
+      "summary": "The boy Śaṅkara, gripped by a crocodile, wins his mother's leave to renounce; the crocodile lets go.",
+      "sources": [
+        "SDV:5"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-shankara-kashi",
+      "era": "kali",
+      "at": 59,
+      "title": "The outcaste at Kāśī",
+      "who": [
+        "shankara",
+        "shiva"
+      ],
+      "place": "varanasi",
+      "summary": "Told by Śaṅkara to step aside, an outcaste asks whether body or Self should move; Śaṅkara bows — it is Śiva — and writes the Manīṣā Pañcaka.",
+      "sources": [
+        "SDV:6"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-shankara-born",
+      "era": "kali",
+      "at": 60,
+      "title": "Śaṅkara born at Kālaṭi",
+      "who": [
+        "shankara",
+        "shiva"
+      ],
+      "summary": "Śivaguru and Āryāmbā pray at the Vṛṣācala shrine; their son, born in Kerala, is named Śaṅkara — held by the tradition to be Śiva's gift.",
+      "sources": [
+        "SDV:2"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-vithoba",
+      "era": "kali",
+      "at": 60,
+      "title": "Viṭhṭhala waits on a brick",
+      "who": [
+        "vithoba"
+      ],
+      "place": "pandharpur",
+      "summary": "Busy serving his parents, Puṇḍalīka throws the visiting Lord a brick to stand on; Viṭhṭhala still stands there, hands on hips.",
+      "sources": [
+        "SthP:Pandharpur",
+        "BhV:Pundalika"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-shankara-mandana",
+      "era": "kali",
+      "at": 60,
+      "title": "The debate with Maṇḍana",
+      "who": [
+        "shankara"
+      ],
+      "summary": "Śaṅkara debates the ritualist Maṇḍana Miśra for days, Ubhaya Bhāratī judging; Maṇḍana becomes his disciple Sureśvara.",
+      "sources": [
+        "SDV:8"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-shankara-maths",
+      "era": "kali",
+      "at": 61,
+      "title": "The seats at Śṛṅgerī and the four quarters",
+      "who": [
+        "shankara"
+      ],
+      "place": "shringeri",
+      "summary": "Śaṅkara founds the first maṭha at Śṛṅgerī, where a cobra shaded a birthing frog, and seats in the four directions.",
+      "sources": [
+        "SDV:12"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-shankara-end",
+      "era": "kali",
+      "at": 62,
+      "title": "Śaṅkara departs",
+      "who": [
+        "shankara"
+      ],
+      "place": "kedarnath",
+      "summary": "At thirty-two, after mounting the seat of all-knowledge, Śaṅkara leaves the world in the Himālaya.",
+      "sources": [
+        "SDV:16"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-yamuna-fingers",
+      "era": "kali",
+      "at": 66,
+      "title": "Three folded fingers",
+      "who": [
+        "ramanuja"
+      ],
+      "place": "kanchipuram",
+      "summary": "At the dead Yāmunācārya's side, Rāmānuja sees three fingers folded — three unfinished wishes — and vows to fulfil them; the fingers open.",
+      "sources": [
+        "GPP:Ramanuja"
+      ]
+    },
+    {
+      "id": "k-ramanuja-tower",
+      "era": "kali",
+      "at": 67,
+      "title": "The mantra from the tower",
+      "who": [
+        "ramanuja"
+      ],
+      "summary": "Given the sacred mantra under oath of secrecy at Tirukkōṭṭiyūr, Rāmānuja climbs the temple tower and calls it out to everyone.",
+      "sources": [
+        "GPP:Ramanuja"
+      ]
+    },
+    {
+      "id": "k-ramanuja-srirangam",
+      "era": "kali",
+      "at": 68,
+      "title": "Rāmānuja at Śrīraṅgam",
+      "who": [
+        "ramanuja",
+        "ranganatha"
+      ],
+      "place": "srirangam",
+      "summary": "Rāmānuja leads the temple at Śrīraṅgam and writes the Śrī Bhāṣya, teaching qualified non-dualism.",
+      "sources": [
+        "GPP:Ramanuja"
+      ]
+    },
+    {
+      "id": "k-madhva",
+      "era": "kali",
+      "at": 70,
+      "title": "Madhva at Uḍupi",
+      "who": [
+        "madhva",
+        "krishna"
+      ],
+      "place": "udupi",
+      "summary": "Madhva lifts the Kṛṣṇa image from a ship's ballast of clay and installs it at Uḍupi.",
+      "sources": [
+        "MVj:9"
+      ],
+      "verify": true
+    },
+    {
+      "id": "k-jayadeva",
+      "era": "kali",
+      "at": 72,
+      "title": "The Gītagovinda sung",
+      "who": [
+        "jayadeva",
+        "radha",
+        "krishna",
+        "jagannatha"
+      ],
+      "place": "puri",
+      "summary": "Jayadeva's song of Rādhā and Kṛṣṇa is sung before Jagannātha at Purī; tradition says the Lord himself finished a verse the poet dared not write.",
+      "sources": [
+        "BhM:Jayadeva",
+        "GG:1"
+      ]
+    },
+    {
+      "id": "k-jnaneshwar",
+      "era": "kali",
+      "at": 74,
+      "title": "The Jñāneśvarī at Nevāsā",
+      "who": [
+        "jnaneshwar",
+        "krishna"
+      ],
+      "summary": "The young Jñāneśvar explains the Gītā in Marāṭhī verse; at twenty-one he enters samādhi at Āḷandī.",
+      "sources": [
+        "Jni:18",
+        "BhV:Jnanadeva"
+      ]
+    },
+    {
+      "id": "k-namdev",
+      "era": "kali",
+      "at": 75,
+      "title": "Nāmdev's offering",
+      "who": [
+        "namdev",
+        "vithoba"
+      ],
+      "place": "pandharpur",
+      "summary": "The child Nāmdev offers food to Viṭhṭhala and weeps until the image eats it.",
+      "sources": [
+        "BhV:Namdev"
+      ]
+    },
+    {
+      "id": "k-kabir",
+      "era": "kali",
+      "at": 78,
+      "title": "Kabīr on the ghāṭ steps",
+      "who": [
+        "kabir",
+        "rama"
+      ],
+      "place": "varanasi",
+      "summary": "Kabīr lies on the Kāśī steps before dawn; the sage Rāmānanda treads on him and cries \"Rāma!\" — Kabīr takes it as his initiation.",
+      "sources": [
+        "BhM:Kabir",
+        "Kab:1"
+      ]
+    },
+    {
+      "id": "k-mirabai",
+      "era": "kali",
+      "at": 80,
+      "title": "The poison cup",
+      "who": [
+        "mirabai",
+        "krishna"
+      ],
+      "summary": "Her in-laws send Mīrā poison; she offers it to Giridhara and drinks it as nectar.",
+      "sources": [
+        "BhM:Mira",
+        "Mira:1"
+      ]
+    },
+    {
+      "id": "k-caitanya-sannyasa",
+      "era": "kali",
+      "at": 81,
+      "title": "Caitanya renounces",
+      "who": [
+        "caitanya",
+        "krishna"
+      ],
+      "summary": "The scholar Nimāi of Navadvīpa, swept away by kīrtana, takes sannyāsa at twenty-four as Kṛṣṇa Caitanya.",
+      "sources": [
+        "CC:Adi"
+      ]
+    },
+    {
+      "id": "k-caitanya-puri",
+      "era": "kali",
+      "at": 82,
+      "title": "Before Jagannātha",
+      "who": [
+        "caitanya",
+        "jagannatha"
+      ],
+      "place": "puri",
+      "summary": "Seeing Jagannātha for the first time, Caitanya falls senseless in ecstasy; he spends his last years at Purī.",
+      "sources": [
+        "CC:Madhya"
+      ]
+    },
+    {
+      "id": "k-surdas",
+      "era": "kali",
+      "at": 83,
+      "title": "Sūrdās sings the child Kṛṣṇa",
+      "who": [
+        "surdas",
+        "krishna",
+        "yashoda"
+      ],
+      "place": "mathura",
+      "summary": "The blind poet of Braj sings Kṛṣṇa's childhood as if he saw it, in the Sūrsāgar.",
+      "sources": [
+        "BhM:Surdas",
+        "Sur:1"
+      ]
+    },
+    {
+      "id": "k-tulsidas",
+      "era": "kali",
+      "at": 84,
+      "title": "The Rāmcaritmānas begun",
+      "who": [
+        "tulsidas",
+        "rama",
+        "hanuman"
+      ],
+      "place": "varanasi",
+      "summary": "Tulsīdās begins his Avadhī Rāmāyaṇa on Rāma-navamī; tradition says Hanumān led him to a vision of Rāma.",
+      "sources": [
+        "RCM:Bala",
+        "BhM:Tulsidas"
+      ]
+    },
+    {
+      "id": "k-annamacharya",
+      "era": "kali",
+      "at": 85,
+      "title": "Songs for Veṅkaṭeśvara",
+      "who": [
+        "annamacharya",
+        "venkateshwara"
+      ],
+      "place": "tirupati",
+      "summary": "Annamācārya is said to have sung a song a day to the Lord of the seven hills.",
+      "sources": [
+        "SthP:Tirupati"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-purandara",
+      "era": "kali",
+      "at": 86,
+      "title": "The miser's nose-ring",
+      "who": [
+        "purandara-dasa",
+        "vithoba"
+      ],
+      "summary": "The rich miser Śrīnivāsa Nāyaka finds his wife's nose-ring returned by the Lord in disguise, gives everything away and becomes Purandara Dāsa.",
+      "sources": [
+        "SthP:Haridasa"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-tukaram",
+      "era": "kali",
+      "at": 90,
+      "title": "The notebooks rise from the river",
+      "who": [
+        "tukaram",
+        "vithoba"
+      ],
+      "place": "pandharpur",
+      "summary": "Ordered to sink his abhaṅgas in the Indrāyaṇī, Tukārām fasts on the bank; after thirteen days the notebooks surface unharmed.",
+      "sources": [
+        "BhV:Tukaram",
+        "TukG:1"
+      ]
+    },
+    {
+      "id": "k-tyagaraja",
+      "era": "kali",
+      "at": 94,
+      "title": "Tyāgarāja's Rāma",
+      "who": [
+        "tyagaraja",
+        "rama"
+      ],
+      "summary": "Tyāgarāja refuses a king's patronage — \"is wealth the joy, or Rāma's presence?\" — and sings his kṛtis to Rāma alone.",
+      "sources": [
+        "SthP:Tiruvaiyaru"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-kalki",
+      "era": "kali",
+      "at": 100,
+      "title": "Foretold: Kalki",
+      "who": [
+        "kalki",
+        "vishnu"
+      ],
+      "summary": "At the close of Kali, the texts say, Viṣṇu will come as Kalki on a white horse to end the age and begin a new Satya.",
+      "sources": [
+        "BhP:12.2",
+        "BhP:1.3"
+      ]
+    }
+  ],
+  "about": "The cosmos as a history book. One ordered list of cited events; every being's life-line is the events that name it in who[]. 'era' + 'at' (0–100 within the era) place an event on the global scale in the order the texts tell it. Loci are cited at the kāṇḍa / parva / canto level the author is sure of; no invented verse numbers. Story nodes are placed on the scale through storyAt so every story is also a dated event."
+}

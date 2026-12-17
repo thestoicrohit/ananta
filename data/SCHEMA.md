@@ -228,3 +228,25 @@ authored naturally; the validator does not require both.
 8. Reports every `verify:true` / `needsLocus:true` for the human verification pass.
 
 Warnings do not block; errors do. Keep the graph error-clean on every commit.
+
+---
+
+## 11. Lives — the timeline (`data/lives.json`)
+
+The cosmos as a history book. `eras[]` is the ordered axis (each era may name a yuga);
+`events[]` is ONE list of cited moments, each placed by `era` + `at` (0–100 within the era):
+
+```jsonc
+{ "id": "r-bow", "era": "ramayana", "at": 12, "title": "The bow of Śiva breaks",
+  "who": ["rama", "janaka", "sita", "vishvamitra"],   // everyone present; protagonist first
+  "place": "mithila", "story": null,                    // optional node ids
+  "summary": "…", "sources": ["Ram:Bala"], "tag": "puranic", "verify": false }
+```
+
+A being's life-line = every event whose `who[]` names it, so a meeting is written once and shows
+on every participant's timeline. `storyAt` places each story node on the axis; the engine turns
+every story not already covered by an authored event into a derived event (cast = its
+`appears_in` threads). Every event must cite a source; cite at the kāṇḍa / parva / canto level
+you are sure of — never invent a verse number. Authoring: edit the compact wave files in
+`tools/lives-src/*.txt` and run `node tools/build-lives.mjs <repo> tools/lives-src/*.txt`
+(it rebuilds `lives.json` from the waves), then `node tools/validate.mjs`.

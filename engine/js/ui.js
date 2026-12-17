@@ -2,6 +2,7 @@
 // Groups edges by relation, resolves citations to full text titles, surfaces tellings.
 
 import { toDevanagari } from "./translit.js";
+import { foldText } from "./data.js";
 
 const TRADITION_LABEL = {
   vaishnava: "Vaiṣṇava", shaiva: "Śaiva", shakta: "Śākta",
@@ -251,6 +252,10 @@ export class UI {
     this.renderCrumb();
   }
 
+  // hide the card but keep the trail (empty-space click)
+  hide() { this.$panel.classList.remove("open"); }
+  isOpen() { return this.$panel.classList.contains("open"); }
+
   close() {
     this.$panel.classList.remove("open");
     this.trail = [];
@@ -345,6 +350,11 @@ export class UI {
     // tint the whole panel with the node's universe colour
     if (this.accentFn) p.style.setProperty("--accent", this.accentFn(id));
 
+    const px = el("button", "panel-close", "✕");
+    px.setAttribute("aria-label", "Close card");
+    px.title = "Close (or click empty space)";
+    px.onclick = () => this.handlers.onDismiss && this.handlers.onDismiss();
+    p.appendChild(px);
     const kicker = el("div", "kicker", typeLabel(n.type));
     p.appendChild(kicker);
 
@@ -355,6 +365,35 @@ export class UI {
 
     // quick actions: hear it read aloud, or watch its story unfold
     const acts = el("div", "node-acts");
+    if (this.savedFn) { // react: keep it in your own constellation, or send it to someone
+      const on = this.savedFn(id);
+      const sv = el("button", "node-act node-save" + (on ? " on" : ""), on ? "★ Saved" : "☆ Save");
+      sv.setAttribute("aria-pressed", on ? "true" : "false");
+      sv.onclick = () => {
+        const now = this.handlers.onSave && this.handlers.onSave(id);
+        sv.textContent = now ? "★ Saved" : "☆ Save"; sv.classList.toggle("on", !!now);
+        sv.setAttribute("aria-pressed", now ? "true" : "false");
+      };
+      acts.appendChild(sv);
+    }
+    if (this.handlers.onShare) {
+      const sh = el("button", "node-act node-share", "↗ Share");
+      sh.onclick = () => this.handlers.onShare(id);
+      acts.appendChild(sh);
+    }
+    const lc = this.lifeCount ? this.lifeCount(id) : 0;
+    if (lc && this.handlers.onLifeline) {
+      const lb = el("button", "node-act node-life", `⏳ Timeline · ${lc}`);
+      lb.title = `Walk through ${n.name}'s ${lc} moments in the texts, and who was there`;
+      lb.onclick = () => this.handlers.onLifeline(id);
+      acts.appendChild(lb);
+    }
+    if (this.handlers.onCompare) {
+      const cb = el("button", "node-act", "⇄ Compare");
+      cb.title = `Compare ${n.name} with another being — how they're linked and where they met`;
+      cb.onclick = () => this.handlers.onCompare(id);
+      acts.appendChild(cb);
+    }
     const listen = el("button", "node-act", "🔊 Listen");
     listen.onclick = () => this.handlers.onSpeak && this.handlers.onSpeak(n.name + ". " + (n.description || n.epithets?.join(". ") || ""));
     acts.appendChild(listen);
@@ -384,10 +423,16 @@ export class UI {
     }
 
     if (n.description) p.appendChild(el("p", "desc", n.description));
+    const glance = this._glance(n);
+    if (glance) p.appendChild(glance);
+    const dyk = this._didYouKnow(n);
+    if (dyk) p.appendChild(dyk);
+    const fam = this._family(n);
+    if (fam) p.appendChild(fam);
 
     // parallel tellings
     if (n.tellings?.length) {
-      p.appendChild(el("h2", "section-h", "Parallel tellings"));
+      const tbox = this._fold(p, `Parallel tellings (${n.tellings.length})`, n.tellings.length <= 3);
       for (const tel of n.tellings) {
         const card = el("div", "telling");
         const head = el("div", "telling-head");
@@ -396,20 +441,22 @@ export class UI {
         card.appendChild(head);
         card.appendChild(el("p", "telling-sum", tel.summary || ""));
         if (tel.sources?.length) card.appendChild(this._citeRow(tel.sources, tel.verify));
-        p.appendChild(card);
+        tbox.appendChild(card);
       }
     }
 
     // sources for the node itself
     if (n.sources?.length) {
-      p.appendChild(el("h2", "section-h", "Sources"));
-      p.appendChild(this._citeRow(n.sources, n.verify));
+      const sbox = this._fold(p, `Sources (${n.sources.length})`, false);
+      sbox.appendChild(this._citeRow(n.sources, n.verify));
     }
 
     // connections grouped by relation
     const nbrs = this.graph.neighbors(id);
     if (nbrs.length) {
-      p.appendChild(el("h2", "section-h", `Threads (${nbrs.length})`));
+      const nexts = this._exploreNext(n, nbrs);
+      if (nexts) p.appendChild(nexts);
+      const rbox = this._fold(p, `All threads (${nbrs.length})`, nbrs.length <= 14);
       const groups = new Map();
       for (const nb of nbrs) {
         const key = nb.label;
@@ -428,7 +475,7 @@ export class UI {
           chip.onclick = () => this.handlers.onNavigate(nb.node.id);
           grp.appendChild(chip);
         }
-        p.appendChild(grp);
+        rbox.appendChild(grp);
       }
     }
 
@@ -438,6 +485,142 @@ export class UI {
     }
     p.classList.add("open");
     if (this.handlers.onReveal) this.handlers.onReveal(id); // mark it beheld (the journey)
+  }
+
+  // a collapsible section: summary line always visible, body one tap away
+  _fold(parent, title, open) {
+    const d = document.createElement("details");
+    d.className = "fold"; if (open) d.open = true;
+    const sm = document.createElement("summary"); sm.className = "section-h fold-h"; sm.textContent = title;
+    d.appendChild(sm);
+    const body = el("div", "fold-body"); d.appendChild(body);
+    parent.appendChild(d);
+    return body;
+  }
+
+  // "At a glance": the being's place in the cosmos, all derived from the cited graph
+  _glance(n) {
+    const g = el("div", "glance");
+    const row = (k, v, onClick, dot) => {
+      if (!v) return;
+      const r = el("div", "gl-row");
+      r.appendChild(el("span", "gl-k", k));
+      const val = el(onClick ? "button" : "span", "gl-v" + (onClick ? " gl-link" : ""), v);
+      if (dot) { const d = el("span", "gl-dot"); d.style.background = dot; val.prepend(d); }
+      if (onClick) val.onclick = onClick;
+      r.appendChild(val); g.appendChild(r);
+    };
+    row("Kind", typeLabel(n.type));
+    const u = this.universeFn && this.universeFn(n.id);
+    if (u) row("Galaxy", u.label, this.handlers.onUniverse ? () => this.handlers.onUniverse(u.dom) : null, u.color);
+    if (n.tradition?.length) row("Tradition", n.tradition.map((t) => TRADITION_LABEL[t] || t).join(", "));
+    const yg = n.yuga && this.graph.get(n.yuga);
+    if (yg) row("Age", yg.name, () => this.handlers.onNavigate(yg.id));
+    const pl = n.place && this.graph.get(n.place);
+    if (pl) row("Place", pl.name, () => this.handlers.onNavigate(pl.id));
+    const nbrs = this.graph.neighbors(n.id);
+    if (nbrs.length) {
+      const doms = new Set(nbrs.map((x) => this.universeFn && this.universeFn(x.node.id)?.label).filter(Boolean));
+      row("Threads", `${new Set(nbrs.map((x) => x.node.id)).size} beings` + (doms.size > 1 ? ` · across ${doms.size} galaxies` : ""));
+    }
+    const sc = (n.sources?.length || 0) + (n.tellings || []).reduce((a, t) => a + (t.sources?.length || 0), 0);
+    if (sc) row("Citations", `${sc} source reference${sc === 1 ? "" : "s"}`);
+    if (n.tellings?.length) row("Tellings", `${n.tellings.length} version${n.tellings.length === 1 ? "" : "s"} of the story`);
+    if (this.discoveredFn) row("You", this.discoveredFn(n.id) ? "beheld ✦" : "first sight ✧");
+    return g.children.length ? g : null;
+  }
+
+  // "Did you know?": a sentence from one of its cited relationships (prefers ones with a note)
+  _didYouKnow(n) {
+    const VERB = { avatar_of: "is an avatāra of", incarnation_of: "is an incarnation of", emanates_from: "emanates from",
+      consort_of: "is the consort of", child_of: "is a child of", appears_in: "appears in", narrated_in: "is narrated in",
+      rebirth_of: "is a rebirth of", curse_consequence: "follows from", boon: "is bound by a boon to", slays: "slays",
+      slain_by: "is slain by", devotee_of: "is a devotee of", enemy_of: "is an enemy of" };
+    const DRAMA = ["slays", "slain_by", "rebirth_of", "curse_consequence", "boon", "avatar_of", "incarnation_of", "enemy_of", "consort_of", "child_of", "devotee_of"];
+    const edges = this.graph.neighbors(n.id).map((x) => x.edge);
+    if (!edges.length) return null;
+    const ranked = edges.slice().sort((a, b) => ((b.note ? 2 : 0) + (DRAMA.includes(b.relation) ? 1 : 0)) - ((a.note ? 2 : 0) + (DRAMA.includes(a.relation) ? 1 : 0)));
+    const top = ranked.filter((e) => (e.note ? 2 : 0) + (DRAMA.includes(e.relation) ? 1 : 0) === ((ranked[0].note ? 2 : 0) + (DRAMA.includes(ranked[0].relation) ? 1 : 0)));
+    const day = Math.floor(Date.now() / 864e5);
+    const e = top[(day + n.id.length) % top.length];
+    const a = this.graph.get(e.from), b = this.graph.get(e.to);
+    if (!a || !b || !VERB[e.relation]) return null;
+    const box = el("div", "dyk");
+    box.appendChild(el("div", "dyk-k", "Did you know?"));
+    const line = el("p", "dyk-line");
+    const link = (node) => { const x = el("button", "dyk-name", node.name); x.onclick = () => this.handlers.onNavigate(node.id); return x; };
+    line.append(a.id === n.id ? el("b", null, a.name) : link(a), ` ${VERB[e.relation]} `, b.id === n.id ? el("b", null, b.name) : link(b), ".");
+    box.appendChild(line);
+    if (e.note) box.appendChild(el("p", "dyk-note", e.note));
+    return box;
+  }
+
+  // "Family": a small tree from the cited child_of / consort_of / rebirth_of threads
+  _family(n) {
+    const g = this.graph, id = n.id;
+    const parents = [], children = [], consorts = [], past = [], next = [];
+    for (const nb of g.neighbors(id)) {
+      const e = nb.edge, o = nb.node.id;
+      if (e.relation === "child_of") (e.from === id ? parents : children).push(o);
+      else if (e.relation === "consort_of") consorts.push(o);
+      else if (e.relation === "rebirth_of") (e.from === id ? past : next).push(o);
+    }
+    const sib = new Set();
+    for (const par of parents) for (const nb of g.neighbors(par)) {
+      if (nb.edge.relation === "child_of" && nb.edge.to === par && nb.node.id !== id) sib.add(nb.node.id);
+    }
+    const uniq = (a) => [...new Set(a)];
+    const rows = [["Earlier birth", uniq(past)], ["Parents", uniq(parents)], ["Siblings", [...sib]], ["Consorts", uniq(consorts)], ["Children", uniq(children)], ["Reborn as", uniq(next)]];
+    if (!rows.some(([, l]) => l.length)) return null;
+    const box = el("div", "family");
+    box.appendChild(el("h2", "section-h", "Family"));
+    const tree = el("div", "fam-tree");
+    const chip = (oid) => {
+      const o = g.get(oid); const c = el("button", "fam-chip");
+      if (o.media?.image) { const im = document.createElement("img"); im.src = "../" + o.media.image; im.alt = ""; im.loading = "lazy"; c.appendChild(im); }
+      c.appendChild(el("span", null, o.name));
+      c.onclick = () => this.handlers.onNavigate(oid);
+      return c;
+    };
+    const line = (label, list, cls) => {
+      if (!list.length) return;
+      const r = el("div", "fam-row " + (cls || ""));
+      r.appendChild(el("span", "fam-k", label));
+      const w = el("div", "fam-list");
+      for (const oid of list.slice(0, 14)) w.appendChild(chip(oid));
+      if (list.length > 14) w.appendChild(el("span", "fam-more", `+${list.length - 14}`));
+      r.appendChild(w); tree.appendChild(r);
+    };
+    for (const [label, list] of rows.slice(0, 3)) line(label, list, "up");
+    const me = el("div", "fam-row fam-me"); me.appendChild(el("span", "fam-k", "")); me.appendChild(el("b", "fam-self", n.name)); tree.appendChild(me);
+    for (const [label, list] of rows.slice(3)) line(label, list, "down");
+    box.appendChild(tree);
+    return box;
+  }
+
+  // "Explore next": up to three neighbours you haven't opened yet, pictured first
+  _exploreNext(n, nbrs) {
+    const seen = new Set(); const picks = [];
+    const cand = nbrs.filter((x) => { if (seen.has(x.node.id) || x.node.id === n.id) return false; seen.add(x.node.id); return true; });
+    const fresh = (x) => !this.discoveredFn || !this.discoveredFn(x.node.id);
+    cand.sort((x, y) => (fresh(y) - fresh(x)) || ((y.node.media?.image ? 1 : 0) - (x.node.media?.image ? 1 : 0)));
+    for (const x of cand) { picks.push(x); if (picks.length === 3) break; }
+    if (!picks.length) return null;
+    const box = el("div", "next");
+    box.appendChild(el("h2", "section-h", "Explore next"));
+    const row = el("div", "next-row");
+    for (const x of picks) {
+      const b = el("button", "next-card");
+      const pic = el("div", "next-pic");
+      if (x.node.media?.image) { const im = document.createElement("img"); im.src = "../" + x.node.media.image; im.alt = ""; im.loading = "lazy"; pic.appendChild(im); }
+      else pic.innerHTML = this._emblem(x.node).innerHTML;
+      b.append(pic, el("span", "next-rel", x.label), el("span", "next-name", x.node.name));
+      if (fresh(x)) b.appendChild(el("span", "next-new", "new"));
+      b.onclick = () => this.handlers.onNavigate(x.node.id);
+      row.appendChild(b);
+    }
+    box.appendChild(row);
+    return box;
   }
 
   _citeRow(sources, verify) {
@@ -649,21 +832,73 @@ export class UI {
   }
   _runSearch() {
     const q = this.$search.value;
-    this._results(this.graph.search(q));
+    if (!q.trim()) { this._suggest(); return; }
+    const list = this.graph.search(q);
+    const moments = this._searchMoments(q);
+    if (!list.length && !moments.length) { this._results([], `No match for “${q.trim()}” — try another spelling or a title (e.g. “Lord of Kailāsa”).`); return; }
+    this._results(list);
+    if (moments.length) this._momentRows(moments);
   }
-  _results(list) {
+  // timeline moments whose title (or summary) matches — "svayamvara", "crocodile", "dice"…
+  _searchMoments(q) {
+    const L = this.graph.lives; if (!L || !this.handlers.onMoment) return [];
+    const fq = foldText(q).trim(); if (fq.length < 3) return [];
+    const terms = fq.split(/\s+/);
+    const scored = [];
+    for (const ev of L.events) {
+      if (!ev._f) { ev._ft = foldText(ev.title); ev._f = ev._ft + " " + foldText(ev.summary || ""); }
+      if (!terms.every((t) => ev._f.includes(t))) continue;
+      scored.push({ ev, s: terms.every((t) => ev._ft.includes(t)) ? 2 : 1 });
+    }
+    return scored.sort((a, b) => b.s - a.s).slice(0, 5).map((x) => x.ev);
+  }
+  _momentRows(moments) {
+    this.$results.appendChild(el("div", "result-group", "Moments in the timeline"));
+    for (const ev of moments) {
+      const row = el("button", "result result-moment");
+      row.appendChild(el("span", "result-name", "⏳ " + ev.title));
+      const era = this.graph.lives.eras.find((e) => e.id === ev.era);
+      row.appendChild(el("span", "result-type", era ? era.name : ""));
+      row.onclick = () => { this.$search.value = ""; this._results([]); this.$search.blur(); this.handlers.onMoment(ev); };
+      this.$results.appendChild(row);
+    }
+    this.$results.style.display = "block";
+  }
+  // empty box: what you searched recently, then the most-connected beings
+  _suggest() {
+    let recent = [];
+    try { recent = JSON.parse(localStorage.getItem("ananta.recentSearch") || "[]"); } catch (e) {}
+    const rec = recent.map((id) => this.graph.get(id)).filter(Boolean).slice(0, 5);
+    const pop = (this.graph.popular ? this.graph.popular(8) : []).filter((n) => !rec.includes(n)).slice(0, 6 - Math.min(rec.length, 3));
+    const list = [...rec.map((node) => ({ node, group: "Recent" })), ...pop.map((node) => ({ node, group: "Popular" }))];
+    this._results(list);
+  }
+  _remember(id) {
+    try {
+      let r = JSON.parse(localStorage.getItem("ananta.recentSearch") || "[]");
+      r = [id, ...r.filter((x) => x !== id)].slice(0, 8);
+      localStorage.setItem("ananta.recentSearch", JSON.stringify(r));
+    } catch (e) {}
+  }
+  _results(list, emptyMsg) {
     this.$results.innerHTML = "";
-    for (const { node } of list) {
+    let lastGroup = null;
+    if (!list.length && emptyMsg) this.$results.appendChild(el("div", "result-empty", emptyMsg));
+    for (const item of list) {
+      const { node } = item;
+      const group = item.group || (item.fuzzy ? "Did you mean…" : null);
+      if (group && group !== lastGroup) { this.$results.appendChild(el("div", "result-group", group)); lastGroup = group; }
       const row = el("button", "result");
       row.appendChild(el("span", "result-name", node.name));
       row.appendChild(el("span", "result-type", typeLabel(node.type)));
       row.onclick = () => {
         this.$search.value = ""; this._results([]); this.$search.blur();
+        this._remember(node.id);
         (this.handlers.onLocate || this.handlers.onNavigate)(node.id);
       };
       this.$results.appendChild(row);
     }
-    this.$results.style.display = list.length ? "block" : "none";
+    this.$results.style.display = (list.length || emptyMsg) ? "block" : "none";
   }
 }
 

@@ -1,0 +1,37 @@
+{
+  "about": "The cosmos as a history book. One ordered list of cited events; every being's life-line is the events that name it in who[]. 'era' + 'at' (0–100 within the era) place an event on the global scale in the order the texts tell it. Loci are cited at the kāṇḍa / parva / canto level the author is sure of; no invented verse numbers. Story nodes are placed on the scale through storyAt so every story is also a dated event.",
+  "eras": [
+    { "id": "creation", "name": "Dawn of Creation", "yuga": "satya-yuga", "blurb": "Brahmā wakes on the lotus; the Prajāpatis, Manu and the first kings." },
+    { "id": "devasura", "name": "Devas & Asuras", "yuga": null, "blurb": "The long wars of gods and titans — Varāha, Narasiṁha, the Churning, Vāmana — and the Goddess's battles." },
+    { "id": "vedic", "name": "The Vedic Seers", "yuga": null, "blurb": "Ṛṣis, their hermitages and their questions — told in the Vedas, Brāhmaṇas and Upaniṣads." },
+    { "id": "solar", "name": "Kings of the Sun", "yuga": "treta-yuga", "blurb": "The Ikṣvāku line of Ayodhyā — Māndhātā, Hariścandra, Sagara, Bhagīratha, Raghu." },
+    { "id": "ramayana", "name": "The Rāmāyaṇa", "yuga": "treta-yuga", "blurb": "Rāma's life as Vālmīki tells it, kāṇḍa by kāṇḍa." },
+    { "id": "lunar", "name": "Kings of the Moon", "yuga": null, "blurb": "Purūravas to Śantanu — Yayāti, Duṣyanta, Bharata, Kuru: the line that leads to the Kurus." },
+    { "id": "mahabharata", "name": "The Mahābhārata", "yuga": "dvapara-yuga", "blurb": "Kṛṣṇa's life and the Kuru war, parva by parva." },
+    { "id": "kali", "name": "Dawn of Kali", "yuga": "kali-yuga", "blurb": "After Kṛṣṇa departs: Parīkṣit, the Bhāgavata's telling, Janamejaya's snake sacrifice." }
+  ],
+  "storyAt": {
+    "creation-sequence": ["creation", 8], "prajapati-creation": ["creation", 30], "dhruva-tapasya": ["creation", 60],
+    "garuda-amrita": ["devasura", 6], "daksha-yajna": ["devasura", 12], "dasha-mahavidya-origin": ["devasura", 11],
+    "shiva-parvati-vivaha": ["devasura", 18], "kartikeya-birth": ["devasura", 20], "tarakasura-vadha": ["devasura", 21],
+    "ganesha-birth": ["devasura", 23], "mango-race": ["devasura", 24], "sanjivani-vidya": ["devasura", 27], "kacha-devayani": ["devasura", 27],
+    "tripura-dahana": ["devasura", 30], "holika-dahana": ["devasura", 38], "prahlada-narasimha": ["devasura", 40],
+    "gajendra-moksha": ["devasura", 46], "samudra-manthan": ["devasura", 50], "durga-birth-tejas": ["devasura", 58],
+    "mahishasura-mardini": ["devasura", 59], "shumbha-nishumbha-war": ["devasura", 62], "saptamatrika-raktabija": ["devasura", 63],
+    "chinnamasta-origin": ["devasura", 64], "vamana-bali": ["devasura", 80],
+    "nachiketa-yama": ["vedic", 40], "markandeya-immortal": ["vedic", 60],
+    "trishanku": ["solar", 18], "harishchandra-satya": ["solar", 24], "harishchandra-trial": ["solar", 25], "vishvamitra-menaka": ["solar", 30],
+    "ambarisha": ["solar", 36], "ganga-avatarana": ["solar", 60], "gangavatarana": ["solar", 60], "ravana-boon": ["solar", 85],
+    "rishyasringa": ["ramayana", 2], "ahalya-redemption": ["ramayana", 8], "setu-bandhana": ["ramayana", 72], "setu-bandha": ["ramayana", 72],
+    "sanjivani-parvata": ["ramayana", 79], "ramayana-war": ["ramayana", 82], "lava-kusha-ashvamedha": ["ramayana", 95],
+    "pururavas-urvashi": ["lunar", 5], "yayati-curse": ["lunar", 13], "yayati-youth": ["lunar", 15], "shibi": ["lunar", 22],
+    "shakuntala-ring": ["lunar", 30], "savitri-satyavan": ["lunar", 38], "nala-damayanti": ["lunar", 44], "vasu-curse": ["lunar", 70],
+    "amba-shikhandi": ["mahabharata", 3], "kaliya-mardana": ["mahabharata", 7], "govardhana-lila": ["mahabharata", 8],
+    "rasa-lila": ["mahabharata", 9], "ekalavya-dakshina": ["mahabharata", 13], "rukmini-harana": ["mahabharata", 18],
+    "draupadi-vastraharana": ["mahabharata", 29], "game-of-dice": ["mahabharata", 28], "syamantaka": ["mahabharata", 22],
+    "nagnajiti-bulls": ["mahabharata", 23], "kiratarjuniya": ["mahabharata", 37], "sudama-krishna": ["mahabharata", 40],
+    "usha-aniruddha": ["mahabharata", 44], "barbarika-shishdaan": ["mahabharata", 54], "aravan-sacrifice": ["mahabharata", 55],
+    "gita-upadesha": ["mahabharata", 56], "kurukshetra-war": ["mahabharata", 64], "abhimanyu-chakravyuha": ["mahabharata", 68],
+    "ajamila-moksha": ["kali", 15], "sarpa-satra": ["kali", 40]
+  }
+}

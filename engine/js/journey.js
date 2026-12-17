@@ -11,6 +11,17 @@ const COLLECTIONS = [
   { key: "yugas", name: "The Four Ages", pred: (n) => n.type === "yuga" },
   { key: "vedas", name: "The Four Vedas", ids: ["rig-veda", "sama-veda", "yajur-veda", "atharva-veda"] },
   { key: "lokas", name: "The Worlds", pred: (n) => n.type === "loka" },
+  { key: "pandavas", name: "The Five Pāṇḍavas", ids: ["yudhishthira", "bhima", "arjuna", "nakula", "sahadeva"] },
+  { key: "rama-house", name: "The House of Rāma", ids: ["rama", "sita", "lakshmana", "bharata", "shatrughna", "hanuman"] },
+  { key: "navagraha", name: "The Nine Grahas", ids: ["surya", "chandra", "mangala", "budha", "brihaspati", "shukra", "shani", "rahu", "ketu"] },
+  { key: "navadurga", name: "The Nine Durgās", ids: ["shailaputri", "brahmacharini", "chandraghanta", "kushmanda", "skandamata", "katyayani", "kalaratri", "mahagauri", "siddhidatri"] },
+  { key: "mahavidya", name: "The Ten Mahāvidyās", ids: ["kali", "tara", "tripura-sundari", "bhuvaneshwari", "bhairavi", "chhinnamasta", "dhumavati", "bagalamukhi", "matangi", "kamala"] },
+  { key: "matrikas", name: "The Seven Mothers", ids: ["brahmani", "maheshvari", "kaumari", "vaishnavi", "varahi", "indrani", "chamunda"] },
+  { key: "saptarishi", name: "The Seven Sages", ids: ["kashyapa", "atri", "vasishtha", "vishvamitra", "gautama", "jamadagni", "bharadvaja"] },
+  { key: "jyotirlinga", name: "The Twelve Jyotirliṅgas", ids: ["somnath", "mallikarjuna", "mahakaleshwar", "omkareshwar", "kedarnath", "bhimashankar", "varanasi", "trimbakeshwar", "vaidyanath", "nageshwar", "rameshwaram", "grishneshwar"] },
+  { key: "char-dham", name: "The Four Dhāmas", ids: ["badrinath", "dvaraka", "puri", "rameshwaram"] },
+  { key: "alvars", name: "The Twelve Āḻvārs", ids: ["poygai-alvar", "bhutattalvar", "peyalvar", "tirumazhisai", "nammalvar", "madhurakavi", "kulasekhara", "periyalvar", "andal", "tondaradippodi", "tiruppan", "tirumangai-alvar"] },
+  { key: "nayanmars", name: "The Four Śaiva Teachers", ids: ["appar", "sambandar", "sundarar", "manikkavacakar"] },
 ];
 
 const ACHIEVEMENTS = [
@@ -127,6 +138,15 @@ export class Journey {
 
   _checkAchievements() {
     const s = this._stats();
+    // a toast for every collection completed
+    for (const c of this.collections || []) {
+      const k = "col:" + c.key;
+      if (!this.state.achievements[k] && c.members.length && c.members.every((id) => this.state.discovered[id])) {
+        this.state.achievements[k] = Date.now();
+        this._save();
+        this._toast("✧ " + c.name, "Collection complete", `All ${c.members.length} beheld`, "achieve");
+      }
+    }
     for (const a of ACHIEVEMENTS) {
       if (!this.state.achievements[a.key] && a.test(s)) {
         this.state.achievements[a.key] = Date.now();

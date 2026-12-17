@@ -2,14 +2,38 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v1";
+const CACHE = "ananta-cache-v3";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
   e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll([
-      "./", "./index.html", "./css/app.css", "./manifest.webmanifest", "./icon.svg",
-    ]).catch(() => {}))
+    // the whole engine and every data file, so the map works offline from the first visit;
+    // artwork is cached as it is viewed (each fetch below). Missing files are skipped, never fatal.
+    caches.open(CACHE).then((c) => Promise.all([
+      "./", "./index.html", "./css/app.css", "./manifest.webmanifest",
+      "./icon.svg", "./js/ambient.js", "./js/app.js", "./js/ask.js",
+      "./js/compare.js", "./js/cosmos.js", "./js/cosmos3d.js", "./js/data.js",
+      "./js/deeptime.js", "./js/intro.js", "./js/journey.js", "./js/lifeline.js",
+      "./js/pathfinder.js", "./js/preview.js", "./js/quiz.js", "./js/story.js", "./js/sky.js", "./js/script.js",
+      "./js/translit.js", "./js/ui.js", "./js/voice.js", "./js/welcome.js",
+      "../data/sources.json", "../data/edges/edges.json", "../data/verses.json", "../data/media.json",
+      "../data/tours.json", "../data/lives.json", "../data/nodes/aditi-host.json", "../data/nodes/asura-dynasty.json",
+      "../data/nodes/asura-tales.json", "../data/nodes/asuras.json", "../data/nodes/avatars.json", "../data/nodes/celestials.json",
+      "../data/nodes/characters.json", "../data/nodes/cosmology.json", "../data/nodes/cosmos3.json", "../data/nodes/deities.json",
+      "../data/nodes/devas.json", "../data/nodes/devi-episodes.json", "../data/nodes/dham.json", "../data/nodes/dynasties.json",
+      "../data/nodes/epic-tales.json", "../data/nodes/epics.json", "../data/nodes/epics2.json", "../data/nodes/episodes.json",
+      "../data/nodes/episodes3.json", "../data/nodes/episodes4.json", "../data/nodes/figures.json", "../data/nodes/folk.json",
+      "../data/nodes/forms.json", "../data/nodes/forms4.json", "../data/nodes/krishna-house.json", "../data/nodes/krishna-tales.json",
+      "../data/nodes/kurukshetra.json", "../data/nodes/lanka-dynasty.json", "../data/nodes/lanka-tales.json", "../data/nodes/lokas.json",
+      "../data/nodes/lunar-dynasty.json", "../data/nodes/lunar-tales.json", "../data/nodes/naga-tales.json", "../data/nodes/nagas-kings.json",
+      "../data/nodes/nakshatras.json", "../data/nodes/navadurga.json", "../data/nodes/pantheon.json", "../data/nodes/pithas2.json",
+      "../data/nodes/places.json", "../data/nodes/places2.json", "../data/nodes/ramayana2.json", "../data/nodes/sacred-geography.json",
+      "../data/nodes/sages.json", "../data/nodes/saints.json", "../data/nodes/saints2.json", "../data/nodes/scriptures.json",
+      "../data/nodes/shakti-tales.json", "../data/nodes/shaktis.json", "../data/nodes/shastra.json", "../data/nodes/skanda-tales.json",
+      "../data/nodes/skanda.json", "../data/nodes/solar-dynasty.json", "../data/nodes/solar-tales.json", "../data/nodes/stories.json",
+      "../data/nodes/texts.json", "../data/nodes/tirthas.json", "../data/nodes/vanara-tales.json", "../data/nodes/vanaras.json",
+      "../data/nodes/vasu-tales.json", "../data/nodes/vedangas.json", "../data/nodes/yugas.json",
+    ].map((u) => c.add(u).catch(() => {}))))
   );
 });
 

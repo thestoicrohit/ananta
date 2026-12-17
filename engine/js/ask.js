@@ -1,184 +1,527 @@
 // ask.js — "Ask the cosmos": a fully-local natural-language query engine over the
-// knowledge graph. No backend, no API. It resolves the entities named in a question,
-// detects intent by keyword, runs a graph query (shortest path, or a relation lookup,
-// or a node summary), and returns a CITED answer plus an ordered path for the camera.
-// Honest by design: it reasons only over the authored graph, never invents facts.
+// knowledge graph and the cited timeline. No backend, no API. It resolves the beings named
+// in a question (forgiving spelling, remembering "he/she" from the last answer), detects the
+// intent by keyword, runs a graph or timeline query, and returns a CITED answer with:
+//   lines   — rows (a being, or a moment in the timeline)
+//   actions — buttons (open the timeline, compare, see on the map)
+//   follow  — follow-up questions that are known to have an answer
+// Honest by design: it reasons only over the authored data, never invents facts.
 
-import { FORWARD_LABEL, INVERSE_LABEL } from "./data.js";
+import { FORWARD_LABEL, INVERSE_LABEL, foldText } from "./data.js";
 
 function norm(s) {
   return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "")
     .toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 }
-const has = (q, words) => words.some((w) => q.includes(w));
+const fold = (s) => foldText(s).replace(/[-()]/g, " ").replace(/\s+/g, " ").trim();
+const has = (q, words) => words.some((w) => (` ${q} `).includes(` ${w} `) || (w.includes(" ") && q.includes(w)));
+const PERSON = new Set(["deity", "avatar", "character", "figure"]);
 
-const AVATAR = ["avatar", "avatars", "avatara", "avataras", "descent", "descents", "incarnation", "incarnations", "dashavatara", "dasavatara"];
-const CHILD = ["child", "children", "son", "sons", "daughter", "daughters", "offspring", "progeny"];
-const PARENT = ["parent", "parents", "father", "mother", "sired"];
-const CONSORT = ["consort", "consorts", "wife", "wives", "husband", "spouse", "married"];
-const DEVOTEE = ["devotee", "devotees", "worship", "worshipper", "worshippers", "revered", "bhakta", "worshipped"];
+const AVATAR = ["avatar", "avatars", "avatara", "avataras", "descent", "descents", "incarnation", "incarnations", "incarnate", "dashavatara", "dasavatara"];
+const CHILD = ["child", "children", "son", "sons", "daughter", "daughters", "offspring", "progeny", "kids"];
+const PARENT = ["parent", "parents", "father", "mother", "sired", "born to", "dad", "mom", "mum"];
+const SIBLING = ["sibling", "siblings", "brother", "brothers", "sister", "sisters"];
+const CONSORT = ["consort", "consorts", "wife", "wives", "husband", "husbands", "spouse", "married", "marry", "marries"];
+const FAMILY = ["family", "relatives", "kin", "lineage", "clan", "dynasty", "household", "family tree"];
+const DEVOTEE = ["devotee", "devotees", "worship", "worshipper", "worshippers", "revered", "bhakta", "bhaktas", "worshipped", "worships"];
 const AUTHOR = ["wrote", "author", "authored", "composed", "writer", "compiler", "composer", "write"];
 const CONNECT = ["connect", "connected", "connection", "connects", "related", "relationship", "relate", "link", "linked", "between", "path", "tie", "thread", "bridge", "how is", "how are", "how does"];
-const SLAINBY = ["slain by", "killed by", "defeated by", "death of", "how did", "who killed", "who slew", "who defeated", "died"];
+const MEET = ["meet", "met", "meeting", "together", "interact", "interacted", "encounter", "encountered", "both"];
+const COMPARE = ["compare", "comparison", "vs", "versus", "difference", "differ"];
+const SLAINBY = ["slain by", "killed by", "defeated by", "death of", "who killed", "who slew", "who defeated", "died", "die", "dies", "death"];
 const SLAYS = ["slay", "slays", "slew", "kill", "kills", "killed", "defeat", "defeats", "defeated", "vanquish", "vanquished", "destroy", "destroys", "destroyed"];
-const ENEMY = ["enemy", "enemies", "foe", "foes", "rival", "rivals", "fought", "against", "opposed", "war with", "battle"];
-const APPEARS = ["appear", "appears", "featured", "found in", "which text", "which story", "which scripture", "told in", "narrated", "recounted", "where is the story"];
+const ENEMY = ["enemy", "enemies", "foe", "foes", "rival", "rivals", "fought", "against", "opposed", "war with"];
+const APPEARS = ["appear", "appears", "featured", "found in", "which text", "which texts", "which story", "which stories", "which scripture", "told in", "narrated", "recounted", "mentioned"];
 const BOON = ["boon", "boons", "blessing", "blessings", "granted"];
 const CURSE = ["curse", "cursed", "curses", "cursing"];
+const REBIRTH = ["reborn", "rebirth", "previous life", "past life", "next life", "earlier birth"];
+const LIFE = ["life", "lifetime", "when", "timeline", "what happened", "what did", "biography", "journey", "deeds", "events", "story of", "tell me about", "history", "did"];
+const WHERE = ["where", "place", "places", "abode", "live", "lives", "lived", "dwell", "dwells", "go", "went", "travel"];
+const BIRTH = ["born", "birth", "birthplace", "origin", "came to be", "created"];
+const SKY = ["today", "tithi", "nakshatra", "moon", "tonight", "panchang", "panchanga", "ekadashi", "purnima", "amavasya"];
+const SURPRISE = ["surprise", "random", "anything", "something"];
+const COUNT = ["how many", "number of", "count"];
+const PRONOUN = ["he", "she", "him", "her", "his", "hers", "they", "them", "their", "it", "its", "this", "that"];
+const STOP = new Set(("a an the of to in on at by for with and or is are was were be been do does did who whom whose what which when where why how " +
+  "me tell about show give list name all any some many much there here from into than then this that these those its it his her he she they them their " +
+  "i you we my your our can could would should will shall please story life one ones each very also just only about").split(" "));
 
 export class AskEngine {
-  constructor(graph) {
+  constructor(graph, { sky } = {}) {
     this.graph = graph;
-    // build a phrase → nodeId index from names + aliases (length ≥ 3)
+    this.sky = sky;
+    this.last = null; // the being the previous answer was about — so "his children" works
+    // a phrase → nodeId index from names + aliases (length ≥ 3), in folded spelling
     this.index = [];
     for (const n of graph.all()) {
       const variants = new Set([n.name, ...(n.aliases || [])]);
       for (const v of variants) {
-        const nv = norm(v);
-        if (nv.length >= 3) this.index.push({ phrase: nv, id: n.id, words: nv.split(" ").length });
+        const nv = fold(v);
+        if (nv.length >= 3) this.index.push({ phrase: nv, id: n.id, words: nv.split(" ").length, own: v === n.name ? 1 : 0 });
       }
     }
-    // longest / most-specific phrases first
-    this.index.sort((a, b) => b.words - a.words || b.phrase.length - a.phrase.length);
+    this.index.sort((a, b) => b.words - a.words || b.phrase.length - a.phrase.length || b.own - a.own); // a being's own name beats another's alias
   }
 
-  entities(q) {
-    const padded = ` ${q} `;
+  // beings named in the question, in the order they appear; spans they cover are returned too
+  entities(fq) {
+    const padded = ` ${fq} `;
     const found = [];
     const takenIds = new Set();
+    const covered = [];
     for (const { phrase, id } of this.index) {
       if (takenIds.has(id)) continue;
       const at = padded.indexOf(` ${phrase} `);
-      if (at >= 0) { found.push({ id, at }); takenIds.add(id); }
+      if (at < 0) continue;
+      if (covered.some(([s, e]) => at < e && at + phrase.length > s)) continue; // inside a longer name already taken
+      found.push({ id, at }); takenIds.add(id); covered.push([at, at + phrase.length + 1]);
     }
-    return found.sort((a, b) => a.at - b.at).map((f) => f.id);
+    return { ids: found.sort((a, b) => a.at - b.at).map((f) => f.id), covered, padded };
+  }
+
+  // forgiving pass: leftover words that look like a misspelt name ("krisna", "hanumaan")
+  _guess(q, skip) {
+    const words = q.split(" ").filter((w) => w.length >= 4 && !STOP.has(w) && !skip.has(w) && !ALL_INTENT.has(w));
+    const out = [];
+    for (let i = 0; i < words.length && out.length < 2; i++) {
+      const tries = i + 1 < words.length ? [words[i] + " " + words[i + 1], words[i]] : [words[i]];
+      for (const t of tries) {
+        const r = this.graph.search(t)[0];
+        if (r && !out.some((o) => o.id === r.node.id)) { out.push({ id: r.node.id, word: t }); if (t.includes(" ")) i++; break; }
+      }
+    }
+    return out;
   }
 
   ask(raw) {
-    const q = norm(raw);
-    const ents = this.entities(q);
+    raw = String(raw || "").trim();
+    const clean = raw.replace(/['’]s\b/gi, ""); // Śiva's → Śiva
+    const q = norm(clean);
+    const fq = fold(clean);
+    const { ids, covered, padded } = this.entities(fq);
+    let ents = ids;
+    let guessed = [];
+    // words that are part of a recognised name are not "topic" words
+    const nameWords = new Set();
+    for (const [s, e] of covered) for (const w of padded.slice(s, e).trim().split(" ")) nameWords.add(w);
+    // no name at all: a well-matched moment ("the dice game") beats guessing at a misspelt name
+    const sky = !ents.length && (has(q, SKY) || /\bsky\b/.test(q));
+    if (!ents.length && !sky && !has(q, SURPRISE)) {
+      const m = this._moments(fq, null, nameWords);
+      if (m && m.strong) { m.question = raw; this.last = m.subject; m.follow = (m.follow || []).slice(0, 4); return m; }
+    }
+    if (!ents.length && !sky) {
+      const g = this._guess(q, nameWords);
+      // only trust a guess when the question has no other clear subject
+      if (g.length) { ents = g.map((x) => x.id); guessed = g; }
+    }
+    let usedPronoun = false;
+    if (!ents.length && this.last && q.split(" ").some((w) => PRONOUN.includes(w))) { ents = [this.last]; usedPronoun = true; }
 
-    // An explicit "how are X and Y connected?" between two named beings → the thread.
-    if (ents.length >= 2 && has(q, CONNECT)) {
-      const ans = this._path(ents[0], ents[1]);
-      if (ans) return ans;
+    const ans = this._route(q, fq, ents, nameWords, raw) || this._none(raw);
+    ans.question = raw;
+    if (guessed.length && ans.kind !== "none") ans.note = `Reading “${guessed.map((g) => g.word).join("”, “")}” as ${guessed.map((g) => this._name(g.id)).join(", ")}.`;
+    if (usedPronoun && ans.kind !== "none") ans.note = `About ${this._name(this.last)}, from your last question.`;
+    if (ans.subject) this.last = ans.subject;
+    ans.follow = (ans.follow || []).slice(0, 4);
+    ans.actions = ans.actions || [];
+    return ans;
+  }
+
+  _route(q, fq, ents, nameWords, raw) {
+    if (!ents.length) {
+      if (has(q, SKY) || /\bsky\b/.test(q)) { const s = this._sky(); if (s) return s; }
+      if (has(q, SURPRISE)) return this._surprise();
+      const m = this._moments(fq, null, nameWords);
+      if (m) return m;
+      return null;
     }
-    // A relation question about a named being (checked before the two-entity fallback, so
-    // "who are the children of X and Y" answers about X's children, not a path to Y).
-    if (ents.length >= 1) {
-      const id = ents[0];
-      if (has(q, AVATAR)) return this._relation(id, "avatar_of", "in", "avatāras", "has no avatāras recorded");
-      if (has(q, CONSORT)) return this._relation(id, "consort_of", "both", "consorts", "has no consort recorded");
-      if (has(q, PARENT)) return this._relation(id, "child_of", "out", "parents", "has no parent recorded");
-      if (has(q, CHILD)) return this._relation(id, "child_of", "in", "children", "has no children recorded");
-      if (has(q, DEVOTEE)) return this._relation(id, "devotee_of", "in", "devotees", "has no devotees recorded");
-      if (has(q, SLAINBY)) return this._relation(id, "slays", "in", "slain by", "has no recorded slayer");
-      if (has(q, SLAYS)) return this._relation(id, "slays", "out", "slays", "has no recorded slayings");
-      if (has(q, ENEMY)) return this._relation(id, "enemy_of", "both", "enemies", "has no recorded enemies");
-      if (has(q, BOON)) return this._relation(id, "boon", "both", "boons", "has no recorded boons");
-      if (has(q, CURSE)) return this._relation(id, "curse_consequence", "both", "curses", "has no recorded curses");
-      if (has(q, APPEARS)) return this._relation(id, "appears_in", "out", "appears in", "does not appear in a recorded text or story");
-      if (has(q, AUTHOR)) return this._relation(id, "appears_in", "in", "authors & figures", "has no recorded author", "figure");
-      // two beings named, no explicit relation asked → show how they connect
-      if (ents.length >= 2) { const ans = this._path(ents[0], ents[1]); if (ans) return ans; }
-      return this._summary(id);
+    const a = ents[0], b = ents[1];
+    if (b) {
+      if (has(q, COMPARE)) return this._compare(a, b);
+      if (has(q, MEET)) { const m = this._met(a, b); if (m) return m; }
+      if (has(q, CONNECT)) { const p = this._path(a, b); if (p) return p; }
     }
-    // nothing recognised → suggest
+    const count = has(q, COUNT);
+    const n = this.graph.get(a);
+    if (has(q, REBIRTH)) { const r = this._relations(a, [["rebirth_of", "both"]], "births", "has no other birth recorded", count); if (r) return r; }
+    if (has(q, FAMILY)) return this._family(a);
+    if (has(q, SIBLING)) return this._siblings(a, count);
+    if (has(q, AVATAR)) return this._relations(a, [["avatar_of", "in"], ["incarnation_of", "in"]], "avatāras", "has no avatāras recorded", count)
+      || this._relations(a, [["avatar_of", "out"], ["incarnation_of", "out"]], "an avatāra of", "is not recorded as anyone's avatāra", count);
+    if (has(q, CONSORT)) return this._relations(a, [["consort_of", "both"]], "consorts", "has no consort recorded", count);
+    if (has(q, PARENT)) return this._relations(a, [["child_of", "out"]], "parents", "has no parent recorded", count);
+    if (has(q, CHILD)) return this._relations(a, [["child_of", "in"]], "children", "has no children recorded", count);
+    if (has(q, DEVOTEE)) return this._relations(a, [["devotee_of", "in"]], "devotees", "has no devotees recorded", count);
+    if (has(q, BIRTH)) { const m = this._pinned(a, /\b(born|birth|shapes|fashions|fashioned|emerges|emerge|arises|rises|created|springs|hatch|hatches|drawn)\b/, "How %s came to be"); if (m) return m; }
+    if (has(q, SLAINBY) && !(has(q, SLAYS) && !q.includes(" by") && !q.startsWith("who"))) {
+      const hasSlayer = this.graph.neighbors(a).some((nb) => (nb.edge.relation === "slays" && nb.dir === "in") || (nb.edge.relation === "slain_by" && nb.dir === "out"));
+      if (!hasSlayer) { const life = this._life(a); if (life.length) return this._pinned(a, null, "How %s's story ends", life[life.length - 1]); }
+      const r = this._relations(a, [["slays", "in"], ["slain_by", "out"]], "slain by", "has no recorded slayer", count);
+      if (r) return r;
+    }
+    if (has(q, SLAYS)) return this._relations(a, [["slays", "out"], ["slain_by", "in"]], "slays", "has no recorded slayings", count);
+    if (has(q, ENEMY)) return this._relations(a, [["enemy_of", "both"], ["slays", "both"], ["slain_by", "both"]], "foes", "has no recorded foes", count);
+    if (has(q, BOON)) return this._relations(a, [["boon", "both"]], "boons", "has no recorded boons", count);
+    if (has(q, CURSE)) return this._relations(a, [["curse_consequence", "both"]], "curses", "has no recorded curses", count);
+    if (has(q, APPEARS)) return this._relations(a, [["appears_in", "out"], ["narrated_in", "out"]], "appears in", "does not appear in a recorded text or story", count);
+    if (has(q, AUTHOR)) return this._relations(a, [["appears_in", "in"]], "authors & figures", "has no recorded author", count, "figure");
+    // a question about a moment in this being's life ("when did arjuna win draupadi", "rama exile")
+    const m = this._moments(fq, a, nameWords, b);
+    if (m && (m.strong || has(q, LIFE) || has(q, WHERE))) return m;
+    if (has(q, WHERE) && n && PERSON.has(n.type)) { const w = this._places(a); if (w) return w; }
+    if (has(q, LIFE) && this._life(a).length) return this._lifeAnswer(a);
+    if (b) { const p = this._path(a, b); if (p) return p; }
+    return this._summary(a);
+  }
+
+  // ---------- answers ----------
+
+  _none(raw) {
     const sugg = this.graph.search(raw).slice(0, 6).map((r) => r.node.id);
     return {
-      kind: "none", question: raw,
-      headline: "I could not find that in the cosmos yet",
-      lead: "Try naming a deity, text, story or sage — or ask how two of them connect.",
+      kind: "none", headline: "I could not find that in the cosmos yet",
+      lead: "Try naming a deity, sage, text or story — or ask how two of them connect, who someone's family is, or what happened in their life.",
       lines: [], path: [], suggestions: sugg,
+      follow: ["Who are Śiva's children?", "When did Arjuna win Draupadī?", "How is Hanumān connected to Bhīma?", "What is today's tithi?"],
     };
   }
 
-  // ---- shortest path between two nodes (undirected BFS) ----
+  // shortest path between two nodes (undirected BFS)
   _path(a, b) {
+    const chain = this._chain(a, b);
+    if (!chain) {
+      return {
+        kind: "none", headline: `No thread between ${this._name(a)} and ${this._name(b)} yet`,
+        lead: "They aren't linked in the current graph. Open either to explore outward.",
+        lines: [], path: [], suggestions: [a, b],
+      };
+    }
+    const lines = [];
+    for (let i = 0; i < chain.length - 1; i++) {
+      const u = chain[i], v = chain[i + 1];
+      const edge = (this.graph.adjacency.get(u) || []).find((e) => e.other === v).edge;
+      const phrase = edge.from === u ? FORWARD_LABEL[edge.relation] : INVERSE_LABEL[edge.relation];
+      lines.push({ nodeId: v, text: `${this._name(u)} — ${phrase || edge.relation} — ${this._name(v)}`, note: edge.note || null, cites: edge.sources || [] });
+    }
+    const shared = this._shared(a, b);
+    const follow = [];
+    if (shared.length) follow.push(`Where did ${this._name(a)} and ${this._name(b)} meet?`);
+    follow.push(`Compare ${this._name(a)} and ${this._name(b)}`);
+    if (this._life(a).length) follow.push(`Life of ${this._name(a)}`);
+    return {
+      kind: "path", subject: a, headline: `How ${this._name(a)} connects to ${this._name(b)}`,
+      lead: `${chain.length - 1} step${chain.length - 1 > 1 ? "s" : ""} along the thread:`,
+      lines, path: chain, suggestions: [],
+      actions: [{ label: "⇄ Compare them", type: "compare", a, b }],
+      follow,
+    };
+  }
+  _chain(a, b) {
     const prev = new Map([[a, null]]);
     const queue = [a];
     while (queue.length) {
       const u = queue.shift();
       if (u === b) break;
-      for (const { other } of this.graph.adjacency.get(u) || []) {
-        if (!prev.has(other)) { prev.set(other, u); queue.push(other); }
-      }
+      for (const { other } of this.graph.adjacency.get(u) || []) if (!prev.has(other)) { prev.set(other, u); queue.push(other); }
     }
-    if (!prev.has(b)) {
-      return {
-        kind: "none", question: "",
-        headline: `No direct thread between ${this._name(a)} and ${this._name(b)} yet`,
-        lead: "They aren't linked in the current graph. Open either to explore outward.",
-        lines: [], path: [], suggestions: [a, b],
-      };
-    }
+    if (!prev.has(b)) return null;
     const chain = [];
     for (let x = b; x != null; x = prev.get(x)) chain.unshift(x);
-    const lines = [];
-    for (let i = 0; i < chain.length - 1; i++) {
-      const u = chain[i], v = chain[i + 1];
-      const entry = (this.graph.adjacency.get(u) || []).find((e) => e.other === v);
-      const edge = entry.edge;
-      const phrase = edge.from === u ? FORWARD_LABEL[edge.relation] : INVERSE_LABEL[edge.relation];
-      lines.push({
-        nodeId: v,
-        text: `${this._name(u)} — ${phrase || edge.relation} — ${this._name(v)}`,
-        note: edge.note || null,
-        cites: edge.sources || [],
-      });
-    }
-    return {
-      kind: "path", question: "",
-      headline: `How ${this._name(a)} connects to ${this._name(b)}`,
-      lead: `${chain.length - 1} step${chain.length - 1 > 1 ? "s" : ""} along the thread:`,
-      lines, path: chain, suggestions: [],
-    };
+    return chain;
   }
 
-  // ---- a relation lookup (avatars of X, children of X, author of X …) ----
-  _relation(id, relation, dir, label, emptyMsg, nodeType) {
+  // a relation lookup over one or more [relation, direction] pairs
+  _relations(id, specs, label, emptyMsg, count, nodeType) {
     const self = this.graph.get(id);
-    const list = this.graph.neighbors(id).filter((nb) => {
-      if (nb.edge.relation !== relation) return false;
-      if (dir === "in" && nb.dir !== "in") return false;
-      if (dir === "out" && nb.dir !== "out") return false;
-      if (nodeType && nb.node.type !== nodeType) return false;
-      return true;
-    });
     const seen = new Set();
     const lines = [];
-    for (const nb of list) {
-      if (seen.has(nb.node.id)) continue; seen.add(nb.node.id);
-      lines.push({ nodeId: nb.node.id, text: nb.node.name, cites: nb.edge.sources || [] });
+    for (const nb of this.graph.neighbors(id)) {
+      const ok = specs.some(([rel, dir]) => nb.edge.relation === rel && (dir === "both" || nb.dir === dir));
+      if (!ok || (nodeType && nb.node.type !== nodeType) || seen.has(nb.node.id)) continue;
+      seen.add(nb.node.id);
+      lines.push({ nodeId: nb.node.id, text: nb.node.name, note: nb.edge.note || null, cites: nb.edge.sources || [] });
     }
-    if (!lines.length) return this._summary(id, `${self.name} ${emptyMsg}.`);
+    if (!lines.length) {
+      if (label === "avatāras") return null; // let the caller try the other direction
+      return this._summary(id, `${self.name} ${emptyMsg}.`);
+    }
+    const headline = count ? `${self.name} — ${lines.length} ${label}` : `${self.name}: ${label} (${lines.length})`;
     return {
-      kind: "relation", question: "",
-      headline: `${self.name}: ${label} (${lines.length})`,
-      lead: null,
+      kind: "relation", subject: id, headline,
+      lead: count ? `The cited threads record ${lines.length}:` : null,
       lines, path: [id, ...lines.slice(0, 6).map((l) => l.nodeId)], suggestions: [],
+      actions: this._actionsFor(id),
+      follow: this._followFor(id, label),
     };
   }
 
-  // ---- a node summary ----
+  _kin(id) {
+    const parents = [], children = [], consorts = [], births = [];
+    for (const nb of this.graph.neighbors(id)) {
+      const r = nb.edge.relation;
+      if (r === "child_of" && nb.dir === "out") parents.push(nb);
+      else if (r === "child_of" && nb.dir === "in") children.push(nb);
+      else if (r === "consort_of") consorts.push(nb);
+      else if (r === "rebirth_of") births.push(nb);
+    }
+    const sib = new Map();
+    for (const p of parents) for (const nb of this.graph.neighbors(p.node.id)) {
+      if (nb.edge.relation === "child_of" && nb.dir === "in" && nb.node.id !== id && !sib.has(nb.node.id)) sib.set(nb.node.id, { ...nb, via: p.node });
+    }
+    const uniq = (arr) => { const s = new Set(); return arr.filter((x) => !s.has(x.node.id) && s.add(x.node.id)); };
+    return { parents: uniq(parents), children: uniq(children), consorts: uniq(consorts), births: uniq(births), siblings: [...sib.values()] };
+  }
+
+  _siblings(id, count) {
+    const k = this._kin(id);
+    if (!k.siblings.length) return this._summary(id, `${this._name(id)} has no siblings recorded${k.parents.length ? "" : " (no parents are recorded either)"}.`);
+    const lines = k.siblings.map((s) => ({ nodeId: s.node.id, text: s.node.name, note: `also a child of ${s.via.name}`, cites: s.edge.sources || [] }));
+    return {
+      kind: "relation", subject: id, headline: count ? `${this._name(id)} — ${lines.length} siblings` : `${this._name(id)}: siblings (${lines.length})`,
+      lead: "Beings who share a recorded parent:", lines, path: [id, ...lines.slice(0, 6).map((l) => l.nodeId)],
+      actions: this._actionsFor(id), follow: this._followFor(id, "siblings"),
+    };
+  }
+
+  _family(id) {
+    const k = this._kin(id);
+    const lines = [];
+    const add = (group, arr, notef) => { for (const nb of arr) lines.push({ nodeId: nb.node.id, text: nb.node.name, group, note: notef ? notef(nb) : (nb.edge.note || null), cites: nb.edge.sources || [] }); };
+    add("Parents", k.parents);
+    add("Siblings", k.siblings, (s) => `through ${s.via.name}`);
+    add("Consorts", k.consorts);
+    add("Children", k.children);
+    add("Other births", k.births);
+    if (!lines.length) return this._summary(id, `${this._name(id)} has no family recorded in the cited threads.`);
+    return {
+      kind: "family", subject: id, headline: `The family of ${this._name(id)}`,
+      lead: [k.parents.length && `${k.parents.length} parent${k.parents.length > 1 ? "s" : ""}`, k.siblings.length && `${k.siblings.length} sibling${k.siblings.length > 1 ? "s" : ""}`,
+        k.consorts.length && `${k.consorts.length} consort${k.consorts.length > 1 ? "s" : ""}`, k.children.length && `${k.children.length} child${k.children.length > 1 ? "ren" : ""}`].filter(Boolean).join(" · "),
+      lines, path: [id, ...lines.slice(0, 7).map((l) => l.nodeId)],
+      actions: this._actionsFor(id), follow: this._followFor(id, "family"),
+    };
+  }
+
+  // ---------- the timeline ----------
+
+  _life(id) { return this.graph.lives ? this.graph.lives.of(id) : []; }
+  _era(ev) { return this.graph.lives?.eras.find((e) => e.id === ev.era); }
+  _evLine(ev, person) {
+    const era = this._era(ev);
+    const others = ev.who.filter((w) => w !== person).slice(0, 4).map((w) => this._name(w));
+    const bits = [era?.name, ev.place && this._name(ev.place), others.length && "with " + others.join(", ")].filter(Boolean);
+    return { eventId: ev.id, person: person || ev.who[0], text: ev.title, sub: bits.join(" · "), note: ev.summary || null, cites: ev.sources || [], who: ev.who };
+  }
+  _shared(a, b) { return this._life(a).filter((ev) => ev.who.includes(b)); }
+
+  _lifeAnswer(id) {
+    const life = this._life(id);
+    const n = this.graph.get(id);
+    const met = new Set(); for (const ev of life) for (const w of ev.who) if (w !== id) met.add(w);
+    const pick = life.length <= 8 ? life : [...life.slice(0, 3), ...pickSpread(life.slice(3, -2), 3), ...life.slice(-2)];
+    const first = this._era(life[0]), last = this._era(life[life.length - 1]);
+    return {
+      kind: "life", subject: id, headline: `The life of ${n.name}`,
+      lead: `${life.length} cited moment${life.length > 1 ? "s" : ""}${first ? `, from ${first.name}${last && last !== first ? " to " + last.name : ""}` : ""} · meets ${met.size} being${met.size === 1 ? "" : "s"}.${life.length > pick.length ? " Highlights:" : ""}`,
+      lines: pick.map((ev) => this._evLine(ev, id)),
+      path: [id],
+      actions: [{ label: `⏳ Open the timeline · ${life.length}`, type: "lifeline", id }, ...this._actionsFor(id)],
+      follow: this._followFor(id, "life"),
+    };
+  }
+
+  // moments whose words match the question; `person` narrows to one being's life
+  _moments(fq, person, nameWords, other) {
+    const L = this.graph.lives; if (!L) return null;
+    const terms = fq.split(" ").filter((w) => w.length >= 3 && !STOP_F.has(w) && !nameWords.has(w) && !ALL_INTENT_F.has(w));
+    const pool = person ? this._life(person) : L.events;
+    if (!pool.length) return null;
+    const scored = [];
+    for (const ev of pool) {
+      if (!ev._askT) { ev._askT = fold(ev.title); ev._askS = fold(ev.summary || ""); }
+      let s = 0;
+      for (const t of terms) {
+        const stem = t.length > 5 ? t.slice(0, -1) : t;
+        if (ev._askT.includes(stem)) s += 3; else if (ev._askS.includes(stem)) s += 1;
+      }
+      if (other && ev.who.includes(other)) s += 4;
+      if (s > 0) scored.push({ ev, s });
+    }
+    if (!scored.length) return null;
+    scored.sort((x, y) => y.s - x.s || x.ev.t - y.ev.t);
+    const top = scored[0].s;
+    const keep = scored.filter((x) => x.s >= Math.max(1, top - 2)).slice(0, 6).map((x) => x.ev);
+    const strong = top >= 3;
+    const single = keep.length === 1 || top >= 6 || (top >= 3 && (scored[1]?.s ?? 0) < top);
+    if (!person && !strong) return null;
+    const lead0 = keep[0];
+    const subject = person || lead0.who[0];
+    return {
+      kind: "moments", subject, strong,
+      headline: single ? lead0.title : person ? `Moments in the life of ${this._name(person)}` : "Moments in the timeline",
+      lead: single ? lead0.summary : null,
+      cites: single ? lead0.sources : null,
+      lines: (single ? keep.slice(1) : keep).map((ev) => ({ ...this._evLine(ev, person || ev.who[0]), group: single ? "Related moments" : null })),
+      path: lead0.who.slice(0, 6),
+      actions: [{ label: "⏳ See it on the timeline", type: "moment", ev: lead0.id, id: subject }, { label: "◎ Show them on the map", type: "frame", ids: lead0.who }],
+      follow: this._followFor(subject, "moments"),
+    };
+  }
+
+  // one particular moment of a life: the first matching `re`, or `ev` itself
+  _pinned(id, re, title, ev) {
+    const life = this._life(id);
+    if (!ev) ev = life.find((e) => re.test(norm(e.title))) || life.find((e) => re.test(norm(e.summary || "")));
+    if (!ev) return null;
+    const i = life.indexOf(ev);
+    const around = [life[i - 1], life[i + 1]].filter(Boolean);
+    return {
+      kind: "moments", subject: id, headline: `${title.replace("%s", this._name(id))}: ${ev.title}`,
+      lead: ev.summary, cites: ev.sources,
+      lines: around.map((e, k) => ({ ...this._evLine(e, id), group: e === life[i - 1] ? "Just before" : "Just after" })),
+      path: ev.who.slice(0, 6),
+      actions: [{ label: "⏳ See it on the timeline", type: "moment", ev: ev.id, id }, { label: "◎ Show them on the map", type: "frame", ids: ev.who }],
+      follow: this._followFor(id, "moments"),
+    };
+  }
+
+  _met(a, b) {
+    const shared = this._shared(a, b);
+    if (!shared.length) return null;
+    return {
+      kind: "moments", subject: a,
+      headline: `${this._name(a)} and ${this._name(b)}: where their stories cross`,
+      lead: `${shared.length} shared moment${shared.length > 1 ? "s" : ""} in the cited timeline:`,
+      lines: shared.map((ev) => this._evLine(ev, a)),
+      path: [a, b],
+      actions: [{ label: "⏳ See it on the timeline", type: "moment", ev: shared[0].id, id: a }, { label: "⇄ Compare them", type: "compare", a, b }],
+      follow: [`How is ${this._name(a)} connected to ${this._name(b)}?`, `Life of ${this._name(b)}`, `Family of ${this._name(a)}`],
+    };
+  }
+
+  _places(id) {
+    const byPlace = new Map();
+    for (const ev of this._life(id)) if (ev.place && this.graph.get(ev.place)) {
+      if (!byPlace.has(ev.place)) byPlace.set(ev.place, []);
+      byPlace.get(ev.place).push(ev);
+    }
+    if (!byPlace.size) return null;
+    const lines = [...byPlace].map(([pid, evs]) => ({ nodeId: pid, text: this._name(pid), sub: evs.map((e) => e.title).join(" · "), cites: evs[0].sources || [] }));
+    return {
+      kind: "relation", subject: id, headline: `Where ${this._name(id)}'s story happens`,
+      lead: `${lines.length} place${lines.length > 1 ? "s" : ""} named in the cited moments:`,
+      lines, path: [id, ...lines.slice(0, 6).map((l) => l.nodeId)],
+      actions: this._actionsFor(id), follow: this._followFor(id, "places"),
+    };
+  }
+
+  _compare(a, b) {
+    return {
+      kind: "compare", subject: a, headline: `${this._name(a)} ⇄ ${this._name(b)}`,
+      lead: "Opening them side by side…", lines: [], path: [a, b],
+      actions: [{ label: "⇄ Compare them", type: "compare", a, b }], autoAction: { type: "compare", a, b },
+      follow: [`How is ${this._name(a)} connected to ${this._name(b)}?`, `Where did ${this._name(a)} and ${this._name(b)} meet?`],
+    };
+  }
+
+  _sky() {
+    if (!this.sky) return null;
+    const s = this.sky();
+    const nk = this.graph.get(s.nakshatra);
+    const lines = [];
+    if (nk) lines.push({ nodeId: nk.id, text: `Moon in ${nk.name}`, note: nk.description ? nk.description.split(/(?<=[.!?])\s+/)[0] : null, cites: nk.sources || [] });
+    return {
+      kind: "sky", subject: nk ? nk.id : null, headline: `Today: ${s.paksha} ${s.tithi}`,
+      lead: `Tithi ${s.tithiIndex} of 30 · the Moon is ${Math.round(s.illumination * 100)}% lit and ${s.waxing ? "waxing" : "waning"}${s.observance ? ` · ${s.observance}` : ""}. Computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours.`,
+      lines, path: nk ? [nk.id] : [],
+      actions: nk ? [{ label: "◎ Find it in the sky", type: "open", id: nk.id }] : [],
+      follow: nk ? [`Who is ${nk.name}?`, "Who are the children of Candra?", "Surprise me"] : [],
+    };
+  }
+
+  _surprise() {
+    const pool = this.graph.all().filter((n) => n.media?.image && (PERSON.has(n.type) || n.type === "story") && n.description);
+    const n = pool[Math.floor(Math.random() * pool.length)];
+    const a = this._summary(n.id);
+    a.headline = "✦ " + a.headline;
+    a.follow = [...(a.follow || []).slice(0, 3), "Surprise me"];
+    return a;
+  }
+
+  // a being or text, in a few lines
   _summary(id, prefixNote) {
     const n = this.graph.get(id);
+    const k = PERSON.has(n.type) ? this._kin(id) : null;
+    const life = this._life(id);
+    const facts = [];
+    if (k) {
+      if (k.parents.length) facts.push(`child of ${k.parents.slice(0, 2).map((x) => x.node.name).join(" & ")}`);
+      if (k.consorts.length) facts.push(`consort of ${k.consorts.slice(0, 2).map((x) => x.node.name).join(", ")}${k.consorts.length > 2 ? "…" : ""}`);
+      if (k.children.length) facts.push(`${k.children.length} child${k.children.length > 1 ? "ren" : ""}`);
+    }
+    if (life.length) facts.push(`${life.length} moment${life.length > 1 ? "s" : ""} in the timeline`);
     const lines = [];
-    const nbrs = this.graph.neighbors(id);
     const seen = new Set();
+    const nbrs = [...this.graph.neighbors(id)].sort((x, y) => (this._weight(y.node.id) - this._weight(x.node.id)));
     for (const nb of nbrs) {
       if (seen.has(nb.node.id)) continue; seen.add(nb.node.id);
       lines.push({ nodeId: nb.node.id, text: `${nb.label} → ${nb.node.name}`, cites: nb.edge.sources || [] });
       if (lines.length >= 6) break;
     }
+    const desc = n.description || "";
     return {
-      kind: "summary", question: "",
-      headline: n.name,
-      lead: prefixNote || n.description || null,
-      cites: n.sources || [],
+      kind: "summary", subject: id, headline: n.name,
+      lead: prefixNote ? `${prefixNote} ${desc.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ")}` : desc,
+      facts, cites: n.sources || [], image: n.media?.image || null,
       lines, path: [id], suggestions: [],
+      actions: this._actionsFor(id, true),
+      follow: this._followFor(id, "summary"),
     };
   }
 
+  // ---------- helpers ----------
+
+  _actionsFor(id, withTimeline) {
+    const out = [];
+    const life = this._life(id);
+    if (withTimeline && life.length) out.push({ label: `⏳ Timeline · ${life.length}`, type: "lifeline", id });
+    out.push({ label: "◎ Open on the map", type: "open", id });
+    return out;
+  }
+
+  // follow-up questions that are known to have answers (never suggest an empty one)
+  _followFor(id, from) {
+    const name = this._name(id);
+    const n = this.graph.get(id);
+    const out = [];
+    const k = n && PERSON.has(n.type) ? this._kin(id) : null;
+    if (from !== "life" && this._life(id).length) out.push(`Life of ${name}`);
+    if (k && from !== "family" && (k.parents.length + k.children.length + k.consorts.length + k.siblings.length) >= 2) out.push(`Family of ${name}`);
+    const rel = (r, d) => this.graph.neighbors(id).some((nb) => nb.edge.relation === r && (d === "both" || nb.dir === d));
+    if (from !== "slain by" && (rel("slays", "in") || rel("slain_by", "out"))) out.push(`Who slew ${name}?`);
+    if (from !== "slays" && (rel("slays", "out") || rel("slain_by", "in"))) out.push(`Whom did ${name} slay?`);
+    if (from !== "avatāras" && rel("avatar_of", "in")) out.push(`Avatāras of ${name}`);
+    if (from !== "devotees" && rel("devotee_of", "in")) out.push(`Devotees of ${name}`);
+    if (from !== "places" && this._life(id).some((ev) => ev.place)) out.push(`Where did ${name} go?`);
+    // and a thread to someone famous they're not obviously next to
+    const far = ["shiva", "vishnu", "krishna", "rama", "devi", "hanuman", "ganesha"].find((x) => x !== id && this.graph.get(x) && !this.graph.neighbors(id).some((nb) => nb.node.id === x));
+    if (far) out.push(`How is ${name} connected to ${this._name(far)}?`);
+    return out;
+  }
+
+  _weight(id) { return (this.graph.adjacency.get(id) || []).length; }
   _name(id) { return this.graph.get(id)?.name || id; }
 }
+
+function pickSpread(arr, k) {
+  if (arr.length <= k) return arr;
+  const out = [];
+  for (let i = 0; i < k; i++) out.push(arr[Math.floor(((i + 0.5) * arr.length) / k)]);
+  return out;
+}
+
+const ALL_INTENT = new Set([AVATAR, CHILD, PARENT, SIBLING, CONSORT, FAMILY, DEVOTEE, AUTHOR, CONNECT, MEET, COMPARE, SLAINBY, SLAYS, ENEMY, APPEARS, BOON, CURSE, REBIRTH, LIFE, WHERE, BIRTH, SKY, SURPRISE, COUNT]
+  .flat().filter((w) => !w.includes(" ")));
+const ALL_INTENT_F = new Set([...ALL_INTENT].map(fold));
+const STOP_F = new Set([...STOP].map(fold).concat([...STOP]));

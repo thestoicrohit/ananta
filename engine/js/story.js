@@ -122,9 +122,11 @@ export class Story {
   _goto(k) {
     if (k < 0 || k >= this.stations.length) return;
     clearTimeout(this._timer); this.voice && this.voice.cancel();
+    const prev = this.stations[this.i];
     this.i = k;
     const n = this.stations[k];
     this.engine.spotlight(n.id);
+    if (prev && prev.id !== n.id && this.engine.comet) this.engine.comet(prev.id, n.id); // a comet carries the story on
 
     const p = document.getElementById("story-player"); if (!p) return;
     p.querySelector("#sp-count").textContent = (k + 1) + " / " + this.stations.length;

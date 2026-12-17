@@ -1,5 +1,169 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **Wave 7 — births & origins (2026-12-17, verified live):** `tools/lives-src/wave_births.txt`, 29 cited moments →
+> **303 events**. Dakṣa from Brahmā's thumb, Varāha from the nostril, Kadru's serpents & Vinatā's eggs (Aruṇa,
+> Garuḍa), Diti's twilight twins, Vṛtra from Tvaṣṭṛ's fire, the churning's treasures + Dhanvantari, Mohinī, the Sun's
+> children, Matsya in Manu's palms, Budha, Urvaśī from the thigh, Sagara, Ṛcīka's swapped rice (Viśvāmitra,
+> Paraśurāma), Janaka from Nimi's body, Viśravas' sons + Kubera, the gods father the vānaras, Śakuntalā, Bharata,
+> Bhīṣma, Vyāsa, Droṇa, Draupadī & Dhṛṣṭadyumna, Śikhaṇḍī, Ghaṭotkaca, Balarāma's womb-transfer, Parīkṣit saved,
+> Śaṅkara (SDV:2, verify). Hanumān's existing solar-era event retitled "is born, and leaps at the Sun".
+> **Timeline dock closes** three ways: ✕ in its bar (only while open), a click on the map (not a pan-drag), or Esc
+> (Esc folds the dock before it zooms out). build-lives.mjs now **warns on duplicate event ids** (3 dupes found and removed). Ask: birth questions prefer a
+> moment whose title is the birth; a being's own name beats another node's alias (Urvaśī ≠ Apsarases).
+
+> **Ask the cosmos 2.0 (2026-12-17, verified live desktop + phone):** `engine/js/ask.js` rewritten (still local, cited,
+> no invention). New intents: life ("Life of Sītā", "what did Rāvaṇa do"), a moment by name ("the dice game",
+> "hanumaan burns lanka"), a moment in someone's life ("When did Arjuna win Draupadī?"), birth / how a story ends
+> ("How was Gaṇeśa born?", "How did Bhīṣma die?" — falls back to the last moment when no slayer is recorded),
+> meetings ("Where did Rāma and Hanumān meet?" = shared timeline events), family (parents/siblings/consorts/children,
+> siblings derived via shared parents), places ("Where did Rāma go?"), compare (opens Compare), today's sky,
+> surprise, counts ("how many children…"); slays/slain_by + avatar/incarnation now merged. Folded spelling
+> (sh/s, w/v…), possessives, typo guesses ("krisna" → Kṛṣṇa, stated in the answer) and pronoun memory ("his siblings").
+> Answers carry action buttons (timeline / moment / compare / map), thumbnails, a hero image for "who is", grouped
+> lines, and "Ask next" follow-ups that are pre-checked to have answers. Empty box → starter panel (recent + examples);
+> rotating placeholder; read aloud when Narrate is on; idle-dim and mini pill no longer hide an open answer.
+> CLI check: `node tools/ask-test.mjs "who killed ravana" "family of arjuna"`.
+
+> **Family links · wave 6 · moment search · narrated playback · phone fixes (2026-12-17, verified live):**
+> - **+47 cited family edges** (`e30-*`, MBh:Adi / Ram:Bala·Ayodhya·Uttara / BhP:10): Pāṇḍavas' parents (Kuntī, Pāṇḍu,
+>   Yama/Vāyu/Indra/Aśvins), Draupadī ⇄ five brothers, Karṇa (Kuntī, Sūrya), Kauravas, Vyāsa's niyoga sons,
+>   Daśaratha's sons, Sītā (Janaka, by adoption), Rāvaṇa's house, Kṛṣṇa's foster parents → 1180 edges.
+> - **Wave 6** (`tools/lives-src/wave_more.txt`): 20 events for beings who had none (Jaya-Vijaya, Virocana, Namuci,
+>   Tilottamā, Rambhā, Mālī/Sumālī, Ilā, Akampana, Siṁhikā, Rumā, Prahasta, Atikāya, Kumbha-Nikumbha, Karkoṭaka,
+>   Citraratha, Pradyumna, Kṛṣṇa's eight queens, Dantavakra, Dvivida, Sātyaki) + casts widened → **274 events**.
+> - **Search finds moments** ("crocodile", "dice", "svayamvara"): a "Moments in the timeline" group → opens the
+>   timeline at that moment and frames its cast (`ui._searchMoments`, `handlers.onMoment`).
+> - **Narrated playback**: ▶ on the timeline reads each moment aloud when Narrate is on and advances on speech end.
+> - **Phones**: moon/tithi button in the timeline strip; Ask lifted above the strip (112px); bottom toolbar fits 375px.
+
+> **Timeline waves 4–5 · living sky · Devanāgarī · quiz streak · image speed (2026-12-17, verified live):**
+> - **254 cited life events** (was 186): `tools/lives-src/wave_devas.txt` (Liṅgodbhava, Ardhanārīśvara, Bhairava,
+>   Satī's pīṭhas, Nīlakaṇṭha, Lakṣmī's choice, Kauśikī, Cāmuṇḍā, the nine Durgās, Skanda's marriages, Agastya,
+>   Bhṛgu, Dattātreya, Nārada, Kṛṣṇa's childhood extras, Gaṇeśa the scribe…) and `wave_saints.txt` (Āḻvārs,
+>   Nāyaṉmārs, Śaṅkara, Rāmānuja, Madhva, Jayadeva, Jñāneśvar, Nāmdev, Kabīr, Mīrā, Caitanya, Sūrdās, Tulsīdās,
+>   Tukārām, Tyāgarāja…). Saints are cited to their own traditions' hagiographies — 6 sources added to
+>   sources.json (SDV Śaṅkara-digvijaya, GPP Guruparamparā-prabhāvam, MVj Madhva-vijaya, BhM Bhaktamāla,
+>   BhV Bhaktavijaya, TVP Tiruviḷaiyāṭal Purāṇam) → 111 sources. Builder field 10 accepts `tag+verify`;
+>   9 events flagged verify (SDV/MVj sarga numbers, BndP tusk, Gaṇeśa-scribe passage).
+> - **Living sky** (`engine/js/sky.js`): tithi + Moon's nakṣatra computed in-browser (Meeus-lite Moon ±0.3°,
+>   Lahiri ayanāṃśa); checked vs 2024-04-08 eclipse (Amāvasyā, Revatī) and 2025-03-14 (Pūrṇimā,
+>   Uttara-phalgunī). Shown atop the side bar with a phase glyph, monthly observances (Ekādaśī, Caturthī,
+>   Pradoṣa, Śivarātri, Pūrṇimā, Amāvasyā); click → the nakṣatra on the map. (Not on phones — side bar hidden.)
+> - **Devanāgarī / Hindi** (`script.js`, toolbar अ/A, key D): map labels transliterate (devaName), interface
+>   words swap via a text-node dictionary that follows every view; Hindi values must stay unique (revert map).
+> - **Daily quiz streak** (`quiz.js`, `ananta.quizDays`). sw.js → v3 (adds sky.js, script.js).
+> - **Image speed**: art 156 MB → 78.8 MB (590 files resized to ≤900–1000 px, JPEG q84, EXIF-aware; originals
+>   are in the earlier snapshot zips). Script: scratchpad `shrink.ps1` (System.Drawing, no deps).
+> - Still open: verse audio (needs free recordings), per-node link previews (needs static stubs), deploy (host TBD).
+
+> **Lifeline timeline · Compare · Family · dive & comets (2026-12-17, verified live 1366px + 375px):**
+> - **Timeline dock** (`engine/js/lifeline.js`, data `data/lives.json`, SCHEMA §11): a ruler beneath the map, like a
+>   history book. 8 ages (Dawn of Creation → Devas & Asuras → Vedic Seers → Kings of the Sun → Rāmāyaṇa →
+>   Kings of the Moon → Mahābhārata → Dawn of Kali). **186 authored cited events** (kāṇḍa/parva/canto loci,
+>   no invented verses) + every story node placed via `storyAt` (derived events, cast from appears_in).
+>   With nothing chosen it is the history of the cosmos; choose a being and it becomes **that life** —
+>   "first told ✦" → "✦ the telling ends", each moment showing **who else was there** (faces on the pin, chips
+>   in the card). Clicking a co-participant hops to *their* life at the same moment. The moment under the
+>   playhead lights its whole cast on the map (`engine.setEventLight`, gold marching threads + rings, cast
+>   force-revealed at any zoom); "See them on the map" frames them (`engine.frame`, inset-aware); ▶ plays
+>   through with comets. Keys: T, [ ]. Card button "⏳ Timeline · N". Rāma 39 moments, Kṛṣṇa 33, Arjuna 24, Hanumān 17.
+>   Authoring: `tools/lives-src/*.txt` → `node tools/build-lives.mjs <repo> tools/lives-src/*.txt` (rebuilds) → validate.
+>   Old "Timeline" view button renamed **"By age"**.
+> - **Compare** (`compare.js`, card "⇄ Compare", key C): side by side, shortest cited chain (with relation labels,
+>   show on map), **where they met** (shared timeline moments → opens the timeline there), threads in common.
+> - **Family** section on cards from child_of/consort_of/rebirth_of (parents, siblings, consorts, children, rebirths).
+> - **Dive** into a sub-cosmos grows it out of the body's screen point and fades it up out of the dark;
+>   **comets** (`engine.comet`) carry Story Mode and timeline play between beings.
+> - 11 new **collections** with "Collection complete" toasts (Pāṇḍavas, House of Rāma, Navagraha, Navadurgā,
+>   Mahāvidyās, Mātṛkās, Saptarṣi, Jyotirliṅgas, Char Dhām, Āḻvārs, Śaiva teachers).
+> - **Offline**: sw.js v2 pre-caches the whole engine + every data file on install (art caches as viewed).
+> - NOT done yet (from the 14-item list): live tithi/nakṣatra sky, verse audio (needs free recordings),
+>   daily quiz streak, full Hindi UI, per-node link previews (needs static stubs), WebP/speed pass, deploy (host TBD).
+>   Timeline gaps: Śiva/Devī lives are thinner; saints & ācāryas have no authored events yet.
+
+> **Calm UI · richer cards · Surprise · image pass #4 done (2026-12-17, verified live 1366px + 375px phone):**
+> - **Richer node cards** (`ui.js` `_glance`, `_didYouKnow`, `_exploreNext`, `_fold`): an **At a glance** grid
+>   (Kind · Galaxy [click → fly there] · Tradition · Age · Place · Threads "N beings · across K galaxies" ·
+>   Citations · Tellings · You: beheld/first sight), a **Did you know?** line built from one of its cited
+>   edges (prefers ones with a `note`, rotates daily), **Explore next** — 3 pictured neighbour cards,
+>   unseen ones first with a "new" badge — and Parallel tellings / Sources / All threads as collapsible
+>   `<details>` folds (open by default when short). Everything derives from the cited graph; no new claims.
+> - **Calm chrome** (`welcome.js` `setupCalm`): the key (legend) folds to a "◉ Key ▸" pill (remembered,
+>   `ananta.legendCollapsed`); the Ask box rests as an "Ask the cosmos…" pill until clicked/focused;
+>   after 9s idle the chrome dims to 18% (never while a card/modal/tour/story is open) and any touch
+>   restores it; **Z = zen** (all controls hidden).
+> - **⚄ Surprise** (toolbar Explore group + `R`): flies to a random being you haven't met, 75% picture-first.
+>   **Shortcuts sheet** on `?`; `S` saves the open being, `G` replays the tour. Toasts via `toast()`.
+> - Labels: only the selected/hovered label bypasses collision now (a big orbit-root label used to
+>   overprint neighbours when a card was open).
+> - **Image pass #4 finished**: batch 3 audited (99 candidates / 39 nodes) → +27 (Āryabhaṭa statue,
+>   Kulaśekhara, Tirumaṅkai, Vedānta Deśika, Māṇikkavācakar bronze, Akka Mahādevi, Nāmdev, Gauḍapāda,
+>   Lalitā, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Sūrya-siddhānta, Bṛhat-saṁhitā, Ṣaṇmukha, Mūṣika,
+>   Bṛhadāraṇyaka, Padma/Skanda Purāṇa MSS, Yoga-vāsiṣṭha (Bishandas), Trimbakeshwar, Kanchipuram,
+>   Madurai, Śikṣā MS, Tretā/Dvāpara). **art = 549/801**; Gītā Press "CC0" uploads auto-filtered (licence-laundering risk).
+>   Remaining ~252 nodes keep the procedural emblems — mostly abstract concepts/texts with no faithful PD image.
+
+> **Search · hover web · glance card (2026-12-17, verified live desktop + phone):**
+> - **Forgiving search** (`data.js` `foldText` + `editDistance` + `search()`): diacritics optional and
+>   common transliteration variants folded (sh/s, ch/c, w/v, ee/i, oo/u, doubled letters), ranked by
+>   name match + connectedness; when exact matches are few, a typo-tolerant (Damerau–Levenshtein) pass
+>   adds a **"Did you mean…"** group. Empty box shows **Recent** (`localStorage["ananta.recentSearch"]`) +
+>   **Popular** (`graph.popular()`). Verified: Barbarika→Barbarīka, Draupdi→Draupadī, gansha→Gaṇeśa,
+>   Parvathi→Pārvatī, Laxmi→Lakṣmī, narsimha→Narasiṁha, Ravanna→Rāvaṇa, vishnoo→Viṣṇu.
+> - **Hover relationship web** (`_drawHoverWeb` in cosmos.js): hovering a body draws its graph edges
+>   to every related being across galaxies (folk = dashed), with **relation pills** ("slays",
+>   "consort of", "appears in"…) placed through the label collision pass; fades in after 250ms; thread
+>   alpha scales down with degree (√(8/n)) so Śiva-class hubs stay soft. Neighbours join `_lit`.
+> - **Glance card** (new `engine/js/preview.js`): hover 380ms → floating card (art/emblem, kind,
+>   name, first sentence, connection count). Touch: **long-press 480ms** → card with an **Open** button;
+>   the click that ends the press is suppressed (`engine._suppressClick`); a quick tap still opens directly.
+> - Image pass batch 2: audited 98 candidates / 34 nodes → kept 16 (Bhikṣāṭana, Aniruddha, Satrājit,
+>   Drupada, Nikumbha, Rohiṇī=Aldebaran+Hyades, Maghā=Regulus, Svātī=Arcturus, Śailaputrī, Kūṣmāṇḍā,
+>   Siddhidātrī, Bhairavī, Īśāna, Ayodhyā, Tārāpīṭh, Prayāga) → **522/801**. Rejected incl. samba
+>   dancers (Sāmba), the country Mali (Mālī), a whale genus "Denebola", Thai Buddhist earth-goddess murals
+>   (Pṛthvī), sati-the-practice plates (Satī), kesari the sweet (Kesarī). `promote.mjs` now auto-cleans
+>   artist strings.
+>
+> **Card dismiss + image pass #4 (2026-12-17):** clicking empty space while a card is open now
+> just closes it (camera stays; `onDismiss` → `ui.hide()`, click step 3 in `cosmos.js`), and the card
+> has a ✕ (`.panel-close`). **Precision image pass (in progress):** `scratchpad/cands.mjs` stages
+> candidates per image-less node from (A) the exact-title enwiki article (non-disambig, Hindu-context
+> gated) and (B) the same-named Commons category; PD/CC0/CC-BY(-SA) only, with 429 back-off (a throttled
+> lookup is SKIPPED, never recorded as "no image"). Every candidate is audited visually on contact sheets
+> (`sheet.mjs` → `/.audit/index.html`, gitignored), then `promote.mjs` downloads the approved 900px thumb and
+> adds the `media.json` entry. Batch 1: audited 83 candidates for 84 nodes → **kept 14** (Kaṃsa, Tyāgarāja,
+> Vidyādharas, Maṅgala, Ketu, Hariścandra, Dhṛtarāṣṭra, Rāsa-līlā, Tripura-dahana, Bharadvāja, Durvāsā,
+> Vidyāraṇya, Chhathi Maiyā/Ṣaṣṭhī, Śītalā) → **506/801**. Rejected as coincidental: Anila (Javanese
+> *monkey* Anila), Āpas (cafés in Apas, Cebu), Kuśa (a Russian town, a cannabis strain), Dakṣa (Croatian
+> islands), Bhaga/Dhara (villages), Jaya (a singer), Dhṛtarāṣṭra-the-Buddhist-guardian, Mayāsura (Queen Māyā).
+> **Licence rule:** Gītā Press illustrations re-uploaded as "CC0" by third parties are rejected
+> (licence-laundering risk) — Ajāmila and Vibhīṣaṇa dropped for this.
+>
+> **First-viewer experience pass (2026-12-17) — all verified live at 1366×820 and 375×812:**
+> - **Zoom-aware names** (`_drawLabels` in `cosmos.js`): labels are now placed in *screen space*
+>   after the bodies, by priority (selected › hovered › lineage › galaxy suns › central rl › on-screen
+>   size) with greedy collision-avoidance and a cap (160 desktop / 70 phone). Root cause of "I must zoom
+>   a lot and tap to see names": labels were hidden for any **undiscovered** body *and* gated at ≥7px
+>   radius — both removed (thresholds now 0.5/0.8/1.15px by importance). **Names are tappable** (label
+>   boxes are hit-tested in `_hit`). Touch hit-slop 18px (`engine.coarse`).
+> - **Softer tap glow:** lit lineage 0.85→0.5 alpha, 2.2→1.4px; selected-node threads 0.6→0.24 alpha,
+>   no shadow blur, ×0.6 more when a node has >24 threads; non-lineage dim 0.22→0.4.
+> - **New `engine/js/welcome.js`:** `Onboarding` (7-step skippable spotlight walkthrough, ←/→/Enter/Esc,
+>   `localStorage["ananta.onboarded"]`, replays from "? Guide"; runs on first visit *before* the darśana
+>   card; replaces the old `.guide-hint`), `organizeToolbar` (tools grouped Explore / Your journey /
+>   Sound + Guide, every tool has a label + styled tooltip + aria-label; ❓ quiz icon → ◈),
+>   `Saved` + `SavedView` (☆ Save on every card → "★ Saved" constellation list, gold dashed ring on
+>   saved bodies, copy-link `#/c/id1,id2…` which opens a "shared constellation" with "Save all",
+>   star-chart PNG), `Sharer` (↗ Share on every card → 1200×630 PNG card with art or procedural emblem,
+>   Devanāgarī, epithets, description, credit; Share… / Copy link / Save image).
+> - **Layout/a11y:** header is one tool row + search row below <1600px; crumb trail, minimap
+>   (`engine.minimapTop`) and legend (`--legend-top`) stack under whatever height the header wraps to
+>   (`layoutChrome()` in app.js). Phones (≤760px): compact header, tools become a **labelled bottom tab
+>   bar**, Ask box hides while a card is open. Focus-visible rings, 44px touch targets (`pointer:coarse`),
+>   `prefers-reduced-motion` (CSS + slowed orbits/snappier camera in engine), keyboard arrows pan, +/− zoom.
+>   `window.__ananta` = engine debug handle.
+> - NOTE: a hidden browser pane throttles rAF to ~1fps — camera flights look stuck; show the pane before judging motion.
+>
 > **Project name (2026-12-14):** the site is named **Ānanta** — spelled with the macron at
 > the user's explicit choice (strict IAST of the serpent Śeṣa-Ananta, अनन्त "the endless one",
 > is actually "Ananta" with a short a; flagged once, user kept Ānanta) — with **Sanātana Cosmos**
@@ -115,10 +279,12 @@ corpus as a **cited knowledge graph** rendered as a living "multiverse."
 - **Node.exe:** `C:\Program Files\nodejs\node.exe`
 
 ### Version control / checkpoints
-- **git is NOT installed.** Checkpoints are **zip snapshots** to `F:\1.projects\satmos_snapshots\`:
+- Checkpoints are **zip snapshots** in **`F:\1.projects\satmos\satmos_snapshots\`** (inside the repo; a
+  git repo with one commit now exists too). EXCLUDE the snapshots folder and .git or the zip balloons to ~2 GB:
   ```powershell
   $ts = Get-Date -Format "yyyyMMdd-HHmmss"
-  Compress-Archive -Path "F:\1.projects\satmos\*" -DestinationPath "F:\1.projects\satmos_snapshots\satmos-$ts-<label>.zip" -Force
+  $items = Get-ChildItem "F:\1.projects\satmos" -Force | Where-Object { $_.Name -notin @('satmos_snapshots','.git') }
+  Compress-Archive -Path $items.FullName -DestinationPath "F:\1.projects\satmos\satmos_snapshots\satmos-$ts-<label>.zip" -Force
   ```
 - Latest snapshot: `satmos-20261213-214928-minimap-navigation.zip` (also `...-213705-bubbletree-layout.zip`).
 - **Bubble-tree layout rework (2026-12-13):** replaced the fixed-radius sub-ring packing in `_layoutMandala` (cosmos.js) with a **recursive bubble-tree** (`place(id,d)`): every parent's children sit on ONE co-rotating ring whose radius grows to fit each child's *whole sub-tree* in its own angular wedge — so nothing overlaps, in overview or while revolving. Constants: `DEPTH_MIN_R`, `RING_GAP`, `GALAXY_GAP`, `SUBTREE_SPREAD` (0.68 — packs deep/late-revealed leaves tighter to keep galaxies compact). Galaxies are now **spaced dynamically**: `_islandOrbit` is widened until no two universes (or the centre galaxy) overlap, from each galaxy's computed radius (`islandMaxR` = `place()` return). Added `_baseRadius(id,isRoot)` (layout-time node size, no mandala dependency). `_drawRevealRings` now draws one faint **orbit ring per family** (through its children's ring, brightening on the hovered lineage) instead of one ring per galaxy. `_drawBody` gives **type-distinct silhouettes**: deity/avatar/character/figure = disc, story = spark (`_spark`), text = rounded slab (`roundRect`), place/loka = ring, yuga = spoked wheel.

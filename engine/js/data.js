@@ -97,6 +97,8 @@ export async function loadGraph() {
 
   const graph = new Graph(nodes, edges, adjacency, sources, verses);
   graph.tours = tours;
+  try { graph.lives = buildLives(await fetchJson(`${DATA_BASE}/lives.json`), nodes, edges); }
+  catch { graph.lives = null; } // no timeline data yet — the timeline dock stays hidden
   return graph;
 }
 
@@ -184,33 +186,135 @@ export class Graph {
   }
 
   _buildSearchIndex() {
-    this._search = this.all().map((n) => ({
-      id: n.id,
-      hay: [n.name, ...(n.aliases || []), ...(n.epithets || [])]
-        .filter(Boolean).join(" ").toLowerCase(),
-      name: n.name, type: n.type,
-    }));
+    this._search = this.all().map((n) => {
+      const names = [n.name, ...(n.aliases || [])].filter(Boolean);
+      const hay = [...names, ...(n.epithets || [])].join(" ");
+      return {
+        id: n.id, name: n.name, type: n.type,
+        hay: foldText(hay),
+        names: names.map(foldText),
+        tokens: [...new Set(names.flatMap((x) => foldText(x).split(/[\s\-()]+/)).filter((t) => t.length >= 3))],
+        weight: (this.adjacency.get(n.id) || []).length,
+      };
+    });
   }
 
+  // Forgiving search: diacritics optional, common spelling variants folded (sh/s, aa/a, w/v,
+  // doubled letters), and — when exact matching finds little — a typo-tolerant pass flagged `fuzzy`.
   search(q) {
-    q = q.trim().toLowerCase();
-    if (!q) return [];
-    const terms = q.split(/\s+/);
-    return this._search
-      .map((e) => {
-        let score = 0;
-        for (const t of terms) {
-          const idx = e.hay.indexOf(t);
-          if (idx < 0) return null;
-          score += idx === 0 ? 3 : 1;
-          if (e.name.toLowerCase().startsWith(t)) score += 2;
-        }
-        return { id: e.id, score, node: this.nodes.get(e.id) };
-      })
-      .filter(Boolean)
-      .sort((a, b) => b.score - a.score)
-      .slice(0, 12);
+    const fq = foldText(q || "");
+    if (!fq) return [];
+    const terms = fq.split(/\s+/).filter(Boolean);
+    const exact = [];
+    for (const e of this._search) {
+      let score = 0, ok = true;
+      for (const t of terms) {
+        const idx = e.hay.indexOf(t);
+        if (idx < 0) { ok = false; break; }
+        score += idx === 0 ? 3 : 1;
+        if (e.names[0].startsWith(t)) score += 3;
+        if (e.names.some((nm) => nm === t)) score += 6;
+      }
+      if (ok) exact.push({ id: e.id, score: score + Math.min(e.weight, 40) / 20, node: this.nodes.get(e.id) });
+    }
+    exact.sort((a, b) => b.score - a.score);
+    if (exact.length >= 4 || fq.length < 3) return exact.slice(0, 12);
+    // typo pass: compare the whole query (and its last word) against every name token
+    const seen = new Set(exact.map((x) => x.id));
+    const fuzzy = [];
+    const last = terms[terms.length - 1];
+    for (const e of this._search) {
+      if (seen.has(e.id)) continue;
+      let best = Infinity, own = false;
+      const primary = new Set(e.names[0].split(/[\s\-()]+/).concat(e.names[0]));
+      for (const tok of e.tokens.concat(e.names)) {
+        const d = Math.min(editDistance(fq, tok), last.length >= 4 ? editDistance(last, tok) : Infinity);
+        if (d < best || (d === best && primary.has(tok))) { best = d; own = primary.has(tok); }
+      }
+      const L = Math.max(last.length, 3);
+      const allow = L <= 4 ? 1 : L <= 7 ? 2 : 3;
+      if (best <= allow) fuzzy.push({ id: e.id, score: 10 - best * 3 + (own ? 2.5 : 0) + (e.type === "story" ? -1 : 0) + Math.min(e.weight, 40) / 20, node: this.nodes.get(e.id), fuzzy: true });
+    }
+    fuzzy.sort((a, b) => b.score - a.score);
+    return exact.concat(fuzzy).slice(0, 12);
+  }
+
+  // most-connected beings — "popular" suggestions for an empty search box
+  popular(k = 6) {
+    return [...this._search].sort((a, b) => b.weight - a.weight).slice(0, k).map((e) => this.nodes.get(e.id));
   }
 }
 
+// fold a string for matching: no diacritics, lower case, common transliteration variants merged
+export function foldText(s) {
+  return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9\s\-()]/g, "")
+    .replace(/sh/g, "s").replace(/ch/g, "c").replace(/w/g, "v").replace(/ee/g, "i").replace(/oo/g, "u")
+    .replace(/([a-z])\1+/g, "$1").replace(/\s+/g, " ").trim();
+}
+// Damerau–Levenshtein (optimal string alignment), bounded early-exit for speed
+export function editDistance(a, b) {
+  if (a === b) return 0;
+  if (Math.abs(a.length - b.length) > 3) return 9;
+  const m = a.length, n = b.length;
+  let p2 = null, p = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const c = [i]; let rowMin = i;
+    for (let j = 1; j <= n; j++) {
+      let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+      c.push(v); if (v < rowMin) rowMin = v;
+    }
+    if (rowMin > 3) return 9;
+    p2 = p; p = c;
+  }
+  return p[n];
+}
+
 export { FORWARD_LABEL, INVERSE_LABEL };
+
+
+// ---------------------------------------------------------------------------------------------
+// Lives: the cosmos as a history book. Authored events + every cited story node placed on the scale.
+// Global position = era index + at/100. A being's life = every event that names it.
+// ---------------------------------------------------------------------------------------------
+const PERSON = new Set(["deity", "avatar", "character", "figure"]);
+function buildLives(doc, nodes, edges) {
+  const eras = (doc.eras || []).map((e, i) => ({ ...e, index: i }));
+  const eraIx = new Map(eras.map((e) => [e.id, e.index]));
+  const events = [];
+  const covered = new Set();
+  for (const ev of doc.events || []) {
+    if (!eraIx.has(ev.era)) continue;
+    const who = (ev.who || []).filter((id) => nodes.has(id));
+    if (!who.length) continue;
+    if (ev.story) covered.add(ev.story);
+    events.push({ ...ev, who, t: eraIx.get(ev.era) + (ev.at || 0) / 100 });
+  }
+  // every cited story becomes an event too, its cast drawn from the appears_in threads
+  const cast = new Map();
+  for (const e of edges) {
+    if (e.relation !== "appears_in") continue;
+    const st = nodes.get(e.to), who = nodes.get(e.from);
+    if (!st || st.type !== "story" || !who || !PERSON.has(who.type)) continue;
+    if (!cast.has(st.id)) cast.set(st.id, []);
+    cast.get(st.id).push(who.id);
+  }
+  for (const [sid, at] of Object.entries(doc.storyAt || {})) {
+    const st = nodes.get(sid);
+    if (!st || covered.has(sid) || !eraIx.has(at[0])) continue;
+    const who = [...new Set(cast.get(sid) || [])];
+    if (!who.length) continue;
+    const src = st.sources?.length ? st.sources : (st.tellings || []).flatMap((t) => t.sources || []).slice(0, 4);
+    const first = (st.description || "").split(/(?<=[.!?])\s+/)[0];
+    events.push({ id: "story:" + sid, era: at[0], at: at[1], t: eraIx.get(at[0]) + at[1] / 100,
+      title: st.name, summary: first, who, story: sid, sources: src, derived: true, tag: st.tellings?.[0]?.tag });
+  }
+  events.sort((a, b) => a.t - b.t);
+  const byPerson = new Map();
+  for (const ev of events) for (const id of ev.who) {
+    if (!byPerson.has(id)) byPerson.set(id, []);
+    byPerson.get(id).push(ev);
+  }
+  return { eras, events, byPerson, of: (id) => byPerson.get(id) || [] };
+}
