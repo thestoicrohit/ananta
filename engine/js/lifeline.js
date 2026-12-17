@@ -369,6 +369,10 @@ export class Lifeline {
     see.onclick = () => this._frameCurrent();
     acts.appendChild(see);
     if (ev.story) { const st = h("button", "ll-act", "✦ The full story"); st.onclick = () => this._open(ev.story); acts.appendChild(st); }
+    const sh = h("button", "ll-act", "🔗 Share");
+    sh.title = "Copy a link that opens the timeline at this moment";
+    sh.onclick = () => shareLink(`#/m/${encodeURIComponent(ev.id)}${this.person ? "/" + encodeURIComponent(this.person) : ""}`, sh, `${ev.title} — Ānanta`);
+    acts.appendChild(sh);
     foot.appendChild(acts);
     c.appendChild(foot);
   }
@@ -396,4 +400,13 @@ export class Lifeline {
     this.title.onclick = () => { if (!open) { if (!p && sel && selCount) this.setPerson(sel.id); this.open(); } };
     this.allBtn.style.display = p ? "" : "none";
   }
+}
+
+// copy (or natively share) a deep link into the cosmos
+export function shareLink(frag, btn, title) {
+  const url = location.origin + location.pathname + frag;
+  const done = () => { if (!btn) return; const o = btn.textContent; btn.textContent = "Link copied ✓"; setTimeout(() => (btn.textContent = o), 1600); };
+  if (navigator.share && matchMedia("(max-width: 760px)").matches) { navigator.share({ title, url }).catch(() => {}); return; }
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(url).then(done, () => prompt("Copy this link:", url));
+  else prompt("Copy this link:", url);
 }

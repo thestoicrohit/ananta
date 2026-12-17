@@ -12,7 +12,7 @@ import { Story } from "./story.js";
 import { Pathfinder } from "./pathfinder.js";
 import { Quiz } from "./quiz.js";
 import { Preview } from "./preview.js";
-import { Lifeline } from "./lifeline.js";
+import { Lifeline, shareLink } from "./lifeline.js";
 import { Compare } from "./compare.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -45,7 +45,8 @@ async function boot() {
   const lensButtons = new Map(); // theme-lens buttons, kept in sync with the engine's active lens
   const syncLensButtons = (active) => { for (const [k, btn] of lensButtons) btn.classList.toggle("on", k === active); };
   const ui = new UI(graph, { onNavigate: (id) => navigate(id), onHome: () => goHome(), onLocate: (id) => engine.locate(id), onUniverse: (dom) => engine.travelTo(dom) });
-  let lifeline = null; // the timeline dock (history of the cosmos / a being's life)
+  let lifeline = null;
+  let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
   let preview = null; // glance card (hover / long-press) — created once the engine exists
   const engine = new ViewEngine(canvas, graph, {
     onSelect: (id) => { ui.show(id); setHash("n/" + id); if (lifeline) lifeline.follow(id); },
@@ -80,8 +81,11 @@ async function boot() {
   };
   if (lifeline.ready) {
     ui.lifeCount = (id) => graph.lives.of(id).length;
-    ui.handlers.onMoment = (ev) => {
-      const who = ev.who[0];
+    ui.lifeFn = (id) => graph.lives.of(id);
+    ui.eraNameFn = (eid) => graph.lives.eras.find((e) => e.id === eid)?.name || "";
+    ui.handlers.onMoment = (ev, person) => {
+      const who = person && ev.who.includes(person) ? person : ev.who[0];
+      if (person && matchMedia("(max-width: 760px)").matches) ui.handlers.onDismiss();
       lifeline.setPerson(who, ev.id);
       lifeline.open();
       engine.frame(ev.who);
@@ -106,7 +110,7 @@ async function boot() {
     if (!h) return null;
     const slash = h.indexOf("/");
     const kind = slash >= 0 ? h.slice(0, slash) : "n";
-    const val = decodeURIComponent(slash >= 0 ? h.slice(slash + 1) : h);
+    const val = (slash >= 0 ? h.slice(slash + 1) : h).split("/").map(decodeURIComponent).join("/");
     return val ? { kind, val } : null;
   }
   function setHash(frag) {
@@ -119,6 +123,12 @@ async function boot() {
     const p = parseHash(h);
     if (!p) { engine.home(); ui.close(); return; }
     if (p.kind === "c") { engine.home(); ui.close(); savedView.open(p.val.split(",")); return; }
+    if (p.kind === "m" && lifeline?.ready) { // a shared timeline moment: #/m/<event>[/<person>]
+      const [evId, person] = p.val.split("/");
+      const ev = graph.lives.events.find((e) => e.id === evId);
+      if (ev) { ui.close(); ui.handlers.onMoment(ev, person); return; }
+    }
+    if (p.kind === "ask" && askRun) { engine.home(); ui.close(); askRun(p.val); return; } // a shared question
     if (p.kind === "u" && engine.islandCenter && engine.islandCenter.has(p.val)) engine.travelTo(p.val);
     else if (graph.get(p.val)) engine.locate(p.val);   // node: fly to it in context, open panel
     else { engine.home(); ui.close(); }
@@ -408,6 +418,7 @@ async function boot() {
       if (voice.enabled) voice.speak([ans.headline, ans.lead].filter(Boolean).join(". ").slice(0, 400));
     };
     form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); });
+    askRun = run;
 
     // an empty box shows things to try, and what you asked before
     input.addEventListener("focus", () => { if (!input.value.trim() && !box.classList.contains("open")) renderStarter(); });
@@ -508,6 +519,12 @@ async function boot() {
       if (ans.follow && ans.follow.length) {
         box.appendChild(ael("div", "ask-group", "Ask next"));
         box.appendChild(chips(ans.follow));
+      }
+      if (ans.kind !== "none" && ans.question) {
+        const sh = ael("button", "ask-replay ask-share", "🔗 Share this answer");
+        sh.title = "Copy a link that asks this question";
+        sh.onclick = () => shareLink("#/ask/" + encodeURIComponent(ans.question), sh, ans.headline + " — Ānanta");
+        box.appendChild(sh);
       }
       if (ans.path.length > 1 && ans.kind === "path") {
         const r = ael("button", "ask-replay", "↻ Replay the tour");

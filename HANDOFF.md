@@ -1,5 +1,22 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **Image pass #5 · card moments · share links (2026-12-17, verified live desktop + phone):**
+> - Why ~150 nodes had no candidates in passes #1–4: stories have English titles ("The Liberation of Gajendra")
+>   and some places alternative names ("Lake Mānasa"), so the exact-title lookup never reached their article.
+>   Pass #5 = the same strict pipeline (`scratchpad/cands5.mjs`, PD/CC0/CC-BY(-SA), Hindu-context gated, no PII
+>   in the UA, 800ms pacing) fed **hand-curated exact article titles** (`scratchpad/titles_b5.txt`). Every
+>   candidate audited on contact sheets; files judged in earlier passes are not re-litigated.
+>   Kept e.g. Brooklyn Museum *Gajendra Moksha*, Mahabalipuram *Descent of the Ganges*, Ravi Varma *Mārkaṇḍeya* /
+>   *Menakā–Viśvāmitra* / *Hariścandra*, Mughal *Abhimanyu in the cakravyūha*, Ellora Śiva–Pārvatī wedding,
+>   Manaku's *Dhruva*. Rejected: Gītā Press "CC0" re-uploads (Ajāmila, Vibhīṣaṇa — licence-laundering rule),
+>   a Freer folio of a *different* Ambarīṣa episode, portraits standing in for a story scene (Nāgnajitī,
+>   Rukmiṇī), modern amateur sketches (Jalandhara), a namesake Nāth siddha. Result: **+45 → 594/801** (each new file ≤900px).
+> - **Card "In the timeline"**: up to 4 moments (first, two between, last) under Family; tap → timeline at that
+>   moment (phone closes the card first); "⏳ All N moments".
+> - **Share links**: `#/m/<eventId>[/<person>]` opens the timeline at a moment; `#/ask/<question>` asks it on
+>   arrival. "🔗 Share" on each timeline moment and "🔗 Share this answer" on Ask answers (native share sheet on
+>   phones, clipboard elsewhere). `shareLink()` lives in lifeline.js.
+
 > **Wave 7 — births & origins (2026-12-17, verified live):** `tools/lives-src/wave_births.txt`, 29 cited moments →
 > **303 events**. Dakṣa from Brahmā's thumb, Varāha from the nostril, Kadru's serpents & Vinatā's eggs (Aruṇa,
 > Garuḍa), Diti's twilight twins, Vṛtra from Tvaṣṭṛ's fire, the churning's treasures + Dhanvantari, Mohinī, the Sun's

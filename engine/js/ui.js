@@ -429,6 +429,8 @@ export class UI {
     if (dyk) p.appendChild(dyk);
     const fam = this._family(n);
     if (fam) p.appendChild(fam);
+    const mom = this._moments(n);
+    if (mom) p.appendChild(mom);
 
     // parallel tellings
     if (n.tellings?.length) {
@@ -556,6 +558,34 @@ export class UI {
   }
 
   // "Family": a small tree from the cited child_of / consort_of / rebirth_of threads
+  // a few moments of this being's life, straight from the cited timeline
+  _moments(n) {
+    const life = this.lifeFn ? this.lifeFn(n.id) : [];
+    if (!life.length || !this.handlers.onMoment) return null;
+    let pick = life;
+    if (life.length > 4) { const mid = life.slice(1, -1); pick = [life[0], mid[Math.floor(mid.length / 3)], mid[Math.floor((2 * mid.length) / 3)], life[life.length - 1]]; }
+    const box = el("div", "moments");
+    box.appendChild(el("h2", "section-h", "In the timeline"));
+    for (const ev of pick) {
+      const row = el("button", "mom-row");
+      row.appendChild(el("span", "mom-dot"));
+      const t = el("span", "mom-text");
+      t.appendChild(el("span", "mom-title", ev.title));
+      const others = ev.who.filter((w) => w !== n.id).length;
+      t.appendChild(el("span", "mom-sub", [this.eraNameFn ? this.eraNameFn(ev.era) : "", others ? `with ${others} other${others > 1 ? "s" : ""}` : ""].filter(Boolean).join(" · ")));
+      row.appendChild(t);
+      row.title = ev.summary || ev.title;
+      row.onclick = () => this.handlers.onMoment(ev, n.id);
+      box.appendChild(row);
+    }
+    if (life.length > pick.length && this.handlers.onLifeline) {
+      const all = el("button", "mom-all", `⏳ All ${life.length} moments`);
+      all.onclick = () => this.handlers.onLifeline(n.id);
+      box.appendChild(all);
+    }
+    return box;
+  }
+
   _family(n) {
     const g = this.graph, id = n.id;
     const parents = [], children = [], consorts = [], past = [], next = [];
