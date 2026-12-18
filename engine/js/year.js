@@ -7,7 +7,8 @@
 // =====================================================================================
 import { skyAt, lunarMonth, sacredYear, moonSVG, newMoonBefore, NAKSHATRA_IDS } from "./sky.js";
 import { toast } from "./welcome.js";
-import { installMansions } from "./mansions.js";
+import { devaName } from "./translit.js";
+import { installMansions, moonSid } from "./mansions.js";
 import { installPanchanga, panchangaToday } from "./panchanga.js";
 
 const DAY = 864e5;
@@ -31,6 +32,10 @@ const EKADASHI = ["Kāmadā", "Varūthinī", "Mohinī", "Aparā", "Nirjalā", "Y
   "Jayā", "Vijayā", "Āmalakī", "Pāpamocanī"];
 const OBS_KINDS = [["ekadashi", "🌿 Ekādaśīs"], ["purnima", "🌕 Full moons"], ["amavasya", "🌑 New moons"]];
 export const RASHI = ["Meṣa", "Vṛṣabha", "Mithuna", "Karka", "Siṁha", "Kanyā", "Tulā", "Vṛścika", "Dhanu", "Makara", "Kumbha", "Mīna"];
+const RASHI_HI = ["मेष", "वृषभ", "मिथुन", "कर्क", "सिंह", "कन्या", "तुला", "वृश्चिक", "धनु", "मकर", "कुंभ", "मीन"];
+const WEST = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"];
+const SIGN_LORD = ["mangala", "shukra", "budha", "chandra", "surya", "budha", "shukra", "mangala", "brihaspati", "shani", "shani", "brihaspati"]; // the graha that rules each sign
+const DAY_LORD = ["surya", "chandra", "mangala", "budha", "brihaspati", "shukra", "shani"];
 const OBS_ICON = { ekadashi: "🌿", purnima: "🌕", amavasya: "🌑" };
 export function observances(festivals, MONTHS) {
   const taken = new Set(festivals.filter((f) => f.solar == null).map((f) => `${f.month}-${f.tithi}`));
@@ -405,6 +410,22 @@ export class SacredYear {
     else setTimeout(() => di.focus(), 60);
     this.setHash?.("year/me");
   }
+  // your signs: the Moon's and the Sun's by the Indian zodiac, the Sun's by the Western one, and the day's own graha
+  _signs(born, timed, sky) {
+    const hi = document.documentElement.lang === "hi", T = (en, h2) => (hi ? h2 : en), box = h("div", "yr-signs"), name = (i) => (hi ? RASHI_HI[i] : RASHI[i]), sign = (x) => Math.floor((((x % 360) + 360) % 360) / 30);
+    const day = [0, 24 * 36e5 - 6e4].map((ms) => new Date(startOfDay(born).getTime() + ms)), both = (fn) => (timed ? [fn(born)] : [...new Set(day.map(fn))]); // without a time, a sign that changed that day is given as either
+    const cell = (label, ids, text, sub, lords) => {
+      const c = h("div", "yr-sign"); c.append(h("span", "yr-sign-k", label), h("b", null, ids.map(text).join(T(" or ", " या ")))); if (sub) c.append(h("em", null, sub));
+      for (const id of new Set(lords)) { const n = this.graph.get(id); if (!n) continue; const b = h("button", null, T("ruled by ", "स्वामी: ") + (hi ? devaName(n) : n.name)); b.onclick = () => { this.close(); this.onOpenBeing?.(id); }; c.append(b); }
+      box.append(c);
+    };
+    const moon = both((d) => sign(moonSid(d))), sun = both((d) => sign(skyAt(d).sunSid)), west = both((d) => sign(skyAt(d).sun)), wd = born.getDay();
+    cell(T("Moon sign · your rāśi", "चंद्र राशि"), moon, name, hi ? "" : moon.map((i) => WEST[i]).join(" or "), moon.map((i) => SIGN_LORD[i]));
+    cell(T("Sun sign · Indian", "सूर्य राशि"), sun, name, hi ? "" : sun.map((i) => WEST[i]).join(" or "), sun.map((i) => SIGN_LORD[i]));
+    cell(T("Zodiac sign · Western", "पश्चिमी राशि"), west, (i) => (hi ? RASHI_HI[i] : WEST[i]), "", []);
+    cell(T("Day of the week", "जन्म का वार"), [0], () => born.toLocaleDateString(hi ? "hi" : undefined, { weekday: "long" }), "", [DAY_LORD[wd]]);
+    const wrap = h("div"); wrap.append(box, h("p", "yr-born-note", (timed ? "" : T("Add your birth time for a surer Moon sign. ", "चंद्र राशि ठीक जानने के लिए जन्म का समय भी भरें। ")) + T("The Indian and Western zodiacs start from different points, so the two Sun signs often differ. Times are read in this device's time zone.", "भारतीय और पश्चिमी राशिचक्र अलग-अलग बिंदु से शुरू होते हैं, इसलिए दोनों सूर्य राशियाँ अक्सर अलग होती हैं। समय इस उपकरण के समय क्षेत्र में पढ़ा जाता है।"))); return wrap;
+  }
   _readBirth(dStr, tStr, out) {
     out.innerHTML = "";
     const [y, mo, da] = dStr.split("-").map(Number);
@@ -426,6 +447,7 @@ export class SacredYear {
     if (nak?.description) out.appendChild(h("p", "yr-why", this.graph.about(nak)));
     const tname = tithiName(sky.tithiIndex);
     out.appendChild(h("div", "yr-date", `${fmtLong(born)} · ${mon.adhika ? "Adhika " : ""}${mon.name} ${tname}`));
+    out.appendChild(this._signs(born, !!tStr, sky));
     const facts = h("ul", "yr-born-facts");
     // the lunar birthday: the same tithi in the same lunar month, as the calendar keeps it
     const mine = { id: "janma-tithi", name: "Your lunar birthday", month: mon.index, tithi: sky.tithiIndex, nodes: [] };

@@ -1,5 +1,9 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **2026-12-18 · Birth star on the right bar** — `.tool-birth` opens `year.openBirth()` (`#/year/me`); `year._signs` adds Moon sign, Sun sign (sidereal, Lahiri),
+> Western Sun sign and weekday, each with its graha. Without a time, a sign that changed that day shows as "X or Y". `sw.js` v33, What's New 2026-12-18n.
+> If localhost shows an old build, check that the dev server is running: the service worker quietly serves its offline copy.
+>
 > **2026-12-18 · Families, their colours, and Learn**
 > - `kin.js`: every being has one family in its universe (78 in all) and each family one colour. The saints take their rings and petals, the ages and worlds their
 >   figure's own colours; elsewhere a family is picked by tags, type or id (first rule that fits). `engine.kin.color(id)` colours the names and halos on the map.

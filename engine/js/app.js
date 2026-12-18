@@ -448,7 +448,7 @@ async function boot() {
     onClose: () => { if (/^#\/year/.test(location.hash)) setHash(cardHash()); },
     colorOf: (id) => engine.domainColor(id),
   });
-  { const yop = year.open.bind(year); year.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); return yop(...a); }; }
+  { const yop = year.open.bind(year); year.open = (...a) => { engine.cancelTour(); learn?.close(); chronicle?.close(); atlas?.close(); gallery?.close(); return yop(...a); }; }
   year.onVerse = (cite) => ui.showVerse(cite);
   if (atlas) atlas.yearFn = year;
   if (year.ready) {
@@ -466,6 +466,10 @@ async function boot() {
     tb.setAttribute("aria-label", "Today's Pañcāṅga and verse");
     tb.onclick = () => year.openToday();
     yb.before(tb);
+    const bb = document.createElement("button"); // your own birthday: star, signs and lunar birthday
+    bb.className = "tool tool-birth"; bb.innerHTML = `<span class="tool-ico">✦</span><span class="tool-label">Birth star</span>`;
+    bb.dataset.tip = "Your birth star and zodiac signs, from your date of birth"; bb.setAttribute("aria-label", "Your birth star and zodiac signs, from your date of birth");
+    bb.onclick = () => year.openBirth(); utility.querySelector(".tg-play")?.prepend(bb);
     ui.yearFn = year;
     window.addEventListener("keydown", (e) => {
       const tag = e.target?.tagName || "";
@@ -551,7 +555,7 @@ async function boot() {
     ...(graph.tours || []).map((t) => ({ ico: t.icon, label: t.title, sub: "Guided journey · " + t.subtitle, run: () => story.playTour(t) })),
     ...(year?.ready ? [{ ico: "☀", label: "Today's Pañcāṅga", sub: "Sunrise, tithi, nakṣatra, yoga, karaṇa and the hours of any day — for your place", run: () => year.openToday() }] : []),
     ...(year?.ready ? [{ ico: "☾", label: "The 27 Mansions", sub: "The Moon's road through the nakṣatras — their deities, who was born under each, and where the Moon is now", run: () => year.openMansions() }] : []),
-    ...(year?.ready ? [{ ico: "✦", label: "Your birth star", sub: "The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
+    ...(year?.ready ? [{ ico: "✦", label: "Your birth star and zodiac signs", sub: "From your date of birth: The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
     ...(atlas?.ready ? [{ ico: "📍", label: "Sacred places near me", sub: "The Atlas finds the holy places closest to you — your location stays on this device", run: () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); } }] : []),
     { ico: "⌂", label: "Home — the whole cosmos", sub: "Back out to every galaxy (Esc)", run: () => goHome() },
     { ico: "❁", label: "Learn who is who", sub: "Every universe, family by family, as one scroll (B)", key: "B", run: () => learn.open(engine.nearUniverse() || "saints") },
@@ -985,11 +989,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18m";
+  const WN_VER = "2026-12-18n";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      year?.ready && ["✦", "Your birth star and signs", "Enter your date of birth to see your nakṣatra, your Moon and Sun signs and your lunar birthday. It stays on this device.", () => year.openBirth()],
       ["❁", "Learn who is who", "Every name on the map now wears the colour of its family. Scroll through a family one by one, the map flying along, then see what you remember.", () => learn.open("saints")],
       ["➤", "Easier to travel", "A small bar carries you from one universe to the next, or to someone you have not met. Signposts at the edge point to what is near. Zoom out of a being to step back.", () => travel.openList()],
       ["▶", "Show me around", "In any universe, sit back and be flown past its best-known beings, one by one. Every card now leads to the next.", () => travel.around(travel.dom || "brahma")],
