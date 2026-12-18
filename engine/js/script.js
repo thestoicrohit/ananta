@@ -47,7 +47,7 @@ export class Script {
     this.engine = engine; this.onChange = onChange;
     this.mode = localStorage.getItem("ananta.script") === "deva" ? "deva" : "latin";
     let raf = 0;
-    this.obs = new MutationObserver(() => { if (this.mode !== "deva") return; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => this._apply(document.body, HI, PH)); });
+    this.obs = new MutationObserver(() => { if (this.mode !== "deva") return; cancelAnimationFrame(raf); raf = requestAnimationFrame(() => this.mode === "deva" && this._apply(document.body, HI, PH)); });
     this.obs.observe(document.body, { childList: true, subtree: true });
     if (this.mode === "deva") this._set("deva");
   }

@@ -20,7 +20,7 @@ const TYPE_RADIUS = { deity: 7, avatar: 7, character: 5.5, figure: 5.5, text: 5.
 
 // each domain is its own universe within the cosmos, with a signature hue.
 // these colour the sector nebulae, the sub-cosmos sky, and every node's outer halo.
-const DOMAIN_COLOR = {
+export const DOMAIN_COLOR = {
   vishnu:  "#4f9fd6", // Nārāyaṇa blue — the preserving waters
   epic:    "#cf9460", // earthen bronze — the human world of the epics
   shiva:   "#9fc0cf", // ash and moonlight — the ascetic cool
@@ -698,7 +698,7 @@ export class ViewEngine {
 
   // frame every galaxy at once, centred on the cosmic heart
   _frameMultiverse() {
-    this._placeWorlds();
+    this._placeWorlds(); this._toward = null;
     const E = (this._cluster || 400) + 300, w0 = this.islandCenter?.get("cosmos") || { x: 0, y: 0 }, wr = (this.islandMaxR?.get("cosmos") || 0) + 200;
     const box = { l: -E, t: -E, r: Math.max(E, w0.x + wr), b: Math.max(E, w0.y + wr) }; // the turning cluster, and the Worlds beyond it
     const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
@@ -797,6 +797,7 @@ export class ViewEngine {
     }
     const v = this._freeSky(), pad = this.mode === "cosmos" ? 84 : 130;
     this.camTarget.scale = clamp(Math.min(v.w / ((maxX - minX) + pad * 2), v.h / ((maxY - minY) + pad * 2)), 0.08, 2.2);
+    this._fitScale = this.camTarget.scale;
     this.camTarget.x = (minX + maxX) / 2 - v.dx / this.camTarget.scale;
     this.camTarget.y = (minY + maxY) / 2 - v.dy / this.camTarget.scale;
   }
@@ -820,6 +821,18 @@ export class ViewEngine {
     }
   }
 
+  // the universe you are in, or flying to, stays still beneath you while the rest wheel on
+  _rideAlong() {
+    const body = !this.root && (this._tourAt || this.selected), on = body && this.positions?.get(body); // a being you are looking at holds you closer still
+    const dom = this.root ? null : on ? "being " + body : this._flight ? this._toward : this.nearUniverse(), p = on || (dom && this.islandCenter?.get(dom)), was = this._ride;
+    if (p && was?.dom === dom) {
+      const dx = p.x - was.x, dy = p.y - was.y;
+      for (const q of [this.cam, this.camTarget, this._aim]) if (q) { q.x += dx; q.y += dy; }
+      if (this._flight) { const o = (this._flight.off ||= { x: 0, y: 0 }); o.x += dx; o.y += dy; }
+    }
+    this._ride = p ? { dom, x: p.x, y: p.y } : null;
+  }
+
   start() { const loop = () => { this._frame(); this._raf = requestAnimationFrame(loop); }; loop(); }
   stop() { cancelAnimationFrame(this._raf); }
 
@@ -836,7 +849,7 @@ export class ViewEngine {
     this._clock += dt * this._timeScale;
     const t = this._clock;
     if (this.mode === "cosmos") {
-      this._applyGalaxyDrift(t);
+      this._applyGalaxyDrift(t); this._rideAlong();
       this.positions = this.root ? this._localPositions(t) : this._mandalaPositions(t);
     }
     this._moveCamera(now, dt);
@@ -861,11 +874,18 @@ export class ViewEngine {
         this._stopDrift();
       } else this._flight = null;
     }
+    const keys = this._keys?.size ? [...this._keys.values()] : null;
+    if (keys) { // held keys: one steady glide, however the keyboard repeats
+      this._flight = this._wheel = this._drift = null; const v = (this._kv ||= [0, 0, 0]), e = 1 - Math.exp(-dt / 90);
+      for (let i = 0; i < 3; i++) v[i] += (keys.reduce((a, q) => a + q[i], 0) - v[i]) * e;
+      c.x += (v[0] * 0.72 * dt) / c.scale; c.y += (v[1] * 0.72 * dt) / c.scale; c.scale = clamp(c.scale * Math.exp(v[2] * 0.0017 * dt), this._minZoom(), 2.6);
+      g.x = c.x; g.y = c.y; g.scale = c.scale; this._aim = { ...c }; if (v[2] < 0) this._stepOut(c.scale);
+    }
     const f = this._flight, w = this._wheel, d = this._drift;
-    if (f) {
+    if (keys) { /* moved above */ } else if (f) {
       const k = clamp((now - f.t0) / f.ms, 0, 1);
       if (k >= 1) { c.x = g.x; c.y = g.y; c.scale = g.scale; this._flight = null; }
-      else if (k > 0) Object.assign(c, f.at(easeFlight(k, f.moving)));
+      else if (k > 0) { Object.assign(c, f.at(easeFlight(k, f.moving))); if (f.off) { c.x += f.off.x; c.y += f.off.y; } }
     } else if (w) { // the wheel: the point under the cursor stays under the cursor
       const ns = Math.abs(Math.log(w.to / c.scale)) < 0.002 ? w.to : c.scale * Math.pow(w.to / c.scale, 1 - still);
       this._zoomAt(w.mx, w.my, ns);
@@ -881,7 +901,7 @@ export class ViewEngine {
       if (Math.hypot(c.x - g.x, c.y - g.y) * c.scale < 0.05 && Math.abs(c.scale / g.scale - 1) < 0.0005) { c.x = g.x; c.y = g.y; c.scale = g.scale; }
     }
     // while the hands are on the sky, the furniture around it steps back
-    const busy = !!(this._wheel || this._drift || this._hand);
+    const busy = !!(keys || this._wheel || this._drift || this._hand);
     if (busy) this._movedAt = now;
     const roaming = busy || now - (this._movedAt || -1e9) < 900;
     if (roaming !== this.roaming) { this.roaming = roaming; this.handlers.onRoam?.(roaming); }
@@ -892,6 +912,17 @@ export class ViewEngine {
     c.x = wx - mx / ns; c.y = wy - my / ns; c.scale = ns;
     this.camTarget.x = c.x; this.camTarget.y = c.y; this.camTarget.scale = ns;
     this._aim = { x: c.x, y: c.y, scale: ns };
+  }
+  hold(key, v) { (this._keys ||= new Map()).set(key, v); }
+  letGo(key) {
+    if (!this._keys?.size) return; key ? this._keys.delete(key) : this._keys.clear(); if (this._keys.size) return;
+    const v = this._kv || [0, 0, 0]; this._kv = null; // and it coasts to rest
+    if (Math.abs(v[2]) > 0.05) this._wheel = { to: clamp(this.cam.scale * Math.exp(v[2] * 0.22), this._minZoom(), 2.6), mx: 0, my: 0 }; else if (Math.hypot(v[0], v[1]) > 0.05) this._drift = { x: -v[0] * 0.72, y: -v[1] * 0.72 };
+  }
+  // drawing back far enough from a being's own little cosmos leaves it for the universe it lives in
+  _stepOut(to) {
+    if (!this.root || this.mode !== "cosmos" || !this._fitScale || to > this._fitScale * 0.5) return false;
+    this._keys?.clear(); this.travelTo(this._domain(this.graph.get(this.root) || {})); this._zoomLock = performance.now() + 700; return true;
   }
   _stopDrift() { this._wheel = this._drift = null; }
   /** The opening scene holds the first flight until its light has filled the screen. */
@@ -962,7 +993,7 @@ export class ViewEngine {
 
   // glide the camera to frame a whole universe
   _flyToGalaxy(dom, quiet) {
-    const c = this.islandCenter.get(dom); if (!c) return;
+    const c = this.islandCenter.get(dom); if (!c) return; this._toward = dom;
     const r = FIGURES[dom] ? FIGURES[dom].core + (dom === "saints" ? 260 : dom === "cosmos" ? 60 : 115) : (this.islandMaxR.get(dom) || 300) + 140;
     const v = this._freeSky(), up = dom === "cosmos" ? 84 : 0, s = clamp(Math.min(v.w, v.h - up) / (2 * r), 0.08, 2.0); // the Worlds leave room above for their name and the way in
     this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - (v.dy + up / 2) / s; this.camTarget.scale = s;
@@ -972,7 +1003,7 @@ export class ViewEngine {
 
   // the universe that fills the view, if you have come close to one
   nearUniverse() {
-    const dom = this._galaxyAt(this.cam.x, this.cam.y); return dom && (this.islandMaxR.get(dom) || 0) * this.cam.scale > 170 ? dom : null;
+    const dom = this._galaxyAt(this.cam.x, this.cam.y); return dom && (this.islandMaxR.get(dom) || 0) * this.cam.scale > Math.min(170, Math.min(this.canvas.clientWidth, this.canvas.clientHeight) * 0.28) ? dom : null; // a phone's whole width is a smaller thing
   }
 
   // where the Worlds' name stands on the screen, for the way in that floats above it
@@ -1013,6 +1044,14 @@ export class ViewEngine {
     const v = this._freeSky(); // and come to rest in the open sky, not behind the card
     this.camTarget.x = p.x - v.dx / this.camTarget.scale; this.camTarget.y = p.y - v.dy / this.camTarget.scale;
   }
+
+  // come to rest before a being without opening its card (the fly-around)
+  visit(id) {
+    this.root = null; this._local = null; this.selected = null; this.positions = this._mandalaPositions(this._clock ?? performance.now() - this.t0);
+    const p = this.positions.get(id), m = this.mandala.get(id); if (!p) return false; const s = clamp((m ? (DEPTH_REVEAL[m.depth] ?? DEPTH_REVEAL_DEEP) : 0.6) + 0.25, 0.6, 1.4), v = this._freeSky();
+    this._tourAt = this.hover = id; this._computeLit(); this.camTarget.x = p.x - v.dx / s; this.camTarget.y = p.y - v.dy / s; this.camTarget.scale = s; return true;
+  }
+  endVisit() { if (!this._tourAt) return; this._tourAt = null; this.hover = null; this._computeLit(); }
 
   // a comet that flies from one being to another (story steps, timeline play)
   comet(fromId, toId) {
@@ -1334,7 +1373,7 @@ export class ViewEngine {
     const W = this.canvas.clientWidth, H = this.canvas.clientHeight, phone = W <= 760;
     const near = clamp((sc - 0.1) / 0.2, 0, 1); // far off the names are small; they grow as you approach
     const fs = Math.round(lerp(phone ? 11.5 : 17, phone ? 18 : 24, near) * 2) / 2, hh = fs * 0.62;
-    const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
+    const now = performance.now(), ins = now - (this._insAt || -1e9) < 250 ? this._ins : ((this._insAt = now), (this._ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 })); // measuring the page is dear: a few times a second is enough
     const sky = { l: (phone ? 0 : Math.max(ins.left || 0, 175)) + 12, r: W - (ins.right || 0) - 12, t: (ins.top || 0) + 12, b: H - (ins.bottom || 0) - 12 };
     ctx.save();
     ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); // screen pixels
@@ -1711,28 +1750,34 @@ export class ViewEngine {
         const wy = this.cam.y + (sy - c.clientHeight / 2) / this.cam.scale;
         const dom = this._galaxyAt(wx, wy);
         if (dom === "cosmos" && this.nearUniverse() === "cosmos" && this.handlers.onWorlds) { this.handlers.onWorlds(); return; } // already before the tower: go in
-        if (dom) { this._flyToGalaxy(dom); return; }
+        if (dom) { if (this.nearUniverse() !== dom) this._flyToGalaxy(dom); return; } // already there: an idle tap moves nothing
         const star = this.firm.data && this.firm.at(sx, sy); if (star) this.handlers.onStar?.(star.id);
       }
+    });
+    // two quick taps on open sky draw closer to that point
+    c.addEventListener("dblclick", (e) => {
+      if (this.mode !== "cosmos" || this._hit(e) || (!this.root && !this.nearUniverse())) return; const r = c.getBoundingClientRect(); this._flight = this._drift = null;
+      this._wheel = { to: clamp(this.cam.scale * 2, this._minZoom(), 2.6), mx: e.clientX - r.left - c.clientWidth / 2, my: e.clientY - r.top - c.clientHeight / 2 };
     });
     c.addEventListener("wheel", (e) => {
       e.preventDefault();
       if (this._zoomLock && performance.now() < this._zoomLock) return; // swallow the enter-gesture's trailing wheel
       const rect = c.getBoundingClientRect();
       this._flight = this._drift = null;
-      const to = clamp((this._wheel ? this._wheel.to : this.cam.scale) * Math.exp(-e.deltaY * 0.0012), this._minZoom(), 2.6);
+      const to = clamp((this._wheel ? this._wheel.to : this.cam.scale) * Math.exp(-clamp(e.deltaY * (e.deltaMode === 1 ? 30 : 1), -260, 260) * (e.ctrlKey ? 0.01 : 0.0012)), this._minZoom(), 2.6); // a pinch on a trackpad comes as small steps with Ctrl
+      if (e.deltaY > 0 && this._stepOut(to)) return;
       this._wheel = { to, mx: e.clientX - rect.left - c.clientWidth / 2, my: e.clientY - rect.top - c.clientHeight / 2 };
       if (this.reducedMotion) { this._zoomAt(this._wheel.mx, this._wheel.my, to); this._wheel = null; }
     }, { passive: false });
 
     // ---- touch: one finger pans, two fingers pinch-zoom (taps fall through to click) ----
-    let pinchDist = 0;
+    let pinchDist = 0, pinchX = 0, pinchY = 0;
     c.addEventListener("touchstart", (e) => {
       if (e.touches.length === 1) {
         grab(); dragging = true; moved = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
       } else if (e.touches.length === 2) {
-        dragging = false;
-        const a = e.touches[0], b = e.touches[1];
+        dragging = false; this._flight = null; this._stopDrift();
+        const a = e.touches[0], b = e.touches[1]; pinchX = (a.clientX + b.clientX) / 2; pinchY = (a.clientY + b.clientY) / 2;
         pinchDist = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
       }
     }, { passive: false });
@@ -1753,12 +1798,14 @@ export class ViewEngine {
           const rect = c.getBoundingClientRect();
           const mx = (a.clientX + b.clientX) / 2 - rect.left - c.clientWidth / 2;
           const my = (a.clientY + b.clientY) / 2 - rect.top - c.clientHeight / 2;
-          const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
+          const ox = mx - ((a.clientX + b.clientX) / 2 - pinchX), oy = my - ((a.clientY + b.clientY) / 2 - pinchY); // the two fingers carry the sky as well as stretch it
+          const wx = this.cam.x + ox / this.cam.scale, wy = this.cam.y + oy / this.cam.scale;
           const ns = clamp(this.cam.scale * (dist / pinchDist), this._minZoom(), 2.6);
           this.cam.x = wx - mx / ns; this.cam.y = wy - my / ns; this.cam.scale = ns;
-          this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns;
+          this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns; this._aim = { ...this.cam }; this._hand = true;
+          if (dist < pinchDist && this._stepOut(ns)) pinchDist = 0;
         }
-        pinchDist = dist; moved = true;
+        pinchX = (a.clientX + b.clientX) / 2; pinchY = (a.clientY + b.clientY) / 2; pinchDist = dist; moved = true;
       }
     }, { passive: false });
     c.addEventListener("touchend", (e) => {

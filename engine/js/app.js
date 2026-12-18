@@ -1,7 +1,7 @@
 // app.js — wires the graph, the canvas view engine, and the DOM overlay.
 import { setThumb } from "./thumb.js";
 import { loadGraph } from "./data.js";
-import { ViewEngine } from "./cosmos.js";
+import { ViewEngine, DOMAIN_COLOR } from "./cosmos.js";
 import { UI, TYPE_COLOR, typeLabel } from "./ui.js";
 import { initIntro } from "./intro.js";
 import { AskEngine } from "./ask.js";
@@ -25,6 +25,7 @@ import { SacredYear, daysUntil, whenWords } from "./year.js";
 import { SkyView } from "./skyview.js";
 import { WorldsView } from "./worlds.js";
 import { HeavensView } from "./heavens.js";
+import { Travel } from "./travel.js";
 import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -101,7 +102,7 @@ async function boot() {
     const phone = innerWidth <= 760;
     const ch = document.body.classList.contains("chron-open") ? document.querySelector(".chron-col")?.getBoundingClientRect() : null;
     if (ch) return phone ? { top: 10, bottom: innerHeight - ch.top + 10, left: 0, right: 0 } : { top: 20, bottom: 20, left: ch.right + 10, right: 20 };
-    return { top: tb ? tb.bottom : 0, bottom: ll ? innerHeight - ll.top : 0, left: phone ? 0 : 120,
+    return { top: tb ? tb.bottom : 0, bottom: Math.max(ll ? innerHeight - ll.top : 0, (() => { const b = document.querySelector(".travel.on, .tv-tour.on")?.getBoundingClientRect(); return b ? innerHeight - b.top : 0; })()), left: phone ? 0 : 120,
       right: phone ? 0 : (pn && pn.classList.contains("open") ? pn.offsetWidth + 10 : 0) + (parseFloat(document.documentElement.style.getPropertyValue("--rail")) || 0) };
   };
   if (lifeline.ready) {
@@ -403,13 +404,16 @@ async function boot() {
     const b = document.createElement("button"); b.className = "tool tool-stars"; b.innerHTML = `<span class="tool-ico">✶</span><span class="tool-label">Stars</span>`;
     b.dataset.tip = "The Book of Stars — all 88 constellations, comets, meteor showers and nebulae (K)"; b.setAttribute("aria-label", "Open the Book of Stars — all 88 constellations, comets and meteor showers"); b.onclick = () => heavens.open(null, engine.sky.v && { ...engine.sky.v });
     utility.querySelector(".tool-sky")?.after(b);
-    const back = document.createElement("button"); back.className = "adrift"; back.textContent = "⌂ Back to the universes"; back.onclick = () => engine.home(); document.body.appendChild(back);
-    setInterval(() => back.classList.toggle("on", engine.mode === "cosmos" && !engine.root && !engine.paused && !!engine.adrift?.()), 400);
     window.addEventListener("keydown", (e) => {
       const tag = e.target?.tagName || ""; if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
       if ((e.key === "k" || e.key === "K") && !document.body.classList.contains("gal-open") && !year?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) b.onclick();
     });
   }
+  const travel = new Travel(engine, graph, journey, { onMeet: (id) => { engine.cancelTour(); engine.locate(id); }, colors: DOMAIN_COLOR, voice,
+    nameOf: (id) => { const n = graph.get(id); return !n ? id : engine.script === "deva" ? devaName(n) : n.name; },
+    picture: (n, box) => { const own = () => { box.innerHTML = ui._emblem(n).innerHTML; }; if (!n.media?.image) return own(); const im = document.createElement("img"); im.alt = ""; im.onerror = own; setThumb(im, n.media.image); box.appendChild(im); } });
+  { const show = ui.show.bind(ui); ui.show = (id) => { show(id); travel.pager(id, ui.$panel); }; }
+  window.__travel = travel;
   // ---------- The Sacred Year ----------
   year = new SacredYear(graph, {
     onOpenBeing: (id) => engine.locate(id),
@@ -500,18 +504,21 @@ async function boot() {
     const onCanvas = !typing && (e.target === document.body || e.target === canvas);
     if (onCanvas && !e.ctrlKey && !e.metaKey) {
       const pan = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
-      if (pan) { e.preventDefault(); engine.nudge(pan[0], pan[1]); return; }
-      if (e.key === "+" || e.key === "=") { e.preventDefault(); engine.nudge(0, 0, 1.35); return; }
-      if (e.key === "-" || e.key === "_") { e.preventDefault(); engine.nudge(0, 0, 1 / 1.35); return; }
+      if (pan) { e.preventDefault(); engine.reducedMotion ? engine.nudge(pan[0], pan[1]) : engine.hold(e.key, [pan[0], pan[1], 0]); return; }
+      if (e.key === "+" || e.key === "=") { e.preventDefault(); engine.reducedMotion ? engine.nudge(0, 0, 1.35) : engine.hold("zoom", [0, 0, 1]); return; }
+      if (e.key === "-" || e.key === "_") { e.preventDefault(); engine.reducedMotion ? engine.nudge(0, 0, 1 / 1.35) : engine.hold("zoom", [0, 0, -1]); return; }
     }
     if (e.key === "Escape" && lifeline?.isOpen()) return; // Esc first folds the timeline away (lifeline.js handles it)
     if ((e.key === "Escape" || e.key === "Backspace") && !typing) {
       if (e.key === "Backspace") e.preventDefault();
       const t = ui.trail;
       if (t && t.length > 1) navigate(t[t.length - 2]);
+      else if (engine.mode === "cosmos" && engine.root) engine.travelTo(engine._domain(graph.get(engine.root) || {})); // one step back at a time: being, universe, whole sky
       else goHome();
     }
   });
+  window.addEventListener("keyup", (e) => engine.letGo(/^[-+=_]$/.test(e.key) ? "zoom" : e.key));
+  for (const ev of ["blur", "mousedown", "focusin"]) window.addEventListener(ev, () => engine.letGo());
 
   // Go anywhere — Ctrl/⌘ + K reaches every view, tool, being and festival
   const palette = initPalette({ graph, navigate, year, recent: () => (journey.state.history || []).filter((id) => id !== engine.selected), extras: [
@@ -522,6 +529,7 @@ async function boot() {
     ...(year?.ready ? [{ ico: "✦", label: "Your birth star", sub: "The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
     ...(atlas?.ready ? [{ ico: "📍", label: "Sacred places near me", sub: "The Atlas finds the holy places closest to you — your location stays on this device", run: () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); } }] : []),
     { ico: "⌂", label: "Home — the whole cosmos", sub: "Back out to every galaxy (Esc)", run: () => goHome() },
+    { ico: "➤", label: "All the universes", sub: "Choose any of the eleven and fly there (U)", key: "U", run: () => travel.openList() },
     { ico: "⌕", label: "Search", sub: "Find a being by name (/)", key: "/", run: () => ui.$search.focus() },
     { ico: "⌨", label: "Keyboard shortcuts", sub: "Every key at a glance (?)", key: "?", run: () => window.dispatchEvent(new KeyboardEvent("keydown", { key: "?" })) },
     { ico: "अ", label: "Devanāgarī ⇄ Roman", sub: "Names in Devanāgarī, menus in Hindi (D)", key: "D", run: () => document.querySelector(".tool-script")?.click() },
@@ -950,11 +958,13 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18j";
+  const WN_VER = "2026-12-18l";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["➤", "Easier to travel", "A small bar carries you from one universe to the next, or to someone you have not met. Signposts at the edge point to what is near. Zoom out of a being to step back.", () => travel.openList()],
+      ["▶", "Show me around", "In any universe, sit back and be flown past its best-known beings, one by one. Every card now leads to the next.", () => travel.around(travel.dom || "brahma")],
       ["✶", "The Book of Stars", "The stars behind the map are now the real ones: all 88 constellations, every star the eye can see, comets where they stand today, and the next meteor shower. The sky stays dim; shooting stars and breaking fireballs light it up.", () => heavens.open()],
       ["❁", "The Fourteen Worlds", "The whole egg of Brahmā in a place of its own. Climb from Viṣṇu to Satya, walk the seven islands, ride the planets.", () => worlds.open()],
       ["🙏", "The universe of saints", "Over 230 sages and saints from all four ages, set out as a lotus: the older ages at its heart, our own age in eight petals.", () => engine._flyToGalaxy("saints")],

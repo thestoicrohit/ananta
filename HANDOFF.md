@@ -1,5 +1,19 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **Getting about (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
+> - **`engine/js/travel.js`**: the travel bar (before, where you are, after, "Meet someone new"), signposts at the screen's edge toward universes out of view,
+>   and the list of all eleven with how many you have met. Keys **[ ]** and **U**. The bar replaces the old "Back to the universes" pill.
+> - **Movement** (`cosmos.js`): `_rideAlong` keeps the universe you are in still while the others drift; `hold`/`letGo` make arrow keys and +/- one steady glide;
+>   two fingers pan and pinch together; trackpad pinch and Firefox wheels scaled properly; double-click draws closer; `_stepOut`: zooming out of a being
+>   returns to its universe. Esc goes being, universe, whole sky. An empty click inside the universe you are in no longer moves the camera.
+> - Page measurements for labels are cached 250 ms. Frames 6 to 11 ms on the dev machine. `nearUniverse()` uses a smaller limit on phones.
+> - Fixed: a queued Hindi pass could land after switching back to English (`script.js`).
+> - **Show me around** (key **G**, `Travel.around`): the sun of a universe and its seven best-connected beings, swept by angle; play, pause, arrows, Esc. A hand on the
+>   sky pauses it. Reads aloud when Narrate is on (not heard, only wired). `engine.visit(id)` frames a being without opening its card.
+> - **Before / after on every card** (`Travel.pager`, sticky foot; `[ ]` while a card is open), in one walking order per universe (`_order`).
+> - The far-out bar offers "Back to <last being>" until a card is opened. The being whose card is open, or who is being shown, also stays still (`_rideAlong`).
+> - `sw.js` v31, What's New 2026-12-18l. Not tried on a real phone.
+
 > **The Book of Stars · scroll through the worlds (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
 > - **The stars behind the map are real.** `engine/js/heavens.js`: `Firmament` (one painter), `MapSky` (behind the universes), `HeavensView`
 >   (key **K**, `#/stars[/<id>]`, toolbar Stars, Ask). Far out: about 24 great figures; closer: all 88, names, showers, famous comets, nebulae,
