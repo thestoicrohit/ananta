@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v18";
+const CACHE = "ananta-cache-v19";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
@@ -33,7 +33,7 @@ self.addEventListener("install", (e) => {
       "../data/nodes/skanda.json", "../data/nodes/solar-dynasty.json", "../data/nodes/solar-tales.json", "../data/nodes/stories.json",
       "../data/nodes/texts.json", "../data/nodes/tirthas.json", "../data/nodes/vanara-tales.json", "../data/nodes/vanaras.json",
       "../data/nodes/vasu-tales.json", "../data/nodes/vedangas.json", "../data/nodes/yugas.json",
-    ].map((u) => c.add(u).catch(() => {}))))
+    ].map((u) => c.add(new Request(u, { cache: "no-cache" })).catch(() => {}))))
   );
 });
 
@@ -50,8 +50,13 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // let the CDN (Three.js) go straight to network
 
+  // GitHub Pages lets a browser reuse a file for ten minutes without asking, which showed people the old
+  // site after an update. Pages, code, styles and data are therefore always checked with the server
+  // (an unchanged file costs only a tiny "not modified" reply); pictures keep the ordinary cache.
+  const fresh = req.mode === "navigate" || /\.(html|js|css|json|webmanifest)$/.test(url.pathname);
+  const ask = fresh ? fetch(req.url, { cache: "no-cache", credentials: "same-origin", redirect: req.mode === "navigate" ? "manual" : "follow" }) : fetch(req);
   e.respondWith(
-    fetch(req).then((res) => {
+    ask.then((res) => {
       if (res && res.ok && res.type === "basic") {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});

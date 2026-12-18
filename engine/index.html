@@ -105,7 +105,14 @@
   <script>
     // register the offline service worker (install it as an app; works with no connection)
     if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+      const had = !!navigator.serviceWorker.controller; // a first visit has nothing older to replace
+      window.addEventListener("load", () => navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {}));
+      navigator.serviceWorker.addEventListener("controllerchange", () => {
+        if (!had || document.getElementById("new-version")) return;
+        const b = document.createElement("button"); b.id = "new-version"; b.className = "new-version";
+        b.textContent = "Ānanta has been updated — refresh to see it"; b.onclick = () => location.reload();
+        document.body.appendChild(b);
+      });
     }
   </script>
 </body>

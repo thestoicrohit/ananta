@@ -845,7 +845,12 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
 >   `#/journey/<id>` links, palette entries. In Hindi the lines are hidden (they are English only).
 > - **Verse of the day**: on ☀ Today, `verseOf()` in panchanga.js walks all 30 verses before repeating; a festival whose `nodes` include a verse's text takes that text's verse
 >   (Gītā Jayantī → Gītā). 16 verses added, Sanskrit compared with sa.wikisource.org at the cited place; IAST, English and Hindi are the project's own.
-> - **Hindi descriptions**: `data/hi.json`, 160 of 789 (most-connected nodes + every journey stop). `graph.about(n)` gives the text in the reader's language, `graph.inHindi(n)` says whether
+> - **Hindi descriptions**: `data/hi.json`, all 789 of 789 (not yet read by a Hindi speaker). `graph.about(n)` gives the text in the reader's language, `graph.inHindi(n)` says whether
 >   it is translated; untranslated cards show English with a note. Loaded only in Hindi mode. The translations are machine-made by the assistant and have NOT been read by a Hindi speaker.
 >   Still English in Hindi mode: epithets, timelines, Ask answers, journey titles, Today's limb values. voice.js uses a Hindi voice for Hindi text, or says there is none.
 > - sw v18 (adds hi.json). Validator now checks tours.json and hi.json.
+> - **Updates now show up by themselves** (sw v19): GitHub Pages serves files with max-age=600, so after a push
+>   people kept seeing the old site. sw.js now revalidates pages, code, styles and data (`cache: "no-cache"`), and
+>   index.html shows a "refresh to see it" button (`#new-version`) when a new service worker takes over an open page.
+>   **Bump CACHE in sw.js on every release**, or that button never appears.
+> - Still English in Hindi mode: timelines, Ask answers, epithets, journey titles/lines, pañcāṅga values.
