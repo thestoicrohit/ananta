@@ -122,6 +122,7 @@
     {
       "id": "lanka",
       "type": "place",
+      "domain": "ramayana",
       "name": "Laṅkā",
       "aliases": [
         "Lanka"
@@ -150,6 +151,7 @@
     {
       "id": "kishkindha",
       "type": "place",
+      "domain": "ramayana",
       "name": "Kiṣkindhā",
       "aliases": [
         "Kishkindha"
@@ -175,6 +177,7 @@
     {
       "id": "ayodhya",
       "type": "place",
+      "domain": "ramayana",
       "name": "Ayodhyā",
       "aliases": [
         "Ayodhya"
@@ -202,6 +205,7 @@
     {
       "id": "dvaraka",
       "type": "place",
+      "domain": "vishnu",
       "name": "Dvārakā",
       "aliases": [
         "Dwarka",

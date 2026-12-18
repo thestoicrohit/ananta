@@ -4,6 +4,7 @@
     {
       "id": "jaya",
       "type": "character",
+      "domain": "asura",
       "name": "Jaya",
       "aliases": [
         "Jaya (gatekeeper)"
@@ -29,6 +30,7 @@
     {
       "id": "vijaya",
       "type": "character",
+      "domain": "asura",
       "name": "Vijaya",
       "aliases": [
         "Vijaya (gatekeeper)"
@@ -54,6 +56,7 @@
     {
       "id": "hiranyakashipu",
       "type": "character",
+      "domain": "asura",
       "name": "Hiraṇyakaśipu",
       "aliases": [
         "Hiranyakashipu"
@@ -80,6 +83,7 @@
     {
       "id": "hiranyaksha",
       "type": "character",
+      "domain": "asura",
       "name": "Hiraṇyākṣa",
       "aliases": [
         "Hiranyaksha"
@@ -106,6 +110,7 @@
     {
       "id": "prahlada",
       "type": "character",
+      "domain": "asura",
       "name": "Prahlāda",
       "aliases": [
         "Prahlada"
@@ -130,6 +135,7 @@
     {
       "id": "ravana",
       "type": "character",
+      "domain": "ramayana",
       "name": "Rāvaṇa",
       "aliases": [
         "Ravana",
@@ -161,6 +167,7 @@
     {
       "id": "kumbhakarna",
       "type": "character",
+      "domain": "ramayana",
       "name": "Kumbhakarṇa",
       "aliases": [
         "Kumbhakarna"
@@ -246,6 +253,7 @@
     {
       "id": "vali",
       "type": "character",
+      "domain": "ramayana",
       "name": "Vāli",
       "aliases": [
         "Vali",
@@ -302,6 +310,7 @@
     {
       "id": "sugriva",
       "type": "character",
+      "domain": "ramayana",
       "name": "Sugrīva",
       "aliases": [
         "Sugriva"

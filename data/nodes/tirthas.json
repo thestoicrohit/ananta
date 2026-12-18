@@ -378,7 +378,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "vishnu",
+      "domain": "earth",
       "description": "The Himālayan Dhām where Viṣṇu as Nara and Nārāyaṇa performs eternal penance; one of the four Dhāms and the Chota Char Dhām, hidden under snow half the year.",
       "sources": [
         "BhP:10.87",
@@ -405,7 +405,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "vishnu",
+      "domain": "earth",
       "description": "The eastern Dhām on the Bay of Bengal, seat of Jagannātha with Balabhadra and Subhadrā; home of the great Ratha-yātrā when the lord comes out to the streets.",
       "sources": [
         "SkP:Utkala.1",
@@ -714,7 +714,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "cosmos",
+      "domain": "earth",
       "description": "The town where the Gaṅgā leaves the mountains for the plains, one of the seven holy cities and four sites of the Kumbha Melā; a drop of the churned nectar is said to have fallen here.",
       "sources": [
         "SkP:1.2",
@@ -740,7 +740,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "brahma",
+      "domain": "earth",
       "description": "The lake-shrine in Rajasthan sprung from a lotus Brahmā let fall, home of one of the only temples to the creator; a great tīrtha of the Purāṇas.",
       "sources": [
         "PP:1",
@@ -766,7 +766,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "brahma",
+      "domain": "earth",
       "description": "The sacred forest where Śaunaka's sages held their twelve-year sacrifice and heard Sūta recite the Bhāgavata and the Purāṇas — the frame-setting of much of the smṛti.",
       "sources": [
         "BhP:1.1",
@@ -794,7 +794,7 @@
         "shaiva",
         "pan-hindu"
       ],
-      "domain": "cosmos",
+      "domain": "earth",
       "description": "The great river said to spring from Śiva's body, so holy that its very sight purifies and its stones are worshipped as liṅgas (bāṇa-liṅgas); circumambulated end to end by pilgrims.",
       "sources": [
         "SkP:Reva.1",
@@ -820,7 +820,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "cosmos",
+      "domain": "earth",
       "description": "The longest river of the Deccan, called the southern Gaṅgā, along whose banks (Pañcavaṭī) Rāma, Sītā and Lakṣmaṇa dwelt in exile; a Kumbha Melā river.",
       "sources": [
         "BrP:70",
@@ -846,7 +846,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "cosmos",
+      "domain": "earth",
       "description": "The life-river of the far south, embracing Śrīraṅgam in its two arms; honoured as a goddess and the Gaṅgā of the Draviḍa country.",
       "sources": [
         "SkP:1.2",
@@ -871,7 +871,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "description": "The grove on the Godāvarī where Rāma built his forest hermitage, the scene of Śūrpaṇakhā's disfigurement and the abduction of Sītā.",
       "sources": [
         "Ram:Aranya.15",

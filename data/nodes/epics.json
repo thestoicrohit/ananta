@@ -614,7 +614,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The imprisoned mother of Kṛṣṇa, sister of the tyrant Kaṁsa who kills her first six children; the eighth, Kṛṣṇa, is carried away to safety the night he is born.",
       "sources": [
@@ -639,7 +639,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "Father of Kṛṣṇa, who carries the newborn across the flooding Yamunā to Gokula while the guards sleep and the river parts; father also of Balarāma and Subhadrā.",
       "sources": [
@@ -665,7 +665,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The cowherd chief of Gokula who raises Kṛṣṇa as his own, his home the scene of the child-god's every mischief and marvel.",
       "sources": [
@@ -691,7 +691,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The cowherd mother who raises Kṛṣṇa in Gokula; binding him for mischief, she beholds all the worlds within his open mouth — love and the infinite in one child.",
       "sources": [
@@ -717,7 +717,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "Princess of Vidarbha and an incarnation of Lakṣmī, who sends Kṛṣṇa a letter and is carried off by him from her own wedding to another; first and foremost of his queens.",
       "sources": [
@@ -744,7 +744,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The dear friend and counsellor of Kṛṣṇa who receives his final discourse (the Uddhava Gītā) before the Lord departs the earth.",
       "sources": [
@@ -772,7 +772,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The usurping tyrant of Mathurā, foretold to die by his sister Devakī's eighth son; his every attempt on the child Kṛṣṇa fails until Kṛṣṇa at last drags him from his throne.",
       "sources": [
@@ -798,7 +798,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "vishnu",
       "yuga": "dvapara-yuga",
       "description": "The child-killing demoness sent by Kaṁsa to nurse the infant Kṛṣṇa with her poisoned breast; he drains her life instead, and for the gift of her milk is granted a mother's liberation.",
       "sources": [
@@ -850,7 +850,7 @@
       "tradition": [
         "vaishnava"
       ],
-      "domain": "epic",
+      "domain": "asura",
       "yuga": "dvapara-yuga",
       "description": "The demon son of Bhūdevī who steals the earrings of Aditi and imprisons sixteen thousand princesses; Kṛṣṇa slays him, and his death is kept as Naraka Caturdaśī at Dīpāvalī.",
       "sources": [
@@ -878,7 +878,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The inseparable younger brother of Rāma who follows him into exile, serves him sleeplessly through fourteen years, and strikes down Indrajit in the war for Sītā.",
       "sources": [
@@ -906,7 +906,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "Brother of Rāma, whose mother's scheming wins him the throne he refuses; he rules Ayodhyā as regent for fourteen years with Rāma's sandals on the throne, an ascetic in the king's place.",
       "sources": [
@@ -934,7 +934,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The youngest son of Daśaratha, devoted companion of Bharata, who slays the demon Lavaṇa and founds Mathurā.",
       "sources": [
@@ -962,7 +962,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The aged king of Ayodhyā who, bound by an old boon to Kaikeyī, must exile his beloved Rāma and dies of grief at the parting.",
       "sources": [
@@ -989,7 +989,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The favourite queen of Daśaratha who, turned by her maid Mantharā, calls in two old boons to send Rāma into exile and crown her son — the hinge on which the epic turns.",
       "sources": [
@@ -1018,7 +1018,7 @@
         "pan-hindu",
         "advaita"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The royal sage of Mithilā, father of Sītā, who rules while wholly detached (videha); the archetype of the jīvanmukta and interlocutor of sages in the Upaniṣads.",
       "sources": [
@@ -1045,7 +1045,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The wise and virtuous chief queen of Rāvaṇa who counsels him in vain to return Sītā; counted among the five ideal women (pañca-kanyā).",
       "sources": [
@@ -1073,7 +1073,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The dharma-keeping brother of Rāvaṇa who, counselling the return of Sītā and spurned, crosses to Rāma and is crowned king of Laṅkā after the war; one of the chiraṁjīvīs.",
       "sources": [
@@ -1100,7 +1100,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The mighty son of Rāvaṇa who once defeated Indra himself; master of illusory warfare and the Brahmāstra, he binds Rāma and Lakṣmaṇa with serpent-arrows before Lakṣmaṇa slays him at the unfinished rite.",
       "sources": [
@@ -1128,7 +1128,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The aged vulture-king who tries to stop Rāvaṇa carrying off Sītā and, mortally wounded, lives only to tell Rāma the way the demon fled — honoured with the rites of a father.",
       "sources": [
@@ -1154,7 +1154,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The vānara prince, son of Vālī, whose unbudging foot in Rāvaṇa's court shames the demon's whole army; a leader of the search for Sītā and the war.",
       "sources": [
@@ -1183,7 +1183,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The ancient bear-king who reminds Hanumān of his own strength and counsels Rāma's host; long-lived, he later wrestles Kṛṣṇa over the Syamantaka jewel and gives him his daughter Jāmbavatī.",
       "sources": [
@@ -1210,7 +1210,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The rākṣasī sister of Rāvaṇa whose advances on Rāma and Lakṣmaṇa end with her disfigurement, igniting the chain of vengeance that leads to Sītā's abduction.",
       "sources": [
@@ -1237,7 +1237,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The rākṣasa whom Rāvaṇa forces to take the form of a golden deer to lure Rāma from the hermitage, opening the way for Sītā's abduction; slain by Rāma's arrow.",
       "sources": [
@@ -1265,7 +1265,7 @@
         "vaishnava",
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The old tribal ascetic who waits a lifetime to offer Rāma berries she has tasted to be sure they are sweet; her pure devotion makes her the model of bhakti beyond birth or rite.",
       "sources": [
@@ -1291,7 +1291,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The wife of sage Gautama, turned to stone by his curse for Indra's deceit, and freed by the dust of Rāma's feet — the first sign of his redeeming power; one of the pañca-kanyā.",
       "sources": [
@@ -1318,7 +1318,7 @@
       "tradition": [
         "pan-hindu"
       ],
-      "domain": "epic",
+      "domain": "ramayana",
       "yuga": "treta-yuga",
       "description": "The yakṣiṇī turned ravaging demoness of the forest, the first being Rāma slays at Viśvāmitra's command, clearing the sages' sacrifice.",
       "sources": [

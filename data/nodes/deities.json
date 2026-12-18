@@ -457,6 +457,7 @@
     {
       "id": "hanuman",
       "type": "deity",
+      "domain": "ramayana",
       "name": "Hanumān",
       "aliases": [
         "Anjaneya",
@@ -490,6 +491,7 @@
     {
       "id": "sita",
       "type": "deity",
+      "domain": "ramayana",
       "name": "Sītā",
       "aliases": [
         "Sita",

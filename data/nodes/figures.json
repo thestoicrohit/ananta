@@ -4,6 +4,7 @@
     {
       "id": "vyasa",
       "type": "figure",
+      "domain": "saints",
       "name": "Vyāsa",
       "aliases": [
         "Veda Vyāsa",
@@ -620,6 +621,7 @@
     {
       "id": "shankara",
       "type": "figure",
+      "domain": "saints",
       "name": "Ādi Śaṅkarācārya",
       "aliases": [
         "Shankara",
@@ -650,6 +652,7 @@
     {
       "id": "ramanuja",
       "type": "figure",
+      "domain": "saints",
       "name": "Rāmānuja",
       "aliases": [
         "Ramanujacharya"
@@ -679,6 +682,7 @@
     {
       "id": "madhva",
       "type": "figure",
+      "domain": "saints",
       "name": "Madhvācārya",
       "aliases": [
         "Madhva",
@@ -709,6 +713,7 @@
     {
       "id": "caitanya",
       "type": "figure",
+      "domain": "saints",
       "name": "Caitanya Mahāprabhu",
       "aliases": [
         "Chaitanya",
@@ -739,6 +744,7 @@
     {
       "id": "nimbarka",
       "type": "figure",
+      "domain": "saints",
       "name": "Nimbārka",
       "epithets": [
         "Founder of the Dvaitādvaita school"
@@ -762,6 +768,7 @@
     {
       "id": "vallabha",
       "type": "figure",
+      "domain": "saints",
       "name": "Vallabhācārya",
       "aliases": [
         "Vallabha"
@@ -790,6 +797,7 @@
     {
       "id": "vidyaranya",
       "type": "figure",
+      "domain": "saints",
       "name": "Vidyāraṇya",
       "aliases": [
         "Mādhavācārya"
@@ -818,6 +826,7 @@
     {
       "id": "nammalvar",
       "type": "figure",
+      "domain": "saints",
       "name": "Nammāḻvār",
       "aliases": [
         "Nammalvar",
@@ -848,6 +857,7 @@
     {
       "id": "andal",
       "type": "figure",
+      "domain": "saints",
       "name": "Āṇḍāḷ",
       "aliases": [
         "Andal",
@@ -878,6 +888,7 @@
     {
       "id": "jayadeva",
       "type": "figure",
+      "domain": "saints",
       "name": "Jayadeva",
       "epithets": [
         "Author of the Gītagovinda"
@@ -902,6 +913,7 @@
     {
       "id": "tulsidas",
       "type": "figure",
+      "domain": "saints",
       "name": "Tulsīdās",
       "aliases": [
         "Goswami Tulsidas"
@@ -929,6 +941,7 @@
     {
       "id": "surdas",
       "type": "figure",
+      "domain": "saints",
       "name": "Sūrdās",
       "epithets": [
         "Author of the Sūrsāgar",
@@ -954,6 +967,7 @@
     {
       "id": "mirabai",
       "type": "figure",
+      "domain": "saints",
       "name": "Mīrābāī",
       "aliases": [
         "Meera",
@@ -982,6 +996,7 @@
     {
       "id": "kabir",
       "type": "figure",
+      "domain": "saints",
       "name": "Kabīr",
       "epithets": [
         "The weaver-saint",

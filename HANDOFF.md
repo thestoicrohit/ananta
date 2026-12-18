@@ -870,3 +870,9 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
 >   - `engine.lite` (set on slow machines) drops the travelling lights and simplifies the sky.
 >   - Phones: the overview now fits all eight universes (the old 0.05 minimum zoom cut off the outer ones), names sit above/below their galaxy,
 >     and zooming out never snaps inward (`_minZoom()`).
+> - **Fifteen universes (2026-12-18, late; sw v22), at the user's request.** New: ramayana, deva, asura, naga, stars, saints, earth; `epic` is now labelled The Mahabharata.
+>   No new beings: 331 of the 789 were given a new `domain` in data/nodes (Krishna's household moved to `vishnu`). The validator checks `domain`.
+>   Jyotirlingas stay in `shiva`, sakti pithas in `devi`, Vishnu's temples in `vishnu`; `earth` holds rivers, mountains, forests and shared pilgrim places.
+>   cosmos.js: `DOMAIN_COLOR`, `DOMAIN_LABEL`, `DOMAIN_SUN` (chosen centres: rama, arjuna, indra, diti, nagas, navagraha, vyasa, prithvi), `ISLAND_ANGLE`
+>   (order + bearing, searched offline for the tightest cluster; each galaxy slides outward until it has clear sky). `stars` is one flat ring in true order.
+>   Universe names are placed in screen space without collisions; beings are named only once you zoom in, hover, or a timeline moment lights them.

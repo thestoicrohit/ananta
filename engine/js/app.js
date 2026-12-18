@@ -841,11 +841,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18c";
+  const WN_VER = "2026-12-18d";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["🌌", "Fifteen universes", "Seven new galaxies: the Rāmāyaṇa, the Devas, Asuras, Nāgas, Stars, Saints and Sacred Earth.", () => engine.home()],
       ["🌱", "Guided journeys", "Who is Śiva? The life of Kṛṣṇa? Seventeen short paths; the map carries you along each one.", () => story.openChooser()],
       year?.ready && ["☀", "Today, with a verse", "Sunrise, tithi, nakṣatra and the hours of the day for your city — and a verse from the scriptures.", () => year.openToday()],
       year?.ready && ["🪔", "The Sacred Year", "Every festival on its true lunar day, with Ekādaśīs and moons if you want them — and a calendar file to keep.", () => year.open()],

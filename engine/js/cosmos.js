@@ -27,15 +27,30 @@ const DOMAIN_COLOR = {
   cosmos:  "#8f86d8", // the indigo void — space, the lokas, the churning
   time:    "#b98bc8", // yuga violet — the turning of the ages
   library: "#74b2a4", // scripture teal — the living word
+  ramayana: "#77bf6e", // the green of dūrvā grass, Rāma's own colour, and of the forest years
+  deva:    "#efd88c", // dawn gold — the shining ones
+  asura:   "#c9533c", // ember red — power won by tapas, lost by pride
+  naga:    "#35b3c6", // the glint of scales in deep water
+  stars:   "#c3cfff", // starlight
+  saints:  "#f0a052", // the saffron of the renouncer's robe
+  earth:   "#a5b25a", // field and riverbank
+};
+const DOMAINS = new Set(Object.keys(DOMAIN_COLOR));
+// the sun each universe turns around, where the best-connected being would not be the natural one
+const DOMAIN_SUN = {
+  ramayana: "rama", epic: "arjuna", deva: "indra", asura: "diti", naga: "nagas",
+  stars: "navagraha", saints: "vyasa", earth: "prithvi", // Vyāsa: honoured by every lineage of teachers alike
 };
 const DOMAIN_LABEL = {
-  vishnu: "Vaiṣṇava", epic: "The Epics", shiva: "Śaiva", devi: "Śākta",
+  vishnu: "Vaiṣṇava", epic: "The Mahābhārata", shiva: "Śaiva", devi: "Śākta",
   brahma: "Sages & Creation", cosmos: "The Cosmos", time: "The Ages", library: "The Library",
+  ramayana: "The Rāmāyaṇa", deva: "The Devas", asura: "The Asuras", naga: "The Nāgas",
+  stars: "The Stars", saints: "The Saints", earth: "Sacred Earth",
 };
 
 // ---------- THE MULTIVERSE ----------
 // Each domain is a separate island-galaxy floating in the void. "The Cosmos"
-// sits at the heart (0,0); the seven other universes orbit it. Every galaxy is
+// sits at the heart (0,0); the other universes gather round it. Every galaxy is
 // a little mandala of its own — a radiant core at centre, members packed into
 // concentric shells that spread across a FULL circle (so nothing crowds), the
 // outer shells resolving into view only as you zoom INTO that universe.
@@ -44,7 +59,6 @@ const DOMAIN_LABEL = {
 // stories), moons orbiting each planet (their associates), and so on — every
 // body revolving around its own parent, as a solar system nests inside a galaxy.
 const START_SCALE = 0.42;          // opening frame, eased outward to the whole multiverse on enter
-const ISLAND_ORBIT = 2200;         // how far the seven orbiting universes sit from the cosmic centre
 const ORBIT_BY_DEPTH = [0, 440, 170, 82, 48, 30]; // a child's orbit radius around its parent, by depth
 const SUBRING_STEP = 42;           // extra radius for crowded sibling rings
 const ORBIT_GAP = 150;             // target arc-spacing between siblings sharing a parent
@@ -56,7 +70,7 @@ const ORBIT_SPEED_MAX = 0.00042;   // cap so the innermost bodies never spin diz
 const MAX_ORBIT_DEPTH = 3;          // a body may hang at most 4 levels below its galaxy's sun
 const DEPTH_MIN_R = [0, 300, 132, 74, 48, 34]; // floor radius of a parent's child-ring, by the children's depth
 const RING_GAP = 22;               // clear space kept between adjacent sibling sub-trees
-const GALAXY_GAP = 300;            // clear space kept between whole universes
+const GALAXY_GAP = 380;            // clear space kept between whole universes
 // how much of each child's sub-tree width to reserve. 1 = never-overlap everywhere (very spread);
 // a little under 1 packs the deep, late-revealed leaves tighter so galaxies stay compact & legible.
 const SUBTREE_SPREAD = 0.62;
@@ -65,10 +79,10 @@ const SUBTREE_SPREAD = 0.62;
 const GALAXY_DRIFT = (Math.PI * 2) / (16 * 60 * 1000); // ~one revolution every 16 minutes
 
 // where each universe sits. "cosmos" is the centre; the rest ring evenly around it.
-// hand-tuned so clear gaps (not galaxies) fall under the top header AND the bottom ask-bar
+// Bearings and order were searched offline for the tightest cluster (after adding many beings, search again).
 const ISLAND_ANGLE = {
-  vishnu: -60, library: -10, epic: 40, shiva: 112,
-  devi: 150, brahma: 200, time: 250,
+  library: 27, earth: 306, devi: 303, naga: 74, asura: 42, deva: 165, stars: 229, ramayana: 207,
+  epic: 232, vishnu: 296, time: 336, brahma: 148, saints: 92, shiva: 158,
 };
 // the deeper a body sits in the hierarchy, the closer you must zoom to see it;
 // suns and the great deities always shine so every galaxy reads from afar.
@@ -163,7 +177,7 @@ export class ViewEngine {
   }
 
   _domain(n) {
-    if (n.domain) return n.domain; // data-driven sector placement
+    if (DOMAINS.has(n.domain)) return n.domain; // data-driven sector placement
     if (n.type === "avatar") return "vishnu";
     if (n.type === "yuga") return "time";
     if (n.type === "text") return "library";
@@ -207,11 +221,16 @@ export class ViewEngine {
 
     for (const [dom, list] of byDom) {
       list.sort((p, q) => rank(p) - rank(q) || (p.id < q.id ? -1 : 1));
-      const inDom = new Set(list.map((n) => n.id));
 
       // --- the orbital tree: each body hangs off its most important same-galaxy relative ---
       const parent = new Map(), depth = new Map(), assigned = new Set();
+      const sun = list.findIndex((n) => n.id === DOMAIN_SUN[dom]);
+      if (sun > 0) list.unshift(...list.splice(sun, 1));
       const root = list[0];
+      // the Moon's 27 mansions and the nine grahas share one open ring, in their true order
+      const flat = dom === "stars";
+      if (flat) list.splice(1, list.length, ...nodes.filter((n) => n !== root && this._domain(n) === dom));
+      const inDom = new Set(list.map((n) => n.id));
       parent.set(root.id, null); depth.set(root.id, 0); assigned.add(root.id);
       // In rank order, each body joins its most important already-placed kin. A body whose kin are
       // all still unplaced waits for a later sweep instead of falling straight onto the sun — so a
@@ -235,6 +254,7 @@ export class ViewEngine {
       const orbitSun = (n) => { parent.set(n.id, root.id); depth.set(n.id, 1); assigned.add(n.id); };
       const waiting = [];
       for (const n of list.slice(1)) {
+        if (flat) { orbitSun(n); continue; }
         if (join(n, false)) continue;
         const kinLater = this.graph.neighbors(n.id).some((nb) => inDom.has(nb.node.id) && !assigned.has(nb.node.id));
         if (kinLater) waiting.push(n); else orbitSun(n);
@@ -271,7 +291,7 @@ export class ViewEngine {
         const w = rho.map((cr) => 2 * cr * SUBTREE_SPREAD + RING_GAP); // arc each child reserves
         let sum = 0; for (const s of w) sum += s;                    // total arc the children need
         const maxChild = Math.max(...rho);
-        const minR = DEPTH_MIN_R[Math.min(d + 1, DEPTH_MIN_R.length - 1)];
+        const minR = dom === "stars" ? 440 : DEPTH_MIN_R[Math.min(d + 1, DEPTH_MIN_R.length - 1)]; // room to name all 36
         const R = Math.max(minR, sum / TAU, selfR + maxChild * SUBTREE_SPREAD + RING_GAP);
         const phase = hash("k" + id) * TAU;
         let acc = 0;
@@ -291,23 +311,26 @@ export class ViewEngine {
     // centre galaxy and every neighbour, given how large each has grown.
     this.islandCenter.set("cosmos", { x: 0, y: 0 });
     const cosmosR = this.islandMaxR.get("cosmos") || 0;
-    const ringDoms = [...byDom.keys()].filter((d) => d !== "cosmos" && ISLAND_ANGLE[d] != null)
-      .sort((a, b) => ISLAND_ANGLE[a] - ISLAND_ANGLE[b]);
-    let orbit = ISLAND_ORBIT;
-    for (const d of ringDoms) orbit = Math.max(orbit, cosmosR + (this.islandMaxR.get(d) || 0) + GALAXY_GAP);
-    for (let i = 0; i < ringDoms.length; i++) {
-      const a = ringDoms[i], b = ringDoms[(i + 1) % ringDoms.length];
-      let dDeg = ISLAND_ANGLE[b] - ISLAND_ANGLE[a]; if (i === ringDoms.length - 1) dDeg += 360;
-      const half = Math.abs(dDeg) * DEG / 2;
-      if (half > 0.01) {
-        const need = (this.islandMaxR.get(a) || 0) + (this.islandMaxR.get(b) || 0) + GALAXY_GAP;
-        orbit = Math.max(orbit, need / (2 * Math.sin(half)));
+    // Each slides outward along its own bearing (or a little to either side) until it has clear sky
+    // all round, so they nest like a cluster of galaxies instead of one wide, hollow ring.
+    const set = [["cosmos", { x: 0, y: 0 }]];
+    for (const d of Object.keys(ISLAND_ANGLE)) {
+      if (!byDom.has(d)) continue;
+      const r = this.islandMaxR.get(d) || 0; let best = null;
+      for (let off = -24; off <= 24; off += 4) {
+        const a = (ISLAND_ANGLE[d] + off) * DEG, ux = Math.cos(a), uy = Math.sin(a);
+        let dist = cosmosR + r + GALAXY_GAP;
+        for (let moved = true; moved;) {
+          moved = false;
+          for (const [o, c] of set) {
+            const need = r + (this.islandMaxR.get(o) || 0) + GALAXY_GAP;
+            if (Math.hypot(ux * dist - c.x, uy * dist - c.y) < need - 1) { dist += 40; moved = true; }
+          }
+        }
+        const cost = dist + Math.abs(off) * 8;
+        if (!best || cost < best.cost) best = { cost, x: ux * dist, y: uy * dist };
       }
-    }
-    this._islandOrbit = orbit;
-    for (const d of ringDoms) {
-      const a = ISLAND_ANGLE[d] * DEG;
-      this.islandCenter.set(d, { x: Math.cos(a) * orbit, y: Math.sin(a) * orbit });
+      set.push([d, best]); this.islandCenter.set(d, { x: best.x, y: best.y });
     }
     // undrifted anchors — the live islandCenter is rotated from these each frame (galaxy drift)
     this._islandBase = new Map([...this.islandCenter].map(([d, c]) => [d, { x: c.x, y: c.y }]));
@@ -1231,43 +1254,54 @@ export class ViewEngine {
     ctx.restore();
   }
 
-  // the name of each universe, floating just beyond its galaxy — fades as you dive in.
+  // the name of each universe, set beside its galaxy where there is clear sky — fades as you dive in.
   _drawDomainLabels(ctx, t) {
+    this._titleBoxes = [];
     if (!this.islandCenter) return;
-    const la = clamp((0.92 - this.cam.scale) / 0.32, 0, 1); // fade out when zoomed into a galaxy
+    const sc = this.cam.scale, la = clamp((0.92 - sc) / 0.32, 0, 1); // fade out when zoomed into a galaxy
     if (la <= 0.02) return;
-    const k = 1 / this.cam.scale;
-    ctx.save();
-    ctx.textBaseline = "middle";
-    const phone = innerWidth <= 760; // no room at the sides there: each name sits above its galaxy
-    ctx.font = `600 ${(phone ? 17 : 24) * k}px Georgia, serif`;
-    ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 8;
-    // the free sky: the visible world box minus the HUD (top bar, left rail with the minimap, the dock)
-    const vb0 = this._vb;
+    const W = this.canvas.clientWidth, H = this.canvas.clientHeight, phone = W <= 760;
+    const near = clamp((sc - 0.1) / 0.2, 0, 1); // far off the names are small; they grow as you approach
+    const fs = Math.round(lerp(phone ? 11.5 : 17, phone ? 18 : 24, near) * 2) / 2, hh = fs * 0.62;
     const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
-    const hudL = innerWidth > 760 ? Math.max(ins.left || 0, 175) : 0, pad = 14 * k;
-    const vb = vb0 && { l: vb0.l + hudL * k + pad, r: vb0.r - (ins.right || 0) * k - pad,
-      t: vb0.t + (ins.top || 0) * k + pad, b: vb0.b - (ins.bottom || 0) * k - pad };
+    const sky = { l: (phone ? 0 : Math.max(ins.left || 0, 175)) + 12, r: W - (ins.right || 0) - 12, t: (ins.top || 0) + 12, b: H - (ins.bottom || 0) - 12 };
+    ctx.save();
+    ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); // screen pixels
+    ctx.font = `600 ${fs}px Georgia, serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.shadowColor = "rgba(0,0,0,0.85)"; ctx.shadowBlur = 8;
+    const all = [];
     for (const [dom, c] of this.islandCenter) {
-      const text = DOMAIN_LABEL[dom];
-      const maxR = this.islandMaxR.get(dom) || 140;
-      // just beyond the galaxy's edge, and never closer than ~60px on screen to its sun
-      const off = Math.max(maxR + 90, (phone ? 40 : 60) * k);
-      const d = Math.hypot(c.x, c.y);
-      const ux = d > 1 && !phone ? c.x / d : 0, uy = phone ? (c.y > 2000 ? 1 : -1) : d > 1 ? c.y / d : -1; // centre galaxy: title above
-      let ax = c.x + ux * off, ay = c.y + uy * off;
-      // the title grows AWAY from the centre (left-side galaxies right-aligned, right-side left-aligned)
-      const w = ctx.measureText(text).width, hh = 15 * k;
-      let x0 = ux < -0.35 ? ax - w : ux > 0.35 ? ax : ax - w / 2; // left edge of the text box
-      // only a galaxy that is itself in view has its title nudged on screen; the rest stay where
-      // they belong (off screen) rather than piling up along the edges
-      if (vb && c.x - maxR > vb.l && c.x + maxR < vb.r && c.y - maxR > vb.t && c.y + maxR < vb.b) {
-        x0 = clamp(x0, vb.l, Math.max(vb.l, vb.r - w));
-        ay = clamp(ay, vb.t + hh, Math.max(vb.t + hh, vb.b - hh));
-      }
-      ctx.textAlign = "left";
-      ctx.fillStyle = hexA(DOMAIN_COLOR[dom] || "#e8c07d", 0.72 * la);
-      ctx.fillText(text, x0, ay);
+      const x = (c.x - this.cam.x) * sc + W / 2, y = (c.y - this.cam.y) * sc + H / 2, R = (this.islandMaxR.get(dom) || 140) * sc;
+      if (x + R < -80 || x - R > W + 80 || y + R < -40 || y - R > H + 40) continue;
+      const text = phone && near < 0.5 ? DOMAIN_LABEL[dom].replace(/^The /, "") : DOMAIN_LABEL[dom];
+      all.push({ dom, x, y, R, text, w: ctx.measureText(text).width / 2 + 5 });
+    }
+    all.sort((a, b) => Math.hypot(a.x - W / 2, a.y - H / 2) - Math.hypot(b.x - W / 2, b.y - H / 2)); // the crowded middle chooses first
+    const sides = this._titleSide || (this._titleSide = new Map()), placed = [];
+    const over = (p, w, o) => Math.max(0, Math.min(p[0] + w, o.r) - Math.max(p[0] - w, o.l)) * Math.max(0, Math.min(p[1] + hh, o.b) - Math.max(p[1] - hh, o.t));
+    for (const g of all) {
+      const up = Math.max(g.R * lerp(0.86, 1.06, near), 14) + hh, out = Math.max(g.R * 0.8, 14) + g.w;
+      const spots = [[0, -up], [0, up], [out, 0], [-out, 0], [out * 0.8, -up * 0.75], [-out * 0.8, -up * 0.75], [out * 0.8, up * 0.75], [-out * 0.8, up * 0.75]];
+      const inView = g.x - g.R > 0 && g.x + g.R < W && g.y - g.R > 0 && g.y + g.R < H, held = sides.get(g.dom);
+      let best = null;
+      spots.forEach(([dx, dy], k) => {
+        const p = [g.x + dx, g.y + dy];
+        // only a galaxy that is itself in view has its name nudged into the free sky
+        if (inView) { p[0] = clamp(p[0], sky.l + g.w, Math.max(sky.l + g.w, sky.r - g.w)); p[1] = clamp(p[1], sky.t + hh, Math.max(sky.t + hh, sky.b - hh)); }
+        let cost = k * 12 + (k === held ? -90 : 0); // and it keeps its side while it can, so names do not hop about
+        for (const o of placed) cost += over(p, g.w, o) * 6;
+        for (const o of all) { const q = Math.max(o.R * 0.34, 7); cost += over(p, g.w, { l: o.x - q, r: o.x + q, t: o.y - q, b: o.y + q }) * 1.5; } // leave every heart uncovered
+        if (!best || cost < best.cost) best = { cost, k, p };
+      });
+      sides.set(g.dom, best.k);
+      // glide to a new side rather than jump there
+      const at = g.at = this._titleAt?.get(g.dom) || [best.p[0] - g.x, best.p[1] - g.y], e = this.reducedMotion || near > 0 ? 1 : 0.14;
+      at[0] += (best.p[0] - g.x - at[0]) * e; at[1] += (best.p[1] - g.y - at[1]) * e;
+      (this._titleAt ||= new Map()).set(g.dom, at);
+      placed.push({ l: best.p[0] - g.w, r: best.p[0] + g.w, t: best.p[1] - hh, b: best.p[1] + hh });
+      if (la > 0.3) this._titleBoxes.push(placed[placed.length - 1]); // the names of beings keep clear of it
+      ctx.fillStyle = hexA(DOMAIN_COLOR[g.dom] || "#e8c07d", 0.88 * la);
+      ctx.fillText(g.text, g.x + at[0], g.y + at[1]);
     }
     ctx.restore();
   }
@@ -1385,7 +1419,8 @@ export class ViewEngine {
       // so names appear as soon as there's room on screen for them (zoom-aware), never piled up.
       const mm = this.mandala.get(id), mmRl = mm?.rl ?? 3;
       const force = sel || hov || onPath || (this.mode === "cosmos" && this.root);
-      const eligible = force || (lensHit ? this.cam.scale >= 0.2 : (!this.lens && a > 0.12 && screenR >= (mm?.isRoot ? 0.5 : mmRl <= 2 ? 0.8 : 1.15)));
+      const far = this.mode === "cosmos" && !this.root && !this.lens && !evHit && this.cam.scale < 0.15; // from afar only the universes are named
+      const eligible = force || (!far && (lensHit ? this.cam.scale >= 0.2 : (!this.lens && a > 0.12 && screenR >= (mm?.isRoot ? 0.5 : mmRl <= 2 ? 0.8 : 1.15))));
       if (eligible) {
         const rl = mmRl;
         const pri = (sel ? 1e6 : 0) + (hov ? 5e5 : 0) + (onPath ? 1e5 : 0) + (lensHit ? 1e4 : 0) + (mm?.isRoot ? 400 : 0) + (5 - rl) * 40 + screenR * 3 + a * 10;
@@ -1406,7 +1441,7 @@ export class ViewEngine {
     const small = W < 640;
     const cap = this.root ? (small ? 60 : 120) : small ? 34 : 75, air = this.root ? 0 : small ? 4 : 9; // fewer names, with room around each
     const seenNow = new Set(), names = this._names;
-    const placed = [];
+    const placed = this.mode === "cosmos" && !this.root && !this.lens ? [...(this._titleBoxes || [])] : [];
     this._labelBoxes = [];
     const hit = (b) => { for (const o of placed) if (b.l < o.r && b.r > o.l && b.t < o.b && b.b > o.t) return true; return false; };
     ctx.save();

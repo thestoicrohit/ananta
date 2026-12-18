@@ -17,6 +17,7 @@ const NODES_DIR = join(DATA, "nodes");
 const EDGES_DIR = join(DATA, "edges");
 
 const NODE_TYPES = new Set(["deity", "avatar", "character", "figure", "text", "story", "place", "loka", "yuga"]);
+const DOMAINS = new Set(["vishnu", "shiva", "devi", "brahma", "cosmos", "time", "library", "epic", "ramayana", "deva", "asura", "naga", "stars", "saints", "earth"]); // as in engine/js/cosmos.js
 const TRADITIONS = new Set(["vaishnava", "shaiva", "shakta", "advaita", "smarta", "pan-hindu"]);
 const TAGS = new Set(["puranic", "folk", "regional"]);
 const RELATIONS = new Set([
@@ -75,6 +76,7 @@ for (const f of nodeFiles) {
     else if (!NODE_TYPES.has(n.type)) err(`${where}: unknown type "${n.type}"`);
 
     for (const t of n.tradition ?? []) if (!TRADITIONS.has(t)) err(`${where}: unknown tradition "${t}"`);
+    if (n.domain && !DOMAINS.has(n.domain)) err(`${where}: unknown domain (universe) "${n.domain}"`);
 
     checkCitations(n.sources, where);
 
