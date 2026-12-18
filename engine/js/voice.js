@@ -54,7 +54,11 @@ export class Voice {
     this.cancel();
     return new Promise((resolve) => {
       const u = new SpeechSynthesisUtterance(String(text).slice(0, 600));
-      if (this._voice) u.voice = this._voice;
+      if (/[\u0900-\u097F]{3}/.test(text)) { // Hindi needs a Hindi voice; an English one would skip it
+        const hi = (window.speechSynthesis.getVoices() || []).find((v) => /^hi/i.test(v.lang));
+        if (!hi) { this.onNoHindi?.(); if (onEnd) onEnd(); resolve(); return; }
+        u.voice = hi; u.lang = hi.lang;
+      } else if (this._voice) u.voice = this._voice;
       u.rate = 0.9; u.pitch = 1.0; u.volume = 1.0;
       const done = () => { this._stopDrone(); if (onEnd) onEnd(); resolve(); };
       u.onend = done; u.onerror = done;

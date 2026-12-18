@@ -1,6 +1,7 @@
 // ui.js — the DOM overlay: info panel, search, breadcrumb, filters, legend.
 // Groups edges by relation, resolves citations to full text titles, surfaces tellings.
 
+import { setThumb } from "./thumb.js";
 import { toDevanagari } from "./translit.js";
 import { foldText } from "./data.js";
 
@@ -343,7 +344,7 @@ export class UI {
   show(id) {
     const n = this.graph.get(id);
     if (!n) return;
-    this.pushTrail(id);
+    this.pushTrail(id); this.current = id;
     const p = this.$panel;
     p.innerHTML = "";
     p.scrollTop = 0;
@@ -406,7 +407,7 @@ export class UI {
       acts.appendChild(cb);
     }
     const listen = el("button", "node-act", "🔊 Listen");
-    listen.onclick = () => this.handlers.onSpeak && this.handlers.onSpeak(n.name + ". " + (n.description || n.epithets?.join(". ") || ""));
+    listen.onclick = () => this.handlers.onSpeak && this.handlers.onSpeak((this.graph.inHindi(n) ? "" : n.name + ". ") + (this.graph.about(n) || n.epithets?.join(". ") || ""));
     acts.appendChild(listen);
     const tell = el("button", "node-act", "✧ Play story");
     tell.onclick = () => this.handlers.onStory && this.handlers.onStory(id);
@@ -461,7 +462,8 @@ export class UI {
       p.appendChild(this._emblem(n));
     }
 
-    if (n.description) p.appendChild(el("p", "desc", n.description));
+    if (n.description) { p.appendChild(el("p", "desc", this.graph.about(n)));
+      if (this.graph.hindi && !this.graph.inHindi(n)) p.appendChild(el("p", "desc-note", "इसका हिंदी अनुवाद अभी बाकी है — मूल अंग्रेज़ी में")); }
     const glance = this._glance(n);
     if (glance) p.appendChild(glance);
     const dyk = this._didYouKnow(n);
@@ -651,7 +653,7 @@ export class UI {
     const tree = el("div", "fam-tree");
     const chip = (oid) => {
       const o = g.get(oid); const c = el("button", "fam-chip");
-      if (o.media?.image) { const im = document.createElement("img"); im.src = "../" + o.media.image; im.alt = ""; im.loading = "lazy"; c.appendChild(im); }
+      if (o.media?.image) { const im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, o.media.image); c.appendChild(im); }
       c.appendChild(el("span", null, o.name));
       c.onclick = () => this.handlers.onNavigate(oid);
       return c;
@@ -686,7 +688,7 @@ export class UI {
     for (const x of picks) {
       const b = el("button", "next-card");
       const pic = el("div", "next-pic");
-      if (x.node.media?.image) { const im = document.createElement("img"); im.src = "../" + x.node.media.image; im.alt = ""; im.loading = "lazy"; pic.appendChild(im); }
+      if (x.node.media?.image) { const im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, x.node.media.image); pic.appendChild(im); }
       else pic.innerHTML = this._emblem(x.node).innerHTML;
       b.append(pic, el("span", "next-rel", x.label), el("span", "next-name", x.node.name));
       const hook = this._hook(x.node);
@@ -706,7 +708,7 @@ export class UI {
   _hook(n) {
     const ep = (n.epithets || [])[0];
     if (ep && ep.length <= 46) return `“${ep}”`;
-    const d = (n.description || "").split(/(?<=[.;:—])\s+/)[0] || "";
+    const d = this.graph.about(n).split(/(?<=[.;:—।])\s+/)[0] || "";
     if (!d) return null;
     const w = d.split(/\s+/); return w.length > 9 ? w.slice(0, 9).join(" ") + "…" : d;
   }
@@ -769,7 +771,7 @@ export class UI {
     }
     if (v.translation) {
       card.appendChild(el("div", "verse-trans-label", "Translation"));
-      card.appendChild(el("div", "verse-trans", v.translation));
+      card.appendChild(el("div", "verse-trans", (this.graph.hindi && v.hindi) || v.translation));
     }
     if (v.note) card.appendChild(el("div", "verse-note", v.note));
 
@@ -822,7 +824,7 @@ export class UI {
       row.appendChild(el("div", "vh-ref", v.ref || this.graph.resolveCitation(cite).title));
       if (v.devanagari) { const d = el("div", "verse-dev"); d.textContent = v.devanagari; row.appendChild(d); }
       if (v.iast) { const i = el("div", "verse-iast"); i.textContent = v.iast; row.appendChild(i); }
-      if (v.translation) row.appendChild(el("div", "verse-trans", v.translation));
+      if (v.translation) row.appendChild(el("div", "verse-trans", (this.graph.hindi && v.hindi) || v.translation));
       const foot = el("div", "vh-foot");
       const voice = this.voiceFn && this.voiceFn();
       if (voice && voice.supported) {

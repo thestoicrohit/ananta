@@ -51,7 +51,7 @@ export class Saved {
 // ======================================================================================
 // spec: [selector, label, tooltip, icon?]
 const TOOL_SPEC = [
-  [".story-btn", "Stories", "Stories — watch a myth unfold across the cosmos"],
+  [".story-btn", "Stories", "Guided journeys — short paths through the cosmos, a few minutes each"],
   [".trace-btn", "Trace", "Trace a thread — find how any two beings are connected"],
   [".quiz-btn", "Quiz", "Darśana quiz — can you name the beings?", "◈"],
   [".journey-btn", "Beheld", "Your journey — every being you have opened so far"],
@@ -137,8 +137,8 @@ export class Onboarding {
       body: "The small map shows every universe and where you are. Click a galaxy on it to fly there." });
     s.push({ target: () => document.getElementById("search"), title: "Find any being",
       body: "Search by name — Narasiṁha, Bhāgavata, Kurukṣetra…" + (touch ? "" : " Press / from anywhere.") });
-    s.push({ target: () => document.querySelector(".tg-play"), title: "Stories, threads & a quiz",
-      body: "Watch a myth unfold, trace how any two beings are connected, or test yourself." });
+    s.push({ target: () => document.querySelector(".tg-play"), title: "Not sure where to begin?",
+      body: "Stories holds guided journeys — “Who is who?” meets the seven great names in about two minutes. Trace shows how any two beings are connected; Quiz tests what you remember." });
     s.push({ target: () => document.querySelector(".tool-saved"), title: "Save & share",
       body: "On any card, ☆ Save adds it to your own constellation; ↗ Share sends a link or a picture card. Reopen this guide any time from “? Guide”." });
     return s;
@@ -219,6 +219,9 @@ export class Onboarding {
       const ch = c.offsetHeight;
       const top = below + ch < window.innerHeight - 12 ? below : Math.max(12, rect.top - ch - 18);
       c.style.top = top + "px";
+      if (rect.height > 120 && rect.left + rect.width + 30 + cw < window.innerWidth) { // beside a tall target, such as the tool rail
+        c.style.left = rect.left + rect.width + 22 + "px"; c.style.top = Math.max(12, Math.min(rect.top, window.innerHeight - ch - 12)) + "px";
+      }
     } else {
       sp.style.display = "none";
       this.root.classList.add("center");

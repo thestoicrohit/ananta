@@ -1,6 +1,7 @@
 // preview.js — a small glance card: hover a body (desktop) or long-press it (touch) to see
 // its picture, kind and first line before committing to open the full card.
 
+import { setThumb } from "./thumb.js";
 import { typeLabel } from "./ui.js";
 
 export class Preview {
@@ -56,7 +57,7 @@ export class Preview {
     const p = this.$; p.innerHTML = "";
     const pic = document.createElement("div"); pic.className = "peek-pic";
     if (n.media?.image) {
-      const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = "";
+      const im = document.createElement("img"); im.alt = ""; setThumb(im, n.media.image);
       im.onerror = () => { pic.innerHTML = this.ui._emblem(n).innerHTML; };
       pic.appendChild(im);
     } else pic.innerHTML = this.ui._emblem(n).innerHTML;
@@ -64,7 +65,7 @@ export class Preview {
     const k = document.createElement("div"); k.className = "peek-kind"; k.textContent = typeLabel(n.type);
     const nm = document.createElement("div"); nm.className = "peek-name"; nm.textContent = n.name;
     const ln = document.createElement("div"); ln.className = "peek-line";
-    const first = (n.description || n.epithets?.join(" · ") || "").split(/(?<=[.;])\s/)[0];
+    const first = (this.graph.about(n) || n.epithets?.join(" · ") || "").split(/(?<=[.;।])\s/)[0];
     ln.textContent = first.length > 150 ? first.slice(0, 147).replace(/\s\S*$/, "") + "…" : first;
     const deg = this.graph.neighbors(id).length;
     const hint = document.createElement("div"); hint.className = "peek-hint";

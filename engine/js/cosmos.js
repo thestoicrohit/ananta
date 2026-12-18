@@ -976,7 +976,7 @@ export class ViewEngine {
       minX = Math.min(minX, c.x - r); maxX = Math.max(maxX, c.x + r);
       minY = Math.min(minY, c.y - r); maxY = Math.max(maxY, c.y + r);
     }
-    const pad = 14, box = { x: 18, y: this.minimapTop || 104, w: 150, h: 150 };
+    const pad = 14, box = { x: 18 + (this.railW || 0), y: this.minimapTop || 104, w: 150, h: 150 };
     const innerW = box.w - pad * 2, innerH = box.h - pad * 2;
     const spanX = Math.max(1, maxX - minX), spanY = Math.max(1, maxY - minY);
     const scaleM = Math.min(innerW / spanX, innerH / spanY);

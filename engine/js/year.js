@@ -8,6 +8,7 @@
 import { skyAt, lunarMonth, sacredYear, moonSVG, newMoonBefore, NAKSHATRA_IDS } from "./sky.js";
 import { toast } from "./welcome.js";
 import { installMansions } from "./mansions.js";
+import { installPanchanga, panchangaToday } from "./panchanga.js";
 
 const DAY = 864e5;
 const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -115,9 +116,9 @@ export class SacredYear {
     this.subEl = h("div", "yr-sub"); titles.appendChild(this.subEl);
     // two faces of the sky: the festivals of the year, and the Moon's twenty-seven mansions
     const seg = h("div", "yr-seg"); seg.setAttribute("role", "tablist");
-    this._segBtns = [["year", "🪔 Festivals"], ["mansions", "☾ 27 Mansions"]].map(([m, label]) => {
+    this._segBtns = [["year", "🪔 Festivals"], ["today", "☀ Today"], ["mansions", "☾ 27 Mansions"]].map(([m, label]) => {
       const b = h("button", "yr-seg-b" + (m === "year" ? " on" : ""), label); b.dataset.mode = m; b.setAttribute("role", "tab");
-      b.onclick = () => (m === "year" ? this.open() : this.openMansions());
+      b.onclick = () => (m === "year" ? this.open() : m === "today" ? this.openToday() : this.openMansions());
       seg.appendChild(b); return b;
     });
     titles.appendChild(seg);
@@ -160,8 +161,7 @@ export class SacredYear {
     if (!this.ready) return;
     if (!this.root) this._build();
     const evs = this.shown();
-    this.mode = "year"; this.root.classList.remove("mansions");
-    this._segBtns?.forEach((b) => b.classList.toggle("on", b.dataset.mode === "year"));
+    this._setMode("year");
     this._render(evs);
     const pick = (festId && (evs.find((e) => e.fest.id === festId) || this.obsEvents().find((e) => e.fest.id === festId))) || this.events()[0];
     this._select(pick, false);
@@ -170,6 +170,11 @@ export class SacredYear {
       window.addEventListener("keydown", this._onKey, true);
     }
     this.setHash?.("year" + (festId ? "/" + festId : ""));
+  }
+  _setMode(mode) { // which face is showing: the year, one day, or the mansions
+    this.mode = mode;
+    this.root.classList.toggle("mansions", mode === "mansions"); this.root.classList.toggle("today", mode === "today");
+    this._segBtns?.forEach((b) => { const on = b.dataset.mode === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
   }
   close() {
     if (!this.isOpen()) return;
@@ -180,7 +185,11 @@ export class SacredYear {
   _key(e) {
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); this.close(); return; }
     if (e.key === "ArrowRight" || e.key === "ArrowDown" || e.key === "ArrowLeft" || e.key === "ArrowUp") {
-      if (e.target?.closest?.(".yr-born")) return; // typing a date
+      if (e.target?.closest?.(".yr-born, .pn-date, .pn-place")) return; // typing a date, choosing a place
+      if (this.mode === "today") {
+        e.preventDefault(); e.stopImmediatePropagation();
+        this._shiftDay(e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : -1); return;
+      }
       if (this.mode === "mansions" && this.curMansion) {
         e.preventDefault(); e.stopImmediatePropagation();
         const ids = [...this._mnSegs.keys()], i = ids.indexOf(this.curMansion);
@@ -414,7 +423,7 @@ export class SacredYear {
     star.append(h("span", "yr-born-k", "Born under"), h("b", null, nak ? nak.name : sky.nakshatra));
     if (lords.length) star.appendChild(h("span", "yr-born-lord", "ruled by " + lords.map((n) => n.name.replace(/^The /, "the ")).join(" & ")));
     out.appendChild(star);
-    if (nak?.description) out.appendChild(h("p", "yr-why", nak.description));
+    if (nak?.description) out.appendChild(h("p", "yr-why", this.graph.about(nak)));
     const tname = tithiName(sky.tithiIndex);
     out.appendChild(h("div", "yr-date", `${fmtLong(born)} · ${mon.adhika ? "Adhika " : ""}${mon.name} ${tname}`));
     const facts = h("ul", "yr-born-facts");
@@ -520,3 +529,6 @@ export class SacredYear {
   }
 }
 installMansions(SacredYear);
+installPanchanga(SacredYear);
+SacredYear.prototype.say = toast;
+SacredYear.prototype.today = panchangaToday;

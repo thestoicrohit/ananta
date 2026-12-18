@@ -155,6 +155,36 @@ try {
   }
 } catch (e) { if (e.code !== "ENOENT") err(`geo.json: ${e.message}`); }
 
+// --- Hindi descriptions (data/hi.json) ---
+try {
+  const H = JSON.parse(readFileSync(join(DATA, "hi.json"), "utf8")).nodes;
+  for (const [id, t] of Object.entries(H)) {
+    if (!nodes.has(id)) err(`hi.json: node "${id}" does not exist`);
+    if (!/[\u0900-\u097F]/.test(t) || /[a-z]{4}/i.test(t)) err(`hi.json "${id}": not Hindi throughout`);
+  }
+  console.log(`hindi descriptions: ${Object.keys(H).length} of ${nodes.size}`);
+} catch (e) { if (e.code !== "ENOENT") err(`hi.json: ${e.message}`); }
+
+// --- guided journeys (data/tours.json) ---
+try {
+  const T = JSON.parse(readFileSync(join(DATA, "tours.json"), "utf8")), seen = new Set(), groups = new Set((T.groups || []).map((g) => g[0]));
+  for (const t of T.tours) {
+    if (!t.id || seen.has(t.id)) err(`tours.json: missing or duplicate id "${t.id}"`); seen.add(t.id);
+    if (!t.title || !t.nodes?.length) err(`tours.json "${t.id}": needs a title and nodes`);
+    if (!groups.has(t.group)) err(`tours.json "${t.id}": unknown group "${t.group}"`);
+    for (const id of t.nodes || []) if (!nodes.has(id)) err(`tours.json "${t.id}": node "${id}" does not exist`);
+    for (const id of Object.keys(t.lines || {})) if (!t.nodes.includes(id)) err(`tours.json "${t.id}": a line for "${id}", which is not a stop`);
+  }
+} catch (e) { if (e.code !== "ENOENT") err(`tours.json: ${e.message}`); }
+
+// --- small previews: every picture in assets/art should have one (python tools/thumbs.py) ---
+try {
+  const { readdirSync } = await import("fs");
+  const stem = (f) => f.replace(/\.[^.]+$/, ""), have = new Set(readdirSync(join(DATA, "..", "assets", "thumb")).map(stem));
+  const none = readdirSync(join(DATA, "..", "assets", "art")).filter((f) => /\.(jpe?g|png|webp)$/i.test(f) && !have.has(stem(f)));
+  if (none.length) console.log(`  note: ${none.length} picture(s) without a preview — run: python tools/thumbs.py`);
+} catch (e) { if (e.code !== "ENOENT") err(`previews: ${e.message}`); }
+
 // --- the Sacred Year (data/festivals.json) ---
 try {
   const fy = JSON.parse(readFileSync(join(DATA, "festivals.json"), "utf8"));
@@ -169,7 +199,7 @@ try {
       if (!(Number.isInteger(f.month) && f.month >= 0 && f.month <= 11)) err(`${where}: month must be 0–11`);
       if (!(Number.isInteger(f.tithi) && f.tithi >= 1 && f.tithi <= 30)) err(`${where}: tithi must be 1–30`);
     }
-    if (f.at && !["sunrise", "forenoon", "midday", "afternoon", "dusk", "evening", "midnight"].includes(f.at)) err(`${where}: unknown observance time "${f.at}"`);
+    if (f.at && !["sunrise", "forenoon", "midday", "afternoon", "late", "dusk", "evening", "midnight"].includes(f.at)) err(`${where}: unknown observance time "${f.at}"`);
     if (f.adhika != null && f.adhika !== true && f.adhika !== "only") err(`${where}: adhika must be true or "only"`);
     if (f.star && !nodes.has(f.star)) err(`${where}: star "${f.star}" does not exist`);
     if (f.dayAfter && !fy.festivals.some((g) => g.id === f.dayAfter)) err(`${where}: dayAfter "${f.dayAfter}" does not exist`);

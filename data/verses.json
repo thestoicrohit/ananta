@@ -9,7 +9,8 @@
       "iast": "yadā yadā hi dharmasya glānir bhavati bhārata |\nabhyutthānam adharmasya tadātmānaṁ sṛjāmy aham ||7||\nparitrāṇāya sādhūnāṁ vināśāya ca duṣkṛtām |\ndharma-saṁsthāpanārthāya sambhavāmi yuge yuge ||8||",
       "translation": "Whenever dharma declines and adharma rises, O Bhārata, then I send forth Myself. For the protection of the good, the destruction of the wicked, and the firm establishing of dharma, I come into being age after age.",
       "note": "Kṛṣṇa's declaration of his repeated descent (avatāra) — the charter of the Daśāvatāra.",
-      "verify": true
+      "verify": true,
+      "hindi": "हे भारत, जब-जब धर्म की हानि और अधर्म की वृद्धि होती है, तब-तब मैं स्वयं को प्रकट करता हूँ। सज्जनों की रक्षा, दुष्टों के विनाश और धर्म की दृढ़ स्थापना के लिए मैं युग-युग में जन्म लेता हूँ।"
     },
     "IsU:1": {
       "ref": "Īśa Upaniṣad 1",
@@ -19,7 +20,8 @@
       "iast": "īśāvāsyam idaṁ sarvaṁ yat kiñca jagatyāṁ jagat |\ntena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam ||",
       "translation": "All this — whatever moves in this moving world — is pervaded by the Lord. Enjoy through renunciation; do not covet, for whose is wealth?",
       "note": "The opening verse of the Īśa Upaniṣad.",
-      "verify": true
+      "verify": true,
+      "hindi": "इस गतिशील जगत में जो कुछ भी है, वह सब ईश्वर से व्याप्त है। त्यागपूर्वक भोग करो; लोभ मत करो — धन किसका है?"
     },
     "ChU:6.8": {
       "ref": "Chāndogya Upaniṣad 6.8.7",
@@ -29,7 +31,8 @@
       "iast": "sa ya eṣo'ṇimā aitad-ātmyam idaṁ sarvaṁ tat satyaṁ sa ātmā tat tvam asi śvetaketo |",
       "translation": "That which is the subtle essence — this whole world has it as its Self. That is the Real. That is the Self. That thou art, Śvetaketu.",
       "note": "The mahāvākya 'tat tvam asi' — Uddālaka's teaching to his son Śvetaketu (6.8.7).",
-      "verify": true
+      "verify": true,
+      "hindi": "वह जो सूक्ष्म सार है, यह सारा जगत उसी को आत्मा रूप में धारण करता है। वही सत्य है, वही आत्मा है। श्वेतकेतु, वह तू है।"
     },
     "BrU:1.4": {
       "ref": "Bṛhadāraṇyaka Upaniṣad 1.4.10",
@@ -39,7 +42,8 @@
       "iast": "ahaṁ brahmāsmi |",
       "translation": "I am Brahman.",
       "note": "The mahāvākya of the Bṛhadāraṇyaka (1.4.10): knowing thus, the sage became the All.",
-      "verify": true
+      "verify": true,
+      "hindi": "मैं ब्रह्म हूँ।"
     },
     "AitU:3.3": {
       "ref": "Aitareya Upaniṣad 3.3",
@@ -49,7 +53,8 @@
       "iast": "prajñānaṁ brahma |",
       "translation": "Consciousness is Brahman.",
       "note": "The mahāvākya of the Aitareya (Ṛgveda tradition).",
-      "verify": true
+      "verify": true,
+      "hindi": "प्रज्ञान ही ब्रह्म है।"
     },
     "ManU:1": {
       "ref": "Māṇḍūkya Upaniṣad 1",
@@ -59,7 +64,8 @@
       "iast": "oṁ ity etad akṣaram idaṁ sarvaṁ tasyopavyākhyānaṁ bhūtaṁ bhavad bhaviṣyad iti sarvam oṁkāra eva |",
       "translation": "Oṁ — this syllable is all this. Its further exposition: all that is past, present, and future is but Oṁ; and whatever is beyond the three times, that too is Oṁ.",
       "note": "The opening of the Māṇḍūkya, on Oṁ and the states of consciousness.",
-      "verify": true
+      "verify": true,
+      "hindi": "ॐ — यह अक्षर ही यह सब कुछ है। इसकी व्याख्या: जो था, जो है और जो होगा, सब ॐकार ही है; और जो तीनों कालों से परे है, वह भी ॐकार ही है।"
     },
     "TaiU:2.1": {
       "ref": "Taittirīya Upaniṣad 2.1.1",
@@ -69,7 +75,8 @@
       "iast": "satyaṁ jñānam anantaṁ brahma |",
       "translation": "Brahman is truth, knowledge, the infinite.",
       "note": "The definition of Brahman from the Brahmānanda Vallī (2.1.1).",
-      "verify": true
+      "verify": true,
+      "hindi": "ब्रह्म सत्य, ज्ञान और अनंत है।"
     },
     "RV:1.1": {
       "ref": "Ṛgveda 1.1.1",
@@ -79,7 +86,8 @@
       "iast": "agnim īḷe purohitaṁ yajñasya devam ṛtvijam |\nhotāraṁ ratna-dhātamam ||",
       "translation": "I praise Agni, the chosen priest, god and minister of the sacrifice, the invoker, most lavish of treasure.",
       "note": "The very first verse of the Ṛgveda — the opening words of the śruti tradition.",
-      "verify": true
+      "verify": true,
+      "hindi": "मैं अग्नि की स्तुति करता हूँ — यज्ञ के चुने हुए पुरोहित, देव और ऋत्विज, आह्वान करने वाले, रत्नों के श्रेष्ठ दाता।"
     },
     "RV:3.62.10": {
       "ref": "Ṛgveda 3.62.10 — the Gāyatrī",
@@ -89,7 +97,8 @@
       "iast": "oṁ bhūr bhuvaḥ svaḥ |\ntat savitur vareṇyaṁ bhargo devasya dhīmahi |\ndhiyo yo naḥ pracodayāt ||",
       "translation": "Oṁ. Earth, atmosphere, heaven. May we meditate on the excellent radiance of the god Savitṛ (the Sun); may he inspire our thoughts.",
       "note": "The Gāyatrī mantra, addressed to Savitṛ — the most venerated verse of the tradition.",
-      "verify": true
+      "verify": true,
+      "hindi": "ॐ। पृथ्वी, अंतरिक्ष, स्वर्ग। हम सविता देव के उस श्रेष्ठ तेज का ध्यान करें; वे हमारी बुद्धि को प्रेरित करें।"
     },
     "VSN:1": {
       "ref": "Viṣṇu Sahasranāma 1 (MBh Anuśāsana 149)",
@@ -99,7 +108,8 @@
       "iast": "viśvaṁ viṣṇur vaṣaṭkāro bhūta-bhavya-bhavat-prabhuḥ |\nbhūta-kṛd bhūta-bhṛd bhāvo bhūtātmā bhūta-bhāvanaḥ ||",
       "translation": "The Universe itself; Viṣṇu the all-pervader; the sacred utterance; lord of what was, what is, and what will be; maker of beings, sustainer of beings, pure Being; the Self of all beings, the nourisher of all beings.",
       "note": "The first śloka of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.",
-      "verify": true
+      "verify": true,
+      "hindi": "स्वयं विश्व; सर्वव्यापी विष्णु; वषट्कार; जो था, है और होगा, उसके स्वामी; प्राणियों के रचयिता और धारक, शुद्ध सत्ता; सब प्राणियों की आत्मा और पोषक।"
     },
     "DM:5.9": {
       "ref": "Devī Māhātmya 5 — the 'yā devī' hymn",
@@ -109,7 +119,8 @@
       "iast": "yā devī sarva-bhūteṣu śakti-rūpeṇa saṁsthitā |\nnamas tasyai namas tasyai namas tasyai namo namaḥ ||",
       "translation": "To the Goddess who abides in all beings in the form of power — to her, to her, to her, salutation upon salutation.",
       "note": "The refrain of the Tantric hymn in the Devī Māhātmya, saluting the Goddess as consciousness, power, peace and every force in all that is.",
-      "verify": true
+      "verify": true,
+      "hindi": "जो देवी सब प्राणियों में शक्ति रूप में स्थित हैं — उन्हें नमस्कार, उन्हें नमस्कार, उन्हें बार-बार नमस्कार।"
     },
     "HC:1": {
       "ref": "Hanumān Cālīsā, opening caupāī",
@@ -119,7 +130,8 @@
       "iast": "jaya hanumāna gyāna guna sāgara |\njaya kapīsa tihu loka ujāgara ||",
       "translation": "Hail Hanumān, ocean of wisdom and virtue; hail lord of the monkeys, illumining the three worlds.",
       "note": "The first verse of Tulsīdās's forty-verse hymn to Hanumān.",
-      "verify": true
+      "verify": true,
+      "hindi": "ज्ञान और गुणों के सागर हनुमान की जय; तीनों लोकों को प्रकाशित करने वाले वानरों के स्वामी की जय।"
     },
     "SL:1": {
       "ref": "Saundarya Laharī 1",
@@ -129,7 +141,8 @@
       "iast": "śivaḥ śaktyā yukto yadi bhavati śaktaḥ prabhavituṁ\nna ced evaṁ devo na khalu kuśalaḥ spanditum api |",
       "translation": "Only when joined with Śakti does Śiva gain the power to create; without her, the god cannot so much as stir.",
       "note": "The famous opening of the Saundarya Laharī, declaring the inseparability of Śiva and the Goddess.",
-      "verify": true
+      "verify": true,
+      "hindi": "शक्ति से युक्त होने पर ही शिव सृष्टि करने में समर्थ होते हैं; उनके बिना वह देव हिल भी नहीं सकते।"
     },
     "STS:1": {
       "ref": "Śiva Tāṇḍava Stotra 1",
@@ -139,6 +152,183 @@
       "iast": "jaṭāṭavī-galaj-jala-pravāha-pāvita-sthale\ngale'valambya lambitāṁ bhujaṅga-tuṅga-mālikām |",
       "translation": "In the ground hallowed by the torrent of water streaming from the forest of his matted hair, upon his throat hangs a lofty garland of serpents.",
       "note": "The opening of the hymn ascribed to Rāvaṇa, its thundering meter miming the dance of Śiva.",
+      "verify": true,
+      "hindi": "जटाओं के वन से बहती जलधारा से पवित्र हुई भूमि पर, उनके कंठ में सर्पों की विशाल माला लटकती है।"
+    },
+    "BG:2.20": {
+      "ref": "Bhagavad Gītā 2.20",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः।\nअजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे॥",
+      "iast": "na jāyate mriyate vā kadācin nāyaṁ bhūtvā bhavitā vā na bhūyaḥ |\najo nityaḥ śāśvato 'yaṁ purāṇo na hanyate hanyamāne śarīre ||",
+      "translation": "It is never born, nor does it ever die; having been, it will not cease to be. Unborn, eternal, everlasting, ancient, it is not slain when the body is slain.",
+      "hindi": "यह न कभी जन्मता है, न मरता है; एक बार होकर फिर न हो, ऐसा भी नहीं। अजन्मा, नित्य, शाश्वत और पुरातन — शरीर के मारे जाने पर भी यह नहीं मारा जाता।",
+      "note": "Kṛṣṇa to the grieving Arjuna, on the Self.",
+      "verify": true
+    },
+    "BG:2.22": {
+      "ref": "Bhagavad Gītā 2.22",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि।\nतथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही॥",
+      "iast": "vāsāṁsi jīrṇāni yathā vihāya navāni gṛhṇāti naro 'parāṇi |\ntathā śarīrāṇi vihāya jīrṇāny anyāni saṁyāti navāni dehī ||",
+      "translation": "As a person casts off worn-out clothes and takes other, new ones, so the one who dwells in the body casts off worn-out bodies and goes on to new ones.",
+      "hindi": "जैसे मनुष्य पुराने वस्त्र छोड़कर नए ग्रहण करता है, वैसे ही देह में रहने वाला पुराने शरीर छोड़कर नए शरीर धारण करता है।",
+      "note": "The Gītā's image for rebirth.",
+      "verify": true
+    },
+    "BG:2.47": {
+      "ref": "Bhagavad Gītā 2.47",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "iast": "karmaṇy evādhikāras te mā phaleṣu kadācana |\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi ||",
+      "translation": "Your claim is to the work alone, never to its fruits. Do not let the fruit be your motive, and do not cling to doing nothing.",
+      "hindi": "तुम्हारा अधिकार केवल कर्म पर है, उसके फलों पर कभी नहीं। कर्मफल को अपना हेतु मत बनाओ, और अकर्म से भी आसक्त मत हो।",
+      "note": "The heart of karma-yoga: work done without grasping at its result.",
+      "verify": true
+    },
+    "BG:6.5": {
+      "ref": "Bhagavad Gītā 6.5",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "iast": "uddhared ātmanātmānaṁ nātmānam avasādayet |\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ ||",
+      "translation": "Lift yourself by yourself; do not let yourself sink. For the self alone is the self's friend, and the self alone is its enemy.",
+      "hindi": "अपने द्वारा अपना उद्धार करो, स्वयं को गिरने मत दो; क्योंकि मनुष्य स्वयं ही अपना मित्र है और स्वयं ही अपना शत्रु।",
+      "note": "From the chapter on meditation.",
+      "verify": true
+    },
+    "BG:9.22": {
+      "ref": "Bhagavad Gītā 9.22",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥",
+      "iast": "ananyāś cintayanto māṁ ye janāḥ paryupāsate |\nteṣāṁ nityābhiyuktānāṁ yoga-kṣemaṁ vahāmy aham ||",
+      "translation": "Those who worship me, thinking of me and of no other, always steadfast — I carry to them what they lack and keep what they have.",
+      "hindi": "जो अनन्य भाव से मेरा चिंतन करते हुए मेरी उपासना करते हैं, उन सदा युक्त भक्तों का योगक्षेम मैं स्वयं वहन करता हूँ।",
+      "note": "A promise to the devoted.",
+      "verify": true
+    },
+    "BG:9.26": {
+      "ref": "Bhagavad Gītā 9.26",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥",
+      "iast": "patraṁ puṣpaṁ phalaṁ toyaṁ yo me bhaktyā prayacchati |\ntad ahaṁ bhakty-upahṛtam aśnāmi prayatātmanaḥ ||",
+      "translation": "A leaf, a flower, a fruit, some water — whoever offers it to me with love, I accept that gift of love from a pure heart.",
+      "hindi": "पत्ता, फूल, फल या जल — जो भी मुझे भक्ति से अर्पित करता है, उस शुद्ध हृदय का वह प्रेम-उपहार मैं स्वीकार करता हूँ।",
+      "note": "Why the smallest offering is enough.",
+      "verify": true
+    },
+    "BG:18.66": {
+      "ref": "Bhagavad Gītā 18.66",
+      "node": "bhagavad-gita",
+      "tradition": ["vaishnava", "pan-hindu"],
+      "devanagari": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥",
+      "iast": "sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja |\nahaṁ tvā sarva-pāpebhyo mokṣayiṣyāmi mā śucaḥ ||",
+      "translation": "Letting go of all dharmas, come to me alone for refuge. I will free you from every sin; do not grieve.",
+      "hindi": "सब धर्मों को छोड़कर केवल मेरी शरण में आओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा; शोक मत करो।",
+      "note": "Near the close of the teaching. The traditions read 'letting go of all dharmas' differently.",
+      "verify": true
+    },
+    "KathU:1.3.14": {
+      "ref": "Kaṭha Upaniṣad 1.3.14",
+      "node": "katha-upanishad",
+      "tradition": ["pan-hindu"],
+      "devanagari": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत।\nक्षुरस्य धारा निशिता दुरत्यया दुर्गं पथस्तत्कवयो वदन्ति॥",
+      "iast": "uttiṣṭhata jāgrata prāpya varān nibodhata |\nkṣurasya dhārā niśitā duratyayā durgaṁ pathas tat kavayo vadanti ||",
+      "translation": "Arise, awake; go to the great ones and learn. Sharp as a razor's edge, hard to cross — a difficult path, the seers say.",
+      "hindi": "उठो, जागो; श्रेष्ठ जनों के पास जाकर जानो। छुरे की धार-सा तीखा और दुस्तर — ऋषि कहते हैं कि वह मार्ग कठिन है।",
+      "note": "From Yama's teaching to Naciketas.",
+      "verify": true
+    },
+    "MunU:3.1.1": {
+      "ref": "Muṇḍaka Upaniṣad 3.1.1",
+      "node": "mundaka-upanishad",
+      "tradition": ["pan-hindu"],
+      "devanagari": "द्वा सुपर्णा सयुजा सखाया समानं वृक्षं परिषस्वजाते।\nतयोरन्यः पिप्पलं स्वाद्वत्त्यनश्नन्नन्यो अभिचाकशीति॥",
+      "iast": "dvā suparṇā sayujā sakhāyā samānaṁ vṛkṣaṁ pariṣasvajāte |\ntayor anyaḥ pippalaṁ svādv atty anaśnann anyo abhicākaśīti ||",
+      "translation": "Two birds, companions and friends, hold to the same tree. One of them eats the sweet fruit; the other, not eating, looks on.",
+      "hindi": "दो पक्षी, साथी और मित्र, एक ही वृक्ष पर बैठे हैं। उनमें से एक मीठा फल खाता है; दूसरा बिना खाए केवल देखता है।",
+      "note": "The verse also stands in the Ṛgveda (1.164.20).",
+      "verify": true
+    },
+    "MunU:3.1.6": {
+      "ref": "Muṇḍaka Upaniṣad 3.1.6",
+      "node": "mundaka-upanishad",
+      "tradition": ["pan-hindu"],
+      "devanagari": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः।\nयेनाऽऽक्रमन्त्यृषयो ह्याप्तकामा यत्र तत् सत्यस्य परमं निधानम्॥",
+      "iast": "satyam eva jayate nānṛtaṁ satyena panthā vitato devayānaḥ |\nyenākramanty ṛṣayo hy āpta-kāmā yatra tat satyasya paramaṁ nidhānam ||",
+      "translation": "Truth alone conquers, not untruth. By truth is laid out the path of the gods, on which the seers, their desires fulfilled, go to where truth has its highest treasure.",
+      "hindi": "सत्य की ही जय होती है, असत्य की नहीं। सत्य से ही देवयान मार्ग बना है, जिस पर पूर्णकाम ऋषि वहाँ जाते हैं जहाँ सत्य का परम निधान है।",
+      "note": "Its first words are India's national motto.",
+      "verify": true
+    },
+    "BrU:1.3.28": {
+      "ref": "Bṛhadāraṇyaka Upaniṣad 1.3.28",
+      "node": "brihadaranyaka-upanishad",
+      "tradition": ["pan-hindu"],
+      "devanagari": "असतो मा सद्गमय।\nतमसो मा ज्योतिर्गमय।\nमृत्योर्मामृतं गमय॥",
+      "iast": "asato mā sad gamaya |\ntamaso mā jyotir gamaya |\nmṛtyor māmṛtaṁ gamaya ||",
+      "translation": "From the unreal lead me to the real. From darkness lead me to light. From death lead me to the deathless.",
+      "hindi": "मुझे असत् से सत् की ओर ले चलो। अंधकार से प्रकाश की ओर ले चलो। मृत्यु से अमरता की ओर ले चलो।",
+      "note": "The purifying prayers; the Upaniṣad itself explains that darkness means death and light the deathless.",
+      "verify": true
+    },
+    "TaiU:1.11": {
+      "ref": "Taittirīya Upaniṣad 1.11.2",
+      "node": "taittiriya-upanishad",
+      "tradition": ["pan-hindu"],
+      "devanagari": "मातृदेवो भव।\nपितृदेवो भव।\nआचार्यदेवो भव।\nअतिथिदेवो भव॥",
+      "iast": "mātṛ-devo bhava |\npitṛ-devo bhava |\nācārya-devo bhava |\natithi-devo bhava ||",
+      "translation": "Let your mother be a god to you. Let your father be a god to you. Let your teacher be a god to you. Let your guest be a god to you.",
+      "hindi": "माता को देव मानो। पिता को देव मानो। आचार्य को देव मानो। अतिथि को देव मानो।",
+      "note": "A teacher's parting words to students who have finished their study.",
+      "verify": true
+    },
+    "RV:1.89.1": {
+      "ref": "Ṛgveda 1.89.1",
+      "node": "rig-veda",
+      "tradition": ["pan-hindu"],
+      "devanagari": "आ नो भद्राः क्रतवो यन्तु विश्वतोऽदब्धासो अपरीतास उद्भिदः।\nदेवा नो यथा सदमिद्वृधे असन्नप्रायुवो रक्षितारो दिवेदिवे॥",
+      "iast": "ā no bhadrāḥ kratavo yantu viśvato 'dabdhāso aparītāsa udbhidaḥ |\ndevā no yathā sadam id vṛdhe asann aprāyuvo rakṣitāro dive-dive ||",
+      "translation": "May good thoughts come to us from every side, undeceived, unhindered, breaking through, so that the gods may always be with us for our growth, our unfailing guardians day by day.",
+      "hindi": "हर ओर से कल्याणकारी विचार हमारे पास आएँ — जो न छले जाएँ, न रुकें, और बाधाओं को भेद दें — ताकि देवता सदा हमारी वृद्धि के लिए हों, प्रतिदिन हमारे अचूक रक्षक।",
+      "note": "The opening of a hymn to the Viśvedevas, all the gods.",
+      "verify": true
+    },
+    "RV:1.164.46": {
+      "ref": "Ṛgveda 1.164.46",
+      "node": "rig-veda",
+      "tradition": ["pan-hindu"],
+      "devanagari": "इन्द्रं मित्रं वरुणमग्निमाहुरथो दिव्यः स सुपर्णो गरुत्मान्।\nएकं सद्विप्रा बहुधा वदन्त्यग्निं यमं मातरिश्वानमाहुः॥",
+      "iast": "indraṁ mitraṁ varuṇam agnim āhur atho divyaḥ sa suparṇo garutmān |\nekaṁ sad viprā bahudhā vadanty agniṁ yamaṁ mātariśvānam āhuḥ ||",
+      "translation": "They call it Indra, Mitra, Varuṇa, Agni, and it is the heavenly, fair-winged bird. What is one, the wise speak of in many ways: they call it Agni, Yama, Mātariśvan.",
+      "hindi": "उसे इंद्र, मित्र, वरुण, अग्नि कहते हैं, और वही दिव्य सुंदर पंखों वाला पक्षी है। जो एक है, उसे ज्ञानी अनेक प्रकार से कहते हैं: अग्नि, यम, मातरिश्वा।",
+      "note": "From the riddle hymn of Dīrghatamas.",
+      "verify": true
+    },
+    "RV:7.59.12": {
+      "ref": "Ṛgveda 7.59.12",
+      "node": "rig-veda",
+      "tradition": ["shaiva", "pan-hindu"],
+      "devanagari": "त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात्॥",
+      "iast": "tryambakaṁ yajāmahe sugandhiṁ puṣṭi-vardhanam |\nurvārukam iva bandhanān mṛtyor mukṣīya māmṛtāt ||",
+      "translation": "We worship Tryambaka, the fragrant, who makes fullness grow. As a cucumber is freed from its stem, may I be freed from death, not from the deathless.",
+      "hindi": "हम सुगंधित, पुष्टि बढ़ाने वाले त्र्यंबक की उपासना करते हैं। जैसे ककड़ी अपने डंठल से छूटती है, वैसे ही मैं मृत्यु से छूटूँ, अमरता से नहीं।",
+      "note": "The Mahāmṛtyuñjaya mantra, sung to Śiva as the three-eyed.",
+      "verify": true
+    },
+    "RV:10.191.4": {
+      "ref": "Ṛgveda 10.191.4",
+      "node": "rig-veda",
+      "tradition": ["pan-hindu"],
+      "devanagari": "समानी व आकूतिः समाना हृदयानि वः।\nसमानमस्तु वो मनो यथा वः सुसहासति॥",
+      "iast": "samānī va ākūtiḥ samānā hṛdayāni vaḥ |\nsamānam astu vo mano yathā vaḥ susahāsati ||",
+      "translation": "Let your purpose be one, let your hearts be one, let your minds be one, so that you may be well together.",
+      "hindi": "तुम्हारा संकल्प एक हो, तुम्हारे हृदय एक हों, तुम्हारा मन एक हो, ताकि तुम सब भली प्रकार साथ रहो।",
+      "note": "The last verse of the last hymn of the Ṛgveda.",
       "verify": true
     }
   }

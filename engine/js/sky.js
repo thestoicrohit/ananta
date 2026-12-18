@@ -125,7 +125,7 @@ export function sacredYear(festivals, from = new Date(), days = 380) {
   const sun = (i) => { if (!suns.has(i)) suns.set(i, sunTimes(dayAt(i).getTime() + DAY / 2)); return suns.get(i); };
   const hourOf = (i, when) => {
     const { rise, set, noon } = sun(i);
-    return { sunrise: rise, midday: noon, afternoon: rise + 0.7 * (set - rise), dusk: set + 0.4, evening: set + 2.8, midnight: noon + 12, sunset: set, forenoon: rise + 0.2 * (set - rise), late: rise + 0.875 * (set - rise) }[when];
+    return { sunrise: rise, midday: noon, afternoon: rise + 0.6 * (set - rise), dusk: set + 0.4, evening: set + 2.8, midnight: noon + 12, sunset: set, forenoon: rise + 0.2 * (set - rise), late: rise + 0.875 * (set - rise) }[when];
   };
   const at = (i, when) => {
     const k = i + when; if (memo.has(k)) return memo.get(k);

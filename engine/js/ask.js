@@ -488,15 +488,28 @@ export class AskEngine {
     const fest = this.year?.ready ? this.year.next() : null;
     return {
       kind: "sky", subject: nk ? nk.id : null, headline: `Today: ${s.paksha} ${s.tithi}`,
-      lead: `Tithi ${s.tithiIndex} of 30 · the Moon is ${Math.round(s.illumination * 100)}% lit and ${s.waxing ? "waxing" : "waning"}${s.observance ? ` · ${s.observance}` : ""}. Computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours.`,
+      lead: `Tithi ${s.tithiIndex} of 30 · the Moon is ${Math.round(s.illumination * 100)}% lit and ${s.waxing ? "waxing" : "waning"}${s.observance ? ` · ${s.observance}` : ""}. Computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few minutes.`,
       lines, path: nk ? [nk.id] : [],
-      actions: nk ? [{ label: "◎ Find it in the sky", type: "open", id: nk.id }, ...(this.year?.openMansions ? [{ label: "☾ The 27 mansions", type: "year", id: "mansions/" + nk.id }] : [])] : [],
+      actions: nk ? [...(this.year?.openToday ? [{ label: "☀ Today's Pañcāṅga", type: "year", id: "today" }] : []), { label: "◎ Find it in the sky", type: "open", id: nk.id }, ...(this.year?.openMansions ? [{ label: "☾ The 27 mansions", type: "year", id: "mansions/" + nk.id }] : [])] : [],
       follow: nk ? [`Who is ${nk.name}?`, ...lords.slice(0, 1).map((x) => `Who is ${x.node.name}?`), fest ? `When is ${fest.fest.name.split(" · ")[0]}?` : "Who are the children of Candra?", "Surprise me"] : [],
     };
   }
 
   _festival(q, fq) {
     const y = this.year; if (!y?.ready) return null;
+    // the day's hours — sunrise, moonrise, Rāhu-kāla, the whole pañcāṅga
+    if (/\b(pan?ch?ang\w*|rahu ?ka+l\w*|sun ?(rise|set)|moon ?(rise|set)|abhijit|brahma ?muhu?rt\w*)\b/.test(q) && !/\b(abhimanyu|born)\b/.test(q)) {
+      const { place, p, time } = y.today(), where = place.id === "me" ? "where you are" : `at ${place.name}`, span = ([a, b]) => `${time(a)} – ${time(b)}`;
+      const t = (x) => ({ text: x, note: null, cites: [] });
+      return {
+        kind: "festival", headline: "Today's Pañcāṅga",
+        lead: `${p.polar ? "The Sun does not rise and set today" : `Sunrise ${time(p.sunrise)}, sunset ${time(p.sunset)}`} ${where}. Worked out in your browser; other almanacs can differ by a few minutes.`,
+        lines: [t(`Moonrise ${time(p.moonrise, p.sunrise)} · moonset ${time(p.moonset, p.sunrise)}`), t(`Rāhu-kāla ${span(p.rahu)}`),
+          t(p.abhijit ? `Abhijit ${span(p.abhijit)}` : "No Abhijit — it is not counted on Wednesdays"), t(`Brahma-muhūrta ${span(p.brahma)}`)],
+        path: [], actions: [{ label: "☀ Open today's Pañcāṅga", type: "year", id: "today" }],
+        follow: ["What is today's tithi?", "When is the next Ekādaśī?", "What is the next festival?"],
+      };
+    }
     // "what is my nakshatra / birth star" — the answer needs a birthday, which stays on this device
     if (/\b(my|mine)\b.*\b(nakshatra|naksatra|birth ?star|janma|star|tithi|lunar birthday|rashi|moon sign)\b|\b(am i|was i|i was)\b.*\b(born|star)\b|^\s*(what is |whats )?(my |a )?(birth ?star|janma ?nakshatra)\s*\??\s*$/.test(fq)) {
       return {

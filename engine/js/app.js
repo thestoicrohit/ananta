@@ -1,4 +1,5 @@
 // app.js — wires the graph, the canvas view engine, and the DOM overlay.
+import { setThumb } from "./thumb.js";
 import { loadGraph } from "./data.js";
 import { ViewEngine } from "./cosmos.js";
 import { UI, TYPE_COLOR, typeLabel } from "./ui.js";
@@ -18,6 +19,7 @@ import { Chronicle } from "./chronicle.js";
 import { Atlas } from "./atlas.js";
 import { Pilgrim } from "./pilgrim.js";
 import { startPicFit } from "./picfit.js";
+import { startFocusManners } from "./focus.js";
 import { Gallery } from "./gallery.js";
 import { SacredYear, daysUntil, whenWords } from "./year.js";
 import { initPalette } from "./palette.js";
@@ -57,6 +59,7 @@ async function boot() {
   let gallery = null; // the Gallery — every cited artwork on one wall
   let year = null;    // the Sacred Year — festivals on their true days
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
+  startFocusManners();
   startPicFit(); // every framed picture shown whole
   let chronicle = null; // the scroll-told Chronicle of the cosmos
   let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
@@ -138,7 +141,9 @@ async function boot() {
 
   // ---------- shareable deep-links ----------
   // #/n/<id> opens a node (flown-to, in context) · #/u/<dom> flies to a universe · empty = home.
-  let suppressHash = false;
+  // the address we last wrote or acted on: a change event that reports it is only an echo of our own.
+  // (A one-shot flag was not enough — two quick writes left one event over, and the views chased each other.)
+  let ownHash = location.hash, applying = false;
   function parseHash(h) {
     h = (h || "").replace(/^#\/?/, "").trim();
     if (!h) return null;
@@ -151,10 +156,17 @@ async function boot() {
   function setHash(frag) {
     const target = "#/" + (frag || "");
     if (location.hash === target) return;
-    suppressHash = true;
-    location.hash = target;
+    ownHash = target;
+    // moving about inside one full view, or obeying an address just given, adds nothing to the Back button:
+    // Back leaves the view in one press
+    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery)$/.test(k) ? k : null; };
+    if (applying || (view(target) && view(target) === view(location.hash))) history.replaceState(history.state, "", target);
+    else location.hash = target;
   }
-  function applyHashString(h) {
+  // closing a full view returns to the card that lay beneath it, if one did
+  const cardHash = () => (engine.selected && ui.$panel?.classList.contains("open") ? "n/" + engine.selected : "");
+  function applyHashString(h) { applying = true; try { followHash(h); } finally { applying = false; } }
+  function followHash(h) {
     const p = parseHash(h);
     const chronHash = p && (p.kind === "chronicle" || p.kind === "life" || p.kind === "age" || (p.kind === "n" && p.val === "chronicle"));
     if (chronicle?.isOpen() && !chronHash) chronicle.close();
@@ -163,7 +175,7 @@ async function boot() {
     if (galHash && gallery?.ready) { ui.close(); gallery.open(p.kind === "gallery" ? p.val : null); return; }
     const yearHash = p && (p.kind === "year" || (p.kind === "n" && p.val === "year"));
     if (year?.isOpen() && !yearHash) year.close();
-    if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
+    if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else if (p.kind === "year" && /^today(\/|$)/.test(p.val)) year.openToday(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
     const atlasHash = p && (p.kind === "atlas" || (p.kind === "n" && p.val === "atlas"));
     if (atlas?.isOpen() && !atlasHash) atlas.close();
     if (atlasHash && atlas?.ready) {
@@ -188,12 +200,14 @@ async function boot() {
       if (ev) { ui.close(); ui.handlers.onMoment(ev, person); return; }
     }
     if (p.kind === "ask" && askRun) { engine.home(); ui.close(); askRun(p.val); return; } // a shared question
+    if (p.kind === "journey") { ui.close(); story.playId(p.val); return; } // a shared guided journey
     if (p.kind === "u" && engine.islandCenter && engine.islandCenter.has(p.val)) engine.travelTo(p.val);
     else if (graph.get(p.val)) engine.locate(p.val);   // node: fly to it in context, open panel
     else { engine.home(); ui.close(); }
   }
   window.addEventListener("hashchange", () => {
-    if (suppressHash) { suppressHash = false; return; } // our own update — don't re-navigate
+    if (location.hash === ownHash) return; // our own update — don't re-navigate
+    ownHash = location.hash;
     applyHashString(location.hash);
   });
 
@@ -216,6 +230,7 @@ async function boot() {
   const story = new Story(graph, engine, ui, voice, {
     onOpen: () => { ui.close(); engine.home(); document.body.classList.add("story-on"); },
     onClose: () => document.body.classList.remove("story-on"),
+    say: (t) => toast(t),
   });
   const pathfinder = new Pathfinder(graph, {
     onNavigate: (id) => navigate(id),
@@ -260,13 +275,13 @@ async function boot() {
     voice,
     onOpenBeing: (id) => engine.locate(id),
     onMoment: (ev) => ui.handlers.onMoment?.(ev),
-    onClose: () => { if (/^#\/(chronicle|life|age)/.test(location.hash)) setHash(""); },
+    onClose: () => { if (/^#\/(chronicle|life|age)/.test(location.hash)) setHash(cardHash()); },
     setHash: (f) => setHash(f),
   });
   atlas = new Atlas(graph, ui, {
     voice,
     onOpenBeing: (id) => engine.locate(id),
-    onClose: () => { if (/^#\/atlas/.test(location.hash)) setHash(""); },
+    onClose: () => { if (/^#\/atlas/.test(location.hash)) setHash(cardHash()); },
     visitedFn: (id) => journey.isDiscovered(id),
     onVisit: (id) => { ui.handlers.onReveal?.(id); pilgrim?.track("place", id); },
     onCircuit: (c) => pilgrim?.circuitDone(c),
@@ -290,7 +305,7 @@ async function boot() {
   gallery = new Gallery(graph, ui, {
     onOpenBeing: (id) => engine.locate(id),
     setHash: (f) => setHash(f),
-    onClose: () => { if (/^#\/gallery/.test(location.hash)) setHash(""); },
+    onClose: () => { if (/^#\/gallery/.test(location.hash)) setHash(cardHash()); },
   });
   { const gop = gallery.open.bind(gallery); gallery.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); return gop(...a); }; }
   if (gallery.ready) {
@@ -314,19 +329,27 @@ async function boot() {
     onStory: (id) => ui.handlers.onStory?.(id),
     onPlace: (id) => atlas?.ready && atlas.open({ place: id }),
     setHash: (f) => setHash(f),
-    onClose: () => { if (/^#\/year/.test(location.hash)) setHash(""); },
+    onClose: () => { if (/^#\/year/.test(location.hash)) setHash(cardHash()); },
     colorOf: (id) => engine.domainColor(id),
   });
   { const yop = year.open.bind(year); year.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); return yop(...a); }; }
+  year.onVerse = (cite) => ui.showVerse(cite);
   if (atlas) atlas.yearFn = year;
   if (year.ready) {
     const yb = document.createElement("button");
     yb.className = "tool tool-year";
-    yb.innerHTML = `<span class="tool-ico">🪔</span><span class="tool-label">Sacred Year</span>`;
+    yb.innerHTML = `<span class="tool-ico">🪔</span><span class="tool-label">Festivals</span>`;
     yb.dataset.tip = "The Sacred Year — the festivals of the coming year on their true days (Y)";
     yb.setAttribute("aria-label", "Open the Sacred Year — festivals on their true days");
     yb.onclick = () => year.open();
     utility.querySelector(".tg-play")?.appendChild(yb);
+    const tb = document.createElement("button"); // the day itself, one tap away
+    tb.className = "tool tool-today";
+    tb.innerHTML = `<span class="tool-ico">☀</span><span class="tool-label">Today</span>`;
+    tb.dataset.tip = "Today's Pañcāṅga — sunrise, tithi, nakṣatra, the hours and a verse";
+    tb.setAttribute("aria-label", "Today's Pañcāṅga and verse");
+    tb.onclick = () => year.openToday();
+    yb.before(tb);
     ui.yearFn = year;
     window.addEventListener("keydown", (e) => {
       const tag = e.target?.tagName || "";
@@ -363,13 +386,17 @@ async function boot() {
   const topbarEl = document.querySelector(".topbar"), crumbEl = document.querySelector(".crumbbar");
   function layoutChrome() {
     const rs = document.documentElement.style;
+    // the named tools stand in a rail down the left side; the map's own corner furniture makes room
+    const railOn = window.innerWidth > 760, ub = utility.getBoundingClientRect();
+    engine.railW = railOn ? Math.round(ub.width) + 8 : 0;
+    rs.setProperty("--rail", engine.railW + "px");
     rs.setProperty("--topbar-h", Math.round(topbarEl.getBoundingClientRect().bottom) + "px");
     const cb = crumbEl.getBoundingClientRect();
     const mmTop = Math.round(cb.bottom + 10);
     engine.minimapTop = mmTop;
     rs.setProperty("--legend-top", (window.innerWidth > 760 ? mmTop + 150 + 30 : 120) + "px");
   }
-  if (window.ResizeObserver) new ResizeObserver(layoutChrome).observe(topbarEl);
+  if (window.ResizeObserver) { const ro = new ResizeObserver(layoutChrome); ro.observe(topbarEl); ro.observe(utility); }
   window.addEventListener("resize", layoutChrome);
   layoutChrome();
 
@@ -401,6 +428,9 @@ async function boot() {
 
   // Go anywhere — Ctrl/⌘ + K reaches every view, tool, being and festival
   const palette = initPalette({ graph, navigate, year, recent: () => (journey.state.history || []).filter((id) => id !== engine.selected), extras: [
+    { ico: "✧", label: "Guided journeys", sub: "Short paths through the map, a few minutes each", run: () => story.openChooser() },
+    ...(graph.tours || []).map((t) => ({ ico: t.icon, label: t.title, sub: "Guided journey · " + t.subtitle, run: () => story.playTour(t) })),
+    ...(year?.ready ? [{ ico: "☀", label: "Today's Pañcāṅga", sub: "Sunrise, tithi, nakṣatra, yoga, karaṇa and the hours of any day — for your place", run: () => year.openToday() }] : []),
     ...(year?.ready ? [{ ico: "☾", label: "The 27 Mansions", sub: "The Moon's road through the nakṣatras — their deities, who was born under each, and where the Moon is now", run: () => year.openMansions() }] : []),
     ...(year?.ready ? [{ ico: "✦", label: "Your birth star", sub: "The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
     ...(atlas?.ready ? [{ ico: "📍", label: "Sacred places near me", sub: "The Atlas finds the holy places closest to you — your location stays on this device", run: () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); } }] : []),
@@ -517,7 +547,7 @@ async function boot() {
     const top = document.createElement("div"); top.className = "sky-top";
     top.innerHTML = moonSVG(s, 26);
     const txt = document.createElement("div"); txt.className = "sky-txt";
-    const t1 = document.createElement("b"); t1.textContent = `${s.paksha} ${s.tithi}`;
+    const t1 = document.createElement("button"); t1.className = "sky-tithi"; t1.textContent = `${s.paksha} ${s.tithi}`; t1.title = "Today's Pañcāṅga — sunrise, tithi, nakṣatra and the hours"; t1.onclick = () => year?.ready && year.openToday();
     const t2 = document.createElement("button"); t2.className = "sky-nk";
     t2.textContent = `Moon in ${nk ? nk.name : s.nakshatra}`;
     t2.title = "Tonight's lunar mansion — open it on the map";
@@ -550,7 +580,7 @@ async function boot() {
       fb.onclick = () => year.open(nf.fest.id);
       box.appendChild(fb);
     }
-    box.title = `Tithi ${s.tithiIndex} of 30 · computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours`;
+    box.title = `Tithi ${s.tithiIndex} of 30 · computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few minutes`;
     // phones: the side bar is hidden, so the moon rides in the timeline bar
     const bar = document.querySelector(".ll-bar");
     if (bar) {
@@ -559,7 +589,7 @@ async function boot() {
       mb.innerHTML = moonSVG(s, 22);
       const label = `${s.paksha} ${s.tithi} · Moon in ${nk ? nk.name : s.nakshatra}${lords.length ? ", ruled by " + lords.map((n) => n.name.replace(/^The /, "the ")).join(" & ") : ""}${s.observance ? " · " + s.observance : ""}`;
       mb.title = label; mb.setAttribute("aria-label", label);
-      mb.onclick = () => { toast("☾ " + label); engine.locate(s.nakshatra); };
+      mb.onclick = () => { if (year?.ready) year.openToday(); else { toast("☾ " + label); engine.locate(s.nakshatra); } };
     }
   };
   mountSky(); setInterval(mountSky, 10 * 60 * 1000);
@@ -568,11 +598,22 @@ async function boot() {
   const scriptBtn = document.createElement("button");
   scriptBtn.className = "tool tool-script";
   const script = new Script(engine, { onChange: (m) => {
-    scriptBtn.innerHTML = `<span class="tool-ico">${m === "deva" ? "A" : "अ"}</span>`;
+    scriptBtn.innerHTML = `<span class="tool-ico">${m === "deva" ? "A" : "अ"}</span><span class="tool-label">${m === "deva" ? "English" : "Hindi"}</span>`;
     scriptBtn.dataset.tip = m === "deva" ? "Show names in Roman letters (D)" : "देवनागरी — names in Devanāgarī, menus in Hindi (D)";
     scriptBtn.setAttribute("aria-label", scriptBtn.dataset.tip);
   } });
   scriptBtn.onclick = () => script.toggle();
+  { // Hindi brings the descriptions with it; whatever is open is told again in the new tongue
+    const labelled = script.onChange;
+    script.onChange = async (m) => {
+      labelled(m);
+      const was = graph.hindi; await graph.setHindi(m === "deva");
+      if (was === graph.hindi) return;
+      if (document.querySelector("#panel.open") && ui.current) { const y = ui.$panel.scrollTop; ui.show(ui.current); ui.$panel.scrollTop = y; }
+      if (year?.isOpen?.() && year.mode === "today") year._limbs();
+    };
+    voice.onNoHindi = () => toast("This device has no Hindi voice to read with");
+  }
   script.onChange(script.mode);
   const guideBtn = document.querySelector(".utility .tool-guide");
   if (guideBtn) guideBtn.before(scriptBtn); else document.querySelector(".utility")?.appendChild(scriptBtn);
@@ -618,7 +659,7 @@ async function boot() {
       "Who are Śiva's children?", "When did Arjuna win Draupadī?", "Where did Rāma and Hanumān meet?",
       "How is Hanumān connected to Bhīma?", "Family of Kṛṣṇa", "Who slew Rāvaṇa?", "The dice game",
       "How was Gaṇeśa born?", "Where did Rāma go?", "Avatāras of Viṣṇu", "What is today's tithi?",
-      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me", "When is Diwali?", "What is the next festival?", "What is my birth star?", "When is the next Ekādaśī?",
+      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me", "When is Diwali?", "What is the next festival?", "What is my birth star?", "When is the next Ekādaśī?", "When is sunrise today?",
       "Who is the goddess of wealth?", "Who taught Arjuna?", "List the twelve jyotirliṅgas", "Who came first, Rāma or Kṛṣṇa?", "Who are the Pāṇḍavas?",
     ];
     const recent = () => { try { return JSON.parse(localStorage.getItem("ananta.askHistory") || "[]"); } catch (e) { return []; } };
@@ -683,13 +724,13 @@ async function boot() {
       else if (a.type === "atlas" && atlas?.ready) atlas.open({ place: a.id });
       else if (a.type === "atlas-journey" && atlas?.ready) atlas.open({ journey: a.id });
       else if (a.type === "open") navigate(a.id);
-      else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else year.open(a.id); }
+      else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else if (/^today(\/|$)/.test(a.id || "")) year.openToday(a.id.split("/")[1]); else year.open(a.id); }
     }
 
     function thumb(id) {
       const n = graph.get(id);
       const t = ael("span", "ask-thumb");
-      if (n?.media?.image) { const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = ""; im.loading = "lazy"; t.appendChild(im); }
+      if (n?.media?.image) { const im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, n.media.image); t.appendChild(im); }
       else t.textContent = (n?.name || "?").replace(/[^A-Za-zĀ-ž]/g, "").charAt(0);
       return t;
     }
@@ -799,14 +840,15 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18";
+  const WN_VER = "2026-12-18c";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["🌱", "Guided journeys", "Who is Śiva? The life of Kṛṣṇa? Seventeen short paths; the map carries you along each one.", () => story.openChooser()],
+      year?.ready && ["☀", "Today, with a verse", "Sunrise, tithi, nakṣatra and the hours of the day for your city — and a verse from the scriptures.", () => year.openToday()],
       year?.ready && ["🪔", "The Sacred Year", "Every festival on its true lunar day, with Ekādaśīs and moons if you want them — and a calendar file to keep.", () => year.open()],
       year?.ready && ["☾", "The 27 Mansions", "Where the Moon is tonight, who rules each nakṣatra, and who was born under it.", () => year.openMansions()],
-      year?.ready && ["✦", "Your birth star", "Your janma-nakṣatra, tithi and next lunar birthday — worked out on your device.", () => year.openBirth()],
       atlas?.ready && ["📍", "Sacred places near me", "The Atlas finds the holy places closest to you. Your location never leaves the device.", () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); }],
       ["⌘", "Go anywhere", `${/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘" : "Ctrl"} K opens any view, being or festival in a keystroke.`, () => palette.open()],
     ].filter(Boolean);

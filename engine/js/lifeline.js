@@ -4,6 +4,7 @@
 // last, each moment showing who else was there. Scroll / drag / ‹ › moves the playhead; the event under
 // it lights its whole cast on the map.
 
+import { setThumb } from "./thumb.js";
 const GAP = 132;        // px between pins
 const ERA_GAP = 70;     // extra px where one era gives way to the next
 const ERA_COLOR = {
@@ -236,7 +237,7 @@ export class Lifeline {
     f.style.width = f.style.height = size + "px";
     f.title = n?.name || id;
     if (n?.media?.image) {
-      const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = ""; im.loading = "lazy";
+      const im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, n.media.image);
       f.appendChild(im);
     } else {
       f.textContent = (n?.name || "?").replace(/^[^A-Za-zĀ-ž]*/, "").charAt(0);

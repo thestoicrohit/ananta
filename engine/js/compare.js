@@ -69,7 +69,7 @@ export class Compare {
     const dl = h("div", "cmp-facts");
     for (const [k, v] of facts) if (v) { dl.append(h("span", "cmp-k", k), h("span", "cmp-v", v)); }
     col.appendChild(dl);
-    if (n.description) col.appendChild(h("p", "cmp-desc", n.description.split(/(?<=[.!?])\s+/)[0]));
+    if (n.description) col.appendChild(h("p", "cmp-desc", this.graph.about(n).split(/(?<=[.!?।])\s+/)[0]));
     return col;
   }
 

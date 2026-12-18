@@ -5,6 +5,7 @@
 // Only real, credited art appears here (data/media.json); procedural emblems are not shown.
 // =====================================================================================
 
+import { thumbSrc, thumbFallback } from "./thumb.js";
 const KINDS = [
   ["all", "All"], ["deity", "Deities"], ["avatar", "Avatāras"], ["character", "Epic beings"], ["figure", "Sages & saints"],
   ["story", "Stories"], ["text", "Texts"], ["place", "Places & stars"], ["other", "Worlds & ages"],
@@ -88,7 +89,7 @@ export class Gallery {
     list.forEach((n, i) => {
       const b = h("button", "gal-tile");
       b.setAttribute("aria-label", n.name);
-      const im = h("img"); im.alt = ""; im.decoding = "async"; im.dataset.src = "../" + n.media.image;
+      const im = h("img"); im.alt = ""; im.decoding = "async"; im.dataset.src = thumbSrc(n.media.image); thumbFallback(im, n.media.image);
       im.onload = () => b.classList.add("loaded");
       b.append(im, h("span", "gal-name", n.name));
       b.onclick = () => this._openLb(i);
@@ -108,7 +109,7 @@ export class Gallery {
     const kindLabel = { deity: "Deity", avatar: "Avatāra", character: "Being of the epics", figure: "Sage or saint", story: "Story", text: "Text", place: "Place", loka: "World", yuga: "Age" }[n.type] || n.type;
     info.append(h("div", "gal-lb-kicker", `${kindLabel} · ${i + 1} of ${this.list.length}`), h("h3", "gal-lb-name", n.name));
     if (n.epithets?.length) info.appendChild(h("div", "gal-lb-epi", n.epithets.slice(0, 2).join(" · ")));
-    info.appendChild(h("p", "gal-lb-desc", n.description || ""));
+    info.appendChild(h("p", "gal-lb-desc", this.graph.about(n)));
     const art = h("div", "gal-lb-art", n.media.file ? n.media.file.replace(/\.(jpe?g|png|tiff?|gif|svg)$/i, "") : "");
     info.appendChild(art);
     const cr = this.ui._artCredit?.(n.media); if (cr) { cr.classList.add("gal-lb-credit"); info.appendChild(cr); }

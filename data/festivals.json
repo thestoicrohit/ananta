@@ -715,6 +715,7 @@
     {
       "id": "matsya-jayanti",
       "name": "Matsya Jayantī",
+      "at": "afternoon",
       "month": 0,
       "tithi": 3,
       "nodes": [
@@ -779,6 +780,7 @@
     {
       "id": "kurma-jayanti",
       "name": "Kūrma Jayantī",
+      "at": "late",
       "month": 1,
       "tithi": 15,
       "nodes": [
@@ -790,6 +792,8 @@
     {
       "id": "kalki-jayanti",
       "name": "Kalki Jayantī",
+      "at": "late",
+      "last": true,
       "month": 4,
       "tithi": 6,
       "nodes": [
@@ -816,6 +820,7 @@
     {
       "id": "varaha-jayanti",
       "name": "Varāha Jayantī",
+      "at": "afternoon",
       "month": 5,
       "tithi": 3,
       "nodes": [
@@ -861,6 +866,7 @@
     {
       "id": "vaikuntha-chaturdashi",
       "name": "Vaikuṇṭha Caturdaśī",
+      "at": "midnight",
       "month": 7,
       "tithi": 14,
       "nodes": [
@@ -895,6 +901,7 @@
     {
       "id": "annapurna-jayanti",
       "name": "Annapūrṇā Jayantī",
+      "at": "dusk",
       "month": 8,
       "tithi": 15,
       "nodes": [
@@ -1027,6 +1034,7 @@
     {
       "id": "ganesh-jayanti",
       "name": "Māghī Gaṇeśa Jayantī",
+      "at": "midday",
       "month": 10,
       "tithi": 4,
       "nodes": [

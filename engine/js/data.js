@@ -79,9 +79,10 @@ export async function loadGraph() {
   } catch { /* no manifest yet — nodes fall back to generated emblems */ }
 
   // optional curated tours for Story Mode (data-layer content; unknown ids are dropped)
-  let tours = [];
+  let tours = [], tourGroups = [];
   try {
     const toursDoc = await fetchJson(`${DATA_BASE}/tours.json`);
+    tourGroups = toursDoc.groups || [];
     tours = (toursDoc.tours || []).map((tr) => ({ ...tr, nodes: (tr.nodes || []).filter((id) => nodes.has(id)) }))
       .filter((tr) => tr.nodes.length >= 2);
   } catch { /* no tours file — Story Mode falls back to auto-generated tours */ }
@@ -96,12 +97,21 @@ export async function loadGraph() {
   }
 
   const graph = new Graph(nodes, edges, adjacency, sources, verses);
-  graph.tours = tours;
+  graph.tours = tours; graph.tourGroups = tourGroups;
   assignRelatedArt(nodes, adjacency);
   try { graph.lives = buildLives(await fetchJson(`${DATA_BASE}/lives.json`), nodes, edges); }
   catch { graph.lives = null; } // no timeline data yet — the timeline dock stays hidden
   try { graph.geo = await fetchJson(`${DATA_BASE}/geo.json`); } catch { graph.geo = null; } // the Sacred Atlas (optional)
   try { graph.festivals = await fetchJson(`${DATA_BASE}/festivals.json`); } catch { graph.festivals = null; } // the Sacred Year (optional)
+  // Hindi descriptions are fetched only when a reader turns Hindi on
+  graph.hindi = false; let hiDoc = null;
+  graph.setHindi = async (on) => {
+    if (on && !hiDoc) { try { hiDoc = (await fetchJson(`${DATA_BASE}/hi.json`)).nodes || {}; } catch { on = false; } }
+    graph.hindi = on;
+  };
+  graph.inHindi = (n) => !!(graph.hindi && hiDoc?.[n.id]);
+  graph.about = (n) => (graph.hindi && hiDoc?.[n.id]) || n.description || "";
+  try { if (localStorage.getItem("ananta.script") === "deva") await graph.setHindi(true); } catch {}
   return graph;
 }
 

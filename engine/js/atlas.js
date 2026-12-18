@@ -8,6 +8,7 @@
 // orientation only; "traditional" sites are marked as identifications, not certainties.
 // =====================================================================================
 
+import { setThumb } from "./thumb.js";
 const LAT0 = 22, K = 10, COS = Math.cos((LAT0 * Math.PI) / 180);
 const proj = (lat, lon) => [(lon - 60) * COS * K, (38 - lat) * K];
 const SVGNS = "http://www.w3.org/2000/svg";
@@ -488,7 +489,7 @@ export class Atlas {
     side.appendChild(back);
     if (n.media?.image) {
       const fig = h("figure", "at-pic");
-      const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = n.name; im.loading = "lazy";
+      const im = document.createElement("img"); im.alt = n.name; im.loading = "lazy"; setThumb(im, n.media.image);
       fig.appendChild(im);
       const cr = this.ui._artCredit?.(n.media); if (cr) fig.appendChild(cr);
       side.appendChild(fig);
@@ -496,7 +497,7 @@ export class Atlas {
     const kick = isRiver ? "River" : [CAT[p.cat].label, KIND_NOTE[p.g.kind]].filter(Boolean).join(" · ");
     side.append(h("div", "at-kicker", kick), h("h2", "at-title at-title-sm", n.name));
     if (n.epithets?.length) side.appendChild(h("div", "at-epi", n.epithets.slice(0, 2).join(" · ")));
-    side.appendChild(h("p", "at-text", n.description || ""));
+    side.appendChild(h("p", "at-text", this.graph.about(n)));
     if (p?.g.note) side.appendChild(h("p", "at-geo-note", "📍 " + p.g.note));
     if (n.sources?.length && this.ui._citeRow) { const c = this.ui._citeRow(n.sources.slice(0, 4), n.verify); c.classList.add("at-cites"); side.appendChild(c); }
     if (p?.events.length) {

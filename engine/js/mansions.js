@@ -32,9 +32,7 @@ export function installMansions(SacredYear) {
 
   P.openMansions = function (id) {
     if (!this.isOpen()) this.open();
-    this.mode = "mansions";
-    this.root.classList.add("mansions");
-    this._segBtns?.forEach((b) => b.classList.toggle("on", b.dataset.mode === "mansions"));
+    this._setMode("mansions");
     this._drawMansions();
     const now = NAKSHATRA_IDS[Math.floor(moonSid() / SEG)];
     this._selMansion(NAKSHATRA_IDS.includes(id) ? id : now);
@@ -132,7 +130,7 @@ export function installMansions(SacredYear) {
     hero.appendChild(h("h3", "yr-name", n.name));
     const lords = this._lordsOf(id), born = this._bornOf(id);
     if (lords.length) hero.appendChild(h("div", "yr-date", "Ruled by " + lords.map((x) => x.name.replace(/^The /, "the ")).join(" & ")));
-    if (n.description) hero.appendChild(h("p", "yr-why", n.description));
+    if (n.description) hero.appendChild(h("p", "yr-why", this.graph.about(n)));
     const facts = h("ul", "yr-born-facts");
     const now = new Date(), inNow = Math.floor(moonSid(now) / SEG) === i;
     if (inNow) {

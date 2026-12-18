@@ -3,6 +3,7 @@
 // being and festival: type a few letters, Enter. It reads the live toolbar, so anything new
 // added there turns up here by itself.
 // =====================================================================================
+import { setThumb } from "./thumb.js";
 const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ṁṃ]/g, "m").toLowerCase();
 function h(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
@@ -107,7 +108,7 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
     return out;
   }
   function beingItem(n) {
-    const pic = n.media?.image ? "../" + n.media.image : null;
+    const pic = n.media?.image || null;
     const sub = [n.type, (n.epithets || [])[0]].filter(Boolean).join(" · ");
     return { kind: "being", group: "Beings", label: n.name, sub, pic, run: () => navigate(n.id) };
   }
@@ -124,7 +125,7 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
       if (it.group !== g) { g = it.group; list.appendChild(h("div", "pal-g", g)); }
       const r = h("button", "pal-row"); r.setAttribute("role", "option"); r.tabIndex = -1;
       const ic = h("span", "pal-ri");
-      if (it.pic) { const im = h("img"); im.src = it.pic; im.alt = ""; im.loading = "lazy"; ic.appendChild(im); } else ic.textContent = it.ico || "◆";
+      if (it.pic) { const im = h("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, it.pic); ic.appendChild(im); } else ic.textContent = it.ico || "◆";
       const tx = h("span", "pal-rt"); tx.append(h("b", null, it.label)); if (it.sub) tx.append(h("i", null, it.sub));
       r.append(ic, tx);
       if (it.key) r.appendChild(h("kbd", "pal-rk", it.key));

@@ -1,47 +1,23 @@
 {
-  "_comment": "Curated cinematic tours for Story Mode. Each tour is an ordered list of existing node ids; the player flies the camera to each in turn and narrates that node's own (cited) description — it never invents text. Titles/subtitles are editorial framing only. Unknown ids are skipped safely.",
+  "_comment": "Curated cinematic tours for Story Mode. Each tour is an ordered list of existing node ids; the player flies the camera to each in turn and narrates that node's own (cited) description — it never invents text. Titles/subtitles are editorial framing only. Unknown ids are skipped safely. `lines` holds a short editorial bridge shown above a being's own description; it frames, it adds no uncited claim. `group` files the tour in the chooser.",
+  "groups": [["start", "New here? Begin with these"], ["epics", "The great epics"], ["cosmos", "Beginnings and descents"], ["heart", "Courage and devotion"], ["wisdom", "Ideas, books and worlds"]],
   "tours": [
-    {
-      "id": "creation",
-      "title": "The Dawn of Creation",
-      "subtitle": "From the causal waters, a universe is born",
-      "icon": "✦",
-      "nodes": ["maha-vishnu", "causal-ocean", "ananta-shesha", "brahma", "multiverse", "meru"]
-    },
-    {
-      "id": "churning",
-      "title": "The Churning of the Ocean",
-      "subtitle": "Devas and asuras churn the sea of milk for the nectar of immortality",
-      "icon": "🌊",
-      "nodes": ["samudra-manthan", "mandara", "vasuki", "kurma", "dhanvantari", "lakshmi", "mohini"]
-    },
-    {
-      "id": "dashavatara",
-      "title": "The Ten Descents",
-      "subtitle": "Viṣṇu steps into the world, age after age, to restore dharma",
-      "icon": "🪷",
-      "nodes": ["matsya", "kurma", "varaha", "narasimha", "vamana", "parashurama", "rama", "krishna", "buddha", "kalki"]
-    },
-    {
-      "id": "ramayana",
-      "title": "The Rāmāyaṇa",
-      "subtitle": "The exile of Rāma, the loss of Sītā, and the war for her return",
-      "icon": "🏹",
-      "nodes": ["rama", "sita", "lakshmana", "hanuman", "jatayu", "sugriva", "ravana", "kumbhakarna", "setu-bandha"]
-    },
-    {
-      "id": "mahabharata",
-      "title": "The Mahābhārata",
-      "subtitle": "Kin against kin on the field of Kurukṣetra, and the song that steadied Arjuna",
-      "icon": "⚔",
-      "nodes": ["krishna", "arjuna", "bhishma", "karna", "drona", "draupadi", "abhimanyu", "kurukshetra-war", "bhagavad-gita", "kurukshetra"]
-    },
-    {
-      "id": "shakti",
-      "title": "The Great Goddess",
-      "subtitle": "The Mother's power — slayer of demons, the fierce and the serene",
-      "icon": "🔱",
-      "nodes": ["devi", "durga", "mahishasura-mardini", "kali", "chhinnamasta", "saptamatrika", "parvati"]
-    }
+    {"id": "first-steps", "title": "Who is who?", "subtitle": "Seven names that open all the others", "icon": "🌱", "group": "start", "nodes": ["trimurti", "brahma", "vishnu", "shiva", "devi", "ganesha", "hanuman"], "lines": {"trimurti": "Begin here: three great tasks — to make, to keep, to dissolve — and a god for each.", "brahma": "First, the one who makes.", "vishnu": "Then the one who keeps. When the world tilts, he comes down into it.", "shiva": "And the one who dissolves, so that something new can begin.", "devi": "None of them moves without her. She is the power itself.", "ganesha": "Before any beginning, people turn to him first.", "hanuman": "And last, the one who shows what devotion can do."}},
+    {"id": "shiva", "title": "Who is Śiva?", "subtitle": "The ascetic, the dancer, the husband", "icon": "🔱", "group": "start", "nodes": ["shiva", "kailasa", "parvati", "shiva-parvati-vivaha", "nataraja", "tripura-dahana", "ardhanarishvara"], "lines": {"shiva": "So many opposites in one god. Let us take them one at a time.", "kailasa": "First, his home: the silence of the mountain.", "parvati": "Then the one who drew him out of that silence.", "shiva-parvati-vivaha": "Their wedding — a story told all over India.", "nataraja": "The same still yogī, dancing.", "tripura-dahana": "His fierce side, in a single arrow.", "ardhanarishvara": "And last, the form in which the two are one body."}},
+    {"id": "krishna", "title": "The life of Kṛṣṇa", "subtitle": "From a prison cell to the chariot at Kurukṣetra", "icon": "🦚", "group": "start", "nodes": ["kamsa", "devaki", "yashoda", "kaliya-mardana", "govardhana-lila", "rasa-lila", "gita-upadesha", "krishna"], "lines": {"kamsa": "The story starts with a frightened king.", "devaki": "In his prison, a mother waits.", "yashoda": "Across the river, another mother raises the child.", "kaliya-mardana": "The boy of the cowherds meets a serpent.", "govardhana-lila": "Then he asks why the rain-god should be feared.", "rasa-lila": "On an autumn night, the flute.", "gita-upadesha": "Years later, between two armies, he speaks.", "krishna": "All of these are one life."}},
+    {"id": "ganesha", "title": "Gaṇeśa and his brother", "subtitle": "The elephant-headed son, the spear-bearer, and a race", "icon": "🐘", "group": "start", "nodes": ["parvati", "ganesha-birth", "ganesha", "mushika", "kartikeya", "mango-race"], "lines": {"parvati": "It begins with a mother who wanted a guard of her own.", "ganesha-birth": "So she made a son.", "ganesha": "This is who he became.", "mushika": "Look down: his mount is the smallest of all.", "kartikeya": "His brother rides a peacock and carries a spear.", "mango-race": "One day the two were set a race around the world."}},
+    {"id": "hanuman", "title": "The leap of Hanumān", "subtitle": "Strength that served, and asked for nothing", "icon": "🐒", "group": "epics", "nodes": ["anjana", "hanuman", "sugriva", "sita", "sanjivani-parvata", "hanuman-chalisa"], "lines": {"anjana": "His mother first.", "hanuman": "The child who became the strongest of the vānaras.", "sugriva": "He serves an exiled king — and so meets Rāma.", "sita": "Across the ocean, she is waiting for a sign.", "sanjivani-parvata": "When the healing herb could not be found, he brought the mountain.", "hanuman-chalisa": "And this is how he is still sung to every day."}},
+    {"id": "devotees", "title": "Love that moved the gods", "subtitle": "A child, a king's son, an elephant, an old woman, a poor friend", "icon": "🪔", "group": "heart", "nodes": ["prahlada", "prahlada-narasimha", "dhruva-tapasya", "gajendra-moksha", "shabari", "sudama-krishna", "markandeya-immortal"], "lines": {"prahlada": "A boy whose father was the enemy of his god.", "prahlada-narasimha": "What came out of the pillar.", "dhruva-tapasya": "Another child, hurt by a careless word.", "gajendra-moksha": "A cry for help, from the water.", "shabari": "She waited years, with berries.", "sudama-krishna": "He brought only a handful of flattened rice.", "markandeya-immortal": "And a boy who held on when Death himself came."}},
+    {"id": "women", "title": "Women who would not yield", "subtitle": "Wives, seers, queens and poets", "icon": "🌺", "group": "heart", "nodes": ["savitri-satyavan", "draupadi", "sita", "gargi", "lopamudra", "andal", "mirabai"], "lines": {"savitri-satyavan": "She followed Death, and argued.", "draupadi": "She asked the question a whole court could not answer.", "sita": "Her patience was never weakness.", "gargi": "In the hall of debate, she went on asking.", "lopamudra": "A seer whose own verses stand in the Ṛg Veda.", "andal": "A girl who would marry no one but Viṣṇu.", "mirabai": "And a princess who sang her way out of the palace."}},
+    {"id": "seekers", "title": "Questions about the Self", "subtitle": "The great conversations of the Upaniṣads", "icon": "🕯", "group": "wisdom", "nodes": ["nachiketa-yama", "shvetaketu", "uddalaka", "yajnavalkya", "maitreyi", "mandukya-upanishad"], "lines": {"nachiketa-yama": "A boy asks Death what comes after.", "shvetaketu": "A proud student is asked what he has not been taught.", "uddalaka": "His father answers with the simplest things: salt, seeds, rivers.", "yajnavalkya": "The sage everyone wanted to defeat.", "maitreyi": "His wife asks for the one thing that lasts.", "mandukya-upanishad": "And the shortest of the great Upaniṣads, on a single syllable."}},
+    {"id": "scriptures", "title": "A map of the scriptures", "subtitle": "Which book is which, and where to begin", "icon": "📜", "group": "wisdom", "nodes": ["rig-veda", "chandogya-upanishad", "ramayana", "mahabharata", "bhagavad-gita", "bhagavata-purana", "devi-mahatmya"], "lines": {"rig-veda": "The oldest: hymns, heard rather than written.", "chandogya-upanishad": "From the Vedas' end, the questions.", "ramayana": "Then the epics. First, Rāma's.", "mahabharata": "And the longest of them.", "bhagavad-gita": "Inside it, a conversation that became a book of its own.", "bhagavata-purana": "The Purāṇas tell the gods' lives; this one is best loved for Kṛṣṇa's.", "devi-mahatmya": "And here the Goddess has the last word."}},
+    {"id": "worlds", "title": "Up and down the worlds", "subtitle": "From the roots of the cosmos to its highest heaven", "icon": "🪐", "group": "wisdom", "nodes": ["patala", "bhu-loka", "meru", "svarga", "satyaloka", "vaikuntha", "multiverse"], "lines": {"patala": "Start at the bottom. It is not what you may expect.", "bhu-loka": "Our own world, the middle floor.", "meru": "The mountain everything turns around.", "svarga": "Indra's heaven — splendid, and not for ever.", "satyaloka": "The highest of the worlds, Brahmā's own.", "vaikuntha": "And beyond them all, Viṣṇu's abode.", "multiverse": "Now step back. This was one universe."}},
+    {"id": "ages", "title": "The four ages", "subtitle": "How time itself grows old, and begins again", "icon": "⏳", "group": "wisdom", "nodes": ["satya-yuga", "treta-yuga", "dvapara-yuga", "kali-yuga", "kalki"], "lines": {"satya-yuga": "When dharma stood on all four feet.", "treta-yuga": "The age of Rāma.", "dvapara-yuga": "The age of Kṛṣṇa.", "kali-yuga": "Ours.", "kalki": "And the one who is still to come."}},
+    {"id": "creation", "title": "The Dawn of Creation", "subtitle": "From the causal waters, a universe is born", "icon": "✦", "nodes": ["maha-vishnu", "causal-ocean", "ananta-shesha", "brahma", "multiverse", "meru"], "group": "cosmos"},
+    {"id": "churning", "title": "The Churning of the Ocean", "subtitle": "Devas and asuras churn the sea of milk for the nectar of immortality", "icon": "🌊", "nodes": ["samudra-manthan", "mandara", "vasuki", "kurma", "dhanvantari", "lakshmi", "mohini"], "group": "cosmos"},
+    {"id": "dashavatara", "title": "The Ten Descents", "subtitle": "Viṣṇu steps into the world, age after age, to restore dharma", "icon": "🪷", "nodes": ["matsya", "kurma", "varaha", "narasimha", "vamana", "parashurama", "rama", "krishna", "buddha", "kalki"], "group": "cosmos"},
+    {"id": "ramayana", "title": "The Rāmāyaṇa", "subtitle": "The exile of Rāma, the loss of Sītā, and the war for her return", "icon": "🏹", "nodes": ["rama", "sita", "lakshmana", "hanuman", "jatayu", "sugriva", "ravana", "kumbhakarna", "setu-bandha"], "group": "epics"},
+    {"id": "mahabharata", "title": "The Mahābhārata", "subtitle": "Kin against kin on the field of Kurukṣetra, and the song that steadied Arjuna", "icon": "⚔", "nodes": ["krishna", "arjuna", "bhishma", "karna", "drona", "draupadi", "abhimanyu", "kurukshetra-war", "bhagavad-gita", "kurukshetra"], "group": "epics"},
+    {"id": "shakti", "title": "The Great Goddess", "subtitle": "The Mother's power — slayer of demons, the fierce and the serene", "icon": "🔱", "nodes": ["devi", "durga", "mahishasura-mardini", "kali", "chhinnamasta", "saptamatrika", "parvati"], "group": "heart"}
   ]
 }

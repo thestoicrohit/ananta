@@ -148,7 +148,7 @@
 > - `engine/css/glass.css` (loaded after app.css; presentation only — delete it to get the old look): translucent
 >   blur+saturate surfaces with a lit top rim, hairline edges, 999px capsules, system font stack (SF / Segoe UI
 >   Variable), spring/ease-out-quint motion, thin scrollbars. Desktop card now floats (10px margins, rounded; the
->   timeline dock makes room at right:400px). Desktop toolbar is icons-only (labels live in the tooltips) except the
+>   timeline dock makes room at right:400px). Desktop toolbar was icons-only until the named rail of 2026-12-18 (see the end of this file), except the
 >   headline ✦ Chronicle button. Fallbacks: no backdrop-filter support → solid; `prefers-reduced-transparency`;
 >   `body.lite-glass` set by app.js when two 2.5s samples run under 30fps with the tab visible (ignores paused frames).
 > - **The Chronicle** (`engine/js/chronicle.js`): the cosmos told as one scroll. Glass column (left; bottom sheet on
@@ -818,7 +818,34 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
 >   adhika year, Akṣaya Tṛtīyā, Janmāṣṭamī 2027, Mahālayā …). `sky.js`: 25-term Moon (new moons within ~2 min), real
 >   sunrise/sunset, and per-festival custom fields in festivals.json: `at` (+ forenoon, evening), `last`, `adhika`, `bhadra`,
 >   `star`, `dayAfter` — explained above `sacredYear()`. Ekādaśī two-sunrise / no-Dvādaśī rules; Padminī + Paramā in adhika months.
->   **`node tools/calendar-test.mjs`** (~3 s): 302 of 303 published dates 2025–2028. Known difference: Śītalā Aṣṭamī 2028.
+>   **`node tools/calendar-test.mjs`** (~3 s): 362 of 363 published dates 2025–2028. Known difference: Śītalā Aṣṭamī 2028.
 >   Not checked against any source: the ~18 festivals that page does not list (Matsya, Kūrma, Varāha, Kalki, Vāmana,
 >   Gaṇeśa Jayantī, Lalitā, Annapūrṇā, Balarāma as Hal Ṣaṣṭhī …). Run this test after ANY change to sky.js or festivals.json.
 >   Year computes in ~65 ms (was ~670 before the month lookup was reused). sw v16.
+
+> - **☀ Today — the daily Pañcāṅga (2026-12-18)**: `engine/js/panchanga.js`, third face of the Sacred Year (`#/year/today[/YYYY-MM-DD]`,
+>   the tithi in the side bar, the moon on phones, palette, Ask: "sunrise today", "rahu kaal", "panchang"). Five limbs with ending
+>   times, sunrise/sunset, moonrise/moonset, Brahma-muhūrta, Abhijit, Rāhu-kāla, Vikrama/Śaka years, a 24-hour dial; 15 cities
+>   (default Ujjayinī) or "Where I am" (rounded to ~10 km, stored only as `ananta.panchPlace`). `node tools/panchanga-test.mjs` (66 published values).
+>   Moonrise/set use the astronomers' rule and run ~4 min from Drik Panchang's.
+> - **Festival dates**: 362 of 363 published dates now match (avatāra days go by the afternoon, Vaikuṇṭha Caturdaśī by midnight; `at` gained "late").
+>   Only shankara-jayanti and balarama-jayanti have no source checked.
+> - **Light pictures**: `assets/thumb/*.webp` + web-size hero, made by `python tools/thumbs.py` (Pillow; RUN IT AFTER ADDING ART). `thumb.js`
+>   (`setThumb`) is used by every list, chip and the Gallery, falling back to the original. First visit 8.7 → 2.2 MB. The original hero PNG stays in the repo, unused by the page.
+>   og:image is now absolute.
+> - **Addresses (app.js `setHash`)**: the one-shot `suppressHash` flag let two quick writes start an endless hash loop when a full view opened over a card.
+>   Now `ownHash` compares addresses; moves inside one view use replaceState, so Back leaves a view in one press; closing a view returns to the card beneath.
+> - **focus.js**: focus enters full views, Tab stays inside, closing restores it (any role="dialog" that gains `.open`). sw v17.
+
+> - **Named tool rail (2026-12-18, evening)**: at 761px and wider, `.utility` is a fixed rail down the left side: icon + one-word name per tool.
+>   `layoutChrome()` in app.js measures it into `--rail` and `engine.railW`; search, crumb, minimap, Key and hint move right by that much. Rows tighten on short screens.
+>   "Sacred Year" is now labelled **Festivals**; new **Today** button; अ is labelled Hindi/English. Phones keep the bottom bar.
+> - **Guided journeys**: `data/tours.json` has 17 (11 new), filed by `group`, each with optional `lines` (short editorial bridges shown above the node's own
+>   cited text; they must add no uncited claim). story.js: minutes, resume, "walked" marks (`ananta.journeys`, device only), an ending with the next journey,
+>   `#/journey/<id>` links, palette entries. In Hindi the lines are hidden (they are English only).
+> - **Verse of the day**: on ☀ Today, `verseOf()` in panchanga.js walks all 30 verses before repeating; a festival whose `nodes` include a verse's text takes that text's verse
+>   (Gītā Jayantī → Gītā). 16 verses added, Sanskrit compared with sa.wikisource.org at the cited place; IAST, English and Hindi are the project's own.
+> - **Hindi descriptions**: `data/hi.json`, 160 of 789 (most-connected nodes + every journey stop). `graph.about(n)` gives the text in the reader's language, `graph.inHindi(n)` says whether
+>   it is translated; untranslated cards show English with a note. Loaded only in Hindi mode. The translations are machine-made by the assistant and have NOT been read by a Hindi speaker.
+>   Still English in Hindi mode: epithets, timelines, Ask answers, journey titles, Today's limb values. voice.js uses a Hindi voice for Hindi text, or says there is none.
+> - sw v18 (adds hi.json). Validator now checks tours.json and hi.json.

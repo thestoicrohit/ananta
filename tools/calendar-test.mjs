@@ -1,6 +1,7 @@
 // The Sacred Year against published dates:  node tools/calendar-test.mjs
 // Expected dates: Drik Panchang, Hindu calendar for New Delhi, 2025–2028 (read 2026-12-18).
-// Only festivals that page lists are here; the rest of festivals.json is not checked against a source.
+// Its Daśāvatāra, Navarātri, Vināyaka Caturthī and Vaikuṇṭha Caturdaśī pages fill in the rest.
+// Not checked against any source: shankara-jayanti, balarama-jayanti (kept here as Hal Ṣaṣṭhī).
 process.env.TZ = "Asia/Kolkata";
 import fs from "fs";
 const { sacredYear } = await import("../engine/js/sky.js");
@@ -19,6 +20,12 @@ const T = { // id: [2026, 2027, 2025, 2028] as month.day
   "vijayadashami": ["10.20", "10.9", "10.2", "9.27"], "sharad-purnima": ["10.25", "10.14", "10.6", "10.2"], "karva-chauth": ["10.29", "10.18", "10.10", "10.7"], "dhanteras": ["11.6", "10.27", "10.18", "10.15"],
   "naraka-chaturdashi": ["11.8", "10.28", "10.20", "10.17"], "diwali": ["11.8", "10.29", "10.20", "10.17"], "govardhan-puja": ["11.10", "10.30", "10.22", "10.18"], "bhai-dooj": ["11.11", "10.31", "10.23", "10.19"],
   "skanda-shashthi": ["11.15", "11.4", "10.27", "10.23"], "prabodhini": ["11.20", "11.10", "11.1", "10.28"], "kartika-purnima": ["11.24", "11.14", "11.5", "11.2"], "kalabhairava-jayanti": ["12.1", "11.20", "11.12", "11.9"],
+  // Drik Panchang's Daśāvatāra calendar and Annapūrṇā Jayantī pages
+  "matsya-jayanti": ["3.21", "4.9", "3.31", "3.28"], "kurma-jayanti": ["5.1", "5.19", "5.12", "5.8"], "kalki-jayanti": ["8.18", "8.7", "7.30", "7.26"],
+  "varaha-jayanti": ["9.13", "9.3", "8.25", "8.22"], "vamana-dvadashi": ["9.23", "9.12", "9.4", "8.31"], "annapurna-jayanti": ["12.23", "12.13", "12.4", "12.1"],
+  "navaratri-2": ["10.12", "10.1", "9.23", "9.20"], "navaratri-3": ["10.13", "10.2", "9.24", "9.21"], "navaratri-4": ["10.14", "10.3", "9.26", "9.22"], "navaratri-5": ["10.15", "10.4", "9.27", "9.23"], "navaratri-6": ["10.16", "10.5", "9.28", "9.24"], "navaratri-7": ["10.17", "10.6", "9.29", "9.25"],
+  "ganesh-jayanti": ["1.22", "2.10", "2.1", "1.30"],
+  "vaikuntha-chaturdashi": ["11.23", "11.12", "11.4", "10.31"], "lalita-jayanti": ["2.1", "2.20", "2.12", "2.10"], // Lalitā: that calendar's Māgha Pūrṇimā
   "gita-jayanti": ["12.20", "12.9", "12.1", "11.27"], "datta-jayanti": ["12.23", "12.13", "12.4", "12.1"],
 };
 // every Ekādaśī the page lists, first (smārta) day
