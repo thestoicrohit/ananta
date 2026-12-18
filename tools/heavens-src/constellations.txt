@@ -1,0 +1,93 @@
+# abbr|name|meaning|Hindi name|origin|season group|figure|story|Hindi story
+# Figures: paths split by ";". Greek letters: a alpha, b beta, g gamma, d delta, e epsilon, z zeta, h eta, q theta, i iota, k kappa,
+# l lambda, m mu, n nu, x xi, o omicron, p pi, r rho, s sigma, t tau, u upsilon, f phi, c chi, y psi, w omega; a number after the letter
+# is its superscript; a bare number is a Flamsteed number; "Con.a" borrows a star of another constellation.
+# Origin: P Ptolemy (2nd century), K Keyser and de Houtman (1590s), C Plancius, H Hevelius (1687), L Lacaille (1750s), V Vopel and Tycho (16th c.), S sailors (c. 1500)
+Cam|Camelopardalis|The Giraffe|जिराफ़|C|N|7 b a g|A shy giraffe of faint stars, set beside the pole by Petrus Plancius around 1612.|मंद तारों का जिराफ़, जिसे पेट्रस प्लान्सियस ने लगभग 1612 में ध्रुव के पास बनाया।
+Cas|Cassiopeia|The Seated Queen|शर्मिष्ठा|P|N|e d g a b|A bright W that circles the pole opposite the Seven Sages. Modern Hindi charts call her Śarmiṣṭhā, the princess of the Yayāti story.|चमकीला W, जो सप्तर्षि के सामने ध्रुव का चक्कर लगाता है। आधुनिक हिंदी मानचित्र इसे ययाति-कथा की राजकुमारी शर्मिष्ठा कहते हैं।
+Cep|Cepheus|The King|वृषपर्वा|P|N|a b i z a;b g i|A house-shaped king. His star Delta pulses like a clock, and such stars taught us to measure the distances of galaxies.|घर जैसी आकृति वाला राजा। इसका डेल्टा तारा घड़ी की तरह घटता-बढ़ता है; ऐसे तारों से आकाशगंगाओं की दूरी मापी गई।
+Dra|Draco|The Dragon|शिशुमार|P|N|l k a i q h z f d x g b n2 x|The dragon winds round the pole. Its star Thuban was the pole star about 2800 BCE.|अजगर ध्रुव के चारों ओर लिपटा है। लगभग 2800 ई.पू. इसका तारा थूबान ही ध्रुव तारा था।
+Lac|Lacerta|The Lizard|छिपकली|H|N|1 6 2 5 4 a b|A small zigzag between the Swan and Andromeda, named by Johannes Hevelius in 1687.|हंस और देवयानी के बीच छोटी टेढ़ी रेखा, जिसे 1687 में हेवेलियस ने नाम दिया।
+UMa|Ursa Major|The Great Bear|सप्तर्षि (बृहत् ऋक्ष)|P|N|h z e d a b g d;a 23 o;b u q i;g c y l m;c n x|Its seven brightest are the Big Dipper, in India the Seven Sages. The two end stars of the bowl point to the pole star.|इसके सात चमकीले तारे ही सप्तर्षि हैं। कटोरे के किनारे के दो तारे ध्रुव तारे की ओर संकेत करते हैं।
+UMi|Ursa Minor|The Little Bear|ध्रुवमत्स्य (लघु ऋक्ष)|P|N|a d e z b g h z|The whole sky turns about the tip of its tail: Polaris, known in India as Dhruva, the steadfast.|पूरा आकाश इसकी पूँछ के सिरे पर स्थित ध्रुव तारे के चारों ओर घूमता है।
+Ant|Antlia|The Air Pump|वाताकर्ष|L|P|e a i|A faint southern patch named by Lacaille after the laboratory air pump.|दक्षिण का मंद भाग, जिसे लाकाय ने प्रयोगशाला के वायु-पंप का नाम दिया।
+Boo|Boötes|The Herdsman|ग्वाला|P|P|a e d b g r a;a h;a z|A kite with orange Arcturus at its foot, the brightest star of the northern half of the sky. In India it is Svātī.|पतंग जैसी आकृति, जिसके नीचे नारंगी स्वाती तारा है, उत्तरी आकाश का सबसे चमकीला तारा।
+Cnc|Cancer|The Crab|कर्क|P|P|a d g i;d b|The faintest sign of the zodiac holds the Beehive, a swarm of stars. The nakṣatra Puṣya lies here.|राशिचक्र की सबसे मंद राशि, जिसमें मधुछत्ता नामक तारागुच्छ है। पुष्य नक्षत्र यहीं है।
+Com|Coma Berenices|Berenice's Hair|केश|V|P|a b g|The hair a queen of Egypt offered for her husband's safe return. Thousands of galaxies lie beyond it.|मिस्र की रानी के केश, जो उसने पति की कुशल वापसी के लिए अर्पित किए। इसके पार हज़ारों आकाशगंगाएँ हैं।
+Crt|Crater|The Cup|चषक|P|P|a b g d a;d e q;g z h|Apollo's cup, standing on the back of the water snake.|अपोलो का प्याला, जो जलसर्प की पीठ पर रखा है।
+Hya|Hydra|The Water Snake|वासुकी|P|P|d s h r e d;e z q i a u1 l m n x o b g p|The largest constellation of all, a snake trailing across a quarter of the sky. The nakṣatra Āśleṣā, ruled by the serpents, marks its head.|सबसे बड़ा तारामंडल, जो चौथाई आकाश में फैला सर्प है। सर्पों का नक्षत्र आश्लेषा इसके सिर पर है।
+Leo|Leo|The Lion|सिंह|P|P|a h g1 z m e;g1 d b q a;d q|A true lion shape: a sickle for the mane, and Regulus, the star of Maghā, for its heart.|सचमुच सिंह जैसी आकृति: अयाल का हँसिया और हृदय में मघा का तारा रेगुलस।
+LMi|Leo Minor|The Little Lion|लघु सिंह|H|P|46 b 21 10|A small cub that Hevelius placed above the great Lion.|छोटा शावक, जिसे हेवेलियस ने बड़े सिंह के ऊपर रखा।
+Vir|Virgo|The Maiden|कन्या|P|P|b h g q a i m;g d e;a z t 109;z d|The second largest constellation. Blue-white Spica in her hand is Citrā.|दूसरा सबसे बड़ा तारामंडल। उसके हाथ का नीला-सफ़ेद तारा ही चित्रा है।
+Aql|Aquila|The Eagle|गरुड़|P|S|g a b;a d z e;d l;d h q b|The eagle that bore thunderbolts for Zeus. Its bright Altair and two companions are Śravaṇa, the star of Viṣṇu.|ज़्यूस का वज्र ढोने वाला गरुड़। इसका चमकीला तारा और दो साथी विष्णु का नक्षत्र श्रवण हैं।
+CrB|Corona Borealis|The Northern Crown|उत्तर किरीट|P|S|q b a g d e i|A near-perfect half circle: the crown of Ariadne.|लगभग पूर्ण अर्धवृत्त: अरियाद्ने का मुकुट।
+Cyg|Cygnus|The Swan|हंस|P|S|a g h b1;g e z;g d i2 k|A swan flying down the Milky Way. Deneb, its tail, shines from well over a thousand light years away.|आकाशगंगा के साथ उड़ता हंस। इसकी पूँछ डेनेब हज़ार से अधिक प्रकाश-वर्ष दूर है।
+Del|Delphinus|The Dolphin|शिशुक (धनिष्ठा)|P|S|e b a g2 d b|A tiny leaping dolphin. Its four-star diamond is the nakṣatra Dhaniṣṭhā.|उछलती नन्ही डॉल्फ़िन। इसके चार तारों का हीरा ही धनिष्ठा नक्षत्र है।
+Equ|Equuleus|The Little Horse|अश्वक|P|S|a d g|The second smallest constellation, a foal's head beside Pegasus.|दूसरा सबसे छोटा तारामंडल, महाश्व के पास बछेड़े का सिर।
+Her|Hercules|Hercules|हरकुलीस|P|S|z h p e z;h s t f;z b g;e d a;p r q i|The kneeling hero. In his side glows M13, a ball of several hundred thousand stars.|घुटने टेके वीर। इसकी बगल में M13 है, कई लाख तारों का गोला।
+Lib|Libra|The Scales|तुला|P|S|s a2 b g u t;a2 g|The only sign of the zodiac that is not a living being. Viśākhā lies here.|राशिचक्र की एकमात्र राशि जो कोई जीव नहीं है। विशाखा यहीं है।
+Lyr|Lyra|The Lyre|वीणा|P|S|a e2 z1 a;z1 d2 g b z1|The lyre of Orpheus. Blazing Vega is Abhijit; it will be near the pole about 12,000 years from now.|ओर्फ़ियस की वीणा। इसका जगमगाता तारा अभिजित् लगभग 12,000 वर्ष बाद ध्रुव के निकट होगा।
+Oph|Ophiuchus|The Serpent Bearer|सर्पधारी|P|S|a b h z e d l k a;h x q;b g n|The healer who holds the serpent. The Sun passes through him every December, though he is not a sign of the zodiac.|सर्प थामे वैद्य। सूर्य हर दिसंबर इसमें से गुज़रता है, फिर भी यह राशि नहीं गिनी जाती।
+Sge|Sagitta|The Arrow|बाण|P|S|g d a;d b|A small, clear arrow in flight between the Eagle and the Swan.|गरुड़ और हंस के बीच उड़ता छोटा, स्पष्ट बाण।
+Sct|Scutum|The Shield|ढाल|H|S|b a g d b|The shield of the Polish king John Sobieski, set on a bright cloud of the Milky Way.|पोलैंड के राजा सोबिएस्की की ढाल, आकाशगंगा के चमकीले बादल पर।
+Ser|Serpens|The Serpent|सर्प|P|S|i k g b i;b d a e m;n x o z h q1|The only constellation in two pieces: head and tail lie on either side of the Serpent Bearer.|दो टुकड़ों वाला एकमात्र तारामंडल: सर्पधारी के एक ओर सिर, दूसरी ओर पूँछ।
+Vul|Vulpecula|The Fox|लोमड़ी|H|S|1 a 13|A faint fox that hides the Dumbbell nebula, the glowing shell of a dying star.|मंद लोमड़ी, जिसमें डंबेल नीहारिका छिपी है, एक मरते तारे का चमकता खोल।
+And|Andromeda|The Chained Princess|देवयानी|P|A|a d b g1;b m n|The nearest great galaxy, M31, lies here, 2.5 million light years off and just visible to the eye. Modern Hindi charts name her Devayānī.|सबसे निकट की बड़ी आकाशगंगा M31 यहीं है, 25 लाख प्रकाश-वर्ष दूर, आँख से दिखने की सीमा पर। आधुनिक हिंदी नाम देवयानी है।
+Aqr|Aquarius|The Water Bearer|कुम्भ|P|A|e m b a p z h;z g a;a q l f y1;l t2 d|He pours water from his jar toward the Southern Fish. Śatabhiṣaj, the hundred healers, lies here.|यह अपने घड़े से दक्षिण मीन की ओर जल उँड़ेलता है। शतभिषा नक्षत्र यहीं है।
+Ari|Aries|The Ram|मेष|P|A|41 a b g2|The zodiac starts with the Ram. Its horns are Aśvinī, the first nakṣatra.|राशिचक्र मेष से आरंभ होता है। इसके सींग ही पहला नक्षत्र अश्विनी हैं।
+Cap|Capricornus|The Sea Goat|मकर|P|A|a2 b y w z d g i q b|A goat with the tail of a fish in the West; in India the makara, the water beast that Gaṅgā rides.|पश्चिम में मछली की पूँछ वाला बकरा; भारत में मकर, गंगा का वाहन।
+Peg|Pegasus|The Winged Horse|महाश्व|P|A|a b And.a g a;b h;b m l i k;a z q e|The Great Square is his body. Its two sides are the nakṣatras Pūrva and Uttara Bhādrapadā.|विशाल वर्ग इसका शरीर है। इसकी दो भुजाएँ पूर्वा और उत्तरा भाद्रपदा नक्षत्र हैं।
+Psc|Pisces|The Fishes|मीन|P|A|g q i l k g;i w d e z m n x a o h r c f u t|Two fishes tied by a cord. The spring equinox point lies here today, and so does Revatī.|डोरी से बँधी दो मछलियाँ। आज वसंत विषुव का बिंदु यहीं है, और रेवती भी।
+Tri|Triangulum|The Triangle|त्रिकोण|P|A|a b g a|Three stars, and the third great galaxy of our neighbourhood, M33.|तीन तारे, और हमारे पड़ोस की तीसरी बड़ी आकाशगंगा M33।
+Aur|Auriga|The Charioteer|प्रजापति|P|W|a b q Tau.b i h e a|Golden Capella leads this ring of stars. The Sūrya Siddhānta names it Brahmahṛdaya, the heart of Brahmā.|सुनहरा तारा कैपेला इस घेरे का मुखिया है। सूर्यसिद्धांत इसे ब्रह्महृदय कहता है।
+CVn|Canes Venatici|The Hunting Dogs|मृगया श्वान|H|W|a2 b|Two hounds on a leash. Here the Whirlpool, M51, shows its spiral arms.|पट्टे में बँधे दो शिकारी कुत्ते। यहीं भँवर आकाशगंगा M51 है।
+CMa|Canis Major|The Great Dog|बृहत् श्वान|P|W|b a o2 d h;d e z;a i g|It holds Sirius, the brightest star of the night. In India it is Mṛgavyādha, the hunter of the deer.|इसमें रात का सबसे चमकीला तारा सीरियस है। भारत में यह मृगव्याध है, मृग का शिकारी।
+CMi|Canis Minor|The Little Dog|लघु श्वान|P|W|a b|Two stars make the dog. Bright Procyon rises shortly before Sirius.|दो तारों का कुत्ता। चमकीला प्रोसियन सीरियस से कुछ पहले उगता है।
+Cet|Cetus|The Sea Monster|तिमिंगल|P|W|a g d o z t b i h q z;g x2 m l a|Its star Mira fades from sight and returns every eleven months.|इसका तारा मीरा लगभग हर ग्यारह महीने में ओझल होकर लौटता है।
+Eri|Eridanus|The River|स्रोतस्विनी|P|W|l b w m n o1 g p d e z h t1 t3 t4 t5 t6 t8 t9 u1 u2 43 41 q1 i k f c a|A long river that flows from Orion's foot to Achernar in the far south.|लंबी नदी, जो कालपुरुष के चरण से सुदूर दक्षिण के तारे अख़रनार तक बहती है।
+Gem|Gemini|The Twins|मिथुन|P|W|a t e m h;e n;b u d z g;u i t;b k;d l x|Castor and Pollux stand side by side. In India they are Punarvasu.|कैस्टर और पोलक्स साथ-साथ खड़े हैं। भारत में ये पुनर्वसु हैं।
+Lep|Lepus|The Hare|शशक|P|W|e b a m e;a z h;b g d|The hare crouches at the hunter's feet.|ख़रगोश शिकारी के पैरों में दुबका है।
+Lyn|Lynx|The Lynx|विडाल|H|W|a 38 31 21 15 2|Hevelius said one needs the eyes of a lynx to see it.|हेवेलियस ने कहा था कि इसे देखने के लिए वनबिलाव जैसी आँखें चाहिए।
+Mon|Monoceros|The Unicorn|एकशृंगी|C|W|15 13 8 18 d b g;d z a|A faint unicorn in the winter Milky Way, with the Rosette nebula on its brow.|शीत आकाशगंगा में मंद एकशृंगी, जिसके माथे पर रोज़ेट नीहारिका है।
+Ori|Orion|The Hunter|कालपुरुष (मृग)|P|W|a l g;a g d b k z a;d e z;g p3;p3 p2 p1;p3 p4 p5 p6;a m n;m x|The grandest figure of the night. His belt points to Sirius; his head is Mṛgaśira and his red shoulder is Ārdrā.|रात की सबसे भव्य आकृति। इसकी कमरपेटी सीरियस की ओर संकेत करती है; सिर मृगशिरा और लाल कंधा आर्द्रा है।
+Per|Perseus|The Hero|ययाति|P|W|h g a d e x z o;a k b r|The hero holds the winking star Algol, dimmed every 2.87 days by a dark companion. The Perseid meteors fly from here.|वीर के हाथ में झपकता तारा अल्गोल है, जिसे हर 2.87 दिन में उसका साथी ढकता है। पर्सीड उल्काएँ यहीं से निकलती हैं।
+Tau|Taurus|The Bull|वृषभ|P|W|z a q1 g d1 e b;g l x o|The red eye is Aldebaran, Rohiṇī, whom the Moon loved best. On the shoulder ride the Pleiades, Kṛttikā.|लाल आँख रोहिणी है, चंद्र की सबसे प्रिय। कंधे पर कृत्तिका का तारागुच्छ है।
+Aps|Apus|The Bird of Paradise|खग|K|F|a d1 g b|A bird of paradise beside the southern pole.|दक्षिणी ध्रुव के पास स्वर्ग का पक्षी।
+Ara|Ara|The Altar|वेदी|P|F|z e1 a b g d h z|The altar on which the gods of Greece swore their oath, below the Scorpion's tail.|वृश्चिक की पूँछ के नीचे वह वेदी, जिस पर यूनानी देवों ने शपथ ली।
+Cae|Caelum|The Chisel|छेनी|L|F|g1 b a d|An engraver's chisel, one of the faintest constellations.|उत्कीर्णक की छेनी, सबसे मंद तारामंडलों में एक।
+Car|Carina|The Keel|नौतल|L|F|a b w q i e c|The keel of the ship Argo. Canopus, second brightest star of the night, is Agastya.|आर्गो जहाज़ का तल। रात का दूसरा सबसे चमकीला तारा कैनोपस ही अगस्त्य है।
+Cen|Centaurus|The Centaur|नरतुरंग|P|F|b e z g d p l;a e;z m n q;n h k|Alpha Centauri, its foot, belongs to the nearest star system to our Sun, 4.3 light years away.|इसका चरण अल्फ़ा सेंटॉरी सूर्य के सबसे निकट के तारा-तंत्र का है, 4.3 प्रकाश-वर्ष दूर।
+Cha|Chamaeleon|The Chameleon|गिरगिट|K|F|a g e b d2 g|A small chameleon next to the southern pole.|दक्षिणी ध्रुव के पास छोटा गिरगिट।
+Cir|Circinus|The Compasses|परकार|L|F|a b;a g|A draughtsman's compasses, beside Alpha Centauri.|अल्फ़ा सेंटॉरी के पास नक्शानवीस का परकार।
+Col|Columba|The Dove|कपोत|C|F|e a b g d;b h|The dove that flew from Noah's ark.|नूह की नौका से उड़ा कपोत।
+CrA|Corona Australis|The Southern Crown|दक्षिण किरीट|P|F|z d b a g e|A neat arc of stars at the Archer's feet.|धनुर्धर के चरणों में तारों का सुंदर चाप।
+Crv|Corvus|The Crow|काक (हस्त)|P|F|a e b d g e|Four stars in a lopsided square. In India they are the hand, Hasta.|टेढ़े चौकोर के चार तारे। भारत में यह हाथ है, हस्त नक्षत्र।
+Cru|Crux|The Southern Cross|त्रिशंकु|S|F|a g;b d|The smallest constellation. It is Triśaṅku, the king hung between heaven and earth.|सबसे छोटा तारामंडल। यह त्रिशंकु है, स्वर्ग और पृथ्वी के बीच लटका राजा।
+Dor|Dorado|The Dolphinfish|असिमीन|K|F|g a b d;a z b|The Large Magellanic Cloud, a small galaxy that keeps company with ours, lies here.|हमारी आकाशगंगा की छोटी साथी, बड़ा मैगेलैनिक बादल, यहीं है।
+For|Fornax|The Furnace|भट्ठी|L|F|a b n|A chemist's furnace. One of the deepest pictures ever taken of the universe looks through it.|रसायनज्ञ की भट्ठी। ब्रह्मांड का एक सबसे गहरा चित्र इसी दिशा में लिया गया।
+Gru|Grus|The Crane|सारस|K|F|g l d1 b e z;b a;b i q|A long-necked crane wading in the southern sky.|दक्षिणी आकाश में चलता लंबी गर्दन वाला सारस।
+Hor|Horologium|The Clock|घड़ी|L|F|a d;a i h z m b|Lacaille's pendulum clock.|लाकाय की लोलक घड़ी।
+Hyi|Hydrus|The Little Water Snake|जलसर्प|K|F|b g e d a|A small snake between the two Magellanic Clouds. It is not the same as Hydra.|दोनों मैगेलैनिक बादलों के बीच छोटा सर्प। यह वासुकी (Hydra) से अलग है।
+Ind|Indus|The Indian|सिंधु (भारतीय)|K|F|a q d;a h b|A figure drawn by Dutch sailors. Whether they meant a person of the Indies or of the Americas is not certain.|डच नाविकों की बनाई आकृति। यह पूर्वी द्वीपों का निवासी था या अमेरिका का, निश्चित नहीं।
+Lup|Lupus|The Wolf|वृक|P|F|z a b d g e k z;g h|The wolf beside the Centaur. In 1006 the brightest supernova on record flared here.|नरतुरंग के पास भेड़िया। सन् 1006 में इतिहास का सबसे चमकीला सुपरनोवा यहीं दिखा।
+Men|Mensa|The Table Mountain|मेज़ पर्वत|L|F|a g h b|Named after Table Mountain at the Cape, where Lacaille watched the southern stars. It is the faintest of the 88.|केप के टेबल पर्वत के नाम पर, जहाँ से लाकाय ने दक्षिणी तारे देखे। 88 में सबसे मंद।
+Mic|Microscopium|The Microscope|सूक्ष्मदर्शी|L|F|a g e q1|A microscope of faint stars, south of the Sea Goat.|मकर के दक्षिण में मंद तारों का सूक्ष्मदर्शी।
+Mus|Musca|The Fly|मक्षिका|K|F|l e a b d g a|A fly below the Southern Cross.|त्रिशंकु के नीचे मक्खी।
+Nor|Norma|The Set Square|गुनिया|L|F|g2 e h d g2|A carpenter's square in the thick of the Milky Way.|आकाशगंगा के घने भाग में बढ़ई की गुनिया।
+Oct|Octans|The Octant|अष्टक|L|F|n b d n|The south pole of the sky lies here, marked by no bright star.|आकाश का दक्षिणी ध्रुव यहीं है, पर कोई चमकीला तारा उसे नहीं दर्शाता।
+Pav|Pavo|The Peacock|मयूर|K|F|a b d p h;a g b e z p|A peacock spreading its tail in the south. Its brightest star is simply called Peacock.|दक्षिण में पंख फैलाए मोर। इसके सबसे चमकीले तारे का नाम ही 'पीकॉक' है।
+Phe|Phoenix|The Phoenix|अमरपक्षी|K|F|e a b g d z b|The bird that is born again from its own ashes.|अपनी ही राख से फिर जन्म लेने वाला पक्षी।
+Pic|Pictor|The Painter's Easel|चित्रफलक|L|F|a g b|Around its star Beta, astronomers photographed a disc where planets are born.|इसके बीटा तारे के चारों ओर खगोलविदों ने ग्रह बनाने वाली चकती का चित्र लिया।
+PsA|Piscis Austrinus|The Southern Fish|दक्षिण मीन|P|F|a d g b m e a;m q i|Lonely Fomalhaut, the fish's mouth, drinks the water poured by Aquarius.|मछली का मुख, अकेला तारा फ़ोमलहॉट, कुम्भ का गिराया जल पीता है।
+Pup|Puppis|The Stern|पोतपृष्ठ|L|F|z r x p n t s z|The stern of the ship Argo, rich in star clusters.|आर्गो जहाज़ का पिछला भाग, तारागुच्छों से भरा।
+Pyx|Pyxis|The Compass|दिक्सूचक|L|F|b a g|The ship's compass, set by Lacaille beside Argo.|जहाज़ का दिक्सूचक, जिसे लाकाय ने आर्गो के पास रखा।
+Ret|Reticulum|The Reticle|जालिका|L|F|a b g d e a|The cross-hairs in the eyepiece with which Lacaille measured the stars.|दूरबीन की वह जालिका, जिससे लाकाय ने तारे मापे।
+Sgr|Sagittarius|The Archer|धनु|P|F|d g2 e z t s f l d e;z f;f d;l m1|The centre of our Milky Way lies behind this teapot of stars. Pūrva and Uttara Aṣāḍhā are here.|तारों की इस चायदानी के पीछे हमारी आकाशगंगा का केंद्र है। पूर्वाषाढ़ा और उत्तराषाढ़ा यहीं हैं।
+Sco|Scorpius|The Scorpion|वृश्चिक|P|F|b1 d p;d s a t e m1 z2 h q i1 k l u|Red Antares is its heart, Jyeṣṭhā. Anurādhā is the head and Mūla the sting.|इसका लाल हृदय ज्येष्ठा है, सिर अनुराधा और डंक मूल।
+Scl|Sculptor|The Sculptor|शिल्पकार|L|F|a i d g b|The south pole of our galaxy lies here, so we look straight out into deep space.|हमारी आकाशगंगा का दक्षिणी ध्रुव यहीं है, इसलिए दृष्टि सीधे गहरे अंतरिक्ष में जाती है।
+Sex|Sextans|The Sextant|षष्ठक|H|F|g a b d|The instrument with which Hevelius measured star places by eye.|वह यंत्र, जिससे हेवेलियस ने आँख से तारों के स्थान मापे।
+Tel|Telescopium|The Telescope|दूरबीन|L|F|z a e|Lacaille's tribute to the long telescopes of his day.|अपने समय की लंबी दूरबीनों को लाकाय की भेंट।
+TrA|Triangulum Australe|The Southern Triangle|दक्षिण त्रिकोण|K|F|a b g a|Brighter and neater than its northern namesake.|अपने उत्तरी नामराशि से अधिक चमकीला और सुडौल।
+Tuc|Tucana|The Toucan|टूकेन|K|F|d a g b1 z e g|The Small Magellanic Cloud and the great globular cluster 47 Tucanae lie here.|छोटा मैगेलैनिक बादल और विशाल तारागुच्छ 47 टूकेनी यहीं हैं।
+Vel|Vela|The Sails|पाल|L|F|g2 l y m f k d g2|The sails of Argo. Two of its stars, with two of the Keel, make the False Cross.|आर्गो के पाल। इसके दो तारे नौतल के दो तारों के साथ 'छद्म त्रिशंकु' बनाते हैं।
+Vol|Volans|The Flying Fish|उड़नमीन|K|F|a b e z g d e a|A flying fish leaping beside the ship.|जहाज़ के पास उछलती उड़न मछली।

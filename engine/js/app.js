@@ -24,6 +24,7 @@ import { Gallery } from "./gallery.js";
 import { SacredYear, daysUntil, whenWords } from "./year.js";
 import { SkyView } from "./skyview.js";
 import { WorldsView } from "./worlds.js";
+import { HeavensView } from "./heavens.js";
 import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -60,6 +61,7 @@ async function boot() {
   let atlas = null; // the Sacred Atlas
   let gallery = null; // the Gallery — every cited artwork on one wall
   let skyview = null; // the Living Sky — the real sky, now
+  let heavens = null; // the Book of Stars
   let worlds = null;  // the Fourteen Worlds, in depth
   let year = null;    // the Sacred Year — festivals on their true days
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
@@ -164,7 +166,7 @@ async function boot() {
     ownHash = target;
     // moving about inside one full view, or obeying an address just given, adds nothing to the Back button:
     // Back leaves the view in one press
-    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky|worlds)$/.test(k) ? k : null; };
+    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky|worlds|stars)$/.test(k) ? k : null; };
     if (applying || (view(target) && view(target) === view(location.hash))) history.replaceState(history.state, "", target);
     else location.hash = target;
   }
@@ -184,6 +186,9 @@ async function boot() {
     const worldsHash = p && (p.kind === "worlds" || (p.kind === "n" && p.val === "worlds"));
     if (worlds?.isOpen() && !worldsHash) worlds.close();
     if (worldsHash && worlds) { ui.close(); worlds.open(p.kind === "worlds" ? p.val : null); return; }
+    const starHash = p && (p.kind === "stars" || (p.kind === "n" && p.val === "stars"));
+    if (heavens?.isOpen() && !starHash) heavens.close();
+    if (starHash && heavens) { ui.close(); heavens.open(p.kind === "stars" ? p.val : null); return; }
     const yearHash = p && (p.kind === "year" || (p.kind === "n" && p.val === "year"));
     if (year?.isOpen() && !yearHash) year.close();
     if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else if (p.kind === "year" && /^today(\/|$)/.test(p.val)) year.openToday(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
@@ -371,12 +376,38 @@ async function boot() {
     const wo = worlds.open.bind(worlds); worlds.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); year?.close(); skyview.close(); return wo(...a); };
     const so = skyview.open.bind(skyview); skyview.open = (...a) => { worlds.close(); return so(...a); };
     // beside the tower on the map: the way in
-    const door = document.createElement("button"); door.className = "worlds-door"; door.textContent = "❁ Step inside the worlds"; door.onclick = () => worlds.open(); document.body.appendChild(door);
-    const show = () => door.classList.toggle("on", engine.mode === "cosmos" && !engine.root && !engine.lens && engine.nearUniverse?.() === "cosmos"); setInterval(show, 300);
+    const door = document.createElement("button"); door.className = "worlds-door"; door.textContent = "❁ Scroll through all the worlds ↓"; door.onclick = () => worlds.open(); document.body.appendChild(door);
+    engine.handlers.onWorlds = () => worlds.open();
+    let shown = false; // it floats just above the name of the universe, and moves with it
+    const follow = () => { if (!shown) return; const p = engine.worldsDoor(), top = (engine.insetsFn?.().top || 60) + 4; door.style.transform = `translate(${Math.round(p.x)}px, ${Math.round(Math.max(p.y - 40, top))}px) translateX(-50%)`; requestAnimationFrame(follow); };
+    const show = () => { const on = engine.mode === "cosmos" && !engine.root && !engine.lens && !document.hidden && engine.nearUniverse?.() === "cosmos"; if (on !== shown) { shown = on; door.classList.toggle("on", on); follow(); } }; setInterval(show, 200);
     window.addEventListener("keydown", (e) => {
       const tag = e.target?.tagName || "";
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
       if ((e.key === "w" || e.key === "W") && !document.body.classList.contains("gal-open") && !year?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) worlds.open();
+    });
+  }
+  // ---------- The Book of Stars: the sky behind the map ----------
+  engine.firm.isHindi = () => engine.script === "deva";
+  heavens = new HeavensView(engine.firm, {
+    onOpenBeing: (id) => engine.locate(id), setHash: (f) => setHash(f), toSky: (id) => skyview.open(id),
+    nameOf: (id) => { const n = graph.get(id); return !n ? id : engine.script === "deva" ? devaName(n) : n.name; },
+    onClose: () => { if (/^#\/stars/.test(location.hash)) setHash(cardHash()); },
+  });
+  {
+    const ho = heavens.open.bind(heavens); heavens.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); year?.close(); skyview.close(); worlds.close(); engine.paused ||= engine._byStars = true; return ho(...a); };
+    const hc = heavens.close.bind(heavens); heavens.close = () => { if (engine._byStars) { engine.paused = engine._byStars = false; } return hc(); };
+    for (const v of [skyview, worlds]) { const o = v.open.bind(v); v.open = (...a) => { heavens.close(); return o(...a); }; }
+    engine.handlers.onStar = (id) => { const v = engine.sky.v; heavens.open(id, { ...v }); };
+    (window.requestIdleCallback || ((f) => setTimeout(f, 900)))(() => engine.firm.load().catch(() => {}), { timeout: 2500 }); // until then the map keeps its painted stars
+    const b = document.createElement("button"); b.className = "tool tool-stars"; b.innerHTML = `<span class="tool-ico">✶</span><span class="tool-label">Stars</span>`;
+    b.dataset.tip = "The Book of Stars — all 88 constellations, comets, meteor showers and nebulae (K)"; b.setAttribute("aria-label", "Open the Book of Stars — all 88 constellations, comets and meteor showers"); b.onclick = () => heavens.open(null, engine.sky.v && { ...engine.sky.v });
+    utility.querySelector(".tool-sky")?.after(b);
+    const back = document.createElement("button"); back.className = "adrift"; back.textContent = "⌂ Back to the universes"; back.onclick = () => engine.home(); document.body.appendChild(back);
+    setInterval(() => back.classList.toggle("on", engine.mode === "cosmos" && !engine.root && !engine.paused && !!engine.adrift?.()), 400);
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || ""; if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "k" || e.key === "K") && !document.body.classList.contains("gal-open") && !year?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) b.onclick();
     });
   }
   // ---------- The Sacred Year ----------
@@ -802,6 +833,7 @@ async function boot() {
       else if (a.type === "open") navigate(a.id);
       else if (a.type === "sky") skyview.open(a.id);
       else if (a.type === "worlds") worlds.open(a.id);
+      else if (a.type === "stars") heavens.open(a.id);
       else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else if (/^today(\/|$)/.test(a.id || "")) year.openToday(a.id.split("/")[1]); else year.open(a.id); }
     }
 
@@ -918,11 +950,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18h";
+  const WN_VER = "2026-12-18i";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["✶", "The Book of Stars", "The stars behind the map are now the real ones: all 88 constellations, every star the eye can see, comets where they stand today, and the next meteor shower.", () => heavens.open()],
       ["❁", "The Fourteen Worlds", "The whole egg of Brahmā in a place of its own. Climb from Viṣṇu to Satya, walk the seven islands, ride the planets.", () => worlds.open()],
       ["🙏", "The universe of saints", "Over 230 sages and saints from all four ages, set out as a lotus: the older ages at its heart, our own age in eight petals.", () => engine._flyToGalaxy("saints")],
       ["☾", "The Living Sky", "The real stars and planets above you now: the Moon, the Seven Sages, Dhruva. Tap one for its story, or hold up your phone and turn.", () => skyview.open()],
@@ -978,7 +1011,7 @@ async function boot() {
     setTimeout(() => { box.classList.remove("on"); setTimeout(() => box.remove(), 600); }, 14000);
   };
   setTimeout(() => festGreet(), 6000);
-  window.__sky = skyview; window.__worlds = worlds; window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
+  window.__sky = skyview; window.__worlds = worlds; window.__stars = heavens; window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
 }
 
 function ael(tag, cls, text) {

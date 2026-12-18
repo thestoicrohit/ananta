@@ -117,7 +117,8 @@ export class WorldsView {
     if (gone > 0 && gone < 400) { this.pace = lerp(this.pace || 16, gone, 0.04); if (this.pace > 34 && this.q > 0.8) { this.q = 0.75; this.pace = 16; this._size(); } } // a slow device draws fewer pixels and keeps its smoothness
     if (!this.calm) this.clock += dt;
     const c = this.cam, g = this.goal;
-    if (this.fly) {
+    if (this.sc != null) this._glide(now, dt);
+    else if (this.fly) {
       const f = this.fly, k = smooth(clamp((now - f.t0) / f.dur, 0, 1)), hop = Math.sin(Math.PI * k) * f.hop;
       for (const q of ["yaw", "pitch", "y"]) c[q] = lerp(f.from[q], g[q], k); c.dist = lerp(f.from.dist, g.dist, k) + hop;
       if (k >= 1) this.fly = null;
@@ -308,7 +309,7 @@ export class WorldsView {
 
   // ---- travelling ----
   _to(g, ms = 1700) {
-    const c = this.cam; this.goal = { ...c, ...g }; this.zoomTo = this.goal.dist; this.vel = 0;
+    const c = this.cam; this.sc = null; this.goal = { ...c, ...g }; this.zoomTo = this.goal.dist; this.vel = 0;
     if (this.calm) { Object.assign(c, this.goal); this.fly = null; return; }
     this.fly = { t0: performance.now(), dur: ms, from: { ...c }, hop: Math.min(5, Math.abs(g.y - c.y) * 0.35) };
   }
@@ -316,9 +317,25 @@ export class WorldsView {
     if (i < 0) { this.home(); return; }
     if (!keep) this.stopTour();
     i = clamp(i, 0, STOPS.length - 1); const s = STOPS[i]; this.at = i; this.sel = null;
-    this._to({ y: s.y + (s.kind === "city" ? 0.2 : s.kind === "serpent" ? 0.5 : 0.15), pitch: s.cam[0], dist: s.cam[1] * (this.W < 700 ? 1.28 : 1), yaw: this.cam.yaw + 0.5 }, keep ? 2400 : 1700);
-    this._card(s.id, s); this._ladder(); this.setHash?.("worlds/" + s.id);
+    this._to({ ...this._before(i), yaw: this.cam.yaw + 0.5 }, keep ? 2400 : 1700);
+    this.hinted(); this._card(s.id, s); this._ladder(); this.setHash?.("worlds/" + s.id);
   }
+  _before(i) { if (i < 0) { const w = this._wide(); return { y: w.y, pitch: w.pitch, dist: w.dist }; } const s = STOPS[i]; return { y: s.y + (s.kind === "city" ? 0.2 : s.kind === "serpent" ? 0.5 : 0.15), pitch: s.cam[0], dist: s.cam[1] * (this.W < 700 ? 1.28 : 1) }; }
+  // scrolling: one unbroken journey, from the whole egg (−1) down through every world to Mahā-Viṣṇu
+  scroll(d) {
+    const now = performance.now(), c = this.cam;
+    if (this.sc == null) { this.stopTour(); this.sel = null; this.fly = null; this.vel = 0; this.sc = this.scTo = this.at; const g = this._before(this.at); this.off = { y: c.y - g.y, pitch: c.pitch - g.pitch, dist: c.dist - g.dist }; this.hinted(); }
+    this.scTo = clamp(clamp(this.scTo + d, this.sc - 2.2, this.sc + 2.2), -1, STOPS.length - 1); this.scAt = now;
+  }
+  _glide(now, dt) {
+    if (now - this.scAt > 190 && !this.held) this.scTo = Math.round(this.scTo); // let go, and it settles on the nearest world
+    const was = this.sc, c = this.cam; this.sc = this.calm ? this.scTo : lerp(this.sc, this.scTo, 1 - Math.exp(-dt / 190)); if (Math.abs(this.sc - this.scTo) < 0.003) this.sc = this.scTo;
+    const i = Math.min(Math.floor(this.sc), STOPS.length - 2), f = smooth(this.sc - i), a = this._before(i), b = this._before(i + 1), e = Math.exp(-dt / 260); for (const q of ["y", "pitch", "dist"]) { this.off[q] *= e; c[q] = lerp(a[q], b[q], f) + this.off[q]; }
+    c.yaw += (this.sc - was) * 0.3; const at = Math.round(this.sc);
+    if (at !== this.at) { this.at = at; this._ladder(); if (at < 0) this._shut(); else this._card(STOPS[at].id, STOPS[at]); }
+    if (this.sc === this.scTo && now - this.scAt > 260 && Math.abs(this.off.dist) < 0.02) { this.sc = null; this.goal = { ...c }; this.zoomTo = c.dist; this.setHash?.(this.at < 0 ? "worlds" : "worlds/" + STOPS[this.at].id); }
+  }
+  hinted() { this.hint?.classList.remove("on"); }
   home() { this.stopTour(); this.at = -1; this.sel = null; this._shut(); this._to({ ...this._wide(), yaw: this.cam.yaw + 0.4 }, 1800); this._ladder(); this.setHash?.("worlds"); }
   _wide() { const F = Math.min(this.H * 1.25, this.W * 1.5); return { ...HOME, dist: Math.max(34 * F / Math.max(200, this.H - (this.W < 700 ? 180 : 150)), 17 * F / (this.W * 0.9)), y: this.W < 700 ? -1 : 0 }; }
   pick(id) { // a graha, a star, an island or a world
@@ -365,13 +382,14 @@ export class WorldsView {
     const head = h("header", "lsk-head"), tt = h("div", "lsk-tt"); this.titleEl = h("h2", "gal-title"); this.sub = h("p", "lsk-clock"); tt.append(this.titleEl, this.sub);
     const x = h("button", "gal-x", "✕"); x.setAttribute("aria-label", "Close the worlds (Esc)"); x.onclick = () => this.close(); head.append(tt, x);
     this.rail = h("nav", "lwd-rail"); this.card = h("section", "lsk-card"); this.card.setAttribute("aria-live", "polite"); this.foot = h("footer", "lwd-foot");
-    root.append(this.cv, head, this.rail, this.card, this.foot); document.body.appendChild(root);
+    this.hint = h("p", "lwd-hint"); root.append(this.cv, head, this.rail, this.card, this.hint, this.foot); document.body.appendChild(root);
     this.glows = new Map(); this.dust = Array.from({ length: 240 }, (_, i) => [rand(i), rand(i + 500), 0.12 + 0.5 * rand(i + 900) ** 3, 0.4 + rand(i + 70), rand(i + 33) > 0.9 ? 1.8 : 1]);
     this._hands(); new ResizeObserver(() => { if (this.isOpen()) { this._size(); if (this.at < 0 && !this.fly) Object.assign(this.cam, this._wide(), { yaw: this.cam.yaw }); } }).observe(root);
   }
   _words() { // everything written, in the language now chosen
     const T = this.t.bind(this); this.titleEl.textContent = T("The Fourteen Worlds", "चौदह लोक");
     this.sub.textContent = T("The egg of Brahmā, as the Purāṇas describe it", "पुराणों में वर्णित ब्रह्मांड"); this.rail.setAttribute("aria-label", T("The ladder of worlds", "लोकों की सीढ़ी"));
+    this.hint.textContent = matchMedia("(pointer: coarse)").matches ? T("Swipe up to pass through the worlds ↓", "लोकों से होकर जाने के लिए ऊपर स्वाइप करें ↓") : T("Scroll to pass through the worlds ↓", "लोकों से होकर जाने के लिए स्क्रॉल करें ↓");
     this.rail.replaceChildren(); this.rungs = STOPS.map((s, i) => {
       if (i === 7 || i === 14) this.rail.appendChild(h("i", "lwd-gap"));
       const b = h("button", "lwd-rung"); b.style.setProperty("--c", s.c); b.append(h("i"), h("span", null, this.name(s.id))); b.setAttribute("aria-label", this.name(s.id)); b.onclick = () => this.go(i); this.rail.appendChild(b); return b;
@@ -390,21 +408,25 @@ export class WorldsView {
   _hands() {
     const cv = this.cv, pts = new Map(); let moved = 0, gap = 0, last = 0, swipe = 0;
     const apart = () => { const [a, b] = [...pts.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]); };
-    const step = (d) => { if (this.at < 0) this.go(6); else if (STOPS[this.at + d]) this.go(this.at + d); };
+    const step = (d) => { const i = this.at + d; if (i < -1 || i >= STOPS.length || i === this.at) return; this.hinted(); i < 0 ? this.home() : this.go(i); };
     cv.addEventListener("pointerdown", (e) => { try { cv.setPointerCapture(e.pointerId); } catch {} pts.set(e.pointerId, [e.clientX, e.clientY]); if (pts.size === 1) { moved = 0; swipe = 0; } else gap = apart(); this.drag = true; this.vel = 0; last = e.timeStamp; });
     cv.addEventListener("pointermove", (e) => {
       const p = pts.get(e.pointerId); if (!p) { cv.style.cursor = this._hit(e) != null ? "pointer" : "grab"; return; }
       const dx = e.clientX - p[0], dy = e.clientY - p[1]; pts.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.abs(dx) + Math.abs(dy); if (moved < 6) return;
-      if (this.tour) this.stopTour(); if (this.fly) { this.fly = null; this.zoomTo = this.cam.dist; }
+      if (this.tour) this.stopTour();
+      if (e.pointerType === "touch" && pts.size === 1) { // one finger up or down passes through the worlds, sideways turns them
+        swipe ||= Math.abs(dy) > Math.abs(dx) * 1.15 ? 1 : 2; if (swipe === 1) { this.held = true; this.scroll(-dy / 190); return; }
+      }
+      if (this.fly || this.sc != null) { this.fly = this.sc = null; this.zoomTo = this.cam.dist; }
       if (pts.size === 2) { const g = apart(); if (gap && g) this.zoomTo = this.cam.dist = clamp(this.cam.dist * gap / g, 4.5, 70); gap = g; return; }
       const dt = Math.max(8, e.timeStamp - last); last = e.timeStamp; this.cam.yaw += -dx * 0.0055; this.vel = -dx * 0.0055 / dt; this.cam.pitch = clamp(this.cam.pitch + dy * 0.004, 0.05, 1.35);
     });
-    const up = (e) => { if (!pts.delete(e.pointerId)) return; gap = 0; if (pts.size) return; this.drag = false; if (e.timeStamp - last > 80 || this.calm) this.vel = 0; if (moved < 8 && e.type === "pointerup") { const id = this._hit(e); if (id != null) this.pick(id); } };
+    const up = (e) => { if (!pts.delete(e.pointerId)) return; gap = 0; if (pts.size) return; this.drag = this.held = false; if (e.timeStamp - last > 80 || this.calm) this.vel = 0; if (moved < 8 && e.type === "pointerup") { const id = this._hit(e); if (id != null) this.pick(id); } };
     cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
-    let wheel = 0, rest = 0; // the wheel climbs the ladder, one world at a time; with Ctrl, or a pinch on a trackpad, it draws closer
+    // the wheel passes through the worlds; with Ctrl, or a pinch on a trackpad, it draws closer
     cv.addEventListener("wheel", (e) => {
-      e.preventDefault(); if (e.ctrlKey) { this.fly = null; this.zoomTo = clamp((this.zoomTo ?? this.cam.dist) * Math.exp(e.deltaY * 0.006), 4.5, 70); return; }
-      const now = performance.now(); if (now < rest) return; if (now - this._wh > 300) wheel = 0; this._wh = now; wheel += e.deltaY; if (Math.abs(wheel) > 60) { step(wheel > 0 ? 1 : -1); wheel = 0; rest = now + 650; }
+      e.preventDefault(); if (e.ctrlKey) { this.fly = this.sc = null; this.zoomTo = clamp((this.zoomTo ?? this.cam.dist) * Math.exp(e.deltaY * 0.006), 4.5, 70); return; }
+      this.scroll((e.deltaY * (e.deltaMode === 1 ? 16 : 1)) / 300);
     }, { passive: false });
     this._step = step;
   }
@@ -420,7 +442,7 @@ export class WorldsView {
       this.prevFocus = document.activeElement; document.body.classList.add("gal-open", "worlds-open"); this.root.classList.add("open"); this._shut(); this._size(); this.clock ||= 40000;
       this.at = -1; this.sel = null; const w = this._wide(); this.cam = { ...w, dist: this.calm ? w.dist : w.dist * 1.5, yaw: 0.1 }; this._to(w, 2200); this._ladder();
       window.addEventListener("keydown", this._key, true); this.last = 0; cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(this._frame); this.tourBtn.focus({ preventScroll: true });
-      if (!id) this.setHash?.("worlds");
+      this.hint.classList.toggle("on", !id); if (!id) this.setHash?.("worlds");
     }
     if (id && IDS.has(id)) this.pick(id);
   }

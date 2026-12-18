@@ -19,7 +19,7 @@ const EL = {
   shani: [9.53667594, 0.05386179, 2.48599187, 49.95424423, 92.59887831, 113.66242448, -0.0012506, -0.00050991, 0.00193609, 1222.49362201, -0.41897216, -0.28867794],
 };
 // heliocentric place, ecliptic of J2000
-function helio(id, T) {
+export function helio(id, T) {
   const k = EL[id], v = [0, 1, 2, 3, 4, 5].map((i) => k[i] + k[i + 6] * T);
   const [a, e, I, L, peri, node] = v, M = norm(L - peri) * RAD, w = peri - node;
   let E = M + e * Math.sin(M);

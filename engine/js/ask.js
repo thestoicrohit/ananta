@@ -133,6 +133,11 @@ export class AskEngine {
       const a = { label: "❁ Open the Fourteen Worlds", type: "worlds" };
       return { question: raw, kind: "worlds", subject: null, headline: "The fourteen worlds", lead: "Seven worlds rise from the earth to Satya, and seven lie below it. The view shows them in order, with the distances the Viṣṇu Purāṇa gives.", lines: [], path: [], actions: [a], autoAction: a, follow: ["Who rules Sutala?", "What is Mount Meru?", "Where is Jupiter in the sky?"] };
     }
+    if (/\bconstellations?\b|\bmeteors?\b|\bshooting stars?\b|\bcomets?\b|\bnebulae?\b|\bbook of stars\b|\bzodiac (signs|stars)\b/.test(q) && !/nak[sṣ]h?atra/.test(q)) {
+      const named = /\b(orion|leo|taurus|gemini|virgo|scorpius|perseids|geminids|leonids|quadrantids|orionids|lyrids|ursids)\b/.exec(q)?.[1], id = { orion: "ori", taurus: "tau", gemini: "gem", virgo: "vir", scorpius: "sco" }[named] || named || (/halley/.test(q) ? "1p-halley" : /hale.?bopp/.test(q) ? "c-1995-o1" : undefined);
+      const a = { label: "✶ Open the Book of Stars", type: "stars", id };
+      return { question: raw, kind: "stars", subject: null, headline: "The Book of Stars", lead: "The sky has 88 official constellations. The Book of Stars shows them all from real star positions, with 627 comets and their orbits, the nebulae, and the date of the next meteor shower.", lines: [], path: [], actions: [a], autoAction: a, follow: ["Where is Jupiter in the sky?", "Show me the fourteen worlds", "Who are the Seven Sages?"] };
+    }
     const up = this._inSky(q, fq); if (up) { up.question = raw; return up; }
     const { ids, covered, padded } = this.entities(fq);
     let ents = ids;

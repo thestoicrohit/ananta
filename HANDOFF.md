@@ -1,5 +1,19 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **The Book of Stars · scroll through the worlds (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
+> - **The stars behind the map are real.** `engine/js/heavens.js`: `Firmament` (one painter), `MapSky` (behind the universes), `HeavensView`
+>   (key **K**, `#/stars[/<id>]`, toolbar Stars, Ask). Far out: about 24 great figures; closer: all 88, names, showers, famous comets, nebulae,
+>   then all 627 comets and stars to magnitude 6.5. The sky follows the map's camera more slowly (power 0.45). Frame about 7 ms with it.
+> - **`engine/js/skymap.js`**: Peirce quincuncial projection. The whole sky is one square that repeats for ever without seams (neighbours turned 180°).
+> - **`data/heavens.json`** is built by `tools/heavens-src/build.py <raw folder>` from the Yale catalogue, NGC 2000.0 and JPL comet orbits.
+>   `node tools/heavens-test.mjs` checks comet places against JPL Horizons (worst 0.47°), shapes, seams. Comets not in that check are approximate,
+>   since the orbits are not corrected for the planets' pull. Lost comets (D/) are listed but not drawn. Shower rates for five chief showers are the user's figures.
+> - Things to do: Find it (game), Walk the zodiac, Play the shower, next peak with the Moon's light, "found" ticks (localStorage `ananta.stars`), comet orbit drawings.
+> - Inside a universe the sky is softened and its names are hidden (`keep`). "Back to the universes" shows when none is in view.
+> - **Worlds**: the way in now floats over the universe's own name (`worldsDoor()`); tapping the framed tower opens it too. In the view, wheel or
+>   swipe passes continuously from the whole egg to Mahā-Viṣṇu (`scroll`, `_glide`); Ctrl+wheel or pinch zooms; sideways drag turns.
+> - `sw.js` v28, What's New 2026-12-18i. Not tried on a real phone.
+
 > **The Worlds apart · Saints & Sages (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
 > - **Eleven universes** (the user asked for this one): new `saints` = "Saints & Sages" (238, sun Vyāsa). `brahma` is now "Creation & the Devas",
 >   `cosmos` is "The Fourteen Worlds" (lokas, grahas, nakṣatras, islands only). Now **1,180 topics, 2,642 links**; 764 own pictures, the rest borrowed and labelled.

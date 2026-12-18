@@ -9,6 +9,7 @@
 // mandala revolves slowly around the source. Network & Timeline are alternate layouts.
 
 import { starSprite, orbSprite, STAR_REACH, galaxySprite, BEND, along, thread, threadOfLight, DeepSky, flightPath, easeFlight } from "./look.js";
+import { Firmament, MapSky } from "./heavens.js";
 import { FIGURES, DRAW, TOWER_VIEW } from "./figures.js";
 
 const TYPE_COLOR = {
@@ -143,7 +144,7 @@ export class ViewEngine {
     this.festFn = null;    // (id) => bool — a festival of this being is near: a soft lamp-glow
     this._labelBoxes = []; // screen-space label rects from the last frame (names are tappable too)
     this.dpr = clamp(window.devicePixelRatio || 1, 1, 2); // beyond 2 the eye gains nothing and the device pays for it
-    this.sky = new DeepSky();
+    this.firm = new Firmament(); this.sky = new MapSky(this.firm, new DeepSky()); // the true stars, once their book has arrived
     this._names = new Map(); // how far each name has faded in
 
     this.cam = { x: 0, y: 0, scale: START_SCALE };
@@ -962,9 +963,9 @@ export class ViewEngine {
   // glide the camera to frame a whole universe
   _flyToGalaxy(dom, quiet) {
     const c = this.islandCenter.get(dom); if (!c) return;
-    const r = FIGURES[dom] ? FIGURES[dom].core + (dom === "saints" ? 260 : 115) : (this.islandMaxR.get(dom) || 300) + 140;
-    const v = this._freeSky(), s = clamp(Math.min(v.w, v.h) / (2 * r), 0.08, 2.0);
-    this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - v.dy / s; this.camTarget.scale = s;
+    const r = FIGURES[dom] ? FIGURES[dom].core + (dom === "saints" ? 260 : dom === "cosmos" ? 60 : 115) : (this.islandMaxR.get(dom) || 300) + 140;
+    const v = this._freeSky(), up = dom === "cosmos" ? 84 : 0, s = clamp(Math.min(v.w, v.h - up) / (2 * r), 0.08, 2.0); // the Worlds leave room above for their name and the way in
+    this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - (v.dy + up / 2) / s; this.camTarget.scale = s;
     this._zoomLock = performance.now() + 450;
     if (!quiet && this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
   }
@@ -972,6 +973,18 @@ export class ViewEngine {
   // the universe that fills the view, if you have come close to one
   nearUniverse() {
     const dom = this._galaxyAt(this.cam.x, this.cam.y); return dom && (this.islandMaxR.get(dom) || 0) * this.cam.scale > 170 ? dom : null;
+  }
+
+  // where the Worlds' name stands on the screen, for the way in that floats above it
+  worldsDoor() {
+    const c = this.islandCenter?.get("cosmos"), R = (this.islandMaxR.get("cosmos") || 0) * this.cam.scale; if (!c) return null;
+    const n = this.cam.scale < 0.7 && this._worldsName; if (n) return { x: n.x, y: n.y - n.h - 8 }; // just over the name
+    return { x: (c.x - this.cam.x) * this.cam.scale + this.canvas.clientWidth / 2, y: (c.y - this.cam.y) * this.cam.scale + this.canvas.clientHeight / 2 - R * 1.06 - 8 };
+  }
+  // true when no universe is anywhere in view
+  adrift() {
+    if (!this.islandCenter) return false; const w = this.canvas.clientWidth / 2 / this.cam.scale, h = this.canvas.clientHeight / 2 / this.cam.scale, b = { l: this.cam.x - w, r: this.cam.x + w, t: this.cam.y - h, b: this.cam.y + h };
+    for (const [dom, c] of this.islandCenter) { const r = this.islandMaxR.get(dom) || 200; if (c.x + r > b.l && c.x - r < b.r && c.y + r > b.t && c.y - r < b.b) return false; } return true;
   }
 
   _minimapToWorld(sx, sy) {
@@ -1213,7 +1226,10 @@ export class ViewEngine {
     g.addColorStop(0.45, shade("#0c151d", 0.82));
     g.addColorStop(1, shade("#05090d", 0.97));
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    this.sky.draw(ctx, W, H, this.cam, this.reducedMotion ? 0 : t, this.lite);
+    // where the universes stand: no star names there, and the sky softens behind the one you are near
+    const keep = []; if (this.mode === "cosmos" && !this.root && this.islandCenter) for (const [dom, c] of this.islandCenter) { const r = (this.islandMaxR.get(dom) || 200) * this.cam.scale, x = (c.x - this.cam.x) * this.cam.scale + W / 2, y = (c.y - this.cam.y) * this.cam.scale + H / 2; if (x + r > 0 && x - r < W && y + r > 0 && y - r < H) keep.push({ x, y, r: r * 1.04 }); }
+    this.sky.draw(ctx, W, H, this.cam, this.reducedMotion ? 0 : t, this.lite, { home: this._homeScale, calm: this.reducedMotion || this.lite, dim: this.lens ? 0.45 : this.mode !== "cosmos" ? 0.5 : this.root ? 0.6 : 1, keep });
+    for (const q of keep) { const k = clamp((q.r - 120) / 200, 0, 0.72); if (k < 0.02) continue; const v = ctx.createRadialGradient(q.x, q.y, q.r * 0.6, q.x, q.y, q.r * 1.12); v.addColorStop(0, `rgba(9,14,20,${k})`); v.addColorStop(1, "rgba(9,14,20,0)"); ctx.fillStyle = v; ctx.fillRect(q.x - q.r * 1.12, q.y - q.r * 1.12, q.r * 2.24, q.r * 2.24); }
 
     // a soft luminous bloom of the same hue at the heart of the sub-cosmos
     if (rootDom) {
@@ -1342,6 +1358,7 @@ export class ViewEngine {
         const p = [g.x + dx, g.y + dy];
         // only a galaxy that is itself in view has its name nudged into the free sky
         if (inView) { p[0] = clamp(p[0], sky.l + g.w, Math.max(sky.l + g.w, sky.r - g.w)); p[1] = clamp(p[1], sky.t + hh, Math.max(sky.t + hh, sky.b - hh)); }
+        if (g.dom === "cosmos" && g.R > 170) p[1] = Math.max(p[1], sky.t + hh + 46); // under its button
         let cost = k * 12 + (k === held ? -90 : 0); // and it keeps its side while it can, so names do not hop about
         for (const o of placed) cost += over(p, g.w, o) * 6;
         for (const o of all) { const q = Math.max(o.R * 0.34, 7); cost += over(p, g.w, { l: o.x - q, r: o.x + q, t: o.y - q, b: o.y + q }) * 1.5; } // leave every heart uncovered
@@ -1355,7 +1372,7 @@ export class ViewEngine {
       placed.push({ l: best.p[0] - g.w, r: best.p[0] + g.w, t: best.p[1] - hh, b: best.p[1] + hh });
       if (la > 0.3) this._titleBoxes.push(placed[placed.length - 1]); // the names of beings keep clear of it
       ctx.fillStyle = hexA(DOMAIN_COLOR[g.dom] || "#e8c07d", 0.88 * la);
-      ctx.fillText(g.text, g.x + at[0], g.y + at[1]);
+      ctx.fillText(g.text, g.x + at[0], g.y + at[1]); if (g.dom === "cosmos") this._worldsName = { x: g.x + at[0], y: g.y + at[1], h: hh };
     }
     ctx.restore();
   }
@@ -1653,6 +1670,7 @@ export class ViewEngine {
         lastX = e.clientX; lastY = e.clientY;
       } else {
         const id = this._hit(e);
+        if (!id && this.hover == null && this.firm.data && this.mode === "cosmos" && !this.root && e.target === c) { const r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; c.style.cursor = !this._galaxyAt(this.cam.x + (x - c.clientWidth / 2) / this.cam.scale, this.cam.y + (y - c.clientHeight / 2) / this.cam.scale) && this.firm.at(x, y) ? "pointer" : "grab"; }
         if (id !== this.hover) { this.hover = id; c.style.cursor = id ? "pointer" : "grab"; if (this.handlers.onHover) this.handlers.onHover(id); }
       }
     });
@@ -1691,7 +1709,9 @@ export class ViewEngine {
         const wx = this.cam.x + (sx - c.clientWidth / 2) / this.cam.scale;
         const wy = this.cam.y + (sy - c.clientHeight / 2) / this.cam.scale;
         const dom = this._galaxyAt(wx, wy);
-        if (dom) this._flyToGalaxy(dom);
+        if (dom === "cosmos" && this.nearUniverse() === "cosmos" && this.handlers.onWorlds) { this.handlers.onWorlds(); return; } // already before the tower: go in
+        if (dom) { this._flyToGalaxy(dom); return; }
+        const star = this.firm.data && this.firm.at(sx, sy); if (star) this.handlers.onStar?.(star.id);
       }
     });
     c.addEventListener("wheel", (e) => {
