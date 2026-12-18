@@ -1,20 +1,21 @@
-// The two universes that have a shape of their own in the texts, so they are drawn as that shape
+// The universes that have a shape of their own, so they are drawn as that shape
 // and not as a swarm of orbits:
 //   time   — kāla-cakra: Kāla at the hub, the four ages as arcs of 4 : 3 : 2 : 1, the fourteen Manus,
 //            and the measures of time from the atom to Brahmā's life and the dissolutions (BhP 3.11, 8.1, 8.13, 12.4)
 //   cosmos — the Brahmāṇḍa: Viṣṇu on Śeṣa at the foot, fourteen worlds rising from him, the grahas and
-//            the twenty-seven nakṣatras wheeling round, and the gods in their companies outside (BhP 5.20–26, ViP 2.5–7)
+//            the twenty-seven nakṣatras wheeling round (BhP 5.20–26, ViP 2.5–7). worlds.js shows the same in depth.
+//   saints — the assembly of saints, age within age, and the Kali age as a lotus of eight petals
 const TAU = Math.PI * 2, TOP = -Math.PI / 2;
 
-export const TOWER_VIEW = { left: 330, right: 205, half: 8 * 86 + 50 }; // what the Lokas view must hold, names aside
+const K = 1.7; // the Worlds stand apart with the sky to themselves, so they are drawn large
+export const TOWER_VIEW = { left: 330 * K, right: 205 * K, half: (8 * 86 + 50) * K }; // what the Lokas view must hold, names aside
 const STEP = 86;             // height between one world and the next
 const TOWER = ["satyaloka", "tapa-loka", "jana-loka", "mahar-loka", "svarga", "bhuvar-loka", "bhu-loka",
   "atala", "vitala", "sutala", "talatala", "mahatala", "rasatala", "patala", "naraka", "ananta-shesha", "maha-vishnu"];
 const MID = (TOWER.length - 1) / 2; // the world that sits at the middle of the egg
 // those who stand beside a world: [whose level, how far to the side]
 const BESIDE = {
-  trimurti: ["satyaloka", -250], indra: ["svarga", -290], meru: ["bhu-loka", -290],
-  yama: ["naraka", -290], "causal-ocean": ["ananta-shesha", -250], multiverse: ["maha-vishnu", -290],
+  meru: ["bhu-loka", -290], "causal-ocean": ["ananta-shesha", -250], multiverse: ["maha-vishnu", -290],
 };
 const reach = (i) => (i === 6 ? 205 : i < 6 ? 120 + i * 11 : 172 - (i - 7) * 7); // half the width of a world's disc
 // a few words under a name, [English, Hindi]; `here` marks where we ourselves stand
@@ -52,22 +53,60 @@ const MEASURES = ["paramanu", "truti", "nimesha", "muhurta", "ahoratra", "paksha
 const R_AGE = 235, AGE_W = 58, R_MANU = 455, R_MEASURE = 680, RIM = 770;
 const WHEEL = TAU / (40 * 60 * 1000), STAR_TURN = TAU / (30 * 60 * 1000); // one slow turn in 40 and 30 minutes
 
+// ---- the assembly of saints: Vyāsa at the heart; round him the seers of the Veda, then those whom the texts place in the
+// first three ages, ring by ring; and the saints of our own age as a lotus of eight petals, each petal one family of teaching ----
+const RINGS = [
+  { R: 225, color: "#f3ead2", en: "Seers of the Veda", hi: "वेद के ऋषि", ids: `gritsamada vamadeva kanva ghosha apala yajnavalkya maitreyi gargi uddalaka shvetaketu
+    nachiketa nachiketa-yama satyakama raikva shandilya mahidasa patanjali kanada` },
+  { R: 352, color: "#f0d58c", en: "Satya Yuga", hi: "सत्य युग", ids: `kumaras sanatkumara narada daksha marichi angiras pulastya pulaha kratu bhrigu atri anasuya
+    dattatreya durvasa kardama devahuti kapila dadhichi chyavana sukanya saubhari markandeya shilada medhas jada-bharata madalasa pushkar` },
+  { R: 474, color: "#e0735a", en: "Tretā Yuga", hi: "त्रेता युग", ids: `vasishtha arundhati vishvamitra vishvamitra-menaka galava shunahshepa richika jamadagni gautama shatananda
+    bharadvaja agastya lopamudra sutikshna sharabhanga matanga valmiki ashtavakra sulabha` },
+  { R: 596, color: "#6fa3c9", en: "Dvāpara Yuga", hi: "द्वापर युग", ids: `parashara maitreya shukadeva jaimini paila vaishampayana sumantu lomaharshana ugrashravas shaunaka naimisharanya
+    garga sandipani sudama dhaumya upamanyu uttanka lomasha devala mandavya shamika vidura-jaratkaru ruru pramadvara dharmavyadha` },
+];
+const PETALS = [
+  { color: "#5fa8dc", en: "Āḻvārs & Śrīvaiṣṇavas", hi: "आळ्वार और श्रीवैष्णव", ids: `poygai-alvar bhutattalvar peyalvar tirumazhisai nammalvar madhurakavi periyalvar andal kulasekhara
+    tondaradippodi tiruppan tirumangai-alvar nathamuni yamunacharya ramanuja pillai-lokacharya vedanta-desika manavala-mamuni` },
+  { color: "#e58a5a", en: "Singers & Dāsas of the South", hi: "दक्षिण के गायक और दास", ids: `madhva jayatirtha vyasatirtha purandara-dasa kanaka-dasa vadiraja raghavendra vijaya-dasa
+    annamacharya potana vemana bhadrachala-ramadas narayana-tirtha tyagaraja muthuswami-dikshitar syama-sastri ezhuthachan melpathur poonthanam` },
+  { color: "#f0c25e", en: "Vārkarīs & Datta masters", hi: "वारकरी और दत्त परंपरा", ids: `nivrittinath jnaneshwar sopandev muktabai changadev namdev janabai chokhamela gora-kumbhar savata-mali
+    kanhopatra eknath tukaram bahinabai ramdas shripada-shrivallabha narasimha-saraswati swami-samarth gajanan-maharaj sai-baba` },
+  { color: "#e07f9c", en: "Masters of recent times", hi: "आधुनिक संत", ids: `ramakrishna sarada-devi vivekananda trailanga-swami lahiri-mahasaya dayananda ram-tirtha narayana-guru aurobindo
+    ramana-maharshi yogananda sivananda anandamayi-ma neem-karoli-baba chandrashekharendra bhaktivinoda prabhupada chinmayananda` },
+  { color: "#8bc78a", en: "Sants of the North & West", hi: "उत्तर और पश्चिम के संत", ids: `ramananda kabir ravidas pipa dhanna surdas tulsidas nabhadas mirabai narsinh-mehta dadu-dayal malukdas
+    charandas sahajobai ramdevji jalaram swaminarayan` },
+  { color: "#b79be8", en: "Vraja, Bengal, Odisha & Assam", hi: "ब्रज, बंगाल, ओडिशा और असम", ids: `nimbarka vallabha vitthalnath hit-harivansh swami-haridas raskhan jayadeva vidyapati caitanya nityananda
+    haridasa rupa-goswami sanatana-goswami jiva-goswami shankaradeva madhavadeva jagannatha-dasa balarama-dasa ramprasad-sen bamakhepa` },
+  { color: "#f2e2b8", en: "Advaita, Nāths & Kashmir", hi: "अद्वैत, नाथ और कश्मीर", ids: `gaudapada shankara padmapada sureshvara hastamalaka totaka shringeri vidyaranya madhusudana-saraswati appayya-dikshita
+    sadashiva-brahmendra matsyendranath gorakhnath bhartrihari vasugupta abhinavagupta lalleshwari` },
+  { color: "#9fd0dc", en: "Nāyaṉmārs & Vīraśaivas", hi: "नायनार और वीरशैव", ids: `karaikkal-ammaiyar tirumular kannappa nandanar appar sambandar sundarar manikkavacakar sekkizhar pattinathar avvaiyar
+    arunagirinathar thayumanavar vallalar basava allama-prabhu akka-mahadevi siddharama channabasava` },
+];
+for (const g of [...RINGS, ...PETALS]) g.ids = g.ids.trim().split(/\s+/);
+const PETAL_IN = 700, PETAL_OUT = 1560, WEDGE = TAU / PETALS.length, RING_GAP = 0.62; // the gap at the top of each ring holds its name
+PETALS.forEach((p, i) => { p.mid = TOP + (i + 0.5) * WEDGE; });
+const ROWS = [3, 4, 5, 4, 3, 2]; // how many stand side by side, from the base of a petal to its tip
+
 const arcs = (() => { let a = TOP; return AGES.map((g) => { const w = g.part / 10 * TAU, s = { ...g, from: a, to: a + w, mid: a + w / 2 }; a += w; return s; }); })();
 
 // For every body of a figure: where it stands from its universe's centre — {x, y}, or {R, a, w} on a turning ring —
 // its drawn size, and which side its name goes. `core` is the reach of the figure itself.
 export const FIGURES = {
   cosmos: {
-    core: EGG, hubs: new Set(Object.keys(BESIDE)),
-    // a body with no family of its own is gathered to its company instead of standing alone on the rim
-    gather: (n) => (n.type === "place" ? "jambudvipa" : "vishvedevas"),
+    core: EGG * K, hubs: new Set(Object.keys(BESIDE)),
+    gather: () => "meru", // the islands of the earth lie round Meru
     at: (() => {
       const m = new Map(), y = (id) => (TOWER.indexOf(id) - MID) * STEP;
       for (const id of TOWER) m.set(id, { x: 0, y: y(id), tower: true, side: id === "maha-vishnu" ? 0 : id === "ananta-shesha" ? 30 : reach(TOWER.indexOf(id)), size: id === "maha-vishnu" ? 24 : id === "bhu-loka" ? 13 : 10 });
       for (const [id, [by, x]] of Object.entries(BESIDE)) m.set(id, { x, y: y(by), size: 10, beside: by });
+      ["jambudvipa", "plaksha-dvipa", "shalmali-dvipa", "kusha-dvipa", "krauncha-dvipa", "shaka-dvipa", "pushkara-dvipa", "lokaloka"].forEach((id, i) => { // the islands of the earth, round Meru
+        const a = TOP + (i + 0.5) / 8 * TAU; m.set(id, { x: -290 + Math.cos(a) * 92, y: y("bhu-loka") + Math.sin(a) * 62, size: 5 });
+      });
       m.set("one-universe", { x: 0, y: -EGG, size: 12 }); // the egg itself, named on its shell
       GRAHA_RING.forEach((id, i) => m.set(id, { R: R_GRAHA, a: TOP + (i + 0.5) / GRAHA_RING.length * TAU, w: -STAR_TURN * 2, size: 12 }));
       STARS.forEach((id, i) => m.set(id, { R: R_STAR, a: TOP + (i + 0.5) / STARS.length * TAU, w: STAR_TURN, size: 8 }));
+      for (const b of m.values()) { for (const k of ["x", "y", "R", "side"]) if (b[k]) b[k] *= K; b.size *= 1.45; }
       return m;
     })(),
   },
@@ -81,6 +120,22 @@ export const FIGURES = {
       return m;
     })(),
   },
+  saints: {
+    core: PETAL_OUT, hubs: new Set(),
+    at: (() => {
+      const m = new Map([["vyasa", { x: 0, y: 0, size: 22 }]]);
+      const put = (id, R, a, size) => m.set(id, { x: Math.cos(a) * R, y: Math.sin(a) * R, size });
+      for (const g of RINGS) g.ids.forEach((id, i) => put(id, g.R, TOP + RING_GAP * 225 / g.R + 0.12 + (i + 0.5) / g.ids.length * (TAU - 2 * (RING_GAP * 225 / g.R + 0.12)), 9));
+      for (const p of PETALS) {
+        let k = 0;
+        for (let r = 0; k < p.ids.length; r++) {
+          const n = Math.min(ROWS[r] || 1, p.ids.length - k), R = 800 + r * 124;
+          for (let i = 0; i < n; i++, k++) put(p.ids[k], R + (n > 2 ? Math.abs(i - (n - 1) / 2) * -14 : 0), p.mid + (i - (n - 1) / 2) * 138 / R, 9);
+        }
+      }
+      return m;
+    })(),
+  },
 };
 
 for (const f of Object.values(FIGURES)) for (const [id, b] of f.at) if (NOTES[id]) { b.note = NOTES[id]; b.here = !!NOTES[id][2]; }
@@ -91,8 +146,8 @@ const mix = (p, q, k) => "#" + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(
 const worldColor = (i) => (i <= 6 ? mix("#ffe9b0", "#8fcf9a", i / 6) : mix("#8fcf9a", "#6a4fa3", Math.min(1, (i - 6) / 8)));
 
 export function drawCosmos(ctx, c, t, scale, fade) {
-  const px = 1 / scale;
-  ctx.save(); ctx.translate(c.x, c.y);
+  const px = 1 / scale / K;
+  ctx.save(); ctx.translate(c.x, c.y); ctx.scale(K, K);
   // the shell of the egg, and the two wheels within it
   ctx.lineWidth = 2.2 * px; ctx.strokeStyle = rgba("#d9c48f", 0.34 * fade); ctx.beginPath(); ctx.arc(0, 0, EGG, 0, TAU); ctx.stroke();
   ctx.lineWidth = px; ctx.strokeStyle = rgba("#d9c48f", 0.16 * fade); ctx.beginPath(); ctx.arc(0, 0, EGG + 9, 0, TAU); ctx.stroke();
@@ -149,4 +204,39 @@ export function drawTime(ctx, c, t, scale, fade) {
   ctx.restore();
 }
 
-export const DRAW = { cosmos: drawCosmos, time: drawTime };
+export function drawSaints(ctx, c, t, scale, fade, deva) {
+  const px = 1 / scale;
+  ctx.save(); ctx.translate(c.x, c.y);
+  for (const p of PETALS) { // each petal of the lotus
+    ctx.save(); ctx.rotate(p.mid);
+    const half = WEDGE / 2 * 0.95, bx = Math.cos(half) * PETAL_IN, by = Math.sin(half) * PETAL_IN, wide = Math.sin(half) * 1330;
+    ctx.beginPath(); ctx.moveTo(bx, -by); ctx.bezierCurveTo(1080, -wide, 1370, -wide * 0.72, PETAL_OUT, 0); ctx.bezierCurveTo(1370, wide * 0.72, 1080, wide, bx, by);
+    ctx.quadraticCurveTo(PETAL_IN * 1.06, 0, bx, -by); ctx.closePath();
+    const g = ctx.createRadialGradient(0, 0, PETAL_IN, 0, 0, PETAL_OUT);
+    g.addColorStop(0, rgba(p.color, 0.17 * fade)); g.addColorStop(0.6, rgba(p.color, 0.075 * fade)); g.addColorStop(1, rgba(p.color, 0.14 * fade));
+    ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = rgba(p.color, 0.5 * fade); ctx.lineWidth = 1.3 * px; ctx.stroke();
+    ctx.strokeStyle = rgba(p.color, 0.13 * fade); ctx.lineWidth = px; // its veins
+    ctx.beginPath(); for (const s of [-0.55, 0, 0.55]) { ctx.moveTo(PETAL_IN * 1.03, s * by); ctx.quadraticCurveTo(1150, s * wide * 1.15, PETAL_OUT - 60, s * 30); } ctx.stroke();
+    ctx.restore();
+  }
+  for (const r of RINGS) { // the ages, ring within ring, open at the top where the name stands
+    const gap = RING_GAP * 225 / r.R + 0.12;
+    ctx.strokeStyle = rgba(r.color, 0.06 * fade); ctx.lineWidth = 84; ctx.beginPath(); ctx.arc(0, 0, r.R, 0, TAU); ctx.stroke();
+    ctx.strokeStyle = rgba(r.color, 0.42 * fade); ctx.lineWidth = 1.1 * px; ctx.beginPath(); ctx.arc(0, 0, r.R, TOP + gap * 0.86, TOP + TAU - gap * 0.86); ctx.stroke();
+  }
+  // the names of the ages and of the petals, upright and always the same size to the eye
+  const write = (text, x, y, color, size, a, side = "center") => {
+    if (a <= 0.02) return;
+    ctx.font = `600 ${size * px}px Georgia, serif`; ctx.textAlign = side; ctx.textBaseline = "middle";
+    ctx.lineWidth = 4 * px; ctx.strokeStyle = `rgba(6,8,14,${0.8 * a})`; ctx.strokeText(text, x, y); ctx.fillStyle = rgba(color, a); ctx.fillText(text, x, y);
+  };
+  const at = (lo, hi) => Math.max(0, Math.min(1, (scale - lo) / (hi - lo))) * fade, big = Math.min(15, Math.max(11, scale * 40));
+  for (const p of PETALS) {
+    const R = PETAL_OUT + 22 * px + 10, x = Math.cos(p.mid) * R, y = Math.sin(p.mid) * R;
+    write(deva ? p.hi : p.en, x, y, p.color, big, at(0.13, 0.2), x > 0 ? "left" : "right");
+  }
+  for (const r of RINGS) write(deva ? r.hi : r.en, 0, -r.R, r.color, Math.min(14, scale * 44), at(0.3, 0.42));
+  ctx.restore();
+}
+
+export const DRAW = { cosmos: drawCosmos, time: drawTime, saints: drawSaints };

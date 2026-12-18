@@ -17,7 +17,7 @@ const NODES_DIR = join(DATA, "nodes");
 const EDGES_DIR = join(DATA, "edges");
 
 const NODE_TYPES = new Set(["deity", "avatar", "character", "figure", "text", "story", "place", "loka", "yuga"]);
-const DOMAINS = new Set(["vishnu", "shiva", "devi", "brahma", "cosmos", "time", "library", "epic", "ramayana", "beings"]); // as in engine/js/cosmos.js
+const DOMAINS = new Set(["vishnu", "shiva", "devi", "brahma", "cosmos", "time", "library", "epic", "ramayana", "beings", "saints"]); // as in engine/js/cosmos.js
 const TRADITIONS = new Set(["vaishnava", "shaiva", "shakta", "advaita", "smarta", "pan-hindu"]);
 const TAGS = new Set(["puranic", "folk", "regional"]);
 const RELATIONS = new Set([

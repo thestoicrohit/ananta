@@ -1,5 +1,20 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **The Worlds apart · Saints & Sages (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
+> - **Eleven universes** (the user asked for this one): new `saints` = "Saints & Sages" (238, sun Vyāsa). `brahma` is now "Creation & the Devas",
+>   `cosmos` is "The Fourteen Worlds" (lokas, grahas, nakṣatras, islands only). Now **1,180 topics, 2,642 links**; 755 own pictures, the rest borrowed and labelled.
+> - **`engine/js/worlds.js`** (new; key **W**, `#/worlds[/<id>]`, Lokas button, "❁ See in the worlds" on cards, "Step inside the worlds" on the map, Ask):
+>   the egg of Brahmā as a 3-D view on a 2D canvas: 17 stops, planets, islands and seas, a ladder, a tour. Distances: Viṣṇu Purāṇa 2.4–2.7, Bhāgavata 5.24.
+>   Heights are compressed to fit the screen; the cards give the texts' figures. Slow devices drop to 0.75 resolution.
+> - On the map the Worlds stand apart from the cluster (`_placeWorlds`: right on wide screens, below on tall ones) and do not drift.
+> - `figures.js`: the saints are a lotus. Rings = seers of the Veda, Satya, Tretā, Dvāpara; eight petals = Kali-yuga saints by tradition.
+>   **A new saint must be added to `RINGS` or `PETALS`**, or it lands on the rim. Placing a sage in one age is a reading: many appear in several.
+> - 117 new saints from `tools/beings-src/a6.txt`. Historical saints without a checkable text are flagged `verify`.
+> - Pictures: 52 added, each looked at, from each saint's own Wikipedia article. 12 more were found but Wikimedia was limiting downloads:
+>   vijaya-dasa and raskhan/padmapada were rejected; still to fetch: nathamuni, bhaktivinoda, savata-mali, chokhamela, ezhuthachan,
+>   balarama-dasa, kanhopatra, nabhadas, narasimha-saraswati, malukdas, chandrashekharendra, sarada-devi.
+> - `sw.js` v26, What's New 2026-12-18h.
+
 > **The Living Sky · ask aloud (2026-12-18, viewed on desktop + emulated phone):**
 > - **`engine/js/skyview.js`** (key **L**, `#/sky[/<id>]`, toolbar ☾ Sky, "✧ See in the sky" on cards, Ask: "Where is Saturn in the sky?"):
 >   the true sky over a place at a moment. 2,298 stars, nine grahas, 27 nakṣatra figures, the Seven Sages with Arundhatī, Dhruva,

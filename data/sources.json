@@ -200,6 +200,11 @@
     "MVj": { "title": "Madhva-vijaya", "aka": ["Sumadhva-vijaya of Nārāyaṇa Paṇḍitācārya"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Sarga" },
     "BhM": { "title": "Bhaktamāla", "aka": ["Nābhādās's garland of devotees"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Devotee" },
     "BhV": { "title": "Bhaktavijaya", "aka": ["Mahīpati's lives of the Vārkarī saints"], "category": "hagiography", "tradition": ["vaishnava"], "node": null, "locusScheme": "Devotee" },
-    "TVP": { "title": "Tiruviḷaiyāṭal Purāṇam", "aka": ["The sacred games of Śiva at Madurai"], "category": "folk-regional", "tradition": ["shaiva"], "node": null, "locusScheme": "Paṭalam" }
+    "TVP": { "title": "Tiruviḷaiyāṭal Purāṇam", "aka": ["The sacred games of Śiva at Madurai"], "category": "folk-regional", "tradition": ["shaiva"], "node": null, "locusScheme": "Paṭalam" },
+    "GuC": { "title": "Gurucaritra", "aka": ["Sarasvatī Gaṅgādhar's life of the Datta masters"], "category": "hagiography", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Adhyāya" },
+    "SSC": { "title": "Śrī Sāī Satcarita", "aka": ["Dabholkar's life of Sāī Bābā"], "category": "hagiography", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Adhyāya" },
+    "RKK": { "title": "Śrī Śrī Rāmakṛṣṇa Kathāmṛta", "aka": ["The Gospel of Sri Ramakrishna"], "category": "hagiography", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Volume" },
+    "YoA": { "title": "Autobiography of a Yogi", "aka": ["Paramahansa Yogananda, 1946"], "category": "hagiography", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Chapter" },
+    "Hist": { "title": "Historical record and standard biographies", "aka": ["Dates and events as given in the usual biographies, with stories told by the tradition"], "category": "hagiography", "tradition": ["pan-hindu"], "node": null, "locusScheme": "Biography" }
   }
 }

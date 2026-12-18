@@ -147,30 +147,6 @@
       "tags": [
         "devotee"
       ]
-    },
-    {
-      "id": "medhas",
-      "type": "figure",
-      "name": "Medhas",
-      "aliases": [
-        "Medhas",
-        "Sumedhas"
-      ],
-      "epithets": [
-        "The sage of the Devī Māhātmya"
-      ],
-      "tradition": [
-        "shakta"
-      ],
-      "domain": "devi",
-      "description": "The forest sage in whose hermitage even the beasts are at peace, and who tells the king and the merchant the three great deeds of the Goddess.",
-      "sources": [
-        "DM:1",
-        "MkP:81"
-      ],
-      "tags": [
-        "rishi"
-      ]
     }
   ]
 }

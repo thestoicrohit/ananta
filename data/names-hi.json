@@ -1,8 +1,8 @@
 {
   "_comment": "Hindi names for topics whose English-worded name cannot be transliterated letter by letter. Everything else is transliterated by engine/js/translit.js.",
   "universes": {
-    "vishnu": "वैष्णव", "epic": "महाभारत", "shiva": "शैव", "devi": "शाक्त", "brahma": "ऋषि और सृष्टि",
-    "cosmos": "ब्रह्मांड", "time": "कालचक्र", "library": "ग्रंथालय", "ramayana": "रामायण", "beings": "प्राणी और जीव"
+    "vishnu": "वैष्णव", "epic": "महाभारत", "shiva": "शैव", "devi": "शाक्त", "brahma": "सृष्टि और देवता",
+    "cosmos": "चौदह लोक", "time": "कालचक्र", "library": "ग्रंथालय", "ramayana": "रामायण", "beings": "प्राणी और जीव", "saints": "संत और ऋषि"
   },
   "names": { "chandra": "चंद्र", "chhathi-maiya": "छठी मैया",
     "holika-dahana": "होलिका दहन", "sanjivani-vidya": "कच और संजीवनी विद्या", "causal-ocean": "कारण सागर", "multiverse": "अनंत ब्रह्मांड",

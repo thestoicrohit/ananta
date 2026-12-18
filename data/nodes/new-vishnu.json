@@ -684,32 +684,6 @@
       ]
     },
     {
-      "id": "jada-bharata",
-      "type": "figure",
-      "name": "Jaḍa Bharata",
-      "aliases": [
-        "Jada Bharata"
-      ],
-      "epithets": [
-        "The sage who seemed a fool"
-      ],
-      "tradition": [
-        "vaishnava"
-      ],
-      "domain": "vishnu",
-      "description": "The emperor who left his throne for the forest, loved an orphaned fawn, and died thinking of it. Born a deer, then a brahmin, he feigns dullness, until, set to carry a king's palanquin, he speaks and the king bows down.",
-      "sources": [
-        "BhP:5.7",
-        "BhP:5.8",
-        "BhP:5.9",
-        "BhP:5.10"
-      ],
-      "tags": [
-        "devotee",
-        "jnani"
-      ]
-    },
-    {
       "id": "rantideva",
       "type": "figure",
       "name": "Rantideva",
@@ -929,30 +903,6 @@
       "tags": [
         "krishna",
         "devotee"
-      ]
-    },
-    {
-      "id": "sandipani",
-      "type": "figure",
-      "name": "Sāndīpani",
-      "aliases": [
-        "Sandipani"
-      ],
-      "epithets": [
-        "Teacher of Kṛṣṇa and Balarāma"
-      ],
-      "tradition": [
-        "vaishnava"
-      ],
-      "domain": "vishnu",
-      "yuga": "dvapara-yuga",
-      "description": "The teacher of Avantī from whom the two brothers learn the sixty-four arts in as many days. As his fee he asks for his son, lost in the sea, and Kṛṣṇa brings the boy back from the house of Yama.",
-      "sources": [
-        "BhP:10.45",
-        "BhP:10.80"
-      ],
-      "tags": [
-        "teacher"
       ]
     },
     {

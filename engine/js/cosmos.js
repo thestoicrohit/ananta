@@ -24,23 +24,24 @@ const DOMAIN_COLOR = {
   epic:    "#cf9460", // earthen bronze — the human world of the epics
   shiva:   "#9fc0cf", // ash and moonlight — the ascetic cool
   devi:    "#d86a86", // śakti crimson-rose — the Mother's power
-  brahma:  "#e3b24e", // creative gold-saffron — the ordering mind
-  cosmos:  "#8f86d8", // the indigo void — space, the lokas, the churning
+  brahma:  "#e3b24e", // creative gold-saffron — Brahmā's making, and the devas who keep it
+  cosmos:  "#8f86d8", // the indigo void — the fourteen worlds, the grahas and the stars
   time:    "#b98bc8", // yuga violet — the turning of the ages
   library: "#74b2a4", // scripture teal — the living word
   ramayana: "#77bf6e", // the green of dūrvā grass, Rāma's own colour, and of the forest years
+  saints:  "#ee9a4d", // the ochre of the renouncer's robe
   beings:  "#c9533c", // ember red — asuras, nāgas and every wondrous creature
 };
 const DOMAINS = new Set(Object.keys(DOMAIN_COLOR));
 // the sun each universe turns around, where the best-connected being would not be the natural one
 const DOMAIN_SUN = {
-  ramayana: "rama", epic: "arjuna", time: "kala", cosmos: "maha-vishnu",
+  ramayana: "rama", epic: "arjuna", time: "kala", cosmos: "maha-vishnu", brahma: "trimurti", saints: "vyasa",
   beings: "kashyapa", // husband of Aditi, Diti, Danu, Kadrū, Vinatā…: father of gods, asuras, serpents, birds and beasts
 };
 const DOMAIN_LABEL = {
   vishnu: "Vaiṣṇava", epic: "The Mahābhārata", shiva: "Śaiva", devi: "Śākta",
-  brahma: "Sages & Creation", cosmos: "The Cosmos", time: "The Ages", library: "The Library",
-  ramayana: "The Rāmāyaṇa", beings: "Beings & Creatures",
+  brahma: "Creation & the Devas", cosmos: "The Fourteen Worlds", time: "The Ages", library: "The Library",
+  ramayana: "The Rāmāyaṇa", beings: "Beings & Creatures", saints: "Saints & Sages",
 };
 
 // ---------- THE MULTIVERSE ----------
@@ -66,6 +67,7 @@ const MAX_ORBIT_DEPTH = 3;          // a body may hang at most 4 levels below it
 const DEPTH_MIN_R = [0, 300, 132, 74, 48, 34]; // floor radius of a parent's child-ring, by the children's depth
 const RING_GAP = 22;               // clear space kept between adjacent sibling sub-trees
 const GALAXY_GAP = 380;            // clear space kept between whole universes
+const WORLDS_GAP = 900;            // and between them all and the Fourteen Worlds, which stand apart
 // how much of each child's sub-tree width to reserve. 1 = never-overlap everywhere (very spread);
 // a little under 1 packs the deep, late-revealed leaves tighter so galaxies stay compact & legible.
 const SUBTREE_SPREAD = 0.62;
@@ -73,11 +75,12 @@ const SUBTREE_SPREAD = 0.62;
 // tied to the scene clock, so it stills together with the orbits when you rest on a body.
 const GALAXY_DRIFT = (Math.PI * 2) / (16 * 60 * 1000); // ~one revolution every 16 minutes
 
-// where each universe sits. "cosmos" is the centre; the rest ring evenly around it.
+// where each universe sits. Creation and the devas hold the centre, the rest gather round, and the
+// Fourteen Worlds stand apart in clear sky beyond them all (see _placeWorlds).
 // Bearings and order were searched offline for the tightest cluster (after adding many beings, search again).
 const ISLAND_ANGLE = {
-  library: 3, vishnu: 158, ramayana: 302, devi: 209, shiva: 191,
-  beings: 248, epic: 47, brahma: 88, time: 308,
+  saints: 189, devi: 280, vishnu: 28, beings: 330, library: 235,
+  shiva: 354, epic: 139, ramayana: 67, time: 298,
 };
 // the deeper a body sits in the hierarchy, the closer you must zoom to see it;
 // suns and the great deities always shine so every galaxy reads from afar.
@@ -181,7 +184,7 @@ export class ViewEngine {
     if (DEVI_DOMAIN.has(n.id)) return "devi";
     if (BRAHMA_DOMAIN.has(n.id)) return "brahma";
     if (COSMOS_DOMAIN.has(n.id) || n.type === "loka") return "cosmos";
-    if (n.type === "figure") return "brahma";       // sages belong to the creative order
+    if (n.type === "figure") return "saints";
     if (n.type === "character") return "epic";
     if (n.type === "place") return "epic";          // earthly places of the epics
     return "cosmos";
@@ -316,19 +319,19 @@ export class ViewEngine {
     }
 
     // --- SPACE THE GALAXIES so no two universes overlap ---
-    // "cosmos" keeps the centre; the rest ride an orbit widened until it clears both the
-    // centre galaxy and every neighbour, given how large each has grown.
-    this.islandCenter.set("cosmos", { x: 0, y: 0 });
-    const cosmosR = this.islandMaxR.get("cosmos") || 0;
+    // "brahma" (creation and the devas) keeps the centre; the rest ride an orbit widened until it
+    // clears both the centre galaxy and every neighbour, given how large each has grown.
+    this.islandCenter.set("brahma", { x: 0, y: 0 });
+    const midR = this.islandMaxR.get("brahma") || 0;
     // Each slides outward along its own bearing (or a little to either side) until it has clear sky
     // all round, so they nest like a cluster of galaxies instead of one wide, hollow ring.
-    const set = [["cosmos", { x: 0, y: 0 }]];
+    const set = [["brahma", { x: 0, y: 0 }]];
     for (const d of Object.keys(ISLAND_ANGLE)) {
       if (!byDom.has(d)) continue;
       const r = this.islandMaxR.get(d) || 0; let best = null;
       for (let off = -24; off <= 24; off += 4) {
         const a = (ISLAND_ANGLE[d] + off) * DEG, ux = Math.cos(a), uy = Math.sin(a);
-        let dist = cosmosR + r + GALAXY_GAP;
+        let dist = midR + r + GALAXY_GAP;
         for (let moved = true; moved;) {
           moved = false;
           for (const [o, c] of set) {
@@ -341,6 +344,8 @@ export class ViewEngine {
       }
       set.push([d, best]); this.islandCenter.set(d, { x: best.x, y: best.y });
     }
+    this._cluster = Math.max(...[...this.islandCenter].map(([d, c]) => Math.hypot(c.x, c.y) + (this.islandMaxR.get(d) || 0)));
+    this._placeWorlds();
     // undrifted anchors — the live islandCenter is rotated from these each frame (galaxy drift)
     this._islandBase = new Map([...this.islandCenter].map(([d, c]) => [d, { x: c.x, y: c.y }]));
 
@@ -359,6 +364,15 @@ export class ViewEngine {
     if (mv) { mv.isRoot = true; mv.parent = null; mv.depth = 0; mv.localR = 0; }
 
     this._computeGalaxyLinks();
+  }
+
+  // The Fourteen Worlds have a place of their own: to the right of the cluster on a wide screen, below it on a tall one.
+  // The cluster turns within its own circle, so nothing ever drifts across them.
+  _placeWorlds() {
+    const r = this.islandMaxR.get("cosmos"); if (!r) return;
+    const d = this._cluster + WORLDS_GAP + r, tall = (this.canvas?.clientWidth || 1200) < (this.canvas?.clientHeight || 800);
+    const c = tall ? { x: 0, y: d } : { x: d, y: 0 };
+    this.islandCenter.set("cosmos", c); this._islandBase?.set("cosmos", { ...c });
   }
 
   // the chain of parents from a body up to its galaxy's sun
@@ -683,12 +697,9 @@ export class ViewEngine {
 
   // frame every galaxy at once, centred on the cosmic heart
   _frameMultiverse() {
-    let ext = 700;
-    if (this.islandCenter) {
-      for (const [dom, c] of this.islandCenter) {
-        ext = Math.max(ext, Math.hypot(c.x, c.y) + (this.islandMaxR.get(dom) || 0) + 300);
-      }
-    }
+    this._placeWorlds();
+    const E = (this._cluster || 400) + 300, w0 = this.islandCenter?.get("cosmos") || { x: 0, y: 0 }, wr = (this.islandMaxR?.get("cosmos") || 0) + 200;
+    const box = { l: -E, t: -E, r: Math.max(E, w0.x + wr), b: Math.max(E, w0.y + wr) }; // the turning cluster, and the Worlds beyond it
     const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
     // fit inside the free sky (not under the top bar, the tool rail or the dock), leaving a margin
     // for the galaxy titles that float just beyond each galaxy
@@ -696,10 +707,10 @@ export class ViewEngine {
     const phone = w <= 760;
     const L = phone ? 0 : Math.max(ins.left || 0, 175), R = ins.right || 0, T = ins.top || 0, B = ins.bottom || 0;
     const fw = Math.max(240, w - L - R - (phone ? 40 : 200)), fh = Math.max(240, h - T - B - 110);
-    const s = clamp(Math.min(fw, fh) / (2 * ext), 0.034, 1.5);
+    const s = clamp(Math.min(fw / (box.r - box.l), fh / (box.b - box.t)), 0.026, 1.5);
     this._homeScale = s;
     // centre the cosmos on the middle of the free sky
-    this.camTarget = { x: -((L - R) / 2) / s, y: -((T - B) / 2) / s, scale: s };
+    this.camTarget = { x: (box.l + box.r) / 2 - ((L - R) / 2) / s, y: (box.t + box.b) / 2 - ((T - B) / 2) / s, scale: s };
   }
 
   // suns and great deities always shine; deeper bodies resolve as you zoom IN.
@@ -797,7 +808,7 @@ export class ViewEngine {
     return { w: W - l - r, h: Math.max(200, H - i.top - i.bottom), dx: (l - r) / 2, dy: (i.top - i.bottom) / 2 };
   }
 
-  // the orbiting universes wheel very slowly around the cosmic heart; "cosmos" holds the centre.
+  // the orbiting universes wheel very slowly around the cosmic heart; the Fourteen Worlds stand still.
   // Driven by the scene clock, so it stills with the orbits when the cursor rests on a body.
   _applyGalaxyDrift(t) {
     if (!this.islandCenter || !this._islandBase) return;
@@ -951,11 +962,16 @@ export class ViewEngine {
   // glide the camera to frame a whole universe
   _flyToGalaxy(dom, quiet) {
     const c = this.islandCenter.get(dom); if (!c) return;
-    const r = FIGURES[dom] ? FIGURES[dom].core + 115 : (this.islandMaxR.get(dom) || 300) + 140;
+    const r = FIGURES[dom] ? FIGURES[dom].core + (dom === "saints" ? 260 : 115) : (this.islandMaxR.get(dom) || 300) + 140;
     const v = this._freeSky(), s = clamp(Math.min(v.w, v.h) / (2 * r), 0.08, 2.0);
     this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - v.dy / s; this.camTarget.scale = s;
     this._zoomLock = performance.now() + 450;
     if (!quiet && this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
+  }
+
+  // the universe that fills the view, if you have come close to one
+  nearUniverse() {
+    const dom = this._galaxyAt(this.cam.x, this.cam.y); return dom && (this.islandMaxR.get(dom) || 0) * this.cam.scale > 170 ? dom : null;
   }
 
   _minimapToWorld(sx, sy) {
@@ -1215,7 +1231,7 @@ export class ViewEngine {
 
   // the orbit each family travels — one faint circle per parent, drawn through its children's ring.
   // Brightens for the lineage under the cursor; hidden until its bodies begin to resolve on zoom.
-  // the wheel of time and the tower of worlds, under their bodies
+  // the wheel of time, the tower of worlds and the lotus of saints, under their bodies
   _drawFigures(ctx, t) {
     const vb = this._vb, sc = this.cam.scale, lensDom = { yuga: "time", loka: "cosmos", graha: "cosmos" }[this.lens];
     for (const dom of Object.keys(DRAW)) {
@@ -1223,7 +1239,7 @@ export class ViewEngine {
       const R = FIGURES[dom].core + 40;
       if (c.x + R < vb.l || c.x - R > vb.r || c.y + R < vb.t || c.y - R > vb.b) continue;
       const fade = clamp((sc * R - 90) / 160, 0, 1) * (this._lit ? 0.55 : 1) * (this.lens === "graha" ? 0.35 : 1); // from afar a galaxy like the rest
-      if (fade > 0.02) DRAW[dom](ctx, c, t, sc, fade);
+      if (fade > 0.02) DRAW[dom](ctx, c, t, sc, fade, this.script === "deva");
     }
   }
 

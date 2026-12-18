@@ -620,7 +620,7 @@ export function showShortcuts() {
   const rows = [
     ["Ctrl K", "Go anywhere — any view, being or festival"], ["/", "Search"], ["Esc", "Step back / close"], ["← ↑ → ↓", "Travel"], ["+  −", "Zoom"],
     ["R", "Surprise me — a random being"], ["S", "Save the open being"], ["Z", "Zen — hide all controls"],
-    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["M", "The Sacred Atlas — the cosmos on the land"], ["P", "The Pilgrim's Path — puṇya, quests, the daily riddle"], ["A", "The Gallery — every cited artwork, whole"], ["L", "The Living Sky — the real stars and planets above you now"], ["Y", "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions"], ["Space  ← →", "In a story: pause, step back, step on (Esc ends it)"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
+    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["W", "The Fourteen Worlds — climb them, one by one"], ["M", "The Sacred Atlas — the cosmos on the land"], ["P", "The Pilgrim's Path — puṇya, quests, the daily riddle"], ["A", "The Gallery — every cited artwork, whole"], ["L", "The Living Sky — the real stars and planets above you now"], ["Y", "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions"], ["Space  ← →", "In a story: pause, step back, step on (Esc ends it)"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
     ["G", "Guided tour"], ["?", "This sheet"],
   ];
   const list = h("div", "keys");

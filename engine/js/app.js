@@ -23,6 +23,7 @@ import { startFocusManners } from "./focus.js";
 import { Gallery } from "./gallery.js";
 import { SacredYear, daysUntil, whenWords } from "./year.js";
 import { SkyView } from "./skyview.js";
+import { WorldsView } from "./worlds.js";
 import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -59,6 +60,7 @@ async function boot() {
   let atlas = null; // the Sacred Atlas
   let gallery = null; // the Gallery — every cited artwork on one wall
   let skyview = null; // the Living Sky — the real sky, now
+  let worlds = null;  // the Fourteen Worlds, in depth
   let year = null;    // the Sacred Year — festivals on their true days
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
   startFocusManners();
@@ -162,7 +164,7 @@ async function boot() {
     ownHash = target;
     // moving about inside one full view, or obeying an address just given, adds nothing to the Back button:
     // Back leaves the view in one press
-    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky)$/.test(k) ? k : null; };
+    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky|worlds)$/.test(k) ? k : null; };
     if (applying || (view(target) && view(target) === view(location.hash))) history.replaceState(history.state, "", target);
     else location.hash = target;
   }
@@ -179,6 +181,9 @@ async function boot() {
     const skyHash = p && (p.kind === "sky" || (p.kind === "n" && p.val === "sky"));
     if (skyview?.isOpen() && !skyHash) skyview.close();
     if (skyHash && skyview) { ui.close(); skyview.open(p.kind === "sky" ? p.val : null); return; }
+    const worldsHash = p && (p.kind === "worlds" || (p.kind === "n" && p.val === "worlds"));
+    if (worlds?.isOpen() && !worldsHash) worlds.close();
+    if (worldsHash && worlds) { ui.close(); worlds.open(p.kind === "worlds" ? p.val : null); return; }
     const yearHash = p && (p.kind === "year" || (p.kind === "n" && p.val === "year"));
     if (year?.isOpen() && !yearHash) year.close();
     if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else if (p.kind === "year" && /^today(\/|$)/.test(p.val)) year.openToday(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
@@ -351,6 +356,27 @@ async function boot() {
       const tag = e.target?.tagName || "";
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
       if ((e.key === "l" || e.key === "L") && !skyview.isOpen() && !year?.isOpen() && !gallery?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) skyview.open();
+    });
+  }
+  // ---------- The Fourteen Worlds ----------
+  worlds = new WorldsView(graph, {
+    onOpenBeing: (id) => engine.locate(id),
+    setHash: (f) => setHash(f),
+    onClose: () => { if (/^#\/worlds/.test(location.hash)) setHash(cardHash()); },
+    labelOf: devaName, isHindi: () => engine.script === "deva",
+    inSky: (id) => skyview.has(id), toSky: (id) => { worlds.close(); skyview.open(id); },
+  });
+  ui.worldsFn = worlds;
+  {
+    const wo = worlds.open.bind(worlds); worlds.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); year?.close(); skyview.close(); return wo(...a); };
+    const so = skyview.open.bind(skyview); skyview.open = (...a) => { worlds.close(); return so(...a); };
+    // beside the tower on the map: the way in
+    const door = document.createElement("button"); door.className = "worlds-door"; door.textContent = "❁ Step inside the worlds"; door.onclick = () => worlds.open(); document.body.appendChild(door);
+    const show = () => door.classList.toggle("on", engine.mode === "cosmos" && !engine.root && !engine.lens && engine.nearUniverse?.() === "cosmos"); setInterval(show, 300);
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "w" || e.key === "W") && !document.body.classList.contains("gal-open") && !year?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) worlds.open();
     });
   }
   // ---------- The Sacred Year ----------
@@ -554,7 +580,7 @@ async function boot() {
   LENSES.forEach(({ key, label }) => {
     const b = document.createElement("button");
     b.className = "filter"; b.textContent = label;
-    b.onclick = () => { engine.setLens(key); ui.close(); }; // onLens syncs the button highlight
+    b.onclick = () => { if (key === "loka") { ui.close(); worlds.open(); return; } engine.setLens(key); ui.close(); }; // onLens syncs the button highlight
     lensButtons.set(key, b);
     filterBar.appendChild(b);
   });
@@ -775,6 +801,7 @@ async function boot() {
       else if (a.type === "atlas-journey" && atlas?.ready) atlas.open({ journey: a.id });
       else if (a.type === "open") navigate(a.id);
       else if (a.type === "sky") skyview.open(a.id);
+      else if (a.type === "worlds") worlds.open(a.id);
       else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else if (/^today(\/|$)/.test(a.id || "")) year.openToday(a.id.split("/")[1]); else year.open(a.id); }
     }
 
@@ -891,14 +918,15 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18g";
+  const WN_VER = "2026-12-18h";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["❁", "The Fourteen Worlds", "The whole egg of Brahmā in a place of its own. Climb from Viṣṇu to Satya, walk the seven islands, ride the planets.", () => worlds.open()],
+      ["🙏", "The universe of saints", "Over 230 sages and saints from all four ages, set out as a lotus: the older ages at its heart, our own age in eight petals.", () => engine._flyToGalaxy("saints")],
       ["☾", "The Living Sky", "The real stars and planets above you now: the Moon, the Seven Sages, Dhruva. Tap one for its story, or hold up your phone and turn.", () => skyview.open()],
       ["☸", "The wheel of time", "The four ages, the fourteen Manus, and time from one atom to the life of Brahmā, drawn as one turning wheel.", () => engine._flyToGalaxy("time")],
-      ["🪷", "The tower of worlds", "Fourteen worlds rising from Viṣṇu, with the planets and the 27 stars wheeling round them.", () => engine._flyToGalaxy("cosmos")],
       ["🐘", "230 new beings", "Creatures, demons, dawn-goddesses and forgotten queens, each from a cited chapter — and two universes: the Rāmāyaṇa, and Beings & Creatures.", () => engine._flyToGalaxy("beings")],
       ["🌱", "Guided journeys", "Who is Śiva? The life of Kṛṣṇa? Seventeen short paths; the map carries you along each one.", () => story.openChooser()],
       year?.ready && ["☀", "Today, with a verse", "Sunrise, tithi, nakṣatra and the hours of the day for your city — and a verse from the scriptures.", () => year.openToday()],
@@ -950,7 +978,7 @@ async function boot() {
     setTimeout(() => { box.classList.remove("on"); setTimeout(() => box.remove(), 600); }, 14000);
   };
   setTimeout(() => festGreet(), 6000);
-  window.__sky = skyview; window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
+  window.__sky = skyview; window.__worlds = worlds; window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
 }
 
 function ael(tag, cls, text) {

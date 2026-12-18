@@ -29,7 +29,7 @@ const ACHIEVEMENTS = [
   { key: "pantheon", name: "A Pantheon", desc: "Twenty-five beings beheld", icon: "☀", test: (s) => s.n >= 25 },
   { key: "scripture", name: "Scripture Student", desc: "Three verses read", icon: "📖", test: (s) => s.v >= 3 },
   { key: "ages", name: "Walker of the Ages", desc: "All four yugas beheld", icon: "⏳", test: (s) => s.yugasTotal > 0 && s.yugas >= s.yugasTotal },
-  { key: "dashavatara", name: "The Ten Descents", desc: "Every avatāra found", icon: "🪷", test: (s) => s.avatarsTotal > 0 && s.avatars >= s.avatarsTotal },
+  { key: "dashavatara", name: "The Ten Descents", desc: "Every avatāra found", icon: "❁", test: (s) => s.avatarsTotal > 0 && s.avatars >= s.avatarsTotal },
   { key: "hundred", name: "A Hundred Forms", desc: "One hundred discovered", icon: "✺", test: (s) => s.n >= 100 },
   { key: "half", name: "Half the Heavens", desc: "Half the cosmos revealed", icon: "◑", test: (s) => s.total > 0 && s.n / s.total >= 0.5 },
   { key: "purna", name: "Pūrṇa — Fullness", desc: "The whole cosmos revealed", icon: "॰", test: (s) => s.total > 0 && s.n >= s.total },

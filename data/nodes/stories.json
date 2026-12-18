@@ -3,7 +3,7 @@
   "nodes": [
     {
       "id": "creation-sequence",
-      "type": "story",
+      "type": "story", "domain": "brahma",
       "name": "The Creation Sequence",
       "aliases": [
         "Sṛṣṭi",
@@ -107,7 +107,7 @@
     },
     {
       "id": "samudra-manthan",
-      "type": "story",
+      "type": "story", "domain": "brahma",
       "name": "Samudra Manthan",
       "aliases": [
         "The Churning of the Ocean of Milk",
@@ -156,7 +156,7 @@
     },
     {
       "id": "prajapati-creation",
-      "type": "story",
+      "type": "story", "domain": "brahma",
       "name": "How Life Forms — the Prajāpati Creation",
       "aliases": [
         "The secondary creation",

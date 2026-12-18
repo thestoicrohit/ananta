@@ -455,6 +455,12 @@ export class UI {
       b.onclick = () => this.skyFn.open(id); fr.prepend(b);
     }
 
+    if (this.worldsFn?.has(id)) {
+      const fr = p.querySelector(".card-fest") || p.appendChild(el("div", "card-fest"));
+      const b = el("button", null, "❁ See in the worlds"); b.title = "See where it stands among the fourteen worlds";
+      b.onclick = () => this.worldsFn.open(id); fr.prepend(b);
+    }
+
     // every node gets a visual — real cited artwork where we have it, else a generated emblem
     if (n.media?.image) {
       const fig = el("div", "hero");

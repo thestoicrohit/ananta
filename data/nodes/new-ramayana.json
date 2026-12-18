@@ -524,32 +524,6 @@
       ]
     },
     {
-      "id": "shatananda",
-      "type": "figure",
-      "name": "Śatānanda",
-      "aliases": [
-        "Shatananda"
-      ],
-      "epithets": [
-        "Priest of Janaka",
-        "Son of Ahalyā"
-      ],
-      "tradition": [
-        "pan-hindu"
-      ],
-      "domain": "ramayana",
-      "yuga": "treta-yuga",
-      "description": "The son of Gautama and Ahalyā and priest of Mithilā, who hears with joy that Rāma has restored his mother, and then tells the prince the long story of Viśvāmitra.",
-      "sources": [
-        "Ram:Bala.50",
-        "Ram:Bala.51"
-      ],
-      "tags": [
-        "rishi",
-        "ramayana"
-      ]
-    },
-    {
       "id": "suketu",
       "type": "character",
       "name": "Suketu",

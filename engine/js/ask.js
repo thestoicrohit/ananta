@@ -129,6 +129,10 @@ export class AskEngine {
     // festivals: "when is Diwali", "next festival", "festivals this month"
     const fest = this._festival(q, fq);
     if (fest) { fest.question = raw; fest.follow = (fest.follow || []).slice(0, 4); fest.actions = fest.actions || []; if (fest.subject) this.last = fest.subject; return fest; }
+    if (/\b(fourteen|14|seven (upper|lower|higher)) (worlds|lokas)\b|\b(show|open|see|explore|climb)( me)? (all )?(the )?(lokas|worlds)\b|\b(structure|map|shape) of the (universe|cosmos)\b/.test(q)) {
+      const a = { label: "❁ Open the Fourteen Worlds", type: "worlds" };
+      return { question: raw, kind: "worlds", subject: null, headline: "The fourteen worlds", lead: "Seven worlds rise from the earth to Satya, and seven lie below it. The view shows them in order, with the distances the Viṣṇu Purāṇa gives.", lines: [], path: [], actions: [a], autoAction: a, follow: ["Who rules Sutala?", "What is Mount Meru?", "Where is Jupiter in the sky?"] };
+    }
     const up = this._inSky(q, fq); if (up) { up.question = raw; return up; }
     const { ids, covered, padded } = this.entities(fq);
     let ents = ids;

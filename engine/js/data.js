@@ -45,7 +45,7 @@ const NODE_FILES = [
   // content expansion — wave 20
   "sacred-geography",
   // beings from the texts (2026-12-18): one file per universe
-  "new-beings", "new-cosmos", "new-epic", "new-vishnu", "new-brahma", "new-ramayana", "new-devi", "new-time",
+  "new-beings", "new-cosmos", "new-epic", "new-vishnu", "new-brahma", "new-ramayana", "new-devi", "new-time", "new-saints",
 ];
 
 const DATA_BASE = "../data";

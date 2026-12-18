@@ -3,7 +3,7 @@
   "nodes": [
     {
       "id": "vyasa",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Vyāsa",
       "aliases": [
         "Veda Vyāsa",
@@ -33,7 +33,7 @@
     },
     {
       "id": "kumaras",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "The Four Kumāras",
       "aliases": [
         "Sanaka",
@@ -63,7 +63,7 @@
     },
     {
       "id": "narada",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Nārada",
       "aliases": [
         "Narada Muni",
@@ -94,7 +94,7 @@
     },
     {
       "id": "daksha",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Dakṣa",
       "aliases": [
         "Dakṣa Prajāpati"
@@ -122,7 +122,7 @@
     },
     {
       "id": "marichi",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Marīci",
       "epithets": [
         "Prajāpati",
@@ -147,7 +147,7 @@
     },
     {
       "id": "angiras",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Aṅgiras",
       "epithets": [
         "Prajāpati",
@@ -172,7 +172,7 @@
     },
     {
       "id": "pulastya",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Pulastya",
       "epithets": [
         "Prajāpati",
@@ -196,7 +196,7 @@
     },
     {
       "id": "pulaha",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Pulaha",
       "epithets": [
         "Prajāpati"
@@ -218,7 +218,7 @@
     },
     {
       "id": "kratu",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Kratu",
       "epithets": [
         "Prajāpati"
@@ -240,7 +240,7 @@
     },
     {
       "id": "bhrigu",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Bhṛgu",
       "aliases": [
         "Bhrigu"
@@ -268,7 +268,7 @@
     },
     {
       "id": "vasishtha",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Vasiṣṭha",
       "epithets": [
         "Saptarṣi",
@@ -292,7 +292,7 @@
     },
     {
       "id": "vishvamitra",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Viśvāmitra",
       "aliases": [
         "Vishvamitra",
@@ -320,7 +320,7 @@
     },
     {
       "id": "atri",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Atri",
       "epithets": [
         "Saptarṣi",
@@ -345,7 +345,7 @@
     },
     {
       "id": "bharadvaja",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Bharadvāja",
       "epithets": [
         "Saptarṣi",
@@ -368,7 +368,7 @@
     },
     {
       "id": "gautama",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Gautama",
       "aliases": [
         "Gautama Maharṣi"
@@ -395,7 +395,7 @@
     },
     {
       "id": "jamadagni",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Jamadagni",
       "epithets": [
         "Saptarṣi",
@@ -445,7 +445,7 @@
     },
     {
       "id": "agastya",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Agastya",
       "epithets": [
         "The pot-born sage",
@@ -469,7 +469,7 @@
     },
     {
       "id": "valmiki",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Vālmīki",
       "epithets": [
         "The first poet (ādi-kavi)",
@@ -493,7 +493,7 @@
     },
     {
       "id": "parashara",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Parāśara",
       "epithets": [
         "Father of Vyāsa",
@@ -515,7 +515,7 @@
     },
     {
       "id": "shukadeva",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Śukadeva",
       "aliases": [
         "Śuka",
@@ -543,7 +543,7 @@
     },
     {
       "id": "durvasa",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Durvāsa",
       "epithets": [
         "The irascible sage",
@@ -566,7 +566,7 @@
     },
     {
       "id": "markandeya",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Mārkaṇḍeya",
       "epithets": [
         "The deathless sage",
@@ -591,7 +591,7 @@
     },
     {
       "id": "shankara",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Ādi Śaṅkarācārya",
       "aliases": [
         "Shankara",
@@ -621,7 +621,7 @@
     },
     {
       "id": "ramanuja",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Rāmānuja",
       "aliases": [
         "Ramanujacharya"
@@ -650,7 +650,7 @@
     },
     {
       "id": "madhva",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Madhvācārya",
       "aliases": [
         "Madhva",
@@ -680,7 +680,7 @@
     },
     {
       "id": "caitanya",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Caitanya Mahāprabhu",
       "aliases": [
         "Chaitanya",
@@ -710,7 +710,7 @@
     },
     {
       "id": "nimbarka",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Nimbārka",
       "epithets": [
         "Founder of the Dvaitādvaita school"
@@ -733,7 +733,7 @@
     },
     {
       "id": "vallabha",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Vallabhācārya",
       "aliases": [
         "Vallabha"
@@ -761,7 +761,7 @@
     },
     {
       "id": "vidyaranya",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Vidyāraṇya",
       "aliases": [
         "Mādhavācārya"
@@ -789,7 +789,7 @@
     },
     {
       "id": "nammalvar",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Nammāḻvār",
       "aliases": [
         "Nammalvar",
@@ -819,7 +819,7 @@
     },
     {
       "id": "andal",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Āṇḍāḷ",
       "aliases": [
         "Andal",
@@ -849,7 +849,7 @@
     },
     {
       "id": "jayadeva",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Jayadeva",
       "epithets": [
         "Author of the Gītagovinda"
@@ -873,7 +873,7 @@
     },
     {
       "id": "tulsidas",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Tulsīdās",
       "aliases": [
         "Goswami Tulsidas"
@@ -900,7 +900,7 @@
     },
     {
       "id": "surdas",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Sūrdās",
       "epithets": [
         "Author of the Sūrsāgar",
@@ -925,7 +925,7 @@
     },
     {
       "id": "mirabai",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Mīrābāī",
       "aliases": [
         "Meera",
@@ -953,7 +953,7 @@
     },
     {
       "id": "kabir",
-      "type": "figure",
+      "type": "figure", "domain": "saints",
       "name": "Kabīr",
       "epithets": [
         "The weaver-saint",

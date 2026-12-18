@@ -133,7 +133,7 @@
     },
     {
       "id": "trimurti",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "The Trimūrti",
       "aliases": [
         "Trimurti",

@@ -1,0 +1,3556 @@
+{
+  "nodes": [
+    {
+      "id": "medhas",
+      "type": "figure",
+      "name": "Medhas",
+      "aliases": [
+        "Medhas",
+        "Sumedhas"
+      ],
+      "epithets": [
+        "The sage of the Devī Māhātmya"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The forest sage in whose hermitage even the beasts are at peace, and who tells the king and the merchant the three great deeds of the Goddess.",
+      "sources": [
+        "DM:1",
+        "MkP:81"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "shatananda",
+      "type": "figure",
+      "name": "Śatānanda",
+      "aliases": [
+        "Shatananda"
+      ],
+      "epithets": [
+        "Priest of Janaka",
+        "Son of Ahalyā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "The son of Gautama and Ahalyā and priest of Mithilā, who hears with joy that Rāma has restored his mother, and then tells the prince the long story of Viśvāmitra.",
+      "sources": [
+        "Ram:Bala.50",
+        "Ram:Bala.51"
+      ],
+      "tags": [
+        "rishi",
+        "ramayana"
+      ]
+    },
+    {
+      "id": "shunahshepa",
+      "type": "figure",
+      "name": "Śunaḥśepa",
+      "aliases": [
+        "Shunahshepa",
+        "Devarata"
+      ],
+      "epithets": [
+        "The boy bound to the stake"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The boy sold by his own father to be offered in another's place. Bound to the stake he praises Varuṇa and the gods until the cords fall away, and Viśvāmitra takes him as a son.",
+      "sources": [
+        "AiB:7.15",
+        "Ram:Bala.61",
+        "Ram:Bala.62",
+        "RV:1.24"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "dhaumya",
+      "type": "figure",
+      "name": "Dhaumya",
+      "aliases": [
+        "Dhaumya"
+      ],
+      "epithets": [
+        "Priest of the Pāṇḍavas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The sage the Pāṇḍavas choose as their priest, who teaches Yudhiṣṭhira the hundred and eight names of the Sun in the forest and the art of living unnoticed at a king's court.",
+      "sources": [
+        "MBh:Adi.185",
+        "MBh:Vana.3",
+        "MBh:Virata.4"
+      ],
+      "tags": [
+        "rishi",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "vidura-jaratkaru",
+      "type": "figure",
+      "name": "Jaratkāru",
+      "aliases": [
+        "Jaratkaru"
+      ],
+      "epithets": [
+        "The wandering ascetic",
+        "Father of Āstīka"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The ascetic who sees his ancestors hanging by a thread over a pit because he has no child, and agrees to marry only a woman of his own name: Vāsuki's sister, who bears him Āstīka.",
+      "sources": [
+        "MBh:Adi.13",
+        "MBh:Adi.45",
+        "MBh:Adi.46",
+        "MBh:Adi.47"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "shamika",
+      "type": "figure",
+      "name": "Śamīka and Śṛṅgin",
+      "aliases": [
+        "Shamika",
+        "Shringi"
+      ],
+      "epithets": [
+        "The silent sage and his angry son"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The sage who sits in silence when King Parīkṣit hangs a dead snake on his neck, and the son whose curse gives the king seven days to live. The father grieves for the king, not for himself.",
+      "sources": [
+        "MBh:Adi.40",
+        "MBh:Adi.41",
+        "MBh:Adi.42",
+        "BhP:1.18"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "ruru",
+      "type": "figure",
+      "name": "Ruru",
+      "aliases": [
+        "Ruru"
+      ],
+      "epithets": [
+        "He who gave half his life"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "Cyavana's grandson, whose bride Pramadvarā dies of a snakebite before the wedding. He gives her half of his own years, and then wars on every snake he meets.",
+      "sources": [
+        "MBh:Adi.8",
+        "MBh:Adi.9",
+        "MBh:Adi.10"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "pramadvara",
+      "type": "character",
+      "name": "Pramadvarā",
+      "aliases": [
+        "Pramadvara"
+      ],
+      "epithets": [
+        "The bride restored to life"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The daughter of Menakā left by a river and reared by a sage, who treads on a snake on the eve of her marriage and lives again by half of Ruru's life.",
+      "sources": [
+        "MBh:Adi.8",
+        "MBh:Adi.9"
+      ],
+      "tags": [
+        "apsara"
+      ]
+    },
+    {
+      "id": "uttanka",
+      "type": "figure",
+      "name": "Uttaṅka",
+      "aliases": [
+        "Uttanka",
+        "Utanka"
+      ],
+      "epithets": [
+        "The student of the earrings"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The student who fetches a queen's earrings as his teacher's fee and loses them to Takṣaka on the way. He follows the thief to the serpent world, and later stirs Janamejaya to the snake sacrifice.",
+      "sources": [
+        "MBh:Adi.3",
+        "MBh:Ashvamedhika.55",
+        "MBh:Ashvamedhika.57"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "upamanyu",
+      "type": "figure",
+      "name": "Upamanyu",
+      "aliases": [
+        "Upamanyu"
+      ],
+      "epithets": [
+        "The obedient pupil",
+        "Devotee of Śiva"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The pupil who gives up every morsel at his teacher's word until hunger drives him to leaves that blind him, and the Aśvins restore his sight. Of an Upamanyu it is also told that, as a child crying for milk, he won an ocean of it from Śiva.",
+      "sources": [
+        "MBh:Adi.3",
+        "MBh:Anushasana.14",
+        "LP:1.107"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "mandavya",
+      "type": "figure",
+      "name": "Māṇḍavya",
+      "aliases": [
+        "Mandavya",
+        "Animandavya"
+      ],
+      "epithets": [
+        "The sage upon the stake"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The sage impaled for a theft he did not commit, for keeping silent. He asks Dharma why, learns it was for a childhood cruelty to an insect, and curses Dharma to be born as a man: Vidura.",
+      "sources": [
+        "MBh:Adi.107",
+        "MBh:Adi.108"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "galava",
+      "type": "figure",
+      "name": "Gālava",
+      "aliases": [
+        "Galava"
+      ],
+      "epithets": [
+        "The pupil who insisted on a fee"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "Viśvāmitra's pupil, who presses his teacher to name a fee until he is told, in anger, to bring eight hundred white horses with one black ear each. Garuḍa carries him across the world in search of them.",
+      "sources": [
+        "MBh:Udyoga.106",
+        "MBh:Udyoga.115",
+        "MBh:Udyoga.119"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "dharmavyadha",
+      "type": "figure",
+      "name": "Dharmavyādha",
+      "aliases": [
+        "Dharmavyadha",
+        "the righteous butcher"
+      ],
+      "epithets": [
+        "The butcher who taught a brahmin"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The meat-seller of Mithilā to whom a proud brahmin is sent to learn dharma. He teaches that no birth or trade is base when one's duty is done without hatred, and shows the old parents he serves as his gods.",
+      "sources": [
+        "MBh:Vana.206",
+        "MBh:Vana.213",
+        "MBh:Vana.214"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "jada-bharata",
+      "type": "figure",
+      "name": "Jaḍa Bharata",
+      "aliases": [
+        "Jada Bharata"
+      ],
+      "epithets": [
+        "The sage who seemed a fool"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "description": "The emperor who left his throne for the forest, loved an orphaned fawn, and died thinking of it. Born a deer, then a brahmin, he feigns dullness, until, set to carry a king's palanquin, he speaks and the king bows down.",
+      "sources": [
+        "BhP:5.7",
+        "BhP:5.8",
+        "BhP:5.9",
+        "BhP:5.10"
+      ],
+      "tags": [
+        "devotee",
+        "jnani"
+      ]
+    },
+    {
+      "id": "sukanya",
+      "type": "character",
+      "name": "Sukanyā",
+      "aliases": [
+        "Sukanya"
+      ],
+      "epithets": [
+        "Wife of Cyavana"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The princess who pokes at two lights in an anthill and blinds the sage Cyavana buried there. She marries the old man and serves him faithfully, until the Aśvins bring him out of a lake young again.",
+      "sources": [
+        "BhP:9.3",
+        "MBh:Vana.122",
+        "MBh:Vana.123"
+      ],
+      "tags": [
+        "epic"
+      ]
+    },
+    {
+      "id": "sandipani",
+      "type": "figure",
+      "name": "Sāndīpani",
+      "aliases": [
+        "Sandipani"
+      ],
+      "epithets": [
+        "Teacher of Kṛṣṇa and Balarāma"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The teacher of Avantī from whom the two brothers learn the sixty-four arts in as many days. As his fee he asks for his son, lost in the sea, and Kṛṣṇa brings the boy back from the house of Yama.",
+      "sources": [
+        "BhP:10.45",
+        "BhP:10.80"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "saubhari",
+      "type": "figure",
+      "name": "Saubhari",
+      "aliases": [
+        "Saubhari"
+      ],
+      "epithets": [
+        "The sage distracted by fishes"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "description": "The sage who meditates under water until the sight of fishes at play fills him with desire. He weds fifty princesses, becomes fifty men to please them, and at last sees what he has lost.",
+      "sources": [
+        "BhP:9.6",
+        "ViP:4.2"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "madalasa",
+      "type": "figure",
+      "name": "Madālasā",
+      "aliases": [
+        "Madalasa"
+      ],
+      "epithets": [
+        "The mother who sang of the Self"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The gandharva princess and queen who sings her babies to sleep with the words 'you are pure, you are awake', so that son after son leaves the world, until the king begs her to raise one to rule.",
+      "sources": [
+        "MkP:21",
+        "MkP:24",
+        "MkP:25",
+        "MkP:26"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "kardama",
+      "type": "figure",
+      "name": "Kardama",
+      "aliases": [
+        "Kardama Prajāpati"
+      ],
+      "epithets": [
+        "The prajāpati who became an ascetic",
+        "Father of Kapila"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "satya-yuga",
+      "description": "A prajāpati born from Brahmā's shadow, who did austerities on the bank of the Sarasvatī until Viṣṇu appeared to him. He married Devahūti, made her a palace that flew through the sky, and walked away into the forest once their son Kapila was born.",
+      "sources": [
+        "BhP:3.21",
+        "BhP:3.23",
+        "BhP:3.24"
+      ],
+      "tags": [
+        "rishi",
+        "prajapati"
+      ]
+    },
+    {
+      "id": "devahuti",
+      "type": "figure",
+      "name": "Devahūti",
+      "aliases": [
+        "Devahuti"
+      ],
+      "epithets": [
+        "Daughter of Manu",
+        "The mother who learned from her son"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "satya-yuga",
+      "description": "The daughter of Svāyambhuva Manu who chose the poor sage Kardama over any king. When he left, she asked her own son Kapila how to be free, and his answer is the Sāṁkhya teaching of the Bhāgavata.",
+      "sources": [
+        "BhP:3.23",
+        "BhP:3.25",
+        "BhP:3.33"
+      ],
+      "tags": [
+        "woman-sage"
+      ]
+    },
+    {
+      "id": "anasuya",
+      "type": "figure",
+      "name": "Anasūyā",
+      "aliases": [
+        "Anasuya",
+        "Anusuya"
+      ],
+      "epithets": [
+        "Wife of Atri",
+        "She who is without envy"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "satya-yuga",
+      "description": "The wife of Atri, whose penance is said to have brought water to a land burnt by ten years of drought. She is the mother of Dattātreya, Durvāsā and Soma, and in old age she welcomed Sītā to her hermitage and dressed her in unfading garments.",
+      "sources": [
+        "BhP:4.1",
+        "Ram:Ayodhya.117"
+      ],
+      "tags": [
+        "rishi",
+        "woman-sage"
+      ]
+    },
+    {
+      "id": "arundhati",
+      "type": "figure",
+      "name": "Arundhatī",
+      "aliases": [
+        "Arundhati"
+      ],
+      "epithets": [
+        "Wife of Vasiṣṭha",
+        "The star beside Mizar"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "satya-yuga",
+      "description": "The wife of Vasiṣṭha, honoured beside the Seven Sages and counted a teacher of dharma in her own right. Her star stands close by his in the sky, and brides are shown it at their weddings.",
+      "sources": [
+        "BhP:3.24",
+        "MBh:Anushasana.130"
+      ],
+      "tags": [
+        "rishi",
+        "woman-sage"
+      ]
+    },
+    {
+      "id": "gritsamada",
+      "type": "figure",
+      "name": "Gṛtsamada",
+      "aliases": [
+        "Gritsamada"
+      ],
+      "epithets": [
+        "Seer of the second book of the Ṛgveda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The seer to whom most of the second book of the Ṛgveda belongs, with its famous hymn that answers every doubt about Indra with the words, he, O people, is Indra.",
+      "sources": [
+        "RV:2.12",
+        "MBh:Anushasana.30"
+      ],
+      "tags": [
+        "vedic",
+        "rishi"
+      ]
+    },
+    {
+      "id": "vamadeva",
+      "type": "figure",
+      "name": "Vāmadeva",
+      "aliases": [
+        "Vamadeva"
+      ],
+      "epithets": [
+        "Seer of the fourth book",
+        "He who knew his births in the womb"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The seer of the fourth book of the Ṛgveda. The Upaniṣads quote his cry of knowledge, I was Manu and I was the Sun, and say that he understood all the births of the gods while still in the womb.",
+      "sources": [
+        "RV:4.26",
+        "AitU:2.5",
+        "BrU:1.4.10"
+      ],
+      "tags": [
+        "vedic",
+        "rishi"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kanva",
+      "type": "figure",
+      "name": "Kaṇva",
+      "aliases": [
+        "Kanva"
+      ],
+      "epithets": [
+        "Foster-father of Śakuntalā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "An old Vedic seer whose family made many hymns of the Ṛgveda. A sage of his name kept the hermitage on the Mālinī river, where he found the infant Śakuntalā guarded by birds and raised her as his own.",
+      "sources": [
+        "MBh:Adi.70",
+        "RV:1.36"
+      ],
+      "tags": [
+        "vedic",
+        "rishi"
+      ]
+    },
+    {
+      "id": "apala",
+      "type": "figure",
+      "name": "Apālā",
+      "aliases": [
+        "Apala"
+      ],
+      "epithets": [
+        "The girl who pressed soma for Indra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "A seer of the Ṛgveda. Walking to the river with a sick skin, she found soma, pressed it with her own teeth and offered it to Indra, who drew her through the chariot hole three times and made her skin shine like the sun.",
+      "sources": [
+        "RV:8.91"
+      ],
+      "tags": [
+        "vedic",
+        "woman-sage"
+      ]
+    },
+    {
+      "id": "ghosha",
+      "type": "figure",
+      "name": "Ghoṣā",
+      "aliases": [
+        "Ghosha"
+      ],
+      "epithets": [
+        "The seer who prayed to the Aśvins"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "A daughter of the seer Kakṣīvat who grew old in her father's house. Two hymns of the tenth book are hers, and the Aśvins, healers of the gods, answered them by giving her a husband.",
+      "sources": [
+        "RV:10.39",
+        "RV:10.40",
+        "RV:1.117"
+      ],
+      "tags": [
+        "vedic",
+        "woman-sage"
+      ]
+    },
+    {
+      "id": "raikva",
+      "type": "figure",
+      "name": "Raikva",
+      "aliases": [
+        "Raikva of the Cart"
+      ],
+      "epithets": [
+        "The sage who sat scratching beneath his cart"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "A man found sitting under a cart, scratching a rash, whom even the wild geese praised above a generous king. King Jānaśruti came to him with cows and gold, and he taught that breath and wind gather all things into themselves.",
+      "sources": [
+        "ChU:4.1",
+        "ChU:4.2",
+        "ChU:4.3"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shandilya",
+      "type": "figure",
+      "name": "Śāṇḍilya",
+      "aliases": [
+        "Shandilya"
+      ],
+      "epithets": [
+        "Teacher of the Self within the heart"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The teacher of one of the best-loved passages of the Upaniṣads. All this is Brahman, he says, and the Self within the heart is smaller than a grain of rice and greater than all the worlds.",
+      "sources": [
+        "ChU:3.14"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mahidasa",
+      "type": "figure",
+      "name": "Mahidāsa Aitareya",
+      "aliases": [
+        "Mahidasa",
+        "Aitareya"
+      ],
+      "epithets": [
+        "He who told his sickness it would not kill him"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "description": "The seer after whom the Aitareya texts of the Ṛgveda are named. The Chāndogya recalls him laughing at his illness, why do you afflict me, who will not die of you, and says he lived a hundred and sixteen years.",
+      "sources": [
+        "ChU:3.16"
+      ],
+      "tags": [
+        "upanishadic",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "richika",
+      "type": "figure",
+      "name": "Ṛcīka",
+      "aliases": [
+        "Richika"
+      ],
+      "epithets": [
+        "The sage who paid a thousand black-eared horses"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "A Bhṛgu who won the princess Satyavatī with a thousand white horses, each with one black ear, brought by Varuṇa. The two sacred bowls he cooked were exchanged, so his line gave birth to a warrior, Paraśurāma, and a king's line to a sage, Viśvāmitra.",
+      "sources": [
+        "MBh:Vana.115",
+        "BhP:9.15"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "shilada",
+      "type": "figure",
+      "name": "Śilāda",
+      "aliases": [
+        "Shilada"
+      ],
+      "epithets": [
+        "Father of Nandī"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "saints",
+      "description": "A sage who wanted a son not born of a womb and did penance to Śiva until one came to him out of the sacrificial ground. The child was Nandī, who is Śiva's own doorkeeper.",
+      "sources": [
+        "SiP:Shatarudra.6",
+        "LP:1.42"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "sharabhanga",
+      "type": "figure",
+      "name": "Śarabhaṅga",
+      "aliases": [
+        "Sharabhanga"
+      ],
+      "epithets": [
+        "He who waited to see Rāma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "An old ascetic of the Daṇḍaka forest whom Indra himself had come to fetch to Brahmā's world. He would not go until he had seen Rāma, then he entered the fire and rose from it young and shining.",
+      "sources": [
+        "Ram:Aranya.5"
+      ],
+      "tags": [
+        "rishi",
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sutikshna",
+      "type": "figure",
+      "name": "Sutīkṣṇa",
+      "aliases": [
+        "Sutikshna"
+      ],
+      "epithets": [
+        "The hermit who sheltered Rāma in Daṇḍaka"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "A sage of Daṇḍaka who put off his own going to heaven to receive Rāma, offered him all he had won by penance, and later showed him the road to Agastya.",
+      "sources": [
+        "Ram:Aranya.7",
+        "Ram:Aranya.11"
+      ],
+      "tags": [
+        "rishi",
+        "ramayana"
+      ]
+    },
+    {
+      "id": "matanga",
+      "type": "figure",
+      "name": "Mataṅga",
+      "aliases": [
+        "Matanga"
+      ],
+      "epithets": [
+        "Master of the grove by Lake Pampā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "The sage whose grove on Lake Pampā stayed in flower after he was gone. Śabarī served him there and waited for Rāma at his word, and his curse kept Vāli off the hill where Sugrīva hid.",
+      "sources": [
+        "Ram:Aranya.73",
+        "Ram:Kish.11"
+      ],
+      "tags": [
+        "rishi",
+        "ramayana"
+      ]
+    },
+    {
+      "id": "sulabha",
+      "type": "figure",
+      "name": "Sulabhā",
+      "aliases": [
+        "Sulabha"
+      ],
+      "epithets": [
+        "The wandering nun who tested King Janaka"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "treta-yuga",
+      "description": "A woman ascetic who wandered alone and came to King Janaka's court to see whether he was truly free. By yoga she entered his mind, and when he objected she showed him, calmly, that a free man would not ask whose she was.",
+      "sources": [
+        "MBh:Shanti.321"
+      ],
+      "tags": [
+        "woman-sage",
+        "upanishadic"
+      ]
+    },
+    {
+      "id": "maitreya",
+      "type": "figure",
+      "name": "Maitreya",
+      "aliases": [
+        "Maitreya Rishi"
+      ],
+      "epithets": [
+        "Teacher of Vidura",
+        "Disciple of Parāśara"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The sage who asked Parāśara the questions that became the Viṣṇu Purāṇa. Kṛṣṇa, before leaving the earth, asked him to teach Vidura, and their talk by the Gaṅgā fills two books of the Bhāgavata.",
+      "sources": [
+        "BhP:3.5",
+        "BhP:3.4",
+        "ViP:1.1"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "garga",
+      "type": "figure",
+      "name": "Garga",
+      "aliases": [
+        "Gargacharya",
+        "Gargamuni"
+      ],
+      "epithets": [
+        "Family priest of the Yādavas",
+        "He who named Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The priest of the Yādavas and a master of the stars. He came to Gokula in secret and named Nanda's boys Rāma and Kṛṣṇa in a cowshed, so that Kaṁsa would not hear, and told Nanda that this child was equal to Nārāyaṇa.",
+      "sources": [
+        "BhP:10.8",
+        "BhP:10.45"
+      ],
+      "tags": [
+        "rishi",
+        "teacher"
+      ]
+    },
+    {
+      "id": "vaishampayana",
+      "type": "figure",
+      "name": "Vaiśampāyana",
+      "aliases": [
+        "Vaishampayana"
+      ],
+      "epithets": [
+        "Reciter of the Mahābhārata",
+        "Keeper of the Yajurveda"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "A pupil of Vyāsa who recited the whole Mahābhārata to King Janamejaya between the rites of the snake sacrifice. Vyāsa gave him the Yajurveda, and from his quarrel with his pupil Yājñavalkya came its two branches, the Black and the White.",
+      "sources": [
+        "MBh:Adi.60",
+        "BhP:12.6"
+      ],
+      "tags": [
+        "rishi",
+        "narrator"
+      ]
+    },
+    {
+      "id": "ugrashravas",
+      "type": "figure",
+      "name": "Ugraśravas",
+      "aliases": [
+        "Ugrashravas",
+        "Sauti",
+        "Suta Goswami"
+      ],
+      "epithets": [
+        "The bard of Naimiṣa forest"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The storyteller, son of Lomaharṣaṇa, who walked into the Naimiṣa forest where Śaunaka's sages sat at a twelve-year sacrifice. They asked him what he had heard, and his answer is the Mahābhārata and the Purāṇas as we have them.",
+      "sources": [
+        "MBh:Adi.1",
+        "BhP:1.1"
+      ],
+      "tags": [
+        "narrator"
+      ]
+    },
+    {
+      "id": "lomaharshana",
+      "type": "figure",
+      "name": "Lomaharṣaṇa",
+      "aliases": [
+        "Romaharshana",
+        "Lomaharshana"
+      ],
+      "epithets": [
+        "First keeper of the Purāṇas"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The bard to whom Vyāsa entrusted the Purāṇas, so called because his telling raised the hair on his listeners. He did not rise when Balarāma came into the assembly, and Balarāma struck him down with a blade of grass, then set his son in his seat.",
+      "sources": [
+        "BhP:10.78",
+        "BhP:12.7",
+        "ViP:3.6"
+      ],
+      "tags": [
+        "narrator"
+      ]
+    },
+    {
+      "id": "paila",
+      "type": "figure",
+      "name": "Paila",
+      "aliases": [
+        "Pail"
+      ],
+      "epithets": [
+        "Keeper of the Ṛgveda"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "One of the four pupils among whom Vyāsa divided the one Veda. To him was given the Ṛgveda, which he split in two for his own students.",
+      "sources": [
+        "BhP:12.6",
+        "BhP:1.4",
+        "ViP:3.4"
+      ],
+      "tags": [
+        "rishi",
+        "vedic"
+      ]
+    },
+    {
+      "id": "sumantu",
+      "type": "figure",
+      "name": "Sumantu",
+      "aliases": [
+        "Sumantu Muni"
+      ],
+      "epithets": [
+        "Keeper of the Atharvaveda"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The pupil of Vyāsa to whom the Atharvaveda, the Veda of healing and protection, was entrusted.",
+      "sources": [
+        "BhP:12.6",
+        "ViP:3.6",
+        "BhP:12.7"
+      ],
+      "tags": [
+        "rishi",
+        "vedic"
+      ]
+    },
+    {
+      "id": "lomasha",
+      "type": "figure",
+      "name": "Lomaśa",
+      "aliases": [
+        "Lomasha"
+      ],
+      "epithets": [
+        "Guide of the Pāṇḍavas on pilgrimage"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "The sage who came from Indra's court with news of Arjuna and led the other Pāṇḍavas from ford to ford across the whole land, telling them the story of each place.",
+      "sources": [
+        "MBh:Vana.91",
+        "MBh:Vana.94"
+      ],
+      "tags": [
+        "rishi",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "devala",
+      "type": "figure",
+      "name": "Asita Devala",
+      "aliases": [
+        "Devala",
+        "Asita"
+      ],
+      "epithets": [
+        "The sage whom all creatures begged to stay"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "A great teacher whom Arjuna names beside Nārada and Vyāsa. When he thought of leaving home for the ascetic's life, the ancestors and all the creatures he fed cried out, who will feed us now.",
+      "sources": [
+        "BG:10.13",
+        "MBh:Shalya.50"
+      ],
+      "tags": [
+        "rishi",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "sudama",
+      "type": "character",
+      "name": "Sudāmā",
+      "aliases": [
+        "Sudama",
+        "Kuchela"
+      ],
+      "epithets": [
+        "The poor friend of Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "saints",
+      "yuga": "dvapara-yuga",
+      "description": "A poor brāhmaṇa who had been Kṛṣṇa's schoolfellow. He walked to Dvārakā with a handful of flattened rice, was too ashamed to ask for anything, and went home to find his hut become a palace. The Bhāgavata leaves him unnamed, and tradition calls him Sudāmā.",
+      "sources": [
+        "BhP:10.80",
+        "BhP:10.81"
+      ],
+      "tags": [
+        "devotee"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tirumular",
+      "type": "figure",
+      "name": "Tirumūlar",
+      "aliases": [
+        "Tirumular",
+        "Thirumoolar"
+      ],
+      "epithets": [
+        "Author of the Tirumantiram"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A yogin and one of the sixty-three Nāyaṉmārs. He is said to have entered the body of a dead cowherd to comfort the man's cattle, and his Tirumantiram teaches that love and Śiva are not two.",
+      "sources": [
+        "TM:10",
+        "PPur:Tirumular"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kannappa",
+      "type": "figure",
+      "name": "Kaṇṇappa",
+      "aliases": [
+        "Kannappa Nayanar",
+        "Thinnan"
+      ],
+      "epithets": [
+        "The hunter who gave his eyes to Śiva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A young hunter who fed Śiva's image with meat he had tasted first, knowing no other rite. When its eye began to bleed he cut out his own to heal it, and was putting his foot on the second wound to mark the place when Śiva's hand stopped him.",
+      "sources": [
+        "PPur:Kannappa",
+        "TM:8"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nandanar",
+      "type": "figure",
+      "name": "Nandanār",
+      "aliases": [
+        "Nandanar",
+        "Tirunalaippovar"
+      ],
+      "epithets": [
+        "He who said, I will go tomorrow"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A labourer born to a community kept outside the temples, who longed all his life to see the dancing Śiva at Cidambaram and kept saying, tomorrow I will go. At last he went, and the Periya Purāṇam tells how he passed through fire and into the Lord's presence.",
+      "sources": [
+        "PPur:Tirunalaippovar"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "avvaiyar",
+      "type": "figure",
+      "name": "Auvaiyār",
+      "aliases": [
+        "Avvaiyar"
+      ],
+      "epithets": [
+        "The grandmother poet of the Tamils"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A name borne by more than one Tamil poetess. The beloved old woman of legend asked Gaṇeśa to make her aged so that she could wander freely, and every Tamil child still learns her one-line rules of conduct.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "woman-saint"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pattinathar",
+      "type": "figure",
+      "name": "Paṭṭiṉattār",
+      "aliases": [
+        "Pattinathar",
+        "Pattinattar"
+      ],
+      "epithets": [
+        "The merchant who gave up everything for a needle without an eye"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A rich merchant of the port of Pukār. His foster son left him a needle with a broken eye and a note that not even this would come with him at the end, and he walked out of his house a beggar and a poet.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "arunagirinathar",
+      "type": "figure",
+      "name": "Aruṇagirināthar",
+      "aliases": [
+        "Arunagirinathar"
+      ],
+      "epithets": [
+        "Singer of the Tiruppugaḻ"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A fifteenth-century poet of Tiruvaṇṇāmalai. In despair at a wasted youth he threw himself from the temple tower, and Murugan caught him and told him to sing. His Tiruppugaḻ is famous for its dancing rhythms.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "thayumanavar",
+      "type": "figure",
+      "name": "Tāyumāṉavar",
+      "aliases": [
+        "Thayumanavar"
+      ],
+      "epithets": [
+        "The minister who chose silence"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An eighteenth-century Tamil saint who left royal service at Tiruchirappalli. His hymns join the wisdom of Vedānta with the love of the Śaiva saints, and praise the silence that his teacher gave him.",
+      "sources": [
+        "SthP:regional",
+        "Hist:biography"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vallalar",
+      "type": "figure",
+      "name": "Rāmaliṅga Vaḷḷalār",
+      "aliases": [
+        "Vallalar",
+        "Ramalinga Swamigal"
+      ],
+      "epithets": [
+        "He who drooped whenever he saw a drooping plant"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A nineteenth-century Tamil saint who worshipped God as the light of grace. He taught kindness to every life and lit a kitchen fire at Vaḍalūr in 1867 to feed the hungry, which is still burning.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "siddharama",
+      "type": "figure",
+      "name": "Siddharāma",
+      "aliases": [
+        "Siddharama",
+        "Siddheshwar of Solapur"
+      ],
+      "epithets": [
+        "The builder-saint of Sonnalige"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A twelfth-century saint of Solāpur who dug lakes and built temples for his people. Allama Prabhu taught him that the greater work is within, and he joined the circle of Kalyāṇa.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "virashaiva",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "channabasava",
+      "type": "figure",
+      "name": "Cannabasava",
+      "aliases": [
+        "Channabasavanna"
+      ],
+      "epithets": [
+        "The young theologian of Kalyāṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A nephew of Basava who gave the Vīraśaiva path its ordered teaching, and led its followers to safety when the community at Kalyāṇa was broken by violence.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "virashaiva",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vasugupta",
+      "type": "figure",
+      "name": "Vasugupta",
+      "aliases": [
+        "Vasugupta of Kashmir"
+      ],
+      "epithets": [
+        "He who found the Śiva Sūtras"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The ninth-century sage of Kashmir from whom its Śaiva philosophy begins. In a dream Śiva told him of a rock on Mount Mahādeva, and beneath it he found the Śiva Sūtras.",
+      "sources": [
+        "SS:1"
+      ],
+      "tags": [
+        "kashmir-shaiva",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "matsyendranath",
+      "type": "figure",
+      "name": "Matsyendranāth",
+      "aliases": [
+        "Matsyendranath",
+        "Macchindranath",
+        "Minanath"
+      ],
+      "epithets": [
+        "The fish-born first teacher of the Nāths"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The first human teacher of the Nāth yogins. The legend says he lay inside a fish under the sea while Śiva was teaching Pārvatī yoga, and so heard what no one else was meant to hear.",
+      "sources": [
+        "SthP:regional",
+        "TanL:1"
+      ],
+      "tags": [
+        "nath",
+        "yoga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gorakhnath",
+      "type": "figure",
+      "name": "Gorakhnāth",
+      "aliases": [
+        "Gorakhnath",
+        "Goraksha"
+      ],
+      "epithets": [
+        "The great yogin of the Nāths"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The yogin, perhaps of the eleventh century, whose followers carried haṭha yoga and fearless wandering across the whole of India and Nepal. When his teacher Matsyendranāth lost himself in a kingdom of women, it was Gorakhnāth who danced and drummed until he woke.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "nath",
+        "yoga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhartrihari",
+      "type": "figure",
+      "name": "Bhartṛhari",
+      "aliases": [
+        "Bhartrihari",
+        "Raja Bharthari"
+      ],
+      "epithets": [
+        "The king who wrote a hundred verses on letting go"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Remembered as the king of Ujjayinī who gave his queen a fruit of long life, saw it pass from hand to hand back to himself, and left his throne. The hundred verses on renunciation bear his name. Legend makes him a disciple of Gorakhnāth, though the poet lived centuries earlier.",
+      "sources": [
+        "SthP:regional"
+      ],
+      "tags": [
+        "nath",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "padmapada",
+      "type": "figure",
+      "name": "Padmapāda",
+      "aliases": [
+        "Padmapada",
+        "Sanandana"
+      ],
+      "epithets": [
+        "He under whose feet lotuses opened"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The first pupil of Śaṅkara. Called from across the Gaṅgā, he walked straight over the water to his teacher, and a lotus rose to meet each step. Tradition sets him first on the seat at Purī.",
+      "sources": [
+        "SDV:6"
+      ],
+      "tags": [
+        "acharya",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sureshvara",
+      "type": "figure",
+      "name": "Sureśvara",
+      "aliases": [
+        "Sureshvara",
+        "Mandana Mishra"
+      ],
+      "epithets": [
+        "The householder who lost the great debate"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A pupil of Śaṅkara and the great commentator on his Upaniṣad works. Tradition holds that he was first Maṇḍana Miśra, the ritualist who debated Śaṅkara for many days with his own wife as judge, lost, and became a monk. Many scholars think the two were different men.",
+      "sources": [
+        "SDV:8"
+      ],
+      "tags": [
+        "acharya",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "hastamalaka",
+      "type": "figure",
+      "name": "Hastāmalaka",
+      "aliases": [
+        "Hastamalaka"
+      ],
+      "epithets": [
+        "The silent boy who knew"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A boy his parents believed to be dumb. Asked by Śaṅkara who he was, he answered in perfect verse that he was neither man nor god but awareness itself, as clear to him as a fruit on the palm of the hand.",
+      "sources": [
+        "SDV:12"
+      ],
+      "tags": [
+        "acharya",
+        "advaita"
+      ],
+      "verify": true
+    },
+    {
+      "id": "totaka",
+      "type": "figure",
+      "name": "Toṭaka",
+      "aliases": [
+        "Totakacharya",
+        "Anandagiri"
+      ],
+      "epithets": [
+        "The slow pupil who was loved"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The least learned of Śaṅkara's four pupils, who served him with his whole heart. When the others grew impatient of waiting for him to come to class, knowledge woke in him and he arrived singing eight verses in a difficult metre.",
+      "sources": [
+        "SDV:12"
+      ],
+      "tags": [
+        "acharya",
+        "advaita"
+      ],
+      "verify": true
+    },
+    {
+      "id": "appayya-dikshita",
+      "type": "figure",
+      "name": "Appayya Dīkṣita",
+      "aliases": [
+        "Appayya Dikshita"
+      ],
+      "epithets": [
+        "The scholar of a hundred books"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A sixteenth-century Tamil scholar said to have written more than a hundred works. A devotee of Śiva and a philosopher of Advaita, he explained the rival schools of Vedānta each in its own terms.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "acharya",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sadashiva-brahmendra",
+      "type": "figure",
+      "name": "Sadāśiva Brahmendra",
+      "aliases": [
+        "Sadasiva Brahmendra"
+      ],
+      "epithets": [
+        "The silent wanderer of the Kāverī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An eighteenth-century saint who left argument for silence and wandered along the Kāverī, unclothed and unaware of it. His few songs, such as Mānasa Sañcarare, tell the mind to roam in Brahman.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "advaita",
+        "bhakti",
+        "carnatic",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nathamuni",
+      "type": "figure",
+      "name": "Nāthamuni",
+      "aliases": [
+        "Nathamuni"
+      ],
+      "epithets": [
+        "He who found the lost songs of the Āḻvārs"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The first of the Śrīvaiṣṇava teachers. Hearing pilgrims sing ten verses of Nammāḻvār and learning that the rest were lost, he meditated until the poet himself gave him the four thousand hymns, which he set to music.",
+      "sources": [
+        "GPP:Nathamuni"
+      ],
+      "tags": [
+        "acharya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yamunacharya",
+      "type": "figure",
+      "name": "Yāmunācārya",
+      "aliases": [
+        "Yamunacharya",
+        "Alavandar"
+      ],
+      "epithets": [
+        "The king who became a monk"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The grandson of Nāthamuni, who as a boy defeated a court scholar in debate and won half a kingdom. He left it for the temple at Śrīraṅgam. Rāmānuja came to meet him one day too late and vowed beside his body to finish his work.",
+      "sources": [
+        "GPP:Yamuna"
+      ],
+      "tags": [
+        "acharya",
+        "vishishtadvaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pillai-lokacharya",
+      "type": "figure",
+      "name": "Piḷḷai Lokācārya",
+      "aliases": [
+        "Pillai Lokacharya"
+      ],
+      "epithets": [
+        "The teacher who wrote for everyone"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A thirteenth-century teacher of Śrīraṅgam who set down the secret teachings of surrender in plain words, so that those who could not read Sanskrit might have them. In old age he carried the temple's image away from an invading army.",
+      "sources": [
+        "GPP:Lokacarya"
+      ],
+      "tags": [
+        "acharya",
+        "vishishtadvaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "manavala-mamuni",
+      "type": "figure",
+      "name": "Maṇavāḷa Māmuni",
+      "aliases": [
+        "Manavala Mamunigal"
+      ],
+      "epithets": [
+        "The teacher whom the Lord himself heard"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The fifteenth-century teacher of the southern Śrīvaiṣṇavas. For a whole year the festivals at Śrīraṅgam are said to have stopped so that the Lord could listen to him explain Nammāḻvār's songs.",
+      "sources": [
+        "GPP:Manavala"
+      ],
+      "tags": [
+        "acharya",
+        "vishishtadvaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jayatirtha",
+      "type": "figure",
+      "name": "Jayatīrtha",
+      "aliases": [
+        "Jayatirtha",
+        "Tikacharya"
+      ],
+      "epithets": [
+        "The great commentator of Dvaita"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A fourteenth-century monk of Madhva's line. Tradition says that he was a young horseman drinking from the river without dismounting when his teacher saw him. He wrote the commentaries through which Madhva is still studied.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "acharya",
+        "dvaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vyasatirtha",
+      "type": "figure",
+      "name": "Vyāsatīrtha",
+      "aliases": [
+        "Vyasatirtha",
+        "Vyasaraja"
+      ],
+      "epithets": [
+        "Guardian of the Vijayanagara throne"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A philosopher-monk honoured at the court of Kṛṣṇadevarāya. He raised hundreds of shrines to Hanumān, and the singers Purandara Dāsa and Kanaka Dāsa were among his pupils.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "acharya",
+        "dvaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vadiraja",
+      "type": "figure",
+      "name": "Vādirāja",
+      "aliases": [
+        "Vadiraja Tirtha"
+      ],
+      "epithets": [
+        "The traveller who fed Hayagrīva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A monk of Sode, in Karnataka, who wrote in both Sanskrit and Kannada and described the holy places from his own travels. He is said to have held a plate on his head each day for Hayagrīva, who came as a white horse and ate.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "acharya",
+        "dvaita",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "raghavendra",
+      "type": "figure",
+      "name": "Rāghavendra",
+      "aliases": [
+        "Raghavendra Swami",
+        "Rayaru"
+      ],
+      "epithets": [
+        "The saint of Mantrālayam"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The seventeenth-century monk who entered his tomb alive at Mantrālayam on the Tuṅgabhadrā in 1671. His devotees believe he promised to stay there for seven hundred years, and come to him with every kind of sorrow.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "acharya",
+        "dvaita",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vitthalnath",
+      "type": "figure",
+      "name": "Viṭṭhalnāth",
+      "aliases": [
+        "Vitthalnath",
+        "Gusainji"
+      ],
+      "epithets": [
+        "He who dressed the child Kṛṣṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The son of Vallabha, who shaped the worship of Śrīnāthjī into a day of music, food and fine clothes for a beloved child. He gathered the eight poets called the Aṣṭachāp, Sūrdās among them.",
+      "sources": [
+        "BhM:Vitthalnath",
+        "Hist:biography"
+      ],
+      "tags": [
+        "acharya",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nivrittinath",
+      "type": "figure",
+      "name": "Nivṛttināth",
+      "aliases": [
+        "Nivruttinath"
+      ],
+      "epithets": [
+        "Elder brother and teacher of Jñāneśvar"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The eldest of four orphans shunned by their village. Lost on a hill near Tryambak, he met the Nāth yogin Gahinīnāth in a cave, and passed on what he learned to his younger brother Jñāneśvar.",
+      "sources": [
+        "BhV:Nivritti",
+        "Jni:18"
+      ],
+      "tags": [
+        "varkari",
+        "nath",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sopandev",
+      "type": "figure",
+      "name": "Sopāndev",
+      "aliases": [
+        "Sopandev",
+        "Sopana"
+      ],
+      "epithets": [
+        "The third of the four children of Āḷandī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The younger brother of Jñāneśvar, who put the Gītā into Marathi verse of his own and took samādhi at Sāsvaḍ, a short while after his brother.",
+      "sources": [
+        "BhV:Sopan"
+      ],
+      "tags": [
+        "varkari",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "muktabai",
+      "type": "figure",
+      "name": "Muktābāī",
+      "aliases": [
+        "Muktabai"
+      ],
+      "epithets": [
+        "The little sister who taught the great"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The youngest of the four. When Jñāneśvar shut himself in, hurt by insults, she stood outside and sang him the verses asking him to open the door. She tapped the proud Nāmdev like a potter testing pots and called him half-baked.",
+      "sources": [
+        "BhV:Muktabai"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "changadev",
+      "type": "figure",
+      "name": "Cāṅgdev",
+      "aliases": [
+        "Changdev"
+      ],
+      "epithets": [
+        "The yogin who rode a tiger"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A yogin said to be fourteen hundred years old, who came to see Jñāneśvar riding a tiger with a snake for a whip. The four children were sitting on a wall, and the wall moved to greet him. He gave up his pride and became Muktābāī's pupil.",
+      "sources": [
+        "BhV:Changdev"
+      ],
+      "tags": [
+        "nath",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "janabai",
+      "type": "figure",
+      "name": "Janābāī",
+      "aliases": [
+        "Janabai"
+      ],
+      "epithets": [
+        "The servant whom God helped to grind"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An orphan who worked all her life in Nāmdev's house and called herself his servant. Her songs say that Viṭṭhala came in the dark before dawn to turn the millstone beside her and carry her water.",
+      "sources": [
+        "BhV:Janabai"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chokhamela",
+      "type": "figure",
+      "name": "Cokhāmeḷā",
+      "aliases": [
+        "Chokhamela"
+      ],
+      "epithets": [
+        "The saint at the temple steps"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A Mahār saint kept out of the temple at Paṇḍharpur, who sang from outside it that sugarcane may be crooked but its juice is not. He died when a wall he was made to build fell, and Nāmdev knew his bones because they were still saying Viṭṭhala.",
+      "sources": [
+        "BhV:Chokhamela"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gora-kumbhar",
+      "type": "figure",
+      "name": "Gorā Kumbhār",
+      "aliases": [
+        "Gora Kumbhar"
+      ],
+      "epithets": [
+        "The potter lost in God's name"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The potter of Terḍhokī, who trod his clay singing with closed eyes and did not see that his own child had crawled beneath his feet. The story tells of his grief, his penance, and the child given back to him at Paṇḍharpur.",
+      "sources": [
+        "BhV:Gora"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "savata-mali",
+      "type": "figure",
+      "name": "Sāvatā Māḷī",
+      "aliases": [
+        "Savata Mali"
+      ],
+      "epithets": [
+        "The gardener who found God in his field"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A gardener of Araṇ who never made the pilgrimage, because his onions, radishes and chillies were Viṭṭhala to him. The saints say that the Lord came to the garden instead.",
+      "sources": [
+        "BhV:Savata"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kanhopatra",
+      "type": "figure",
+      "name": "Kānhopātrā",
+      "aliases": [
+        "Kanhopatra"
+      ],
+      "epithets": [
+        "The dancer who would belong only to Viṭṭhala"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The daughter of a courtesan, who refused that life and fled to Paṇḍharpur. When a sultan's men came to take her she begged the Lord not to let her go, and died at his feet. A tree inside the temple is shown as hers.",
+      "sources": [
+        "BhV:Kanhopatra"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bahinabai",
+      "type": "figure",
+      "name": "Bahiṇābāī",
+      "aliases": [
+        "Bahinabai"
+      ],
+      "epithets": [
+        "The wife who found her teacher in a dream"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A seventeenth-century brāhmaṇa woman beaten by her husband for following the low-born Tukārām, who had taught her in a dream. She stayed, her husband came round, and she left one of the first life stories by an Indian woman in her own words.",
+      "sources": [
+        "BhV:Bahinabai",
+        "Hist:biography"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shripada-shrivallabha",
+      "type": "figure",
+      "name": "Śrīpāda Śrīvallabha",
+      "aliases": [
+        "Shripad Shri Vallabha"
+      ],
+      "epithets": [
+        "First avatāra of Dattātreya in this age"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A fourteenth-century ascetic born at Pīṭhāpuram, honoured as the first descent of Dattātreya in the Kali age. He lived on an island in the Kṛṣṇā at Kuravapur.",
+      "sources": [
+        "GuC:5"
+      ],
+      "tags": [
+        "datta",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "narasimha-saraswati",
+      "type": "figure",
+      "name": "Nṛsiṁha Sarasvatī",
+      "aliases": [
+        "Narasimha Saraswati"
+      ],
+      "epithets": [
+        "The master of Gāṇagāpūr"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The monk whose life fills the Gurucaritra, revered as the second descent of Dattātreya. As a child he would say nothing but Oṁ until his thread ceremony, when he began to recite the Vedas.",
+      "sources": [
+        "GuC:11"
+      ],
+      "tags": [
+        "datta",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "swami-samarth",
+      "type": "figure",
+      "name": "Svāmī Samartha",
+      "aliases": [
+        "Swami Samarth",
+        "Akkalkot Maharaj"
+      ],
+      "epithets": [
+        "The master of Akkalkoṭ"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The saint who came to Akkalkoṭ in 1856 and stayed until his death in 1878, speaking in riddles and living like a child. His words, do not fear, I am behind you, hang in countless Marathi homes.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "datta",
+        "modern",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gajanan-maharaj",
+      "type": "figure",
+      "name": "Gajānan Mahārāj",
+      "aliases": [
+        "Gajanan Maharaj"
+      ],
+      "epithets": [
+        "The saint of Śegāv"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "First seen in Śegāv in 1878, a young man picking grains of rice from discarded leaf plates, because food is Brahman. He taught there for thirty-two years and never said where he came from.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "modern",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sai-baba",
+      "type": "figure",
+      "name": "Sāī Bābā",
+      "aliases": [
+        "Sai Baba of Shirdi",
+        "Shirdi Sai"
+      ],
+      "epithets": [
+        "The fakir of Shirdi"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A saint who lived in a worn-out mosque at Shirdi until 1918, called it by a Hindu name, kept a fire always burning in it and gave its ash to the sick. Hindus and Muslims both claim him, and he never said which he was. There is one master of all, he would say.",
+      "sources": [
+        "SSC:4",
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ramananda",
+      "type": "figure",
+      "name": "Rāmānanda",
+      "aliases": [
+        "Ramananda"
+      ],
+      "epithets": [
+        "He who opened the door to everyone"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The teacher of Kāśī who took pupils without asking their birth. The Bhaktamāl counts among them a weaver, a leather-worker, a king, a farmer and a barber. Let no one ask a man's caste, runs the saying; who worships Hari is Hari's.",
+      "sources": [
+        "BhM:Ramananda"
+      ],
+      "tags": [
+        "acharya",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pipa",
+      "type": "figure",
+      "name": "Pīpā",
+      "aliases": [
+        "Bhagat Pipa"
+      ],
+      "epithets": [
+        "The king who became a beggar-saint"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A Rājpūt king of Gāgaraun who gave up his fort to follow Rāmānanda. His youngest queen, Sītā, put on a blanket and walked with him. What is in the universe, he sang, is in the body.",
+      "sources": [
+        "BhM:Pipa"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dhanna",
+      "type": "figure",
+      "name": "Dhannā",
+      "aliases": [
+        "Dhanna Bhagat",
+        "Dhanna Jat"
+      ],
+      "epithets": [
+        "The farmer who made God eat"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A young farmer who was handed a stone by a priest and told it was God. He set bread before it and would not eat until it did, and so simple was his trust that the Lord came and shared the meal.",
+      "sources": [
+        "BhM:Dhanna"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nabhadas",
+      "type": "figure",
+      "name": "Nābhādās",
+      "aliases": [
+        "Nabhadas"
+      ],
+      "epithets": [
+        "Weaver of the garland of devotees"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The poet who wrote the Bhaktamāl about the year 1600, short verses on some two hundred saints of every caste and school. Much of what is remembered of the saints of the north is remembered because of him.",
+      "sources": [
+        "BhM:Nabhadas"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "hit-harivansh",
+      "type": "figure",
+      "name": "Hit Harivaṁś",
+      "aliases": [
+        "Hit Harivansh Mahaprabhu"
+      ],
+      "epithets": [
+        "The singer for whom Rādhā came first"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A sixteenth-century poet of Vṛndāvana who began the Rādhāvallabha way, in which Rādhā is the highest and Kṛṣṇa himself her servant. Beside Kṛṣṇa in his temple there is no image of her, only a crown.",
+      "sources": [
+        "BhM:Harivansh"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "swami-haridas",
+      "type": "figure",
+      "name": "Svāmī Haridās",
+      "aliases": [
+        "Swami Haridas"
+      ],
+      "epithets": [
+        "The voice of Nidhivan",
+        "Teacher of Tānsen"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The hermit-musician of Vṛndāvana before whom Bāṅke Bihārī is said to have appeared as he sang. Tradition makes him the teacher of Tānsen, and tells that Akbar came in disguise to hear him because he would not sing at court.",
+      "sources": [
+        "BhM:Haridas"
+      ],
+      "tags": [
+        "bhakti",
+        "music",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "raskhan",
+      "type": "figure",
+      "name": "Raskhān",
+      "aliases": [
+        "Raskhan",
+        "Sayyid Ibrahim"
+      ],
+      "epithets": [
+        "The Muslim poet who asked to be a stone of Gokula"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A Paṭhān poet of the sixteenth or seventeenth century who gave his heart to Kṛṣṇa. If I am born a man, he wrote, let me live among the cowherds of Gokula; if a stone, let me be a stone of Govardhana.",
+      "sources": [
+        "BhM:tradition",
+        "Hist:biography"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dadu-dayal",
+      "type": "figure",
+      "name": "Dādū Dayāl",
+      "aliases": [
+        "Dadu Dayal"
+      ],
+      "epithets": [
+        "The gentle cotton-carder"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A sixteenth-century sant of Gujarat and Rajasthan, a cotton-carder by trade, called Dayāl for his kindness. He sang of one God without form or sect, and his pupils gathered the words of many sants alongside his own.",
+      "sources": [
+        "BhM:tradition",
+        "Hist:biography"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "malukdas",
+      "type": "figure",
+      "name": "Malūkdās",
+      "aliases": [
+        "Maluk Das"
+      ],
+      "epithets": [
+        "He who trusted God like a python and a bird"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A long-lived sant of Kaṛā on the Gaṅgā. The python serves no one and the bird does no work, says his best-known couplet, and Rām, the giver, feeds them all.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sahajobai",
+      "type": "figure",
+      "name": "Sahajobāī",
+      "aliases": [
+        "Sahajo Bai"
+      ],
+      "epithets": [
+        "She who would leave God before her guru"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An eighteenth-century woman sant of Delhi who gave up her wedding to follow Caraṇdās. I could forsake Rām, she sang, but never my guru, for God tied me in the world and my guru cut me loose.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "charandas",
+      "type": "figure",
+      "name": "Caraṇdās",
+      "aliases": [
+        "Charandas"
+      ],
+      "epithets": [
+        "The sant of old Delhi"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An eighteenth-century teacher who settled in Delhi and joined yoga, the love of Kṛṣṇa and a plain moral code. He said that Śukadeva himself had taught him.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "sant",
+        "bhakti",
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jalaram",
+      "type": "figure",
+      "name": "Jalārām Bāpā",
+      "aliases": [
+        "Jalaram Bapa"
+      ],
+      "epithets": [
+        "The saint whose kitchen never closed"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A nineteenth-century saint of Vīrpur in Gujarat who with his wife Vīrbāī fed every traveller who came, day and night. The kitchen is still open, and the temple accepts no offerings.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "modern",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "swaminarayan",
+      "type": "figure",
+      "name": "Svāmīnārāyaṇ",
+      "aliases": [
+        "Swaminarayan",
+        "Sahajanand Swami",
+        "Nilkanth Varni"
+      ],
+      "epithets": [
+        "The boy who walked across India"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Born in 1781, he left home at eleven and walked the length of India for seven years before settling in Gujarat. He built temples, forbade violence and the killing of newborn girls, and is worshipped by his followers as God himself.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nityananda",
+      "type": "figure",
+      "name": "Nityānanda",
+      "aliases": [
+        "Nityananda Prabhu",
+        "Nitai"
+      ],
+      "epithets": [
+        "The merciful companion of Caitanya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Caitanya's closest companion, who carried the chanting of Hari's name from door to door in Bengal. Struck on the head with a broken pot by the drunkard Mādhāi, he asked him only to sing. His followers see Balarāma in him.",
+      "sources": [
+        "CC:Adi.5"
+      ],
+      "tags": [
+        "gaudiya",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rupa-goswami",
+      "type": "figure",
+      "name": "Rūpa Gosvāmī",
+      "aliases": [
+        "Rupa Goswami"
+      ],
+      "epithets": [
+        "Poet of the tastes of love"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A minister of the sultan of Bengal who left office to follow Caitanya. He lived under the trees of Vṛndāvana, found again its lost holy places, and wrote of devotion as a science of love.",
+      "sources": [
+        "CC:Madhya.19"
+      ],
+      "tags": [
+        "gaudiya",
+        "acharya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sanatana-goswami",
+      "type": "figure",
+      "name": "Sanātana Gosvāmī",
+      "aliases": [
+        "Sanatana Goswami"
+      ],
+      "epithets": [
+        "The minister who escaped to Vṛndāvana"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The elder brother of Rūpa, who bribed his way out of the sultan's prison to reach Caitanya at Kāśī. The questions he asked there, who am I and why do I suffer, open the central teaching of the Caitanya Caritāmṛta.",
+      "sources": [
+        "CC:Madhya.20"
+      ],
+      "tags": [
+        "gaudiya",
+        "acharya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jiva-goswami",
+      "type": "figure",
+      "name": "Jīva Gosvāmī",
+      "aliases": [
+        "Jiva Goswami"
+      ],
+      "epithets": [
+        "The philosopher of Vṛndāvana"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The nephew of Rūpa and Sanātana and the great thinker of their school. His six treatises build a whole philosophy on the Bhāgavata, in which God and the soul are at once different and not different.",
+      "sources": [
+        "CC:Adi.10"
+      ],
+      "tags": [
+        "gaudiya",
+        "acharya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vidyapati",
+      "type": "figure",
+      "name": "Vidyāpati",
+      "aliases": [
+        "Vidyapati Thakur"
+      ],
+      "epithets": [
+        "The cuckoo of Mithilā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A poet of Mithilā about the year 1400, whose Maithili songs of Rādhā and Kṛṣṇa moved Caitanya to tears. A local legend says Śiva loved his hymns so well that he came to work in his house as a servant named Ugnā.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shankaradeva",
+      "type": "figure",
+      "name": "Śaṅkaradeva",
+      "aliases": [
+        "Srimanta Sankardev",
+        "Shankardev"
+      ],
+      "epithets": [
+        "The light of Assam"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The saint, poet and playwright who remade Assam in the fifteenth and sixteenth centuries. He taught surrender to one God, Kṛṣṇa, open to every tribe and caste, and gave his people the prayer halls, songs and dance dramas they still keep.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "madhavadeva",
+      "type": "figure",
+      "name": "Mādhavadeva",
+      "aliases": [
+        "Madhabdev"
+      ],
+      "epithets": [
+        "The disciple who won by losing"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A devotee of the Goddess who came to argue with Śaṅkaradeva over a goat sacrifice, lost, and became his greatest disciple. His Nāmghoṣā is sung in Assam to this day.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jagannatha-dasa",
+      "type": "figure",
+      "name": "Jagannātha Dāsa",
+      "aliases": [
+        "Jagannatha Dasa",
+        "Atibadi"
+      ],
+      "epithets": [
+        "He who gave Odisha its Bhāgavata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "One of the Five Friends of Odisha, who put the Bhāgavata into easy Odia verse so that his mother could understand it. Villages built small huts to keep and read it in, and many learned their letters from it.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "balarama-dasa",
+      "type": "figure",
+      "name": "Balarāma Dāsa",
+      "aliases": [
+        "Balarama Dasa of Odisha"
+      ],
+      "epithets": [
+        "The poet whose sand chariot held back a god"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The eldest of the Five Friends, who wrote the Rāmāyaṇa in Odia. Pushed off Jagannātha's chariot, he went to the beach and made one of sand, and the great chariot would not move until he was brought back.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ramprasad-sen",
+      "type": "figure",
+      "name": "Rāmprasād Sen",
+      "aliases": [
+        "Ramprasad Sen"
+      ],
+      "epithets": [
+        "The poet who scolded Kālī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An eighteenth-century poet of Bengal, a clerk who filled his account book with songs to the Mother. His master read them, and gave him a pension to go home and sing. He quarrels with Kālī as only a child may.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "shakta",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bamakhepa",
+      "type": "figure",
+      "name": "Bāmākhepā",
+      "aliases": [
+        "Bamakhepa",
+        "Bamakhyapa"
+      ],
+      "epithets": [
+        "The mad saint of Tārāpīṭh"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A nineteenth-century ascetic who lived in the cremation ground of Tārāpīṭh among dogs and pyres. He ate the goddess's food before she was served, as a child would, and when the priests beat him she is said to have refused hers.",
+      "sources": [
+        "SthP:regional",
+        "Hist:biography"
+      ],
+      "tags": [
+        "shakta",
+        "modern",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vijaya-dasa",
+      "type": "figure",
+      "name": "Vijaya Dāsa",
+      "aliases": [
+        "Vijaya Dasa"
+      ],
+      "epithets": [
+        "The heir of Purandara"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A poor man of Karnataka in the eighteenth century who dreamed that Purandara Dāsa gave him his lute. His thousands of songs carried the Haridāsa tradition on after a long silence.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "bhakti",
+        "carnatic",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "potana",
+      "type": "figure",
+      "name": "Pōtana",
+      "aliases": [
+        "Bammera Pothana"
+      ],
+      "epithets": [
+        "The farmer who gave Telugu its Bhāgavata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A fifteenth-century poet who farmed his own land and refused to dedicate his Telugu Bhāgavata to any king. When he was stuck for a line in the story of Gajendra, tradition says, Rāma wrote it in for him while he was away.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vemana",
+      "type": "figure",
+      "name": "Vēmana",
+      "aliases": [
+        "Vemana"
+      ],
+      "epithets": [
+        "The plain-spoken yogin of the Telugus"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A wandering poet, perhaps of the seventeenth century, whose four-line Telugu verses laugh at caste, greed and empty ritual. Salt and camphor look alike, says one; only the taste tells them apart.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "narayana-tirtha",
+      "type": "figure",
+      "name": "Nārāyaṇa Tīrtha",
+      "aliases": [
+        "Narayana Tirtha"
+      ],
+      "epithets": [
+        "Composer of the waves of Kṛṣṇa's play"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A monk of the Telugu country who settled by the Kāverī. Following a boar that vanished at the village of Varahūr, he was cured of a long illness and composed there his song cycle on the life of Kṛṣṇa.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "carnatic",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ezhuthachan",
+      "type": "figure",
+      "name": "Eḻuttacchan",
+      "aliases": [
+        "Ezhuthachan",
+        "Thunchaththu Ramanujan Ezhuthachan"
+      ],
+      "epithets": [
+        "Father of the Malayalam tongue"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A sixteenth-century poet of Kerala who retold the Rāmāyaṇa and Mahābhārata in the voice of a parrot. Malayalam is written as he wrote it, and children trace their first letters in his name.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "melpathur",
+      "type": "figure",
+      "name": "Mēlpattūr Nārāyaṇa Bhaṭṭatiri",
+      "aliases": [
+        "Melpathur",
+        "Narayana Bhattathiri"
+      ],
+      "epithets": [
+        "He who sang his illness away at Guruvāyūr"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A scholar of Kerala crippled by rheumatism, who sat before the Kṛṣṇa of Guruvāyūr and offered ten verses a day for a hundred days. On the last day, in 1586, he saw the Lord and was well. The poem is the Nārāyaṇīyam.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "poonthanam",
+      "type": "figure",
+      "name": "Pūntānam",
+      "aliases": [
+        "Poonthanam Nambudiri"
+      ],
+      "epithets": [
+        "Whose love the Lord preferred to learning"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A simple devotee of Guruvāyūr who lost his baby son and took Kṛṣṇa for his child. When the learned Mēlpattūr would not look at his Malayalam verses, a voice said that the Lord liked Pūntānam's devotion better than his grammar.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "trailanga-swami",
+      "type": "figure",
+      "name": "Trailaṅga Svāmī",
+      "aliases": [
+        "Trailanga Swami"
+      ],
+      "epithets": [
+        "The walking Śiva of Kāśī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A silent giant of Kāśī who floated on the Gaṅgā for hours and sat on its burning summer steps. Rāmakṛṣṇa, who came to see him in 1868, called him Viśvanātha living in a human body. He died in 1887.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dayananda",
+      "type": "figure",
+      "name": "Dayānanda Sarasvatī",
+      "aliases": [
+        "Dayananda Saraswati",
+        "Mool Shankar"
+      ],
+      "epithets": [
+        "He who called India back to the Vedas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "As a boy keeping vigil on Śivarātri he saw a mouse run over the image, and began to doubt. He founded the Ārya Samāj in 1875, rejected images and caste by birth, argued for the schooling of girls, and taught one God from the Vedas alone.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "lahiri-mahasaya",
+      "type": "figure",
+      "name": "Lāhiṛī Mahāśaya",
+      "aliases": [
+        "Lahiri Mahasaya",
+        "Shyama Charan Lahiri"
+      ],
+      "epithets": [
+        "The householder yogin"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "An accountant of the railways who, sent to the Himalaya in 1861, met the ageless master Bābājī and was taught Kriyā Yoga. He went home to Kāśī, kept his job and family, and taught it to anyone who asked.",
+      "sources": [
+        "YoA:4",
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sarada-devi",
+      "type": "figure",
+      "name": "Śāradā Devī",
+      "aliases": [
+        "Sarada Devi",
+        "Holy Mother"
+      ],
+      "epithets": [
+        "The Holy Mother"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "The wife of Rāmakṛṣṇa, whom he worshipped as the Goddess. After his death she was mother to his monks and to everyone else. If you want peace, she said near the end, do not find fault with others; no one is a stranger.",
+      "sources": [
+        "RKK:1",
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ram-tirtha",
+      "type": "figure",
+      "name": "Svāmī Rām Tīrtha",
+      "aliases": [
+        "Swami Rama Tirtha"
+      ],
+      "epithets": [
+        "The mathematician drunk on the Self"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A professor of mathematics at Lahore who gave up his post and carried practical Vedānta to Japan and America. He drowned in the Gaṅgā near Tehri in 1906, aged thirty-three.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "narayana-guru",
+      "type": "figure",
+      "name": "Nārāyaṇa Guru",
+      "aliases": [
+        "Sree Narayana Guru"
+      ],
+      "epithets": [
+        "One caste, one faith, one God"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Born into a community barred from temples in Kerala, he took a stone from a river in 1888 and consecrated it as Śiva himself. He opened temples, schools and a monastery, and taught one caste, one faith, one God for man.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aurobindo",
+      "type": "figure",
+      "name": "Śrī Aurobindo",
+      "aliases": [
+        "Sri Aurobindo"
+      ],
+      "epithets": [
+        "The revolutionary who turned within"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Jailed by the British in 1908, he read the Gītā in his cell and saw Kṛṣṇa in the walls, the guards and the judge. He withdrew to Pondicherry, taught a yoga that would change life on earth and not leave it, and wrote the epic Sāvitrī.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yogananda",
+      "type": "figure",
+      "name": "Yogānanda",
+      "aliases": [
+        "Paramahansa Yogananda"
+      ],
+      "epithets": [
+        "He who carried yoga to the West"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A Bengali monk in the line of Lāhiṛī Mahāśaya who went to America in 1920 and stayed for most of his life. His Autobiography of a Yogi, of 1946, has brought more people to Indian spirituality than almost any other book.",
+      "sources": [
+        "YoA:1",
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sivananda",
+      "type": "figure",
+      "name": "Svāmī Śivānanda",
+      "aliases": [
+        "Swami Sivananda"
+      ],
+      "epithets": [
+        "The doctor of Rishikesh"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A physician in Malaya who gave up his practice and settled at Rishikesh, where he treated the sick and the seeking alike. He founded the Divine Life Society in 1936. Serve, love, give, purify, meditate, realise was his whole teaching.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "yoga",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "anandamayi-ma",
+      "type": "figure",
+      "name": "Ānandamayī Mā",
+      "aliases": [
+        "Anandamayi Ma"
+      ],
+      "epithets": [
+        "The mother full of joy"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A woman of East Bengal, barely schooled, who gave herself her own initiation in 1922 and for sixty years travelled wherever she felt moved to go. This body, she would say of herself, has always been the same.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "woman-saint",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "neem-karoli-baba",
+      "type": "figure",
+      "name": "Nīm Karaulī Bābā",
+      "aliases": [
+        "Neem Karoli Baba",
+        "Maharaj-ji"
+      ],
+      "epithets": [
+        "The saint in the blanket"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A devotee of Hanumān, always wrapped in a plain blanket, who built the temple at Kainchi in the Kumaon hills and died in 1973. Love everyone, feed everyone, remember God, he told those who asked for a teaching.",
+      "sources": [
+        "Hist:biography",
+        "SthP:regional"
+      ],
+      "tags": [
+        "modern",
+        "bhakti",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chandrashekharendra",
+      "type": "figure",
+      "name": "Candraśekharendra Sarasvatī",
+      "aliases": [
+        "Chandrashekarendra Saraswati",
+        "Mahaperiyava"
+      ],
+      "epithets": [
+        "The Great Elder of Kāñcī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "Head of the monastery at Kāñcīpuram from the age of thirteen until his death at ninety-nine, in 1994. He walked across India on foot, lived on almost nothing, and revived the study of the Vedas.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "acharya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhaktivinoda",
+      "type": "figure",
+      "name": "Bhaktivinoda Ṭhākura",
+      "aliases": [
+        "Bhaktivinoda Thakur"
+      ],
+      "epithets": [
+        "The magistrate who sang of Caitanya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A nineteenth-century magistrate in Bengal and Odisha who rose before dawn to write. He sought out Caitanya's birthplace, published the old books of the school, and in 1896 sent one of his own to a university in Canada.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "gaudiya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "prabhupada",
+      "type": "figure",
+      "name": "Bhaktivedānta Svāmī Prabhupāda",
+      "aliases": [
+        "Srila Prabhupada",
+        "A. C. Bhaktivedanta Swami"
+      ],
+      "epithets": [
+        "He who sailed with the holy name at sixty-nine"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A retired pharmacist who crossed to New York on a cargo ship in 1965, aged sixty-nine, with a trunk of books. In 1966 he founded ISKCON, and before his death in 1977 he had opened over a hundred temples and translated most of the Bhāgavata.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "gaudiya",
+        "history"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chinmayananda",
+      "type": "figure",
+      "name": "Cinmayānanda",
+      "aliases": [
+        "Swami Chinmayananda"
+      ],
+      "epithets": [
+        "The journalist who went to expose the monks"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "saints",
+      "yuga": "kali-yuga",
+      "description": "A young journalist who went to Rishikesh in 1947 to write about what he thought was a fraud, and stayed to become a monk. From 1951 he taught the Upaniṣads and the Gītā in public halls, in English, to anyone who would listen.",
+      "sources": [
+        "Hist:biography"
+      ],
+      "tags": [
+        "modern",
+        "advaita",
+        "history"
+      ],
+      "verify": true
+    }
+  ]
+}

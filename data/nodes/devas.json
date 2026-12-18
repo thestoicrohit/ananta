@@ -3,7 +3,7 @@
   "nodes": [
     {
       "id": "indra",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Indra",
       "aliases": [
         "Śakra",
@@ -38,7 +38,7 @@
     },
     {
       "id": "agni",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Agni",
       "aliases": [
         "Vahni",
@@ -69,7 +69,7 @@
     },
     {
       "id": "vayu",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Vāyu",
       "aliases": [
         "Pavana",
@@ -100,7 +100,7 @@
     },
     {
       "id": "varuna",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Varuṇa",
       "aliases": [
         "Pracetas"
@@ -129,7 +129,7 @@
     },
     {
       "id": "yama",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Yama",
       "aliases": [
         "Dharmarāja",
@@ -162,7 +162,7 @@
     },
     {
       "id": "kubera",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Kubera",
       "aliases": [
         "Vaiśravaṇa",
@@ -225,7 +225,7 @@
     },
     {
       "id": "ashvins",
-      "type": "deity",
+      "type": "deity", "domain": "brahma",
       "name": "Aśvins",
       "aliases": [
         "Ashwini Kumaras",

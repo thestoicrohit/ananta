@@ -664,32 +664,6 @@
       ]
     },
     {
-      "id": "dhaumya",
-      "type": "figure",
-      "name": "Dhaumya",
-      "aliases": [
-        "Dhaumya"
-      ],
-      "epithets": [
-        "Priest of the Pāṇḍavas"
-      ],
-      "tradition": [
-        "pan-hindu"
-      ],
-      "domain": "epic",
-      "yuga": "dvapara-yuga",
-      "description": "The sage the Pāṇḍavas choose as their priest, who teaches Yudhiṣṭhira the hundred and eight names of the Sun in the forest and the art of living unnoticed at a king's court.",
-      "sources": [
-        "MBh:Adi.185",
-        "MBh:Vana.3",
-        "MBh:Virata.4"
-      ],
-      "tags": [
-        "rishi",
-        "mahabharata"
-      ]
-    },
-    {
       "id": "chitrangada-queen",
       "type": "character",
       "name": "Citrāṅgadā",
