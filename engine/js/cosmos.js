@@ -1230,6 +1230,7 @@ export class ViewEngine {
     const keep = []; if (this.mode === "cosmos" && !this.root && this.islandCenter) for (const [dom, c] of this.islandCenter) { const r = (this.islandMaxR.get(dom) || 200) * this.cam.scale, x = (c.x - this.cam.x) * this.cam.scale + W / 2, y = (c.y - this.cam.y) * this.cam.scale + H / 2; if (x + r > 0 && x - r < W && y + r > 0 && y - r < H) keep.push({ x, y, r: r * 1.04 }); }
     this.sky.draw(ctx, W, H, this.cam, this.reducedMotion ? 0 : t, this.lite, { home: this._homeScale, calm: this.reducedMotion || this.lite, dim: this.lens ? 0.45 : this.mode !== "cosmos" ? 0.5 : this.root ? 0.6 : 1, keep });
     for (const q of keep) { const k = clamp((q.r - 120) / 200, 0, 0.72); if (k < 0.02) continue; const v = ctx.createRadialGradient(q.x, q.y, q.r * 0.6, q.x, q.y, q.r * 1.12); v.addColorStop(0, `rgba(9,14,20,${k})`); v.addColorStop(1, "rgba(9,14,20,0)"); ctx.fillStyle = v; ctx.fillRect(q.x - q.r * 1.12, q.y - q.r * 1.12, q.r * 2.24, q.r * 2.24); }
+    if (this.firm.data && this.sky.v) this.firm.events(ctx, W, H, this.sky.v, { map: true, still: this.reducedMotion || document.body.classList.contains("gal-open"), dim: this.mode !== "cosmos" || this.lens || this.root ? 0.6 : 1 }); // shooting stars and fireballs shine at full strength
 
     // a soft luminous bloom of the same hue at the heart of the sub-cosmos
     if (rootDom) {

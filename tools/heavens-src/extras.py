@@ -81,7 +81,9 @@ Meteorite|उल्काश्म|A piece that survives and lands. There are th
 Comet|धूमकेतु|A body of ice and dust, a dirty snowball from a few hundred metres to tens of kilometres wide. Near the Sun it grows a tail that points away from it.|बर्फ़ और धूल का पिंड, कुछ सौ मीटर से दसियों किलोमीटर चौड़ा। सूर्य के पास इसकी पूँछ बनती है, जो सदा सूर्य से उलटी दिशा में रहती है।
 Kuiper Belt|काइपर पट्टी|A belt of icy bodies beyond Neptune. Most short-period comets come from there.|नेपच्यून से परे बर्फ़ीले पिंडों की पट्टी। अधिकतर अल्पकालिक धूमकेतु यहीं से आते हैं।
 Oort Cloud|ऊर्ट बादल|A vast, far shell of icy bodies around the Sun, the home of long-period comets.|सूर्य के चारों ओर बर्फ़ीले पिंडों का बहुत दूर का विशाल खोल, दीर्घकालिक धूमकेतुओं का घर।
-Radiant|उद्गम-बिंदु|The point from which the meteors of a shower seem to fly. A shower is named after the constellation it lies in.|वह बिंदु जहाँ से किसी वर्षा की उल्काएँ निकलती दिखती हैं। वर्षा का नाम उसी तारामंडल पर होता है।"""
+Radiant|उद्गम-बिंदु|The point from which the meteors of a shower seem to fly. A shower is named after the constellation it lies in.|वह बिंदु जहाँ से किसी वर्षा की उल्काएँ निकलती दिखती हैं। वर्षा का नाम उसी तारामंडल पर होता है।
+Constellation|तारामंडल|One of the 88 regions that together cover the whole sky. The International Astronomical Union settled the list in 1922.|पूरे आकाश को ढकने वाले 88 क्षेत्रों में से एक। अंतरराष्ट्रीय खगोलीय संघ ने यह सूची 1922 में तय की।
+Asterism|तारा-आकृति|A pattern people know that is not one of the 88, such as the Big Dipper or the Summer Triangle.|ऐसी जानी-पहचानी आकृति जो 88 में से एक नहीं है, जैसे सप्तर्षि या ग्रीष्म त्रिभुज।"""
 
 # Messier or NGC number | name | Hindi
 DEEP = """M1|Crab Nebula|कर्क नीहारिका|The wreck of a star seen to explode in 1054.|उस तारे के अवशेष, जो 1054 में फटते देखा गया।

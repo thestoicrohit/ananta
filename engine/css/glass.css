@@ -1174,3 +1174,4 @@ body.gal-open .worlds-door, body.chron-open .worlds-door { display: none; }
 @media (prefers-reduced-motion: reduce) { .hv-side, .lwd-hint, .worlds-door, .adrift { transition: none !important; } }
 
 .lsk .gal-title { line-height: 1.35; padding-top: 0.12em; }
+.hv-word .lsk-btn { margin-top: 7px; min-height: 36px; padding: 0 14px; font-size: 12.5px; }

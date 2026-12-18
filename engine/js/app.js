@@ -950,12 +950,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18i";
+  const WN_VER = "2026-12-18j";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
-      ["✶", "The Book of Stars", "The stars behind the map are now the real ones: all 88 constellations, every star the eye can see, comets where they stand today, and the next meteor shower.", () => heavens.open()],
+      ["✶", "The Book of Stars", "The stars behind the map are now the real ones: all 88 constellations, every star the eye can see, comets where they stand today, and the next meteor shower. The sky stays dim; shooting stars and breaking fireballs light it up.", () => heavens.open()],
       ["❁", "The Fourteen Worlds", "The whole egg of Brahmā in a place of its own. Climb from Viṣṇu to Satya, walk the seven islands, ride the planets.", () => worlds.open()],
       ["🙏", "The universe of saints", "Over 230 sages and saints from all four ages, set out as a lotus: the older ages at its heart, our own age in eight petals.", () => engine._flyToGalaxy("saints")],
       ["☾", "The Living Sky", "The real stars and planets above you now: the Moon, the Seven Sages, Dhruva. Tap one for its story, or hold up your phone and turn.", () => skyview.open()],
@@ -986,7 +986,7 @@ async function boot() {
     window.addEventListener("keydown", onKey, true);
     document.body.appendChild(root);
     requestAnimationFrame(() => root.classList.add("open"));
-    setTimeout(() => ok.focus(), 80);
+    setTimeout(() => ok.focus({ preventScroll: true }), 80); // the newest comes first, so stay at the top
   }
   window.__whatsNew = showWhatsNew; // debug handle
 

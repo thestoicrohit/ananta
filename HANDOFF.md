@@ -12,7 +12,10 @@
 > - Inside a universe the sky is softened and its names are hidden (`keep`). "Back to the universes" shows when none is in view.
 > - **Worlds**: the way in now floats over the universe's own name (`worldsDoor()`); tapping the framed tower opens it too. In the view, wheel or
 >   swipe passes continuously from the whole egg to Mahā-Viṣṇu (`scroll`, `_glide`); Ctrl+wheel or pinch zooms; sideways drag turns.
-> - `sw.js` v28, What's New 2026-12-18i. Not tried on a real phone.
+> - **The sky is dim on purpose** (the user's wish): only events are bright. `Firmament.events()` / `strike(kind)`: 0 shooting star, 1 fireball, 2 bolide that
+>   breaks apart, plus bursts from the active shower. About 15 a minute on the map; drawn after the veil, still shown on slow (`lite`) devices, off with reduced motion.
+>   They are illustrative, not predictions. "See one" buttons sit beside Meteor, Fireball and Bolide in the Meteors tab.
+> - `sw.js` v29, What's New 2026-12-18j. Not tried on a real phone.
 
 > **The Worlds apart · Saints & Sages (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
 > - **Eleven universes** (the user asked for this one): new `saints` = "Saints & Sages" (238, sun Vyāsa). `brahma` is now "Creation & the Devas",

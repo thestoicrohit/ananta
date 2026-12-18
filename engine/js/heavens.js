@@ -105,17 +105,17 @@ export class Firmament {
     const figs = (o2, fn) => { for (const [k, ox, oy] of wide) { const X = ox + o2.x * k, Y = oy + o2.y * k, r = o2.r * s + 20; if (X > -r && X < W + r && Y > -r && Y < H + r) fn(X, Y, (p) => [ox + p[0] * k, oy + p[1] * k]); } };
     ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
 
-    const milk = (map ? 0.22 : 0.4) * clamp(1.5 - lv, 0, 1) * clamp(1.15 + lv, 0.45, 1) * A;
+    const milk = (map ? 0.11 : 0.22) * clamp(1.5 - lv, 0, 1) * clamp(1.15 + lv, 0.45, 1) * A;
     if (milk > 0.01) { const c = this._cloud(); ctx.globalCompositeOperation = "lighter"; for (const [x, y, r, a] of this.milk) { const R = r * s * 1.5; each(x, y, R, (X, Y) => { ctx.globalAlpha = a * milk; ctx.drawImage(c, X - R, Y - R, R * 2, R * 2); }); } ctx.globalCompositeOperation = "source-over"; }
 
     // ---- figures ----
     const line = (o2, a, col, w) => figs(o2, (X, Y, at) => { ctx.globalAlpha = a * A; ctx.strokeStyle = col; ctx.lineWidth = w; ctx.beginPath(); for (const p of o2.paths) p.forEach((q, i) => { const [x, y] = at(q); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); });
     const rest = map ? clamp((lv - 0.06) / 0.16, 0, 1) : clamp((lv + 0.5) / 0.25, 0, 1);
     if (!quiz) for (const c of this.cons) {
-      const on = sel === c, a = (c.great ? 1 : rest) * (map ? 0.42 - 0.16 * clamp(lv * 2, 0, 1) : sel?.paths && !on ? 0.2 : 0.4); if (a < 0.02) continue;
+      const on = sel === c, a = (c.great ? 1 : rest) * (map ? 0.2 - 0.06 * clamp(lv * 2, 0, 1) : sel?.paths && !on ? 0.15 : 0.32); if (a < 0.02) continue;
       line(c, on ? 0.95 : a, on ? "#ffd98a" : this.found.has(c.id) && !map ? "#b9d6ee" : "#8fb4d8", on ? 1.8 : 1);
       const size = c.r * s; if (!on && size < 26) continue;
-      figs(c, (X, Y) => names.push([X, Y, this.label(c), on ? 17 : clamp(10 + size / 60, 10.5, map ? 13 : 16), on ? "#ffe7b5" : map ? "#9fb9d2" : "#b9d0e6", (on ? 1 : (c.great ? 1 : rest) * (map ? 0.72 - 0.2 * clamp(lv * 2, 0, 1) : 0.85)), c, on ? 9 : c.great ? 5 : 3]));
+      figs(c, (X, Y) => names.push([X, Y, this.label(c), on ? 17 : clamp(10 + size / 60, 10.5, map ? 13 : 16), on ? "#ffe7b5" : map ? "#9fb9d2" : "#b9d0e6", (on ? 1 : (c.great ? 1 : rest) * (map ? 0.42 - 0.08 * clamp(lv * 2, 0, 1) : 0.75)), c, on ? 9 : c.great ? 5 : 3]));
     }
     if (quiz?.shown) { line(quiz.con, 0.95, "#ffd98a", 2); figs(quiz.con, (X, Y) => names.push([X, Y, this.label(quiz.con), 18, "#ffe7b5", 1, quiz.con, 9])); }
     if (sel?.kind === "ast") { line(sel, 0.95, "#ffd98a", 2); figs(sel, (X, Y) => names.push([X, Y, this.label(sel), 17, "#ffe7b5", 1, sel, 9])); }
@@ -123,23 +123,23 @@ export class Firmament {
     // ---- stars: fainter ones come as you draw near ----
     const lim = clamp((map ? 3.9 : 4.9) + 3.2 * lv, 2.8, 6.6), grow = 1 + 0.4 * clamp(lv, 0, 1.6), tw = calm ? 0 : time / 900; let last = -1;
     for (const st of this.stars) {
-      if (st.m > lim) break; const a = clamp((lim - st.m) * 1.6, 0, 1) * (map ? 0.92 : 1) * A, r = clamp(3.1 - 0.43 * st.m, 0.7, 4.2) * grow;
+      if (st.m > lim) break; const a = clamp((lim - st.m) * 1.6, 0, 1) * (map ? 0.48 : 0.72) * A, r = clamp(3.1 - 0.43 * st.m, 0.7, 4.2) * grow;
       each(st.x, st.y, r * 5, (X, Y) => {
-        if (st.m < 2.6) { const R = r * 5 * (tw ? 1 + 0.07 * Math.sin(tw + st.hr) : 1); ctx.globalAlpha = a; ctx.drawImage(this._sprite(COLS[st.c]), X - R, Y - R, R * 2, R * 2); last = -1; }
+        if (st.m < 2.6) { const R = r * (map ? 3.4 : 4.2) * (tw ? 1 + 0.07 * Math.sin(tw + st.hr) : 1); ctx.globalAlpha = a; ctx.drawImage(this._sprite(COLS[st.c]), X - R, Y - R, R * 2, R * 2); last = -1; }
         else { if (last !== st.c) { ctx.fillStyle = COLS[st.c]; last = st.c; } ctx.globalAlpha = a * clamp(1.35 - st.m * 0.13, 0.45, 0.95); ctx.fillRect(X - r * 0.8, Y - r * 0.8, r * 1.6, r * 1.6); }
-        if (!quiz && st.name && (sel === st || lv > (st.m < 0.6 ? 0.12 : st.m < 1.6 ? 0.26 : 0.42) + (map ? 0.1 : 0))) { names.push([X, Y + 15 + r, this.label(st), 12, sel === st ? "#ffe7b5" : "#dfe6ee", sel === st ? 1 : map ? 0.5 : 0.8, st, sel === st ? 9 : 4 - st.m * 0.4]); }
+        if (!quiz && st.name && (sel === st || lv > (st.m < 0.6 ? 0.12 : st.m < 1.6 ? 0.26 : 0.42) + (map ? 0.1 : 0))) { names.push([X, Y + 15 + r, this.label(st), 12, sel === st ? "#ffe7b5" : "#dfe6ee", sel === st ? 1 : map ? 0.36 : 0.7, st, sel === st ? 9 : 4 - st.m * 0.4]); }
         else if (st.name) hits.push([X, Y, 13, st]);
       });
     }
     // ---- nebulae, clusters, galaxies ----
     if (!quiz) for (const d of this.deep) {
-      const on = sel === d, need = d.famous ? 0.3 : 0.62, a = on ? 1 : clamp((lv - need) / 0.06, 0, 1) * (map ? 0.6 : 0.9); if (a < 0.03) continue;
+      const on = sel === d, need = d.famous ? 0.3 : 0.62, a = on ? 1 : clamp((lv - need) / 0.06, 0, 1) * (map ? 0.38 : 0.8); if (a < 0.03) continue;
       const R = clamp((d.size / 60) * RAD * 0.6 * s * 0.5, 4, 90), col = (TYPES[d.t] || TYPES.Ast)[2];
       each(d.x, d.y, R * 3, (X, Y) => { ctx.globalAlpha = a * 0.55 * A; const q = R * 2.3; ctx.drawImage(this._sprite(col), X - q, Y - q, q * 2, q * 2); ctx.globalAlpha = a * 0.6 * A; ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(X, Y, R + 3, 0, TAU); ctx.stroke(); hits.push([X, Y, Math.max(13, R), d]); if (d.famous || lv > 0.85 || on) names.push([X, Y + R + 15, this.label(d), 11.5, on ? "#ffe7b5" : col, a, d, on ? 9 : d.famous ? 3 : 1]); });
     }
     // ---- comets ----
     if (!quiz) for (const c of this.comets) {
-      if (c.lost) continue; const on = sel === c, need = c.told ? 0.2 : 0.75, a = on ? 1 : clamp((lv - need) / 0.06, 0, 1) * (map ? 0.65 : 0.95); if (a < 0.03) continue;
+      if (c.lost) continue; const on = sel === c, need = c.told ? 0.2 : 0.75, a = on ? 1 : clamp((lv - need) / 0.06, 0, 1) * (map ? 0.48 : 0.9); if (a < 0.03) continue;
       const tail = c.rock ? 0 : clamp(54 / Math.pow(Math.max(c.sunDist, 0.4), 0.8), 7, 70) * (c.told ? 1 : 0.6);
       each(c.x, c.y, 80, (X, Y, k) => {
         const an = c.away + (k < 0 ? Math.PI : 0); ctx.globalAlpha = a * A;
@@ -154,7 +154,7 @@ export class Firmament {
       each(m.x, m.y, 60, (X, Y) => { ctx.globalAlpha = a * A; ctx.strokeStyle = m.on ? "#ffcf8a" : "#c9b48a"; ctx.lineWidth = 1.2; ctx.beginPath(); const spin = calm ? 0 : time / 9000; for (let i = 0; i < 8; i++) { const q = (i / 8) * TAU + spin, r0 = 5, r1 = i % 2 ? 10 : 14; ctx.moveTo(X + Math.cos(q) * r0, Y + Math.sin(q) * r0); ctx.lineTo(X + Math.cos(q) * r1, Y + Math.sin(q) * r1); } ctx.stroke(); hits.push([X, Y, 16, m]); names.push([X, Y + 26, this.label(m), 12, on ? "#ffe7b5" : "#ffd9a0", a, m, on ? 9 : m.on ? 6 : 2]); });
     }
     // ---- the Sun, the Moon and the planets, where they are today ----
-    if (!quiz) for (const p of this.planets) each(p.x, p.y, 40, (X, Y) => { const R = p.size * 2.6 * (map ? 0.8 : 1); ctx.globalAlpha = (map ? 0.8 : 1) * A; ctx.drawImage(this._sprite(p.col), X - R, Y - R, R * 2, R * 2); hits.push([X, Y, 15, p]); if (!map || lv > 0.08) names.push([X, Y + R * 0.6 + 12, this.label(p), 12, sel === p ? "#ffe7b5" : p.col, map ? 0.65 : 0.95, p, sel === p ? 9 : 7]); });
+    if (!quiz) for (const p of this.planets) each(p.x, p.y, 40, (X, Y) => { const R = p.size * 2.6 * (map ? 0.8 : 1); ctx.globalAlpha = (map ? 0.5 : 0.9) * A; ctx.drawImage(this._sprite(p.col), X - R, Y - R, R * 2, R * 2); hits.push([X, Y, 15, p]); if (!map || lv > 0.08) names.push([X, Y + R * 0.6 + 12, this.label(p), 12, sel === p ? "#ffe7b5" : p.col, map ? 0.42 : 0.9, p, sel === p ? 9 : 7]); });
 
     // ---- names, the weightier first, none on top of another ----
     ctx.textAlign = "center"; ctx.textBaseline = "middle"; names.sort((a, b) => b[7] - a[7]);
@@ -166,25 +166,43 @@ export class Firmament {
       boxes.push(b); ctx.globalAlpha = a * A; if (!map) { ctx.strokeStyle = "rgba(5,8,18,0.8)"; ctx.lineWidth = 3; ctx.strokeText(text, x, y); } ctx.fillStyle = col; ctx.fillText(text, x, y); hits.push([x, y, 0, ref, w, fs * 0.8]); if (ref.kind === "star") hits.push([x, y - 15, 12, ref]);
     }
     if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
-    this._meteors(ctx, W, H, v, o, A);
+    if (!map) this.events(ctx, W, H, v, o); // behind the map they come after its veil
     ctx.restore(); this.view = { ...v }; this.W = W; this.H = H;
   }
-  // shooting stars: now and then, or pouring from one point when a shower is played
-  _meteors(ctx, W, H, v, { map, calm, rain }, A) {
-    if (calm) return; const now = performance.now(), src = rain || this.showers.find((s) => s.on), L = this.meteors;
-    if (now > (this._nextM || 0)) {
-      this._nextM = now + (rain ? 60 + Math.random() * 420 : (map ? 9000 : 5000) + Math.random() * 9000);
-      if (!(L.length > 40) && this._nextM && this._seenM) {
-        let ox = Math.random() * W, oy = Math.random() * H * 0.5, an = Math.random() * TAU;
-        if (src) { const p = nearest(src.x, src.y, v.x, v.y); ox = (p[0] - v.x) * v.s + W / 2; oy = (p[1] - v.y) * v.s + H / 2; const tx = Math.random() * W, ty = Math.random() * H; an = Math.atan2(ty - oy, tx - ox); const d = Math.hypot(tx - ox, ty - oy) * (0.35 + Math.random() * 0.5); ox += Math.cos(an) * d; oy += Math.sin(an) * d; }
-        const fire = Math.random() < 0.08; L.push({ x: ox, y: oy, an, t0: now, ms: (src ? 46000 / (src.v + 25) : 650) * (0.7 + Math.random() * 0.6), len: (90 + Math.random() * 170) * (fire ? 1.5 : 1), w: fire ? 3.2 : 1 + Math.random() });
-      } this._seenM = true;
+  // ---- what happens in the sky: the only bright things in it ----
+  // shooting stars now and then, slow fireballs that leave a glowing train, bolides that break apart, and short bursts
+  // from the radiant of the shower that is active. Kinds: 0 meteor, 1 fireball, 2 bolide.
+  strike(kind, W, H, src, v) {
+    const now = performance.now(), R = Math.random, side = R() < 0.5; let x = W * (0.12 + R() * 0.76), y = H * (0.06 + R() * 0.4), an = side ? 0.25 + R() * 0.7 : Math.PI - 0.25 - R() * 0.7;
+    if (src && v) { const p = nearest(src.x, src.y, v.x, v.y), ox = (p[0] - v.x) * v.s + W / 2, oy = (p[1] - v.y) * v.s + H / 2, tx = R() * W, ty = R() * H, far = 0.35 + R() * 0.5; an = Math.atan2(ty - oy, tx - ox); x = ox + (tx - ox) * far; y = oy + (ty - oy) * far; }
+    const big = Math.min(1, W / 900) * 0.4 + 0.6, m = { kind, x, y, an, t0: now, len: (kind ? 300 + R() * 160 : 130 + R() * 190) * big, ms: kind ? 1300 + R() * 500 : (src ? 46000 / (src.v + 25) : 620) * (0.75 + R() * 0.6), w: kind ? 3.6 : 1.3 + R() * 1.2 };
+    if (kind === 2) m.bits = Array.from({ length: 9 }, () => ({ a: (R() - 0.5) * 1.5, d: 26 + R() * 95, w: 1 + R() * 1.8, s: 0.65 + R() * 0.5 }));
+    this.meteors.push(m);
+  }
+  events(ctx, W, H, v, { map, still, rain, dim = 1 } = {}) {
+    if (still || !this.showers) return; const now = performance.now(), src = rain || this.showers.find((s) => s.on), L = this.meteors, R = Math.random;
+    if (!this._nextM || now - this._lastM > 4000) { if (!rain) this._nextM = now + 1800; L.length = 0; } this._lastM = now; // after a pause, start afresh
+    if (now > this._nextM && L.length < 30) {
+      if (rain) { this._nextM = now + 60 + R() * 420; this.strike(R() < 0.05 ? 2 : R() < 0.1 ? 1 : 0, W, H, rain, v); }
+      else if (this._left > 0) { this._left--; this._nextM = now + 130 + R() * 480; this.strike(0, W, H, src, v); }
+      else { const q = R(); this._nextM = now + (map ? 4200 : 3600) + R() * 6500; if (q < 0.1) this._left = 5 + Math.floor(R() * 5); this.strike(q > 0.8 ? 2 : q > 0.66 ? 1 : 0, W, H, R() < 0.6 ? src : null, v); } // one in five breaks apart
     }
+    if (!L.length) return; ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.lineCap = "round"; const A = dim < 1 ? 0.6 : 1;
+    const streak = (x, y, an, l, w, a, warm) => { const X = x - Math.cos(an) * l, Y = y - Math.sin(an) * l, g = ctx.createLinearGradient(x, y, X, Y); g.addColorStop(0, "rgba(255,252,240,1)"); g.addColorStop(0.3, warm ? "rgba(255,184,104,0.65)" : "rgba(196,228,255,0.6)"); g.addColorStop(1, "rgba(120,170,255,0)"); ctx.globalAlpha = a * A; ctx.strokeStyle = g; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(X, Y); ctx.stroke(); };
+    const glow = (x, y, r, a, col) => { if (a <= 0.01) return; ctx.globalAlpha = Math.min(1, a) * A; ctx.drawImage(this._sprite(col), x - r, y - r, r * 2, r * 2); };
     for (let i = L.length - 1; i >= 0; i--) {
-      const m = L[i], k = (now - m.t0) / m.ms; if (k >= 1) { L.splice(i, 1); continue; }
-      const e = m.len * k, x = m.x + Math.cos(m.an) * e, y = m.y + Math.sin(m.an) * e, tl = m.len * 0.55 * Math.sin(Math.PI * k), g = ctx.createLinearGradient(x, y, x - Math.cos(m.an) * tl, y - Math.sin(m.an) * tl);
-      g.addColorStop(0, "rgba(255,250,232,0.95)"); g.addColorStop(0.3, "rgba(255,222,160,0.5)"); g.addColorStop(1, "rgba(255,222,160,0)"); ctx.globalAlpha = Math.sin(Math.PI * k) * (map ? 0.6 : 1) * A; ctx.strokeStyle = g; ctx.lineWidth = m.w; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - Math.cos(m.an) * tl, y - Math.sin(m.an) * tl); ctx.stroke();
+      const m = L[i], t = now - m.t0, k = t / m.ms, cut = m.kind === 2 ? 0.74 : 1, after = m.kind ? 2400 : 0; if (t > m.ms * cut + after) { L.splice(i, 1); continue; }
+      const c = Math.cos(m.an), s = Math.sin(m.an), at = (e) => [m.x + c * m.len * e, m.y + s * m.len * e];
+      if (k < cut) { const [x, y] = at(k), a = m.kind ? clamp(k * 5, 0, 1) * clamp((1 - k) * 5, 0, 1) : Math.sin(Math.PI * k), l = m.len * (m.kind ? 0.5 : 0.6) * clamp(k * 3, 0, 1); streak(x, y, m.an, l, m.w, a); glow(x, y, m.kind ? 20 + 12 * k : 8, a, m.kind ? "#c8ffe6" : "#dcebff"); }
+      if (m.kind) { // the train it leaves hangs in the air, then fades
+        const [x, y] = at(Math.min(k, cut)), fade = clamp(1 - (t - m.ms * cut) / after, 0, 1), l = m.len * Math.min(k, cut); if (l > 1) streak(x, y, m.an, l, 2.2 + (1 - fade) * 4, 0.34 * fade * fade);
+        if (m.bits && k >= cut) { // it breaks
+          const q = (t - m.ms * cut) / 1500, e = 1 - Math.pow(1 - clamp(q, 0, 1), 2.2); glow(x, y, 46 + 60 * e, 1 - q * 2.6, "#fff0c8"); glow(x, y, 110, 0.5 - q * 1.2, "#ffb060");
+          for (const b of m.bits) { const f = q / b.s; if (f >= 1) continue; const an = m.an + b.a, d = b.d * e, X = x + Math.cos(an) * d, Y = y + Math.sin(an) * d + 16 * q * q, a = (1 - f) * (1 - f); streak(X, Y, an, 8 + 26 * (1 - e), b.w, a, true); glow(X, Y, 7, a, "#ffc27a"); }
+        }
+      }
     }
+    ctx.restore();
   }
   /** What lies under a point of the screen: the smallest mark, then a name, then (if asked) the figure whose line is nearest. */
   at(x, y, lines = true) {
@@ -255,7 +273,7 @@ export class HeavensView {
   }
   _paint(now) {
     const c = this.cx; c.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); c.fillStyle = this.bg; c.fillRect(0, 0, this.W, this.H);
-    this.f.draw(c, this.W, this.H, this.v, { sel: this.sel, quiz: this.quiz, time: now, calm: this.calm, rain: this.rain });
+    this.f.draw(c, this.W, this.H, this.v, { sel: this.sel, quiz: this.quiz, time: now, calm: this.calm, still: this.calm, rain: this.rain });
   }
   _about(mx, my, s) { const v = this.v, x = v.x + mx / v.s, y = v.y + my / v.s; v.s = s; v.x = x - mx / s; v.y = y - my / s; }
   _lim(s) { return clamp(s, 280, 30000); }
@@ -344,7 +362,7 @@ export class HeavensView {
     const head = (t) => box.appendChild(h("h4", null, t));
     if (q) { const hit = [...f.items.values()].filter((o) => plain([o.name, o.title, o.hi, o.means, o.no, o.cat].filter(Boolean).join(" ")).includes(q)).slice(0, 60); if (!hit.length) box.appendChild(h("p", "hv-none", T("Nothing in the sky by that name.", "इस नाम का कुछ नहीं मिला।"))); for (const o of hit) row(o, small(o), o.kind === "con" && f.found.has(o.id)); return; }
     if (this.tab === "con") { for (const [g, en, hi] of GROUPS) { const l = f.cons.filter((c) => c.g === g).sort((a, b) => a.name.localeCompare(b.name)); head(`${T(en, hi)} · ${l.length}`); for (const c of l) row(c, small(c), f.found.has(c.id)); } head(T("Star patterns", "तारों की आकृतियाँ")); for (const a of f.asts) row(a, small(a)); }
-    else if (this.tab === "met") { head(T("The next to come first", "अगली सबसे पहले")); for (const s of [...f.showers].sort((a, b) => a.at - b.at)) row(s, small(s)); head(T("Rocks from space, in plain words", "अंतरिक्ष के पत्थर, सरल शब्दों में")); for (const w of f.data.words) { const d = h("div", "hv-word"); d.append(h("b", null, T(w.name, w.hi)), h("p", null, T(w.en, w.hiText))); box.appendChild(d); } }
+    else if (this.tab === "met") { head(T("The next to come first", "अगली सबसे पहले")); for (const s of [...f.showers].sort((a, b) => a.at - b.at)) row(s, small(s)); head(T("Rocks from space, in plain words", "अंतरिक्ष के पत्थर, सरल शब्दों में")); for (const w of f.data.words) { const d = h("div", "hv-word"); d.append(h("b", null, T(w.name, w.hi)), h("p", null, T(w.en, w.hiText))); const kind = { Meteor: 0, Fireball: 1, Bolide: 2 }[w.name]; if (kind != null && !this.calm) { const b = h("button", "lsk-btn", T("See one", "एक देखें")); b.onclick = () => { if (this.W < 761) this._side(false); f.strike(kind, this.W, this.H); }; d.append(b); } box.appendChild(d); } }
     else if (this.tab === "com") { const l = f.comets; head(T("Famous", "प्रसिद्ध")); for (const c of l.filter((o) => o.told)) row(c, small(c)); head(T("Nearest the Sun now", "अभी सूर्य के सबसे पास")); for (const c of l.filter((o) => !o.told && !o.lost).sort((a, b) => a.sunDist - b.sunDist).slice(0, 25)) row(c, small(c)); box.appendChild(h("p", "hv-none", T(`All ${l.length} are on the sky, each with its catalogue number. Zoom in, or search by name or number.`, `सभी ${l.length} अपनी सूची-संख्या के साथ आकाश में हैं। पास जाएँ, या नाम या संख्या से खोजें।`))); }
     else { head(T("Famous", "प्रसिद्ध")); for (const d of f.deep.filter((o) => o.name)) row(d, small(d)); head(T("The rest of Messier's list", "मेसिए सूची के शेष")); for (const d of f.deep.filter((o) => !o.name)) row(d, small(d)); }
     box.scrollTop = keep;
@@ -376,7 +394,7 @@ export class HeavensView {
     this.side = h("aside", "hv-side"); this.search = h("input", "hv-search"); this.search.type = "search"; this.search.oninput = () => this._list(); const tabs = h("div", "hv-tabs"); tabs.setAttribute("role", "tablist");
     this.tabs = ["con", "met", "com", "deep"].map((k) => { const b = h("button", "hv-tab"); b.dataset.tab = k; b.setAttribute("role", "tab"); b.onclick = () => { this.tab = k; this.search.value = ""; this.list.scrollTop = 0; this._list(); }; tabs.appendChild(b); return b; }); this.list = h("div", "hv-list"); this.side.append(this.search, tabs, this.list);
     this.card = h("section", "lsk-card"); this.card.setAttribute("aria-live", "polite"); this.bar = h("div", "hv-quiz"); this.bar.setAttribute("aria-live", "polite"); this.toast = h("p", "hv-toast"); this.toast.setAttribute("role", "status");
-    this.foot = h("footer", "lwd-foot"); root.append(this.cv, head, this.side, this.card, this.bar, this.toast, this.foot); document.body.appendChild(root); this._hands(); new ResizeObserver(() => this.isOpen() && this._size()).observe(root); if (innerWidth > 1000) root.classList.add("sided");
+    this.foot = h("footer", "lwd-foot"); root.append(this.cv, head, this.side, this.card, this.bar, this.toast, this.foot); document.body.appendChild(root); this._hands(); new ResizeObserver(() => { if (this.isOpen() && (root.clientWidth !== this.W || root.clientHeight !== this.H)) { this._size(); if (this.f.data) this._paint(performance.now()); } }).observe(root); if (innerWidth > 1000) root.classList.add("sided");
   }
   _words() {
     const T = this.t.bind(this), B = (t, fn, gold) => { const b = h("button", "lsk-btn" + (gold ? " gold" : ""), t); b.onclick = fn; return b; }; this.titleEl.textContent = T("The Book of Stars", "तारों की पुस्तक"); this.search.placeholder = T("Find a star, comet, M31…", "तारा, धूमकेतु, M31 खोजें…"); this.search.setAttribute("aria-label", this.search.placeholder); this.search.value = "";
