@@ -102,9 +102,9 @@ export const PLACES = [
   ["haridwar", "Haridvāra", 29.95, 78.16], ["dvaraka", "Dvārakā", 22.24, 68.97], ["mumbai", "Mumbaī", 19.08, 72.88], ["puri", "Purī", 19.81, 85.83], ["kolkata", "Kolkātā", 22.57, 88.36],
   ["tirupati", "Tirupati", 13.65, 79.42], ["bengaluru", "Beṅgaḷūru", 12.97, 77.59], ["chennai", "Cennai", 13.08, 80.27], ["madurai", "Madurai", 9.93, 78.12], ["rameshvaram", "Rāmeśvaram", 9.29, 79.31],
 ].map(([id, name, lat, lon]) => ({ id, name, lat, lon, offset: 330 }));
-const KEY = "ananta.panchPlace";
+export const KEY = "ananta.panchPlace";
 const localOffset = (dt) => -dt.getTimezoneOffset();
-function savedPlace() {
+export function savedPlace() {
   try { const p = JSON.parse(localStorage.getItem(KEY) || "null"); if (p?.id === "me" && isFinite(p.lat) && isFinite(p.lon)) return { id: "me", name: "Where you are", lat: p.lat, lon: p.lon, offset: localOffset }; return PLACES.find((x) => x.id === p?.id) || PLACES[0]; } catch { return PLACES[0]; }
 }
 // today's date as the place sees it

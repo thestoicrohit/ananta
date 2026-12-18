@@ -1,5 +1,20 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **The Living Sky · ask aloud (2026-12-18, viewed on desktop + emulated phone):**
+> - **`engine/js/skyview.js`** (key **L**, `#/sky[/<id>]`, toolbar ☾ Sky, "✧ See in the sky" on cards, Ask: "Where is Saturn in the sky?"):
+>   the true sky over a place at a moment. 2,298 stars, nine grahas, 27 nakṣatra figures, the Seven Sages with Arundhatī, Dhruva,
+>   Agastya, Triśaṅku, Mṛgavyādha, Abhijit. Drag / wheel / pinch / arrows; time slider, day steps, ▶ turns the sky, Tonight; a guided
+>   walk round what is up. `skyair.js` is the WebGL shader (air, ground, Milky Way; CSS gradient without WebGL). `skyids.js` lists findable topics.
+> - **`engine/js/ephem.js`**: JPL approximate elements (1800–2050) + Meeus Moon. `node tools/sky-test.mjs` checks it against JPL Horizons
+>   (`tools/sky-ref.json`): worst 0.08° over 2024–2031. Refraction is ignored.
+> - **`data/sky.json`**: Yale Bright Star Catalogue (VizieR V/50) to magnitude 5.3 and the figures. Star identifications follow Sūrya
+>   Siddhānta 8 as read by Burgess and others; scholars differ on a few. Sage order: Bṛhat Saṁhitā 13.
+> - Phone: motion sensors turn the view, the camera can show behind it. A device with no compass heading is refused, not guessed.
+>   **Tested only with simulated sensor events and a simulated camera, never on a real phone.** Nothing is sent anywhere.
+> - **Ask aloud**: mic in the Ask box (Web Speech API; hidden where missing). The browser's own service does the hearing, in some browsers online.
+>   Not tested with a real voice.
+> - `panchanga.js` now exports `savedPlace` and `KEY` (one chosen place for both views). `sw.js` v25, What's New 2026-12-18g.
+
 > **The wheel of time · the tower of worlds · Hindi names (2026-12-18, verified live desktop + phone):**
 > - Now **1,062 topics, 2,438 links**; pictures 703 own, 359 borrowed and labelled, 0 without. Still ten universes.
 > - **`engine/js/figures.js`** (new): `cosmos` and `time` are no longer bubble-trees but fixed figures.

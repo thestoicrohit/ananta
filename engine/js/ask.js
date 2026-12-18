@@ -7,6 +7,7 @@
 //   follow  — follow-up questions that are known to have an answer
 // Honest by design: it reasons only over the authored data, never invents facts.
 
+import { SKY_IDS } from "./skyids.js";
 import { tithiName, RASHI } from "./year.js";
 import { FORWARD_LABEL, INVERSE_LABEL, foldText } from "./data.js";
 import { COLLECTIONS } from "./journey.js";
@@ -46,6 +47,8 @@ const WHERE = ["where", "place", "places", "abode", "live", "lives", "lived", "d
 const OLDER = ["older", "elder", "younger", "earlier", "later", "came first", "comes first", "who first", "before", "after"];
 const TEACH = ["teacher", "teachers", "guru", "gurus", "taught", "teach", "teaches", "mentor", "student", "students", "disciple", "disciples", "pupil", "learn", "learned", "learnt", "studied", "trained"];
 const BIRTH = ["born", "birth", "birthplace", "origin", "came to be", "created"];
+const IN_SKY = { mercury: "budha", venus: "shukra", mars: "mangala", jupiter: "brihaspati", saturn: "shani", "the moon": "chandra", "seven sages": "vasishtha", saptarishi: "vasishtha", saptarishis: "vasishtha", "big dipper": "vasishtha",
+  "pole star": "dhruva", "north star": "dhruva", arundhati: "arundhati", sirius: "mrigavyadha", canopus: "agastya", pleiades: "krittika", "southern cross": "trishanku", vega: "abhijit" };
 const SKY = ["today", "tithi", "nakshatra", "moon", "tonight", "panchang", "panchanga", "ekadashi", "purnima", "amavasya"];
 const SURPRISE = ["surprise", "random", "anything", "something"];
 const COUNT = ["how many", "number of", "count"];
@@ -126,6 +129,7 @@ export class AskEngine {
     // festivals: "when is Diwali", "next festival", "festivals this month"
     const fest = this._festival(q, fq);
     if (fest) { fest.question = raw; fest.follow = (fest.follow || []).slice(0, 4); fest.actions = fest.actions || []; if (fest.subject) this.last = fest.subject; return fest; }
+    const up = this._inSky(q, fq); if (up) { up.question = raw; return up; }
     const { ids, covered, padded } = this.entities(fq);
     let ents = ids;
     let guessed = [];
@@ -489,6 +493,23 @@ export class AskEngine {
     };
   }
 
+  // "where is Saturn in the sky", "show me the Seven Sages", "is Venus up tonight": the Living Sky answers
+  _inSky(q, fq) {
+    const seek = /\b(in the (night )?sky|(up|visible|out) (now|tonight)|where can i see|show me|find|point (me )?to)\b/.test(q);
+    const word = Object.keys(IN_SKY).find((w) => (` ${fq} `).includes(` ${w} `));
+    let id = word ? IN_SKY[word] : null;
+    if (!id && /\bin the (night )?sky\b|\b(up|visible|out) (now|tonight)\b/.test(q)) id = this.entities(fq).ids.find((x) => SKY_IDS.has(x)) || null;
+    if (!id && /\b(living|night|real) sky\b|\b(show|open|see)( me)? the (sky|stars)\b|\bstars (are )?(up )?(now|tonight)\b/.test(q)) return this._toSky(null);
+    if (!id || !(seek || (word && /\bwhere\b/.test(q)))) return null;
+    return this._toSky(id);
+  }
+  _toSky(id) {
+    const n = id && this.graph.get(id), a = { label: "☾ Open the Living Sky", type: "sky", id };
+    return { kind: "sky", subject: n ? n.id : null, headline: n ? `${n.name}, in the sky above you` : "The sky above you, now",
+      lead: "The Living Sky shows the true place of the stars and grahas for this hour, worked out in your browser. Choose your place at the foot of the view.",
+      lines: [], path: [], actions: [a], autoAction: a, follow: ["Where is Jupiter in the sky?", "Show me the pole star", "What is today's tithi?"] };
+  }
+
   _sky() {
     if (!this.sky) return null;
     const s = this.sky();
@@ -502,7 +523,7 @@ export class AskEngine {
       kind: "sky", subject: nk ? nk.id : null, headline: `Today: ${s.paksha} ${s.tithi}`,
       lead: `Tithi ${s.tithiIndex} of 30 · the Moon is ${Math.round(s.illumination * 100)}% lit and ${s.waxing ? "waxing" : "waning"}${s.observance ? ` · ${s.observance}` : ""}. Computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few minutes.`,
       lines, path: nk ? [nk.id] : [],
-      actions: nk ? [...(this.year?.openToday ? [{ label: "☀ Today's Pañcāṅga", type: "year", id: "today" }] : []), { label: "◎ Find it in the sky", type: "open", id: nk.id }, ...(this.year?.openMansions ? [{ label: "☾ The 27 mansions", type: "year", id: "mansions/" + nk.id }] : [])] : [],
+      actions: nk ? [{ label: "✧ See the sky now", type: "sky", id: "chandra" }, ...(this.year?.openToday ? [{ label: "☀ Today's Pañcāṅga", type: "year", id: "today" }] : []), { label: "◎ Find it on the map", type: "open", id: nk.id }, ...(this.year?.openMansions ? [{ label: "☾ The 27 mansions", type: "year", id: "mansions/" + nk.id }] : [])] : [],
       follow: nk ? [`Who is ${nk.name}?`, ...lords.slice(0, 1).map((x) => `Who is ${x.node.name}?`), fest ? `When is ${fest.fest.name.split(" · ")[0]}?` : "Who are the children of Candra?", "Surprise me"] : [],
     };
   }

@@ -22,6 +22,7 @@ import { startPicFit } from "./picfit.js";
 import { startFocusManners } from "./focus.js";
 import { Gallery } from "./gallery.js";
 import { SacredYear, daysUntil, whenWords } from "./year.js";
+import { SkyView } from "./skyview.js";
 import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -57,6 +58,7 @@ async function boot() {
   let lifeline = null;
   let atlas = null; // the Sacred Atlas
   let gallery = null; // the Gallery — every cited artwork on one wall
+  let skyview = null; // the Living Sky — the real sky, now
   let year = null;    // the Sacred Year — festivals on their true days
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
   startFocusManners();
@@ -160,7 +162,7 @@ async function boot() {
     ownHash = target;
     // moving about inside one full view, or obeying an address just given, adds nothing to the Back button:
     // Back leaves the view in one press
-    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery)$/.test(k) ? k : null; };
+    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky)$/.test(k) ? k : null; };
     if (applying || (view(target) && view(target) === view(location.hash))) history.replaceState(history.state, "", target);
     else location.hash = target;
   }
@@ -174,6 +176,9 @@ async function boot() {
     const galHash = p && (p.kind === "gallery" || (p.kind === "n" && p.val === "gallery"));
     if (gallery?.isOpen() && !galHash) gallery.close();
     if (galHash && gallery?.ready) { ui.close(); gallery.open(p.kind === "gallery" ? p.val : null); return; }
+    const skyHash = p && (p.kind === "sky" || (p.kind === "n" && p.val === "sky"));
+    if (skyview?.isOpen() && !skyHash) skyview.close();
+    if (skyHash && skyview) { ui.close(); skyview.open(p.kind === "sky" ? p.val : null); return; }
     const yearHash = p && (p.kind === "year" || (p.kind === "n" && p.val === "year"));
     if (year?.isOpen() && !yearHash) year.close();
     if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else if (p.kind === "year" && /^today(\/|$)/.test(p.val)) year.openToday(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
@@ -322,6 +327,30 @@ async function boot() {
       const tag = e.target?.tagName || "";
       if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
       if ((e.key === "a" || e.key === "A") && !gallery.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) gallery.open();
+    });
+  }
+  // ---------- The Living Sky ----------
+  skyview = new SkyView(graph, {
+    onOpenBeing: (id) => engine.locate(id),
+    setHash: (f) => setHash(f),
+    onClose: () => { if (/^#\/sky/.test(location.hash)) setHash(cardHash()); },
+    labelOf: devaName, isHindi: () => engine.script === "deva",
+    say: (t) => toast(t), speak: (t) => voice.speak(t),
+  });
+  { const so = skyview.open.bind(skyview); skyview.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); year?.close(); return so(...a); }; }
+  {
+    const b = document.createElement("button");
+    b.className = "tool tool-sky";
+    b.innerHTML = `<span class="tool-ico">☾</span><span class="tool-label">Sky</span>`;
+    b.dataset.tip = "The Living Sky — the real stars and planets above you now, each with its story (L)";
+    b.setAttribute("aria-label", "Open the Living Sky — the real stars and planets above you now");
+    b.onclick = () => skyview.open();
+    utility.querySelector(".tg-play")?.prepend(b);
+    ui.skyFn = skyview;
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "l" || e.key === "L") && !skyview.isOpen() && !year?.isOpen() && !gallery?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) skyview.open();
     });
   }
   // ---------- The Sacred Year ----------
@@ -660,7 +689,7 @@ async function boot() {
       "Who are Śiva's children?", "When did Arjuna win Draupadī?", "Where did Rāma and Hanumān meet?",
       "How is Hanumān connected to Bhīma?", "Family of Kṛṣṇa", "Who slew Rāvaṇa?", "The dice game",
       "How was Gaṇeśa born?", "Where did Rāma go?", "Avatāras of Viṣṇu", "What is today's tithi?",
-      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me", "When is Diwali?", "What is the next festival?", "What is my birth star?", "When is the next Ekādaśī?", "When is sunrise today?",
+      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me", "When is Diwali?", "What is the next festival?", "What is my birth star?", "When is the next Ekādaśī?", "When is sunrise today?", "Where is Saturn in the sky?", "Show me the Seven Sages",
       "Who is the goddess of wealth?", "Who taught Arjuna?", "List the twelve jyotirliṅgas", "Who came first, Rāma or Kṛṣṇa?", "Who are the Pāṇḍavas?",
     ];
     const recent = () => { try { return JSON.parse(localStorage.getItem("ananta.askHistory") || "[]"); } catch (e) { return []; } };
@@ -685,6 +714,26 @@ async function boot() {
     };
     form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); if (input.value.trim()) pilgrim?.track("ask"); });
     askRun = run;
+    // ask aloud, where the browser can listen (its own speech service does the hearing, not this site)
+    const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (Rec) {
+      const mic = ael("button", "ask-mic"); mic.type = "button"; mic.setAttribute("aria-label", "Ask aloud"); mic.setAttribute("aria-pressed", "false");
+      mic.title = "Ask aloud. Your browser's own speech service turns your words into text; on some browsers that happens online";
+      mic.innerHTML = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>';
+      let rec = null;
+      const done = () => { rec = null; mic.classList.remove("on"); mic.setAttribute("aria-pressed", "false"); };
+      mic.onclick = () => {
+        if (rec) { rec.stop(); return; }
+        voice.cancel?.();
+        rec = new Rec(); rec.lang = engine.script === "deva" ? "hi-IN" : "en-IN"; rec.interimResults = true;
+        mic.classList.add("on"); mic.setAttribute("aria-pressed", "true"); input.value = "";
+        rec.onresult = (e) => { const r = e.results[e.results.length - 1]; input.value = r[0].transcript; if (r.isFinal) { run(input.value); pilgrim?.track("ask"); } };
+        rec.onerror = (e) => { if (e.error === "not-allowed" || e.error === "service-not-allowed") toast("The microphone is off for this site. You can still type"); else if (e.error !== "aborted") toast("I didn't catch that. Try again, or type it"); done(); };
+        rec.onend = done;
+        try { rec.start(); } catch { done(); }
+      };
+      document.getElementById("ask-send").before(mic);
+    }
 
     // an empty box shows things to try, and what you asked before
     input.addEventListener("focus", () => { if (!input.value.trim() && !box.classList.contains("open")) renderStarter(); });
@@ -725,6 +774,7 @@ async function boot() {
       else if (a.type === "atlas" && atlas?.ready) atlas.open({ place: a.id });
       else if (a.type === "atlas-journey" && atlas?.ready) atlas.open({ journey: a.id });
       else if (a.type === "open") navigate(a.id);
+      else if (a.type === "sky") skyview.open(a.id);
       else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else if (/^today(\/|$)/.test(a.id || "")) year.openToday(a.id.split("/")[1]); else year.open(a.id); }
     }
 
@@ -841,11 +891,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18f";
+  const WN_VER = "2026-12-18g";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["☾", "The Living Sky", "The real stars and planets above you now: the Moon, the Seven Sages, Dhruva. Tap one for its story, or hold up your phone and turn.", () => skyview.open()],
       ["☸", "The wheel of time", "The four ages, the fourteen Manus, and time from one atom to the life of Brahmā, drawn as one turning wheel.", () => engine._flyToGalaxy("time")],
       ["🪷", "The tower of worlds", "Fourteen worlds rising from Viṣṇu, with the planets and the 27 stars wheeling round them.", () => engine._flyToGalaxy("cosmos")],
       ["🐘", "230 new beings", "Creatures, demons, dawn-goddesses and forgotten queens, each from a cited chapter — and two universes: the Rāmāyaṇa, and Beings & Creatures.", () => engine._flyToGalaxy("beings")],
@@ -899,7 +950,7 @@ async function boot() {
     setTimeout(() => { box.classList.remove("on"); setTimeout(() => box.remove(), 600); }, 14000);
   };
   setTimeout(() => festGreet(), 6000);
-  window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
+  window.__sky = skyview; window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
 }
 
 function ael(tag, cls, text) {

@@ -448,6 +448,13 @@ export class UI {
       }
     }
 
+    // one who shines in the real sky can be found there, now
+    if (this.skyFn?.has(id)) {
+      const fr = p.querySelector(".card-fest") || p.appendChild(el("div", "card-fest"));
+      const b = el("button", null, "✧ See in the sky"); b.title = "Find it in the real sky above you now";
+      b.onclick = () => this.skyFn.open(id); fr.prepend(b);
+    }
+
     // every node gets a visual — real cited artwork where we have it, else a generated emblem
     if (n.media?.image) {
       const fig = el("div", "hero");
