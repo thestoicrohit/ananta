@@ -1,0 +1,176 @@
+{
+  "nodes": [
+    {
+      "id": "shashthi",
+      "type": "deity",
+      "name": "Ṣaṣṭhī",
+      "aliases": [
+        "Shashthi",
+        "Devasena"
+      ],
+      "epithets": [
+        "The guardian of children"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The goddess who grants children and watches over their cradles, worshipped on the sixth day after birth; identified with Devasenā, the bride of Skanda.",
+      "sources": [
+        "DBP:9.46",
+        "MBh:Vana.228"
+      ],
+      "tags": [
+        "folk"
+      ]
+    },
+    {
+      "id": "yogamaya",
+      "type": "deity",
+      "name": "Yogamāyā",
+      "aliases": [
+        "Yogamaya",
+        "Ekanamsha"
+      ],
+      "epithets": [
+        "The sister exchanged for Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "devi",
+      "yuga": "dvapara",
+      "description": "The Lord's own power, born to Yaśodā on the night of Kṛṣṇa's birth and exchanged for him. When Kaṁsa dashes the baby girl on a stone she rises into the sky with eight arms and tells him that his slayer is already born.",
+      "sources": [
+        "BhP:10.2",
+        "BhP:10.3",
+        "BhP:10.4"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "bhramari",
+      "type": "deity",
+      "name": "Bhrāmarī",
+      "aliases": [
+        "Bhramari Devi"
+      ],
+      "epithets": [
+        "The goddess of the bees"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The Goddess in the form surrounded by black bees, by which she destroys the demon Aruṇa, as she foretells at the close of the Devī Māhātmya.",
+      "sources": [
+        "DBP:10.13",
+        "DM:11"
+      ],
+      "tags": [
+        "shakti"
+      ]
+    },
+    {
+      "id": "bala-tripura",
+      "type": "deity",
+      "name": "Bālā Tripurasundarī",
+      "aliases": [
+        "Bala Tripurasundari"
+      ],
+      "epithets": [
+        "The child warrior",
+        "Daughter of Lalitā"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "Lalitā's nine-year-old daughter, who begs her mother for leave to fight, rides out in armour, and slays the thirty sons of Bhaṇḍāsura.",
+      "sources": [
+        "LSN:74",
+        "BndP:Lalitopakhyana.26"
+      ],
+      "tags": [
+        "shakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "suratha",
+      "type": "figure",
+      "name": "King Suratha",
+      "aliases": [
+        "Suratha"
+      ],
+      "epithets": [
+        "The king who lost his kingdom"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "A dethroned king who cannot stop grieving for what has been taken from him. The sage Medhas tells him the deeds of the Goddess, and after three years' worship she grants him his kingdom and a future birth as Manu Sāvarṇi.",
+      "sources": [
+        "DM:1",
+        "DM:13",
+        "MkP:81",
+        "MkP:93"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "samadhi-vaishya",
+      "type": "figure",
+      "name": "Samādhi the Merchant",
+      "aliases": [
+        "Samadhi vaishya"
+      ],
+      "epithets": [
+        "The merchant who chose wisdom"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "A merchant cast out by his own family for his wealth, who still loves them. Beside King Suratha he hears the Devī Māhātmya, and when the Goddess offers a boon he asks only for the knowledge that frees from 'I' and 'mine'.",
+      "sources": [
+        "DM:1",
+        "DM:13",
+        "MkP:81"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "medhas",
+      "type": "figure",
+      "name": "Medhas",
+      "aliases": [
+        "Medhas",
+        "Sumedhas"
+      ],
+      "epithets": [
+        "The sage of the Devī Māhātmya"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The forest sage in whose hermitage even the beasts are at peace, and who tells the king and the merchant the three great deeds of the Goddess.",
+      "sources": [
+        "DM:1",
+        "MkP:81"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    }
+  ]
+}

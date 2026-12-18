@@ -23,6 +23,9 @@ const AVATAR = ["avatar", "avatars", "avatara", "avataras", "descent", "descents
 const CHILD = ["child", "children", "son", "sons", "daughter", "daughters", "offspring", "progeny", "kids"];
 const PARENT = ["parent", "parents", "father", "mother", "sired", "born to", "dad", "mom", "mum"];
 const SIBLING = ["sibling", "siblings", "brother", "brothers", "sister", "sisters"];
+const FRIEND = ["friend", "friends", "ally", "allies", "companion", "companions", "comrade", "comrades", "befriended"];
+const SERVE = ["serve", "serves", "served", "servant", "servants", "general", "generals", "minister", "ministers", "charioteer", "mount", "vahana", "soldiers", "spies"];
+const DESCENT = ["descendant", "descendants", "ancestor", "ancestors", "descended"];
 const CONSORT = ["consort", "consorts", "wife", "wives", "husband", "husbands", "spouse", "married", "marry", "marries"];
 const FAMILY = ["family", "relatives", "kin", "lineage", "clan", "dynasty", "household", "family tree"];
 const DEVOTEE = ["devotee", "devotees", "worship", "worshipper", "worshippers", "revered", "bhakta", "bhaktas", "worshipped", "worships"];
@@ -181,6 +184,14 @@ export class AskEngine {
     if (has(q, REBIRTH)) { const r = this._relations(a, [["rebirth_of", "both"]], "births", "has no other birth recorded", count); if (r) return r; }
     if (has(q, FAMILY)) return this._family(a);
     if (has(q, SIBLING)) return this._siblings(a, count);
+    const any = (r, dir) => this.graph.neighbors(a).some((x) => x.edge.relation === r && (!dir || x.dir === dir));
+    if (has(q, FRIEND) && any("companion_of")) return this._relations(a, [["companion_of", "both"]], "companions & allies", "has no companions recorded", count);
+    if (has(q, SERVE) && any("serves")) {
+      const outward = /\b(does|did|whom|charioteer of|mount of|minister of|servant of)\b/.test(q) && any("serves", "out");
+      return this._relations(a, [["serves", outward || !any("serves", "in") ? "out" : "in"]], outward || !any("serves", "in") ? "serves" : "served by", "has no servants recorded", count);
+    }
+    if (has(q, DESCENT) && a === "pitrs" && b) return this.ask("descended " + this._name(b)); // "ancestors" is also a name of the Pitṛs
+    if (has(q, DESCENT) && any("descendant_of")) return this._relations(a, [["descendant_of", /ancestor|descended/.test(q) ? "out" : "in"]], /ancestor|descended/.test(q) ? "ancestors" : "descendants", "has no distant kin recorded", count);
     if (has(q, AVATAR)) return this._relations(a, [["avatar_of", "in"], ["incarnation_of", "in"]], "avatāras", "has no avatāras recorded", count)
       || this._relations(a, [["avatar_of", "out"], ["incarnation_of", "out"]], "an avatāra of", "is not recorded as anyone's avatāra", count);
     if (has(q, CONSORT)) return this._relations(a, [["consort_of", "both"]], "consorts", "has no consort recorded", count);
@@ -318,6 +329,7 @@ export class AskEngine {
       else if (r === "rebirth_of") births.push(nb);
     }
     const sib = new Map();
+    for (const nb of this.graph.neighbors(id)) if (nb.edge.relation === "sibling_of") sib.set(nb.node.id, { ...nb });
     for (const p of parents) for (const nb of this.graph.neighbors(p.node.id)) {
       if (nb.edge.relation === "child_of" && nb.dir === "in" && nb.node.id !== id && !sib.has(nb.node.id)) sib.set(nb.node.id, { ...nb, via: p.node });
     }
@@ -328,10 +340,10 @@ export class AskEngine {
   _siblings(id, count) {
     const k = this._kin(id);
     if (!k.siblings.length) return this._summary(id, `${this._name(id)} has no siblings recorded${k.parents.length ? "" : " (no parents are recorded either)"}.`);
-    const lines = k.siblings.map((s) => ({ nodeId: s.node.id, text: s.node.name, note: `also a child of ${s.via.name}`, cites: s.edge.sources || [] }));
+    const lines = k.siblings.map((s) => ({ nodeId: s.node.id, text: s.node.name, note: s.via ? `also a child of ${s.via.name}` : (s.edge.note || "named as brother or sister"), cites: s.edge.sources || [] }));
     return {
       kind: "relation", subject: id, headline: count ? `${this._name(id)} — ${lines.length} siblings` : `${this._name(id)}: siblings (${lines.length})`,
-      lead: "Beings who share a recorded parent:", lines, path: [id, ...lines.slice(0, 6).map((l) => l.nodeId)],
+      lead: "Beings who share a parent or are named as brother or sister:", lines, path: [id, ...lines.slice(0, 6).map((l) => l.nodeId)],
       actions: this._actionsFor(id), follow: this._followFor(id, "siblings"),
     };
   }
@@ -341,7 +353,7 @@ export class AskEngine {
     const lines = [];
     const add = (group, arr, notef) => { for (const nb of arr) lines.push({ nodeId: nb.node.id, text: nb.node.name, group, note: notef ? notef(nb) : (nb.edge.note || null), cites: nb.edge.sources || [] }); };
     add("Parents", k.parents);
-    add("Siblings", k.siblings, (s) => `through ${s.via.name}`);
+    add("Siblings", k.siblings, (s) => (s.via ? `through ${s.via.name}` : (s.edge.note || null)));
     add("Consorts", k.consorts);
     add("Children", k.children);
     add("Other births", k.births);

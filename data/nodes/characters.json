@@ -4,7 +4,7 @@
     {
       "id": "jaya",
       "type": "character",
-      "domain": "asura",
+      "domain": "beings",
       "name": "Jaya",
       "aliases": [
         "Jaya (gatekeeper)"
@@ -30,7 +30,7 @@
     {
       "id": "vijaya",
       "type": "character",
-      "domain": "asura",
+      "domain": "beings",
       "name": "Vijaya",
       "aliases": [
         "Vijaya (gatekeeper)"
@@ -56,7 +56,7 @@
     {
       "id": "hiranyakashipu",
       "type": "character",
-      "domain": "asura",
+      "domain": "beings",
       "name": "Hiraṇyakaśipu",
       "aliases": [
         "Hiranyakashipu"
@@ -83,7 +83,7 @@
     {
       "id": "hiranyaksha",
       "type": "character",
-      "domain": "asura",
+      "domain": "beings",
       "name": "Hiraṇyākṣa",
       "aliases": [
         "Hiranyaksha"
@@ -110,7 +110,7 @@
     {
       "id": "prahlada",
       "type": "character",
-      "domain": "asura",
+      "domain": "beings",
       "name": "Prahlāda",
       "aliases": [
         "Prahlada"

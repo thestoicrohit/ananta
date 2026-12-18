@@ -215,6 +215,11 @@ Direction is **from → to** read as the relation name: `from avatar_of to` mean
 | `disciple_of` | from learned from / was taught by to | teacher of |
 | `presided_by` | from (a nakṣatra, month or season) has to as its presiding deity (devatā) | presides over |
 | `born_under` | from was born when the Moon stood in the nakṣatra to (janma-nakṣatra) | birth star of |
+| `sibling_of` | from and to are brothers or sisters (either way round) | sibling of |
+| `serves` | from is the servant, mount, minister or soldier of to | served by |
+| `companion_of` | from and to are friends, allies or close companions (either way round) | companion of |
+| `descendant_of` | from is a later descendant of to (not a child) | ancestor of |
+| `linked_with` | from and to belong to one story or tradition where no closer word is true (a shrine and its founder, two poets of one school centuries apart) | linked with |
 | `comments_on` | from (text) is a commentary or exegesis on to (text) | explained by |
 | `critiques` | from (text) argues against the doctrine of to | critiqued by |
 | `identified_with` | a tradition identifies from with to | identified with |

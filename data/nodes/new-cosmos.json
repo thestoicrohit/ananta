@@ -1,0 +1,696 @@
+{
+  "nodes": [
+    {
+      "id": "ahi-budhnya",
+      "type": "deity",
+      "name": "Ahi Budhnya",
+      "aliases": [
+        "Ahi Budhnya",
+        "Ahirbudhnya"
+      ],
+      "epithets": [
+        "The serpent of the deep"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The serpent of the depths, a gentle power of the waters below, called on for blessing in the hymns to all the gods. He presides over the nakṣatra Uttara Bhādrapadā.",
+      "sources": [
+        "RV:1.186",
+        "RV:5.41",
+        "RV:6.49"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "serpent"
+      ]
+    },
+    {
+      "id": "aja-ekapad",
+      "type": "deity",
+      "name": "Aja Ekapād",
+      "aliases": [
+        "Aja Ekapad"
+      ],
+      "epithets": [
+        "The one-footed unborn"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The one-footed Unborn, a mysterious Vedic power named beside Ahi Budhnya and the ocean. He presides over the nakṣatra Pūrva Bhādrapadā.",
+      "sources": [
+        "RV:6.50",
+        "RV:7.35",
+        "RV:10.64"
+      ],
+      "tags": [
+        "creature",
+        "vedic"
+      ]
+    },
+    {
+      "id": "vrishakapi",
+      "type": "character",
+      "name": "Vṛṣākapi",
+      "aliases": [
+        "Vrishakapi"
+      ],
+      "epithets": [
+        "The bull-ape",
+        "Indra's companion"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The bull-ape, a companion of Indra whose mischief angers Indrāṇī in one of the strangest dialogue hymns of the Ṛgveda, where each verse ends by calling Indra supreme over all.",
+      "sources": [
+        "RV:10.86"
+      ],
+      "tags": [
+        "creature",
+        "vedic"
+      ]
+    },
+    {
+      "id": "ushas",
+      "type": "deity",
+      "name": "Uṣas",
+      "aliases": [
+        "Ushas",
+        "Dawn"
+      ],
+      "epithets": [
+        "The daughter of heaven",
+        "She who wakes the world"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The Dawn, loveliest of the Vedic goddesses, ever young though she is ancient, who drives her ruddy cows before her, opens the gates of darkness and wakes every creature to its work.",
+      "sources": [
+        "RV:1.48",
+        "RV:1.92",
+        "RV:1.123"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "ratri",
+      "type": "deity",
+      "name": "Rātrī",
+      "aliases": [
+        "Ratri",
+        "Night"
+      ],
+      "epithets": [
+        "The starry one",
+        "Sister of Dawn"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The Night, who looks out with the eyes of her stars, drives off darkness with light, and brings the birds to their nest and the village to its rest.",
+      "sources": [
+        "RV:10.127",
+        "RV:1.113"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "vac",
+      "type": "deity",
+      "name": "Vāc",
+      "aliases": [
+        "Vach",
+        "Speech"
+      ],
+      "epithets": [
+        "The sovereign Word"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Sacred Speech, who declares in her own hymn that she moves with the Rudras and the Vasus, bends the bow for Rudra, and blows like the wind, holding all the worlds.",
+      "sources": [
+        "RV:10.125",
+        "RV:10.71"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "ribhus",
+      "type": "deity",
+      "name": "The Ṛbhus",
+      "aliases": [
+        "Ribhus",
+        "Ribhu",
+        "Vibhvan",
+        "Vaja"
+      ],
+      "epithets": [
+        "The craftsmen who became gods"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Three brothers, mortals who won immortality by their skill. They made one cup into four, shaped Indra's horses and the Aśvins' chariot, and gave their aged parents youth again.",
+      "sources": [
+        "RV:4.33",
+        "RV:4.34",
+        "RV:4.36",
+        "RV:1.110"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "apam-napat",
+      "type": "deity",
+      "name": "Apāṁ Napāt",
+      "aliases": [
+        "Apam Napat",
+        "Son of the waters"
+      ],
+      "epithets": [
+        "The fire within the waters"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The Son of the Waters, golden and clothed in lightning, who shines without fuel in the depths and is tended by the youthful waters.",
+      "sources": [
+        "RV:2.35",
+        "RV:7.34"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "trita",
+      "type": "deity",
+      "name": "Trita Āptya",
+      "aliases": [
+        "Trita Aptya"
+      ],
+      "epithets": [
+        "The one in the well"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "An ancient Vedic hero who fights dragons beside Indra. A hymn is heard as his cry from the bottom of a well, calling on heaven and earth to know his trouble.",
+      "sources": [
+        "RV:1.105",
+        "RV:8.47",
+        "RV:10.8"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "yami",
+      "type": "deity",
+      "name": "Yamī",
+      "aliases": [
+        "Yami"
+      ],
+      "epithets": [
+        "Twin sister of Yama"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The twin of Yama, who speaks with him in a famous dialogue hymn in which he holds to the law and refuses her love. Later tradition knows her as the river Yamunā.",
+      "sources": [
+        "RV:10.10"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "samjna",
+      "type": "deity",
+      "name": "Saṁjñā",
+      "aliases": [
+        "Samjna",
+        "Saranyu"
+      ],
+      "epithets": [
+        "Wife of the Sun",
+        "Daughter of Viśvakarman"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The wife who could not bear the Sun's blaze, left her shadow in her place, and went to the forest as a mare. Sūrya followed as a horse, and the Aśvins were born. She is the Saraṇyū of the Ṛgveda.",
+      "sources": [
+        "RV:10.17",
+        "ViP:3.2",
+        "MkP:77",
+        "MkP:78"
+      ],
+      "tags": [
+        "vedic",
+        "consort"
+      ]
+    },
+    {
+      "id": "chhaya",
+      "type": "deity",
+      "name": "Chāyā",
+      "aliases": [
+        "Chhaya",
+        "Shadow"
+      ],
+      "epithets": [
+        "The shadow-wife of the Sun"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The shadow whom Saṁjñā left in her own likeness. She bore the Sun children of her own, Śani among them, and her partiality to them gave the secret away.",
+      "sources": [
+        "ViP:3.2",
+        "MkP:77",
+        "MkP:78"
+      ],
+      "tags": [
+        "consort"
+      ]
+    },
+    {
+      "id": "aranyani",
+      "type": "deity",
+      "name": "Araṇyānī",
+      "aliases": [
+        "Aranyani"
+      ],
+      "epithets": [
+        "The lady of the forest"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The goddess of the wild wood, heard but not seen at evening, sweet-scented, mother of beasts, who harms no one who does not harm her.",
+      "sources": [
+        "RV:10.146"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "manyu",
+      "type": "deity",
+      "name": "Manyu",
+      "aliases": [
+        "Manyu",
+        "Fury"
+      ],
+      "epithets": [
+        "Battle-fury as a god"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Righteous fury called upon as a god, the thunderbolt's companion, asked to march beside the warrior and bring the enemy low.",
+      "sources": [
+        "RV:10.83",
+        "RV:10.84"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "purusha",
+      "type": "deity",
+      "name": "Puruṣa",
+      "aliases": [
+        "Purusha",
+        "the Cosmic Person"
+      ],
+      "epithets": [
+        "The thousand-headed Person"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The cosmic Person with a thousand heads, eyes and feet, who covers the earth and stands beyond it by ten fingers. From his offering come the Vedas, the seasons, the moon, the sun and all beings.",
+      "sources": [
+        "RV:10.90",
+        "SvU:3.14"
+      ],
+      "tags": [
+        "vedic",
+        "creation"
+      ]
+    },
+    {
+      "id": "hiranyagarbha",
+      "type": "deity",
+      "name": "Hiraṇyagarbha",
+      "aliases": [
+        "Hiranyagarbha",
+        "the Golden Womb"
+      ],
+      "epithets": [
+        "The golden seed",
+        "First-born lord"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The Golden Germ who arose in the beginning as the one lord of all that is, upholding heaven and earth. Each verse of his hymn asks: to which god shall we offer our worship?",
+      "sources": [
+        "RV:10.121"
+      ],
+      "tags": [
+        "vedic",
+        "creation"
+      ]
+    },
+    {
+      "id": "prishni",
+      "type": "deity",
+      "name": "Pṛśni",
+      "aliases": [
+        "Prishni"
+      ],
+      "epithets": [
+        "The dappled cow",
+        "Mother of the Maruts"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The dappled cow of the storm-sky, mother of the Maruts, whose bright udder is the rain.",
+      "sources": [
+        "RV:5.57",
+        "RV:6.66",
+        "RV:8.7"
+      ],
+      "tags": [
+        "vedic",
+        "creature"
+      ]
+    },
+    {
+      "id": "vastoshpati",
+      "type": "deity",
+      "name": "Vāstoṣpati",
+      "aliases": [
+        "Vastoshpati"
+      ],
+      "epithets": [
+        "Lord of the dwelling"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The guardian of the homestead, asked in the Ṛgveda to give free entry, drive away sickness, and let cattle and people thrive within the house.",
+      "sources": [
+        "RV:7.54",
+        "RV:7.55"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "kshetrapati",
+      "type": "deity",
+      "name": "Kṣetrapati",
+      "aliases": [
+        "Kshetrapati"
+      ],
+      "epithets": [
+        "Lord of the field"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The lord of the field, praised with the plough, the furrow and the oxen, so that the ground may yield its milk like a good cow.",
+      "sources": [
+        "RV:4.57"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "svaha",
+      "type": "deity",
+      "name": "Svāhā",
+      "aliases": [
+        "Svaha"
+      ],
+      "epithets": [
+        "Wife of Agni",
+        "The call of the offering"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The wife of Agni, whose name is spoken with every offering poured into the fire. In the Mahābhārata she takes the forms of six sages' wives to win him, and Skanda is born.",
+      "sources": [
+        "MBh:Vana.224",
+        "MBh:Vana.230",
+        "BhP:4.1"
+      ],
+      "tags": [
+        "consort"
+      ]
+    },
+    {
+      "id": "svadha",
+      "type": "deity",
+      "name": "Svadhā",
+      "aliases": [
+        "Svadha"
+      ],
+      "epithets": [
+        "The offering to the ancestors"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "cosmos",
+      "description": "The wife of the Pitṛs, whose name carries the offering to the ancestors as Svāhā's carries it to the gods.",
+      "sources": [
+        "BhP:4.1",
+        "DBP:9.44"
+      ],
+      "tags": [
+        "consort"
+      ]
+    },
+    {
+      "id": "jyeshtha-alakshmi",
+      "type": "deity",
+      "name": "Jyeṣṭhā Alakṣmī",
+      "aliases": [
+        "Jyeshtha",
+        "Alakshmi"
+      ],
+      "epithets": [
+        "The elder sister of Lakṣmī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Misfortune, the elder sister who rises from the churned ocean before Lakṣmī, and who finds her dwelling wherever there is quarrel, untruth and neglect.",
+      "sources": [
+        "PP:Uttara.116"
+      ],
+      "tags": [
+        "samudra-manthan"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chitragupta",
+      "type": "deity",
+      "name": "Citragupta",
+      "aliases": [
+        "Chitragupta"
+      ],
+      "epithets": [
+        "The scribe of Yama"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The keeper of the record in Yama's court, who sets down every deed of every being, seen or hidden, and reads it out when they come before the judge.",
+      "sources": [
+        "MBh:Anushasana.130",
+        "GP:2.33"
+      ],
+      "tags": [
+        "yama"
+      ]
+    },
+    {
+      "id": "mrityu",
+      "type": "deity",
+      "name": "Mṛtyu",
+      "aliases": [
+        "Mrityu",
+        "Death"
+      ],
+      "epithets": [
+        "Death, who wept"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Death, a dark maiden whom Brahmā brings forth to lighten the earth. She weeps and begs to be spared the task; her tears become the diseases, so that creatures die by their own ills and no blame is hers.",
+      "sources": [
+        "MBh:Drona.53",
+        "MBh:Drona.54",
+        "MBh:Anushasana.1"
+      ],
+      "tags": [
+        "yama"
+      ]
+    },
+    {
+      "id": "vaitarani",
+      "type": "place",
+      "name": "Vaitaraṇī",
+      "aliases": [
+        "Vaitarani"
+      ],
+      "epithets": [
+        "The river before Yama's city"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The dreadful river that the departed must cross on the way to Yama's city. The Garuḍa Purāṇa says that one who gave a cow in life finds her there, and crosses holding her tail.",
+      "sources": [
+        "GP:2.47",
+        "MBh:Vana.85"
+      ],
+      "tags": [
+        "river"
+      ]
+    },
+    {
+      "id": "matali",
+      "type": "character",
+      "name": "Mātali",
+      "aliases": [
+        "Matali"
+      ],
+      "epithets": [
+        "Charioteer of Indra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Indra's charioteer, who brings the heavenly chariot down to Rāma for the last battle with Rāvaṇa, and carries Arjuna up to the city of the gods.",
+      "sources": [
+        "MBh:Vana.42",
+        "MBh:Vana.167",
+        "MBh:Udyoga.97",
+        "Ram:Yuddha.102"
+      ],
+      "tags": [
+        "celestial"
+      ]
+    },
+    {
+      "id": "jayanta",
+      "type": "character",
+      "name": "Jayanta",
+      "aliases": [
+        "Jayanta"
+      ],
+      "epithets": [
+        "Son of Indra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Indra's son, who fights Rāvaṇa's son Meghanāda at the gates of heaven. In Tulasīdāsa's telling he takes a crow's form to peck Sītā's foot, and finds no refuge in the three worlds but Rāma.",
+      "sources": [
+        "Ram:Uttara.28",
+        "RCM:Aranya"
+      ],
+      "tags": [
+        "celestial"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vishvarupa-tvashtra",
+      "type": "figure",
+      "name": "Viśvarūpa Tvāṣṭra",
+      "aliases": [
+        "Vishvarupa",
+        "Trishiras"
+      ],
+      "epithets": [
+        "The three-headed priest of the gods"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "Tvaṣṭṛ's son with three heads, one for soma, one for wine and one for food, who serves as priest of the gods and teaches Indra the Nārāyaṇa armour. Indra beheads him for secretly feeding the asuras, and Vṛtra is made to avenge him.",
+      "sources": [
+        "BhP:6.7",
+        "BhP:6.8",
+        "BhP:6.9",
+        "MBh:Shanti.343"
+      ],
+      "tags": [
+        "priest"
+      ]
+    }
+  ]
+}

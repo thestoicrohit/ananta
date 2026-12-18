@@ -28,24 +28,18 @@ const DOMAIN_COLOR = {
   time:    "#b98bc8", // yuga violet — the turning of the ages
   library: "#74b2a4", // scripture teal — the living word
   ramayana: "#77bf6e", // the green of dūrvā grass, Rāma's own colour, and of the forest years
-  deva:    "#efd88c", // dawn gold — the shining ones
-  asura:   "#c9533c", // ember red — power won by tapas, lost by pride
-  naga:    "#35b3c6", // the glint of scales in deep water
-  stars:   "#c3cfff", // starlight
-  saints:  "#f0a052", // the saffron of the renouncer's robe
-  earth:   "#a5b25a", // field and riverbank
+  beings:  "#c9533c", // ember red — asuras, nāgas and every wondrous creature
 };
 const DOMAINS = new Set(Object.keys(DOMAIN_COLOR));
 // the sun each universe turns around, where the best-connected being would not be the natural one
 const DOMAIN_SUN = {
-  ramayana: "rama", epic: "arjuna", deva: "indra", asura: "diti", naga: "nagas",
-  stars: "navagraha", saints: "vyasa", earth: "prithvi", // Vyāsa: honoured by every lineage of teachers alike
+  ramayana: "rama", epic: "arjuna",
+  beings: "kashyapa", // husband of Aditi, Diti, Danu, Kadrū, Vinatā…: father of gods, asuras, serpents, birds and beasts
 };
 const DOMAIN_LABEL = {
   vishnu: "Vaiṣṇava", epic: "The Mahābhārata", shiva: "Śaiva", devi: "Śākta",
   brahma: "Sages & Creation", cosmos: "The Cosmos", time: "The Ages", library: "The Library",
-  ramayana: "The Rāmāyaṇa", deva: "The Devas", asura: "The Asuras", naga: "The Nāgas",
-  stars: "The Stars", saints: "The Saints", earth: "Sacred Earth",
+  ramayana: "The Rāmāyaṇa", beings: "Beings & Creatures",
 };
 
 // ---------- THE MULTIVERSE ----------
@@ -81,8 +75,8 @@ const GALAXY_DRIFT = (Math.PI * 2) / (16 * 60 * 1000); // ~one revolution every 
 // where each universe sits. "cosmos" is the centre; the rest ring evenly around it.
 // Bearings and order were searched offline for the tightest cluster (after adding many beings, search again).
 const ISLAND_ANGLE = {
-  library: 27, earth: 306, devi: 303, naga: 74, asura: 42, deva: 165, stars: 229, ramayana: 207,
-  epic: 232, vishnu: 296, time: 336, brahma: 148, saints: 92, shiva: 158,
+  vishnu: 139, library: 74, time: 82, devi: 222, brahma: 43,
+  beings: 290, shiva: 266, ramayana: 208, epic: 323,
 };
 // the deeper a body sits in the hierarchy, the closer you must zoom to see it;
 // suns and the great deities always shine so every galaxy reads from afar.
@@ -227,9 +221,6 @@ export class ViewEngine {
       const sun = list.findIndex((n) => n.id === DOMAIN_SUN[dom]);
       if (sun > 0) list.unshift(...list.splice(sun, 1));
       const root = list[0];
-      // the Moon's 27 mansions and the nine grahas share one open ring, in their true order
-      const flat = dom === "stars";
-      if (flat) list.splice(1, list.length, ...nodes.filter((n) => n !== root && this._domain(n) === dom));
       const inDom = new Set(list.map((n) => n.id));
       parent.set(root.id, null); depth.set(root.id, 0); assigned.add(root.id);
       // In rank order, each body joins its most important already-placed kin. A body whose kin are
@@ -242,7 +233,10 @@ export class ViewEngine {
           const pid = nb.node.id;
           if (!assigned.has(pid) || !inDom.has(pid)) continue;
           if (cap && (depth.get(pid) || 0) >= MAX_ORBIT_DEPTH) continue;
-          const r = rank(nb.node);
+          // a body's own mother, father or company comes before the sun itself, so Tāmrā's
+          // daughters gather round Tāmrā and not in one crowded ring round Kaśyapa
+          const own = pid !== root.id && nb.dir === "out" && (nb.edge.relation === "child_of" || nb.edge.relation === "part_of");
+          const r = rank(nb.node) + (pid === root.id ? 1e6 : own ? 0 : 5e5);
           if (r < bestRank) { bestRank = r; best = pid; }
         }
         if (!best) return false;
@@ -254,7 +248,6 @@ export class ViewEngine {
       const orbitSun = (n) => { parent.set(n.id, root.id); depth.set(n.id, 1); assigned.add(n.id); };
       const waiting = [];
       for (const n of list.slice(1)) {
-        if (flat) { orbitSun(n); continue; }
         if (join(n, false)) continue;
         const kinLater = this.graph.neighbors(n.id).some((nb) => inDom.has(nb.node.id) && !assigned.has(nb.node.id));
         if (kinLater) waiting.push(n); else orbitSun(n);
@@ -291,7 +284,7 @@ export class ViewEngine {
         const w = rho.map((cr) => 2 * cr * SUBTREE_SPREAD + RING_GAP); // arc each child reserves
         let sum = 0; for (const s of w) sum += s;                    // total arc the children need
         const maxChild = Math.max(...rho);
-        const minR = dom === "stars" ? 440 : DEPTH_MIN_R[Math.min(d + 1, DEPTH_MIN_R.length - 1)]; // room to name all 36
+        const minR = DEPTH_MIN_R[Math.min(d + 1, DEPTH_MIN_R.length - 1)];
         const R = Math.max(minR, sum / TAU, selfR + maxChild * SUBTREE_SPREAD + RING_GAP);
         const phase = hash("k" + id) * TAU;
         let acc = 0;

@@ -269,7 +269,7 @@
     },
     "jagannatha": {
       "artist": "Avinashpatra007",
-      "file": "Shri_JagannÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âtha.jpg",
+      "file": "Shri_Jagannātha.jpg",
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202534072",
       "license": "CC0",
       "image": "assets/art/jagannatha.jpg"
@@ -535,7 +535,7 @@
     },
     "prahlada": {
       "artist": "Mughal style",
-      "file": "ViÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¡u_as_Narasimha_tearing_Hiranyakasipu_to_pieces._(cropped).jpg",
+      "file": "Viṣṇu_as_Narasimha_tearing_Hiranyakasipu_to_pieces._(cropped).jpg",
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/171049976",
       "license": "Public domain",
       "image": "assets/art/prahlada.jpg"
@@ -563,16 +563,16 @@
     },
     "vali": {
       "artist": "Company School",
-      "file": "Vali,_the_Monkey_King_killed_by_RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
+      "file": "Vali,_the_Monkey_King_killed_by_Rāma..jpg",
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073344",
       "license": "Public domain",
       "image": "assets/art/vali.jpg"
     },
     "sugriva": {
-      "artist": "Company School",
-      "file": "Vali,_the_Monkey_King_killed_by_RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073344",
-      "license": "Public domain",
+      "artist": "anonymous",
+      "file": "South India, Tanjore, 18th century - Sugriva, the Monkey King - 1975.73 - Cleveland Museum of Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:South_India,_Tanjore,_18th_century_-_Sugriva,_the_Monkey_King_-_1975.73_-_Cleveland_Museum_of_Art.jpg",
+      "license": "CC0",
       "image": "assets/art/sugriva.jpg"
     },
     "mitra": {
@@ -906,7 +906,7 @@
     },
     "lava": {
       "artist": "Company School",
-      "file": "Lava and Kusa, the sons of RÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Âma..jpg",
+      "file": "Lava and Kusa, the sons of Rāma..jpg",
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18073376",
       "license": "Public domain",
       "image": "assets/art/lava.jpg"
@@ -4697,6 +4697,237 @@
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21999582",
       "license": "Public domain",
       "image": "assets/art/narada-bhakti-sutra.jpg"
+    },
+    "gajendra": {
+      "artist": "Unknown artist",
+      "file": "Gajendra Moksha - Google Art Project.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gajendra_Moksha_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "image": "assets/art/gajendra.jpg"
+    },
+    "huhu": {
+      "artist": "anonymous",
+      "file": "India, Rajasthan, Kota(?), 19th century - Gajendra Moksha- The Salvation of the King of the Elephants - 1933.452 - Cleveland Museum of Art.tif",
+      "source": "https://commons.wikimedia.org/wiki/File:India,_Rajasthan,_Kota(%3F),_19th_century_-_Gajendra_Moksha-_The_Salvation_of_the_King_of_the_Elephants_-_1933.452_-_Cleveland_Museum_of_Art.tif",
+      "license": "CC0",
+      "image": "assets/art/huhu.jpg"
+    },
+    "keshi": {
+      "artist": "Unknown",
+      "file": "MET DT5237.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MET_DT5237.jpg",
+      "license": "CC0",
+      "image": "assets/art/keshi.jpg"
+    },
+    "dhenukasura": {
+      "artist": "Unknown",
+      "file": "Balarama Kills the Ass Demon, Page from a Dispersed Bhagavata Purana Series.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Balarama_Kills_the_Ass_Demon,_Page_from_a_Dispersed_Bhagavata_Purana_Series.jpg",
+      "license": "Public domain",
+      "image": "assets/art/dhenukasura.jpg"
+    },
+    "shambara": {
+      "artist": "Unknown (production)",
+      "file": "Sambara.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sambara.jpg",
+      "license": "Public domain",
+      "image": "assets/art/shambara.jpg"
+    },
+    "kichaka": {
+      "artist": "Dhannu",
+      "file": "Bhima Kills Kichaka and his brothers, signed by Dhannu - Mughal Miniature Painting, circa 1598-99.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhima_Kills_Kichaka_and_his_brothers,_signed_by_Dhannu_-_Mughal_Miniature_Painting,_circa_1598-99.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kichaka.jpg"
+    },
+    "devi-lion": {
+      "artist": "Will",
+      "file": "The goddess durga on her lion kills the demon mahishasura, 1880, kalighat school.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_goddess_durga_on_her_lion_kills_the_demon_mahishasura,_1880,_kalighat_school.jpg",
+      "license": "CC BY 2.0",
+      "image": "assets/art/devi-lion.jpg"
+    },
+    "yogamaya": {
+      "artist": "Unknown",
+      "file": "Episodes Surrounding the Birth of Krishna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Episodes_Surrounding_the_Birth_of_Krishna.jpg",
+      "license": "Public domain",
+      "image": "assets/art/yogamaya.jpg"
+    },
+    "matali": {
+      "artist": "Sahibdin",
+      "file": "Ravana losing his heads.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ravana_losing_his_heads.jpg",
+      "license": "Public domain",
+      "image": "assets/art/matali.jpg"
+    },
+    "sumantra": {
+      "artist": "Unknown author",
+      "file": "Rama leaving for fourteen years of exile from Ayodhya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rama_leaving_for_fourteen_years_of_exile_from_Ayodhya.jpg",
+      "license": "Public domain",
+      "image": "assets/art/sumantra.jpg"
+    },
+    "madri": {
+      "artist": "Unknown author",
+      "file": "Pandu's journey from the hunt to his death.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pandu%27s_journey_from_the_hunt_to_his_death.jpg",
+      "license": "Public domain",
+      "image": "assets/art/madri.jpg"
+    },
+    "savitri-princess": {
+      "artist": "Unknown author",
+      "file": "Kalighat Savitri begs Yama not to take Satyaban.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalighat_Savitri_begs_Yama_not_to_take_Satyaban.jpg",
+      "license": "Public domain",
+      "image": "assets/art/savitri-princess.jpg"
+    },
+    "satyavan": {
+      "artist": "M. V. Dhurandhar",
+      "file": "Savitri, Satyavan & Yama by M. V. Dhurandhar 1924.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Savitri,_Satyavan_%26_Yama_by_M._V._Dhurandhar_1924.jpg",
+      "license": "Public domain",
+      "image": "assets/art/satyavan.jpg"
+    },
+    "jada-bharata": {
+      "artist": "Unknown author",
+      "file": "Bharata saving a deer (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bharata_saving_a_deer_(cropped).jpg",
+      "license": "Public domain",
+      "image": "assets/art/jada-bharata.jpg"
+    },
+    "akupara": {
+      "artist": "Surjana , a mughal artist",
+      "file": "SURJANA Indradhyumna talks to the tortoise akupara to establish his own age.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:SURJANA_Indradhyumna_talks_to_the_tortoise_akupara_to_establish_his_own_age.jpg",
+      "license": "Public domain",
+      "image": "assets/art/akupara.jpg"
+    },
+    "kuvalayapida": {
+      "artist": "anonymous",
+      "file": "Anonymous - Krishna Killing the Elephant Kuvalayapida, from the Bhagavata Purana Book Ten - 2001.138.52 - Yale University Art Gallery.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Krishna_Killing_the_Elephant_Kuvalayapida,_from_the_Bhagavata_Purana_Book_Ten_-_2001.138.52_-_Yale_University_Art_Gallery.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kuvalayapida.jpg"
+    },
+    "trinavarta": {
+      "artist": "Unknown",
+      "file": "Krishna Kills The Tornado Demon Trinavarta, Folio from the 'Tularam' Bhagavata Purana (Ancient Stories of the Lord) LACMA M.71.49.9.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Krishna_Kills_The_Tornado_Demon_Trinavarta,_Folio_from_the_%27Tularam%27_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.71.49.9.jpg",
+      "license": "Public domain",
+      "image": "assets/art/trinavarta.jpg"
+    },
+    "gajasura": {
+      "artist": "http://picasaweb.google.com/injamaven",
+      "file": "Gajasamharamurti.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Gajasamharamurti.JPG",
+      "license": "CC BY 3.0",
+      "image": "assets/art/gajasura.jpg"
+    },
+    "chanda-munda": {
+      "artist": "Unknown author",
+      "file": "Kali Fights Demons Chanda and Munda - c. 1825-35.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Kali_Fights_Demons_Chanda_and_Munda_-_c._1825-35.png",
+      "license": "Public domain",
+      "image": "assets/art/chanda-munda.jpg"
+    },
+    "tripurasuras": {
+      "artist": "Unknown author",
+      "file": "Tripurantaka versus Tripurasura.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tripurantaka_versus_Tripurasura.jpg",
+      "license": "Public domain",
+      "image": "assets/art/tripurasuras.jpg"
+    },
+    "kartavirya": {
+      "artist": "Unknown author",
+      "file": "Parashurama killing Kartavirya Arjuna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Parashurama_killing_Kartavirya_Arjuna.jpg",
+      "license": "Public domain",
+      "image": "assets/art/kartavirya.jpg"
+    },
+    "dundubhi": {
+      "artist": "Unknown author",
+      "file": "Monkey king Bali fighting the demon Dundubhimonkey king Bali fighting the demon Dundubhi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Monkey_king_Bali_fighting_the_demon_Dundubhimonkey_king_Bali_fighting_the_demon_Dundubhi.jpg",
+      "license": "Public domain",
+      "image": "assets/art/dundubhi.jpg"
+    },
+    "svaha": {
+      "artist": "SpeakingArch",
+      "file": "Sculpture of Agni, the Fire God and his consort, Svaha, the shakti or power that cannot be burned by Agni, circa 11th century CE, Jabalpur, Rani Durgavati Museum, Jabalpur, Madhya Pradesh.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sculpture_of_Agni,_the_Fire_God_and_his_consort,_Svaha,_the_shakti_or_power_that_cannot_be_burned_by_Agni,_circa_11th_century_CE,_Jabalpur,_Rani_Durgavati_Museum,_Jabalpur,_Madhya_Pradesh.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/svaha.jpg"
+    },
+    "pralambasura": {
+      "artist": "Swastik Kumar Baral",
+      "file": "Pralambasura badha besha.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pralambasura_badha_besha.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/pralambasura.jpg"
+    },
+    "bakasura-crane": {
+      "artist": "thesandiegomuseumofartcollection",
+      "file": "The death of Bakasura the crane (6124594523).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_death_of_Bakasura_the_crane_(6124594523).jpg",
+      "license": "Public domain",
+      "image": "assets/art/bakasura-crane.jpg"
+    },
+    "shashthi": {
+      "artist": "Unknown author",
+      "file": "Shashthi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shashthi.jpg",
+      "license": "Public domain",
+      "image": "assets/art/shashthi.jpg"
+    },
+    "tulasi": {
+      "artist": "Haoreima",
+      "file": "ꯇꯨꯜꯁꯤ ꯄꯥꯝꯄꯤ ꯱ꯇꯤ ꯂꯥꯏꯂꯦꯝꯄꯤꯇ ꯀꯠꯆꯄ꯫.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%EA%AF%87%EA%AF%A8%EA%AF%9C%EA%AF%81%EA%AF%A4_%EA%AF%84%EA%AF%A5%EA%AF%9D%EA%AF%84%EA%AF%A4_%EA%AF%B1%EA%AF%87%EA%AF%A4_%EA%AF%82%EA%AF%A5%EA%AF%8F%EA%AF%82%EA%AF%A6%EA%AF%9D%EA%AF%84%EA%AF%A4%EA%AF%87_%EA%AF%80%EA%AF%A0%EA%AF%86%EA%AF%84%EA%AF%AB.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/tulasi.jpg"
+    },
+    "manibhadra": {
+      "artist": "Statue: Biswarup Ganguly\n\nBackground: Gary Todd",
+      "file": "Yaksha Manibhadra - Parkham Mathura circa 150 BCE.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg",
+      "license": "CC BY 3.0",
+      "image": "assets/art/manibhadra.jpg"
+    },
+    "surasa": {
+      "artist": "Unknown author",
+      "file": "Hanuman and Surasa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanuman_and_Surasa.jpg",
+      "license": "Public domain",
+      "image": "assets/art/surasa.jpg"
+    },
+    "virata": {
+      "artist": "Raja Ravi Varma",
+      "file": "Draupadi humiliated RRV.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Draupadi_humiliated_RRV.jpg",
+      "license": "Public domain",
+      "image": "assets/art/virata.jpg"
+    },
+    "mandapala": {
+      "artist": "Pandavas Burn khandava forest but srnagraka birds survive made by DHANU  from dispersed 15",
+      "file": "DHANU pandavas burn khandava forest but srnagaraka birds survive.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DHANU_pandavas_burn_khandava_forest_but_srnagaraka_birds_survive.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/mandapala.jpg"
+    },
+    "revati-queen": {
+      "artist": "Unknown",
+      "file": "Balarama with Consort LACMA AC1999.127.33.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Balarama_with_Consort_LACMA_AC1999.127.33.jpg",
+      "license": "Public domain",
+      "image": "assets/art/revati-queen.jpg"
+    },
+    "dadhimukha": {
+      "artist": "Pandit Seu",
+      "file": "Monkeys and Bears fighting in the Madhuvana-Grove.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Monkeys_and_Bears_fighting_in_the_Madhuvana-Grove.jpg",
+      "license": "Public domain",
+      "image": "assets/art/dadhimukha.jpg"
     }
   }
 }

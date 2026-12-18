@@ -1,0 +1,984 @@
+{
+  "nodes": [
+    {
+      "id": "shishumara",
+      "type": "deity",
+      "name": "Śiśumāra",
+      "aliases": [
+        "Shishumara",
+        "the celestial dolphin"
+      ],
+      "epithets": [
+        "The dolphin of the stars"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The form of a great dolphin in which the whole wheel of the stars is contemplated, head downward and body coiled, with Dhruva fixed at the tip of the tail.",
+      "sources": [
+        "BhP:5.23"
+      ],
+      "tags": [
+        "creature",
+        "water",
+        "star"
+      ]
+    },
+    {
+      "id": "gajendra",
+      "type": "character",
+      "name": "Gajendra",
+      "aliases": [
+        "Gajendra",
+        "King of elephants"
+      ],
+      "epithets": [
+        "The king of elephants",
+        "Once King Indradyumna"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The elephant king of Mount Trikūṭa, held by a crocodile until his strength is gone. He raises one lotus and calls on the Lord without a name, and Viṣṇu comes on Garuḍa. In a former life he was the Pāṇḍya king Indradyumna.",
+      "sources": [
+        "BhP:8.2",
+        "BhP:8.3",
+        "BhP:8.4"
+      ],
+      "tags": [
+        "creature",
+        "elephant",
+        "devotee"
+      ]
+    },
+    {
+      "id": "huhu",
+      "type": "character",
+      "name": "Hūhū the Crocodile",
+      "aliases": [
+        "Huhu",
+        "Graha",
+        "the crocodile"
+      ],
+      "epithets": [
+        "The gandharva cursed to the waters"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The crocodile who seized Gajendra: in truth the gandharva Hūhū, cursed by the sage Devala. The Lord's discus ends his life and gives him back his shining form.",
+      "sources": [
+        "BhP:8.4"
+      ],
+      "tags": [
+        "creature",
+        "water",
+        "gandharva"
+      ]
+    },
+    {
+      "id": "trinavarta",
+      "type": "character",
+      "name": "Tṛṇāvarta",
+      "aliases": [
+        "Trinavarta"
+      ],
+      "epithets": [
+        "The whirlwind demon"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Kaṁsa's servant who comes to Gokula as a whirlwind and lifts the infant Kṛṣṇa into the sky. The child grows too heavy to bear, grips his throat, and brings him down dead upon a rock.",
+      "sources": [
+        "BhP:10.7"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "shakatasura",
+      "type": "character",
+      "name": "Śakaṭāsura",
+      "aliases": [
+        "Shakatasura",
+        "Sakata"
+      ],
+      "epithets": [
+        "The cart demon"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The cart beneath which the infant Kṛṣṇa is laid, and which he overturns with one kick of his tiny foot. The Bhāgavata tells of a cart; later tellings place a demon of Kaṁsa's within it.",
+      "sources": [
+        "BhP:10.7"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "vatsasura",
+      "type": "character",
+      "name": "Vatsāsura",
+      "aliases": [
+        "Vatsasura"
+      ],
+      "epithets": [
+        "The calf demon"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "A demon who hides among the calves of Vṛndāvana in the shape of one of them. Kṛṣṇa points him out to Balarāma, catches him by the hind legs and whirls him into a tree.",
+      "sources": [
+        "BhP:10.11"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "beast"
+      ]
+    },
+    {
+      "id": "bakasura-crane",
+      "type": "character",
+      "name": "Bakāsura the Crane",
+      "aliases": [
+        "Bakasura",
+        "Baka of Vrindavan"
+      ],
+      "epithets": [
+        "The crane demon",
+        "Brother of Pūtanā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "A huge crane who swallows Kṛṣṇa and must spit him out, for he burns like fire. The boy seizes the two halves of the beak and splits them like a blade of grass.",
+      "sources": [
+        "BhP:10.11",
+        "BhP:10.12"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "bird"
+      ]
+    },
+    {
+      "id": "aghasura",
+      "type": "character",
+      "name": "Aghāsura",
+      "aliases": [
+        "Aghasura"
+      ],
+      "epithets": [
+        "The python demon",
+        "Brother of Pūtanā and Baka"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Brother of Pūtanā and Baka, who lies across the path as a python so vast that the cowherd boys walk into his mouth, taking it for a cave. Kṛṣṇa enters too, grows within his throat, and frees them all.",
+      "sources": [
+        "BhP:10.12"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "serpent"
+      ]
+    },
+    {
+      "id": "dhenukasura",
+      "type": "character",
+      "name": "Dhenukāsura",
+      "aliases": [
+        "Dhenukasura"
+      ],
+      "epithets": [
+        "The ass demon of the palm grove"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The demon in the form of an ass who keeps everyone from the ripe fruit of the Tāla forest. Balarāma takes him by the hind legs and throws him to the top of a palm.",
+      "sources": [
+        "BhP:10.15"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "beast"
+      ]
+    },
+    {
+      "id": "pralambasura",
+      "type": "character",
+      "name": "Pralambāsura",
+      "aliases": [
+        "Pralambasura",
+        "Pralamba"
+      ],
+      "epithets": [
+        "The false playmate"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "A demon who joins the cowherds' game in disguise and, having lost, must carry Balarāma on his back. He runs off with him and swells to his true size, until one blow of Balarāma's fist breaks his skull.",
+      "sources": [
+        "BhP:10.18"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "shankhachuda-yaksha",
+      "type": "character",
+      "name": "Śaṅkhacūḍa the Yakṣa",
+      "aliases": [
+        "Shankhachuda yaksha"
+      ],
+      "epithets": [
+        "The jewel-crested thief"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "A servant of Kubera who drives off the women of Vraja on a night of song. Kṛṣṇa runs him down and gives the jewel from his crest to Balarāma.",
+      "sources": [
+        "BhP:10.34"
+      ],
+      "tags": [
+        "yaksha",
+        "krishna"
+      ]
+    },
+    {
+      "id": "arishtasura",
+      "type": "character",
+      "name": "Ariṣṭāsura",
+      "aliases": [
+        "Arishtasura",
+        "Vrishabhasura"
+      ],
+      "epithets": [
+        "The bull demon"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The demon who comes to Vraja as a monstrous bull, tearing the earth with his hooves. Kṛṣṇa takes him by the horns, throws him down and kills him with his own horn.",
+      "sources": [
+        "BhP:10.36"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "beast"
+      ]
+    },
+    {
+      "id": "keshi",
+      "type": "character",
+      "name": "Keśī",
+      "aliases": [
+        "Keshi",
+        "Kesin"
+      ],
+      "epithets": [
+        "The horse demon"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The last demon Kaṁsa sends to Vraja, a horse swift as thought. Kṛṣṇa thrusts an arm into his mouth, and the arm grows until the horse bursts; from this comes the name Keśava in one tradition.",
+      "sources": [
+        "BhP:10.37"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "horse"
+      ]
+    },
+    {
+      "id": "vyomasura",
+      "type": "character",
+      "name": "Vyomāsura",
+      "aliases": [
+        "Vyomasura",
+        "Vyoma"
+      ],
+      "epithets": [
+        "The thief of playmates",
+        "Son of Maya"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Son of Maya and master of illusion, who joins the boys' game of sheep and thieves and shuts his playmates in a cave one by one, until Kṛṣṇa catches him.",
+      "sources": [
+        "BhP:10.37"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "kuvalayapida",
+      "type": "character",
+      "name": "Kuvalayāpīḍa",
+      "aliases": [
+        "Kuvalayapida"
+      ],
+      "epithets": [
+        "The elephant at Kaṁsa's gate"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The huge elephant set at the gate of the wrestling arena in Mathurā to crush Kṛṣṇa. The boy brings him down, pulls out a tusk, and walks into the arena with it on his shoulder.",
+      "sources": [
+        "BhP:10.43"
+      ],
+      "tags": [
+        "creature",
+        "elephant",
+        "krishna"
+      ]
+    },
+    {
+      "id": "chanura",
+      "type": "character",
+      "name": "Cāṇūra",
+      "aliases": [
+        "Chanura"
+      ],
+      "epithets": [
+        "Kaṁsa's champion wrestler"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The champion of Kaṁsa's court who challenges the boy Kṛṣṇa to a wrestling match before all Mathurā, and is whirled by the arms and thrown lifeless to the ground.",
+      "sources": [
+        "BhP:10.43",
+        "BhP:10.44"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "mushtika",
+      "type": "character",
+      "name": "Muṣṭika",
+      "aliases": [
+        "Mushtika"
+      ],
+      "epithets": [
+        "The fist-fighter of Mathurā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Kaṁsa's second wrestler, matched against Balarāma and felled by the palm of his hand.",
+      "sources": [
+        "BhP:10.44"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "mura",
+      "type": "character",
+      "name": "Mura",
+      "aliases": [
+        "Mura asura"
+      ],
+      "epithets": [
+        "The five-headed guard of Prāgjyotiṣa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The five-headed demon who sleeps in the moat of Naraka's city and guards it with a web of snares. For slaying him Kṛṣṇa is called Murāri, the foe of Mura.",
+      "sources": [
+        "BhP:10.59"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "shalva",
+      "type": "character",
+      "name": "Śālva",
+      "aliases": [
+        "Shalva"
+      ],
+      "epithets": [
+        "Lord of the flying city Saubha"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "A friend of Śiśupāla who wins from Śiva the flying city Saubha and besieges Dvārakā from the air, until Kṛṣṇa shatters the city with his mace and beheads him.",
+      "sources": [
+        "BhP:10.76",
+        "BhP:10.77",
+        "MBh:Vana.22"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "paundraka",
+      "type": "character",
+      "name": "Pauṇḍraka",
+      "aliases": [
+        "Paundraka Vasudeva"
+      ],
+      "epithets": [
+        "The false Vāsudeva"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The king of Karūṣa, flattered into thinking himself the true Vāsudeva, who wears a false disc and conch and orders Kṛṣṇa to give up the name. He dies fighting him, and having thought of him always, attains his form.",
+      "sources": [
+        "BhP:10.66"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "kalayavana",
+      "type": "character",
+      "name": "Kālayavana",
+      "aliases": [
+        "Kalayavana"
+      ],
+      "epithets": [
+        "The Yavana who besieged Mathurā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The Yavana warrior who chases the unarmed Kṛṣṇa into a cave and kicks awake the sleeping king Mucukunda, whose first glance burns him to ash.",
+      "sources": [
+        "BhP:10.50",
+        "BhP:10.51"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "tulasi",
+      "type": "deity",
+      "name": "Tulasī",
+      "aliases": [
+        "Tulsi",
+        "Tulasi",
+        "Vrinda"
+      ],
+      "epithets": [
+        "The sacred basil",
+        "Beloved of Viṣṇu"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "vishnu",
+      "description": "The princess who becomes the wife of Śaṅkhacūḍa and, after his fall, the sacred plant without whose leaf no offering to Viṣṇu is complete, and whose hair is the river Gaṇḍakī's twin in holiness.",
+      "sources": [
+        "DBP:9.17",
+        "DBP:9.24"
+      ],
+      "tags": [
+        "consort"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nalakubara",
+      "type": "character",
+      "name": "Nalakūbara and Maṇigrīva",
+      "aliases": [
+        "Nalakubara",
+        "Manigriva"
+      ],
+      "epithets": [
+        "The brothers who became trees"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "vishnu",
+      "description": "Kubera's two sons, cursed by Nārada to stand as twin arjuna trees for their shamelessness. The toddler Kṛṣṇa, tied to a mortar, drags it between them; the trees crash down and the brothers are free.",
+      "sources": [
+        "BhP:10.9",
+        "BhP:10.10",
+        "Ram:Uttara.26"
+      ],
+      "tags": [
+        "yaksha",
+        "krishna"
+      ]
+    },
+    {
+      "id": "dhruva",
+      "type": "character",
+      "name": "Dhruva",
+      "aliases": [
+        "Dhruva",
+        "the Pole Star"
+      ],
+      "epithets": [
+        "The boy who became the Pole Star"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya",
+      "description": "The five-year-old prince, pushed from his father's lap by a stepmother, who goes alone to the forest to find the Lord. He wins the fixed place round which all the stars turn.",
+      "sources": [
+        "BhP:4.8",
+        "BhP:4.9",
+        "BhP:4.12",
+        "ViP:1.11"
+      ],
+      "tags": [
+        "devotee",
+        "star"
+      ]
+    },
+    {
+      "id": "suniti",
+      "type": "character",
+      "name": "Sunīti",
+      "aliases": [
+        "Suniti"
+      ],
+      "epithets": [
+        "Mother of Dhruva"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya",
+      "description": "The neglected queen who does not answer her son's hurt with anger, but tells him to seek the lotus feet of the Lord. When Dhruva rises to heaven he looks for her, and sees her going before him.",
+      "sources": [
+        "BhP:4.8",
+        "BhP:4.12"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "suruchi",
+      "type": "character",
+      "name": "Suruci",
+      "aliases": [
+        "Suruchi"
+      ],
+      "epithets": [
+        "The favourite queen"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya",
+      "description": "The beloved wife of Uttānapāda, whose cruel words to a little boy, that he should have been born from her womb, send him out to find God.",
+      "sources": [
+        "BhP:4.8"
+      ],
+      "tags": [
+        "epic"
+      ]
+    },
+    {
+      "id": "vena",
+      "type": "character",
+      "name": "Vena",
+      "aliases": [
+        "Vena"
+      ],
+      "epithets": [
+        "The king slain by a sound"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya",
+      "description": "The tyrant who forbids all worship but his own. The sages kill him with the syllable hum, and from his churned arm is born Pṛthu, the first true king.",
+      "sources": [
+        "BhP:4.13",
+        "BhP:4.14",
+        "ViP:1.13"
+      ],
+      "tags": [
+        "king"
+      ]
+    },
+    {
+      "id": "jada-bharata",
+      "type": "figure",
+      "name": "Jaḍa Bharata",
+      "aliases": [
+        "Jada Bharata"
+      ],
+      "epithets": [
+        "The sage who seemed a fool"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The emperor who left his throne for the forest, loved an orphaned fawn, and died thinking of it. Born a deer, then a brahmin, he feigns dullness, until, set to carry a king's palanquin, he speaks and the king bows down.",
+      "sources": [
+        "BhP:5.7",
+        "BhP:5.8",
+        "BhP:5.9",
+        "BhP:5.10"
+      ],
+      "tags": [
+        "devotee",
+        "jnani"
+      ]
+    },
+    {
+      "id": "rantideva",
+      "type": "figure",
+      "name": "Rantideva",
+      "aliases": [
+        "Rantideva"
+      ],
+      "epithets": [
+        "The king who gave his last water"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The king who, after forty-eight days without food, gives his meal to each guest who comes, and his last cup of water to an outcaste, saying he asks not for liberation but to bear the sorrow of all beings.",
+      "sources": [
+        "BhP:9.21"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "khatvanga",
+      "type": "figure",
+      "name": "Khaṭvāṅga",
+      "aliases": [
+        "Khatvanga"
+      ],
+      "epithets": [
+        "The king freed in an hour"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The solar king who fights for the gods and, told that he has only a moment left to live, uses it to turn wholly to the Lord, proof that a single hour is enough.",
+      "sources": [
+        "BhP:2.1",
+        "BhP:9.9"
+      ],
+      "tags": [
+        "devotee",
+        "solar-dynasty"
+      ]
+    },
+    {
+      "id": "muchukunda",
+      "type": "character",
+      "name": "Mucukunda",
+      "aliases": [
+        "Muchukunda"
+      ],
+      "epithets": [
+        "The sleeper in the cave"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The solar king who guarded the gods so long that his family had passed away, and asked only for sleep. Woken by Kālayavana's kick, his glance burns the intruder, and then he sees Kṛṣṇa.",
+      "sources": [
+        "BhP:10.51"
+      ],
+      "tags": [
+        "solar-dynasty",
+        "devotee"
+      ]
+    },
+    {
+      "id": "chitraketu",
+      "type": "figure",
+      "name": "Citraketu",
+      "aliases": [
+        "Chitraketu"
+      ],
+      "epithets": [
+        "The king who lost his son and found God"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "A king with many wives whose only child is poisoned. Nārada lets the dead boy speak, and grief turns to wisdom. Cursed later by Pārvatī for a careless laugh, he is born as the asura Vṛtra, his devotion unbroken.",
+      "sources": [
+        "BhP:6.14",
+        "BhP:6.15",
+        "BhP:6.16",
+        "BhP:6.17"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "puranjana",
+      "type": "character",
+      "name": "Purañjana",
+      "aliases": [
+        "Puranjana"
+      ],
+      "epithets": [
+        "The king of the nine-gated city"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The king of Nārada's parable, who enters a city with nine gates, loves its queen, and forgets his unseen friend. The city is the body, the queen the mind's understanding, and the friend the Lord within.",
+      "sources": [
+        "BhP:4.25",
+        "BhP:4.26",
+        "BhP:4.27",
+        "BhP:4.28",
+        "BhP:4.29"
+      ],
+      "tags": [
+        "allegory"
+      ]
+    },
+    {
+      "id": "pingala-courtesan",
+      "type": "figure",
+      "name": "Piṅgalā",
+      "aliases": [
+        "Pingala"
+      ],
+      "epithets": [
+        "The courtesan who stopped waiting"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "vishnu",
+      "description": "The courtesan of Videha who waits at her door until midnight for a customer who does not come, and in that disappointment finds peace: hope is the greatest sorrow, and to be without it the greatest joy.",
+      "sources": [
+        "BhP:11.8",
+        "MBh:Shanti.174"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "revati-queen",
+      "type": "character",
+      "name": "Revatī",
+      "aliases": [
+        "Revati",
+        "wife of Balarama"
+      ],
+      "epithets": [
+        "The princess who waited an age"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The daughter of King Kakudmī, who took her to Brahmā's court to ask for a husband. While they waited for a song to end twenty-seven ages passed on earth, and she was given to Balarāma.",
+      "sources": [
+        "BhP:9.3",
+        "ViP:4.1"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "rohini-devi",
+      "type": "character",
+      "name": "Rohiṇī",
+      "aliases": [
+        "Rohini",
+        "mother of Balarama"
+      ],
+      "epithets": [
+        "Mother of Balarāma"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Vasudeva's wife who shelters in Nanda's village. Yogamāyā carries the unborn Balarāma from Devakī's womb to hers, and so he is called Saṅkarṣaṇa, the one drawn across.",
+      "sources": [
+        "BhP:10.2",
+        "BhP:10.5"
+      ],
+      "tags": [
+        "krishna"
+      ]
+    },
+    {
+      "id": "trivakra",
+      "type": "character",
+      "name": "Trivakrā",
+      "aliases": [
+        "Trivakra",
+        "Kubja",
+        "Sairandhri"
+      ],
+      "epithets": [
+        "The bent woman made straight"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "Kaṁsa's maid, bent in three places, who gives the sandal paste meant for the king to Kṛṣṇa. He presses her feet with his own, lifts her chin with two fingers, and she stands straight and lovely.",
+      "sources": [
+        "BhP:10.42",
+        "BhP:10.48"
+      ],
+      "tags": [
+        "krishna",
+        "devotee"
+      ]
+    },
+    {
+      "id": "sandipani",
+      "type": "figure",
+      "name": "Sāndīpani",
+      "aliases": [
+        "Sandipani"
+      ],
+      "epithets": [
+        "Teacher of Kṛṣṇa and Balarāma"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The teacher of Avantī from whom the two brothers learn the sixty-four arts in as many days. As his fee he asks for his son, lost in the sea, and Kṛṣṇa brings the boy back from the house of Yama.",
+      "sources": [
+        "BhP:10.45",
+        "BhP:10.80"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "panchajana",
+      "type": "character",
+      "name": "Pañcajana",
+      "aliases": [
+        "Panchajana"
+      ],
+      "epithets": [
+        "The demon of the conch"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara",
+      "description": "The demon who lives in the sea in the shape of a conch. Kṛṣṇa slays him in search of his teacher's son, does not find the boy, and takes the shell: the Pāñcajanya, which he blows at Kurukṣetra.",
+      "sources": [
+        "BhP:10.45"
+      ],
+      "tags": [
+        "asura",
+        "krishna",
+        "water"
+      ]
+    }
+  ]
+}

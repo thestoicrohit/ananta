@@ -1,0 +1,330 @@
+{
+  "nodes": [
+    {
+      "id": "shunahshepa",
+      "type": "figure",
+      "name": "Śunaḥśepa",
+      "aliases": [
+        "Shunahshepa",
+        "Devarata"
+      ],
+      "epithets": [
+        "The boy bound to the stake"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The boy sold by his own father to be offered in another's place. Bound to the stake he praises Varuṇa and the gods until the cords fall away, and Viśvāmitra takes him as a son.",
+      "sources": [
+        "AiB:7.15",
+        "Ram:Bala.61",
+        "Ram:Bala.62",
+        "RV:1.24"
+      ],
+      "tags": [
+        "vedic"
+      ]
+    },
+    {
+      "id": "vidura-jaratkaru",
+      "type": "figure",
+      "name": "Jaratkāru",
+      "aliases": [
+        "Jaratkaru"
+      ],
+      "epithets": [
+        "The wandering ascetic",
+        "Father of Āstīka"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "dvapara",
+      "description": "The ascetic who sees his ancestors hanging by a thread over a pit because he has no child, and agrees to marry only a woman of his own name: Vāsuki's sister, who bears him Āstīka.",
+      "sources": [
+        "MBh:Adi.13",
+        "MBh:Adi.45",
+        "MBh:Adi.46",
+        "MBh:Adi.47"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "shamika",
+      "type": "figure",
+      "name": "Śamīka and Śṛṅgin",
+      "aliases": [
+        "Shamika",
+        "Shringi"
+      ],
+      "epithets": [
+        "The silent sage and his angry son"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "dvapara",
+      "description": "The sage who sits in silence when King Parīkṣit hangs a dead snake on his neck, and the son whose curse gives the king seven days to live. The father grieves for the king, not for himself.",
+      "sources": [
+        "MBh:Adi.40",
+        "MBh:Adi.41",
+        "MBh:Adi.42",
+        "BhP:1.18"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "ruru",
+      "type": "figure",
+      "name": "Ruru",
+      "aliases": [
+        "Ruru"
+      ],
+      "epithets": [
+        "He who gave half his life"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "Cyavana's grandson, whose bride Pramadvarā dies of a snakebite before the wedding. He gives her half of his own years, and then wars on every snake he meets.",
+      "sources": [
+        "MBh:Adi.8",
+        "MBh:Adi.9",
+        "MBh:Adi.10"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "pramadvara",
+      "type": "character",
+      "name": "Pramadvarā",
+      "aliases": [
+        "Pramadvara"
+      ],
+      "epithets": [
+        "The bride restored to life"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The daughter of Menakā left by a river and reared by a sage, who treads on a snake on the eve of her marriage and lives again by half of Ruru's life.",
+      "sources": [
+        "MBh:Adi.8",
+        "MBh:Adi.9"
+      ],
+      "tags": [
+        "apsara"
+      ]
+    },
+    {
+      "id": "uttanka",
+      "type": "figure",
+      "name": "Uttaṅka",
+      "aliases": [
+        "Uttanka",
+        "Utanka"
+      ],
+      "epithets": [
+        "The student of the earrings"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "dvapara",
+      "description": "The student who fetches a queen's earrings as his teacher's fee and loses them to Takṣaka on the way. He follows the thief to the serpent world, and later stirs Janamejaya to the snake sacrifice.",
+      "sources": [
+        "MBh:Adi.3",
+        "MBh:Ashvamedhika.55",
+        "MBh:Ashvamedhika.57"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "upamanyu",
+      "type": "figure",
+      "name": "Upamanyu",
+      "aliases": [
+        "Upamanyu"
+      ],
+      "epithets": [
+        "The obedient pupil",
+        "Devotee of Śiva"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The pupil who gives up every morsel at his teacher's word until hunger drives him to leaves that blind him, and the Aśvins restore his sight. Of an Upamanyu it is also told that, as a child crying for milk, he won an ocean of it from Śiva.",
+      "sources": [
+        "MBh:Adi.3",
+        "MBh:Anushasana.14",
+        "LP:1.107"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "mandavya",
+      "type": "figure",
+      "name": "Māṇḍavya",
+      "aliases": [
+        "Mandavya",
+        "Animandavya"
+      ],
+      "epithets": [
+        "The sage upon the stake"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage impaled for a theft he did not commit, for keeping silent. He asks Dharma why, learns it was for a childhood cruelty to an insect, and curses Dharma to be born as a man: Vidura.",
+      "sources": [
+        "MBh:Adi.107",
+        "MBh:Adi.108"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "galava",
+      "type": "figure",
+      "name": "Gālava",
+      "aliases": [
+        "Galava"
+      ],
+      "epithets": [
+        "The pupil who insisted on a fee"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "Viśvāmitra's pupil, who presses his teacher to name a fee until he is told, in anger, to bring eight hundred white horses with one black ear each. Garuḍa carries him across the world in search of them.",
+      "sources": [
+        "MBh:Udyoga.106",
+        "MBh:Udyoga.115",
+        "MBh:Udyoga.119"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "dharmavyadha",
+      "type": "figure",
+      "name": "Dharmavyādha",
+      "aliases": [
+        "Dharmavyadha",
+        "the righteous butcher"
+      ],
+      "epithets": [
+        "The butcher who taught a brahmin"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The meat-seller of Mithilā to whom a proud brahmin is sent to learn dharma. He teaches that no birth or trade is base when one's duty is done without hatred, and shows the old parents he serves as his gods.",
+      "sources": [
+        "MBh:Vana.206",
+        "MBh:Vana.213",
+        "MBh:Vana.214"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    },
+    {
+      "id": "sukanya",
+      "type": "character",
+      "name": "Sukanyā",
+      "aliases": [
+        "Sukanya"
+      ],
+      "epithets": [
+        "Wife of Cyavana"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The princess who pokes at two lights in an anthill and blinds the sage Cyavana buried there. She marries the old man and serves him faithfully, until the Aśvins bring him out of a lake young again.",
+      "sources": [
+        "BhP:9.3",
+        "MBh:Vana.122",
+        "MBh:Vana.123"
+      ],
+      "tags": [
+        "epic"
+      ]
+    },
+    {
+      "id": "saubhari",
+      "type": "figure",
+      "name": "Saubhari",
+      "aliases": [
+        "Saubhari"
+      ],
+      "epithets": [
+        "The sage distracted by fishes"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "brahma",
+      "description": "The sage who meditates under water until the sight of fishes at play fills him with desire. He weds fifty princesses, becomes fifty men to please them, and at last sees what he has lost.",
+      "sources": [
+        "BhP:9.6",
+        "ViP:4.2"
+      ],
+      "tags": [
+        "rishi"
+      ]
+    },
+    {
+      "id": "madalasa",
+      "type": "figure",
+      "name": "Madālasā",
+      "aliases": [
+        "Madalasa"
+      ],
+      "epithets": [
+        "The mother who sang of the Self"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The gandharva princess and queen who sings her babies to sleep with the words 'you are pure, you are awake', so that son after son leaves the world, until the king begs her to raise one to rule.",
+      "sources": [
+        "MkP:21",
+        "MkP:24",
+        "MkP:25",
+        "MkP:26"
+      ],
+      "tags": [
+        "teacher"
+      ]
+    }
+  ]
+}

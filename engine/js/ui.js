@@ -583,7 +583,8 @@ export class UI {
       consort_of: "is the consort of", child_of: "is a child of", appears_in: "appears in", narrated_in: "is narrated in",
       rebirth_of: "is a rebirth of", curse_consequence: "follows from", boon: "is bound by a boon to", slays: "slays",
       slain_by: "is slain by", devotee_of: "is a devotee of", enemy_of: "is an enemy of",
-      abode_of: "is the abode of", part_of: "is one of", followed_by: "is followed by", set_in: "is set in", disciple_of: "is a disciple of", comments_on: "comments on", critiques: "critiques", identified_with: "is identified with", presided_by: "is presided over by", born_under: "was born under" };
+      abode_of: "is the abode of", part_of: "is one of", followed_by: "is followed by", set_in: "is set in", disciple_of: "is a disciple of", comments_on: "comments on", critiques: "critiques", identified_with: "is identified with", presided_by: "is presided over by", born_under: "was born under",
+      sibling_of: "is a sibling of", serves: "serves", companion_of: "is a companion of", descendant_of: "is a descendant of", linked_with: "is linked with" };
     const DRAMA = ["slays", "slain_by", "rebirth_of", "curse_consequence", "boon", "avatar_of", "incarnation_of", "enemy_of", "consort_of", "child_of", "devotee_of"];
     const edges = this.graph.neighbors(n.id).map((x) => x.edge);
     if (!edges.length) return null;
@@ -642,6 +643,7 @@ export class UI {
       else if (e.relation === "rebirth_of") (e.from === id ? past : next).push(o);
     }
     const sib = new Set();
+    for (const nb of g.neighbors(id)) if (nb.edge.relation === "sibling_of") sib.add(nb.node.id);
     for (const par of parents) for (const nb of g.neighbors(par)) {
       if (nb.edge.relation === "child_of" && nb.edge.to === par && nb.node.id !== id) sib.add(nb.node.id);
     }

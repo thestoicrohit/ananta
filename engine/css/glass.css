@@ -1064,3 +1064,6 @@ body.roaming:not(.reaching) :is(.legend, .crumbbar, .tool-rail, #ask):not(:hover
 
 .new-version { position: fixed; z-index: 120; left: 50%; bottom: 120px; transform: translateX(-50%); min-height: 42px; padding: 0 18px; border: none; border-radius: 999px;
   font: 600 13.5px var(--font-sans); color: #1a1206; background: linear-gradient(180deg, #f6dfae, #e0ad5d); box-shadow: 0 12px 32px -8px rgba(0,0,0,0.7); cursor: pointer; max-width: 92vw; }
+
+/* round faces: keep the head, not the middle, of a tall picture */
+.chron-portrait img, .ll-face img, .fam-chip img, .pal-ri img { object-position: 50% 12%; }

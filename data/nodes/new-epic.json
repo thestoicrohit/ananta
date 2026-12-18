@@ -1,0 +1,792 @@
+{
+  "nodes": [
+    {
+      "id": "dharma-dog",
+      "type": "character",
+      "name": "The Dog at Heaven's Gate",
+      "aliases": [
+        "Dharma's dog",
+        "Svan"
+      ],
+      "epithets": [
+        "The last companion"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "kali",
+      "description": "The dog who follows the Pāṇḍavas on their last journey. Yudhiṣṭhira refuses to enter heaven without him, and the dog reveals himself as Dharma, his own father.",
+      "sources": [
+        "MBh:Mahaprasthanika.3"
+      ],
+      "tags": [
+        "creature",
+        "dog"
+      ]
+    },
+    {
+      "id": "hidimba",
+      "type": "character",
+      "name": "Hiḍimba",
+      "aliases": [
+        "Hidimba"
+      ],
+      "epithets": [
+        "The man-eater of the forest",
+        "Brother of Hiḍimbī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The man-eating rākṣasa who smells the sleeping Pāṇḍavas and sends his sister to fetch them. She falls in love with Bhīma instead, and Bhīma kills her brother before dawn.",
+      "sources": [
+        "MBh:Adi.155",
+        "MBh:Adi.156",
+        "MBh:Adi.157"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "bakasura",
+      "type": "character",
+      "name": "Bakāsura of Ekacakrā",
+      "aliases": [
+        "Baka",
+        "Vaka",
+        "Bakasura"
+      ],
+      "epithets": [
+        "The eater of cart-loads"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The rākṣasa to whom the town of Ekacakrā must send a cart of rice, two buffaloes and a man in turn. Bhīma drives the cart, eats the rice while the demon rages, and breaks his back.",
+      "sources": [
+        "MBh:Adi.162",
+        "MBh:Adi.166"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "kirmira",
+      "type": "character",
+      "name": "Kirmīra",
+      "aliases": [
+        "Kirmira"
+      ],
+      "epithets": [
+        "Brother of Baka",
+        "Terror of the Kāmyaka forest"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The rākṣasa who bars the exiled Pāṇḍavas' way into the Kāmyaka forest, burning to avenge his brother Baka and his friend Hiḍimba, and who dies at Bhīma's hands like them.",
+      "sources": [
+        "MBh:Vana.11"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "jatasura",
+      "type": "character",
+      "name": "Jaṭāsura",
+      "aliases": [
+        "Jatasura"
+      ],
+      "epithets": [
+        "The false brahmin"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "A rākṣasa who lives among the Pāṇḍavas disguised as a learned brahmin, until Bhīma is away hunting and he carries off Draupadī and three of the brothers.",
+      "sources": [
+        "MBh:Vana.156"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "alambusha",
+      "type": "character",
+      "name": "Alambuṣa",
+      "aliases": [
+        "Alambusha",
+        "Alamvusha"
+      ],
+      "epithets": [
+        "The rākṣasa of Duryodhana's host"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "A lord of illusions who fights for the Kauravas. He slays Arjuna's son Irāvān by taking Garuḍa's form against the serpents, and is himself dashed to pieces by Ghaṭotkaca.",
+      "sources": [
+        "MBh:Bhishma.91",
+        "MBh:Drona.108"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "alayudha",
+      "type": "character",
+      "name": "Alāyudha",
+      "aliases": [
+        "Alayudha"
+      ],
+      "epithets": [
+        "Kinsman of Baka"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "A rākṣasa king who joins Duryodhana by night to avenge Baka and Hiḍimba on Bhīma, and whose severed head Ghaṭotkaca throws before Duryodhana.",
+      "sources": [
+        "MBh:Drona.176",
+        "MBh:Drona.177",
+        "MBh:Drona.178"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "kartavirya",
+      "type": "character",
+      "name": "Kārtavīrya Arjuna",
+      "aliases": [
+        "Kartavirya Arjuna",
+        "Sahasrabahu"
+      ],
+      "epithets": [
+        "The thousand-armed king of Māhiṣmatī"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta",
+      "description": "The Haihaya king who won a thousand arms from Dattātreya and once caged Rāvaṇa like a wild beast. He carries off Jamadagni's cow, and Paraśurāma's axe answers.",
+      "sources": [
+        "BhP:9.15",
+        "MBh:Vana.115",
+        "MBh:Vana.116",
+        "Ram:Uttara.32"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ]
+    },
+    {
+      "id": "madri",
+      "type": "character",
+      "name": "Mādrī",
+      "aliases": [
+        "Madri"
+      ],
+      "epithets": [
+        "Second wife of Pāṇḍu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The princess of Madra, sister of Śalya. Through the mantra Kuntī lends her she calls the Aśvins and bears the twins, and when Pāṇḍu dies in her arms she follows him into the fire.",
+      "sources": [
+        "MBh:Adi.113",
+        "MBh:Adi.124",
+        "MBh:Adi.125"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "vichitravirya",
+      "type": "character",
+      "name": "Vicitravīrya",
+      "aliases": [
+        "Vichitravirya"
+      ],
+      "epithets": [
+        "The short-lived king"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The younger son of Śantanu and Satyavatī, for whom Bhīṣma wins the princesses of Kāśī. He dies young and childless, and the line must be raised by Vyāsa.",
+      "sources": [
+        "MBh:Adi.101",
+        "MBh:Adi.102"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "ambika",
+      "type": "character",
+      "name": "Ambikā",
+      "aliases": [
+        "Ambika of Kashi"
+      ],
+      "epithets": [
+        "Mother of Dhṛtarāṣṭra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "A princess of Kāśī who shuts her eyes in fear when the wild-haired Vyāsa comes to her, and so bears a blind son, Dhṛtarāṣṭra.",
+      "sources": [
+        "MBh:Adi.102",
+        "MBh:Adi.106"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "ambalika",
+      "type": "character",
+      "name": "Ambālikā",
+      "aliases": [
+        "Ambalika"
+      ],
+      "epithets": [
+        "Mother of Pāṇḍu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The youngest princess of Kāśī, who turns pale at the sight of Vyāsa, and so bears the pale prince Pāṇḍu.",
+      "sources": [
+        "MBh:Adi.102",
+        "MBh:Adi.106"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "kritavarma",
+      "type": "character",
+      "name": "Kṛtavarmā",
+      "aliases": [
+        "Kritavarma"
+      ],
+      "epithets": [
+        "The Yādava who fought for Duryodhana"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The Bhoja chief who brings Kṛṣṇa's own troops to the Kaurava side and stands with Aśvatthāmā on the night of slaughter. A quarrel over that night begins the ruin of the Yādavas.",
+      "sources": [
+        "MBh:Drona.113",
+        "MBh:Sauptika.8",
+        "MBh:Mausala.3"
+      ],
+      "tags": [
+        "mahabharata",
+        "yadava"
+      ]
+    },
+    {
+      "id": "virata",
+      "type": "character",
+      "name": "Virāṭa",
+      "aliases": [
+        "Virata"
+      ],
+      "epithets": [
+        "King of the Matsyas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The king of Matsya in whose court the Pāṇḍavas hide through their thirteenth year, a brahmin, a cook, a dancing-master, a groom, a herdsman and a maid, without his knowing whom he shelters.",
+      "sources": [
+        "MBh:Virata.7",
+        "MBh:Virata.31",
+        "MBh:Virata.72"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "sudeshna",
+      "type": "character",
+      "name": "Sudeṣṇā",
+      "aliases": [
+        "Sudeshna"
+      ],
+      "epithets": [
+        "Queen of the Matsyas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Virāṭa's queen, who takes the disguised Draupadī as her maid, uneasy at her beauty, and sends her at last on the errand to Kīcaka's house.",
+      "sources": [
+        "MBh:Virata.9",
+        "MBh:Virata.14",
+        "MBh:Virata.15"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "kichaka",
+      "type": "character",
+      "name": "Kīcaka",
+      "aliases": [
+        "Kichaka"
+      ],
+      "epithets": [
+        "The general who wanted Draupadī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The queen's brother and commander of the Matsya army, who hunts the disguised Draupadī. She calls him to the dancing hall by night, and it is Bhīma who waits there in the dark.",
+      "sources": [
+        "MBh:Virata.14",
+        "MBh:Virata.16",
+        "MBh:Virata.22"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "uttara-prince",
+      "type": "character",
+      "name": "Prince Uttara",
+      "aliases": [
+        "Uttara",
+        "Bhuminjaya"
+      ],
+      "epithets": [
+        "The boastful prince"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Virāṭa's son, who boasts among the women and then leaps from his chariot at the sight of the Kuru host. His dancing-master turns out to be Arjuna, who makes the boy his charioteer and wins the day.",
+      "sources": [
+        "MBh:Virata.37",
+        "MBh:Virata.38",
+        "MBh:Virata.67"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "uttaraa",
+      "type": "character",
+      "name": "Uttarā",
+      "aliases": [
+        "Uttara princess"
+      ],
+      "epithets": [
+        "Wife of Abhimanyu",
+        "Mother of Parīkṣit"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Arjuna's pupil in the dance, given to his son Abhimanyu. Widowed while still with child, she runs to Kṛṣṇa as Aśvatthāmā's weapon seeks her womb, and the last heir of the Kurus is saved.",
+      "sources": [
+        "MBh:Virata.72",
+        "MBh:Ashvamedhika.66",
+        "BhP:1.8"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "yuyutsu",
+      "type": "character",
+      "name": "Yuyutsu",
+      "aliases": [
+        "Yuyutsu"
+      ],
+      "epithets": [
+        "The son of Dhṛtarāṣṭra who crossed over"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Dhṛtarāṣṭra's son by a vaiśya woman, who hears Yudhiṣṭhira's call between the armies and walks across to the Pāṇḍavas. He alone of the king's sons outlives the war.",
+      "sources": [
+        "MBh:Bhishma.43",
+        "MBh:Adi.115",
+        "MBh:Mahaprasthanika.1"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "vikarna",
+      "type": "character",
+      "name": "Vikarṇa",
+      "aliases": [
+        "Vikarna"
+      ],
+      "epithets": [
+        "The Kaurava who spoke for Draupadī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The one among the hundred brothers who stands up in the hall of dice and says that Draupadī was not won. Bhīma, bound by his vow, kills him in the war and grieves.",
+      "sources": [
+        "MBh:Sabha.66",
+        "MBh:Drona.136"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "duhshala",
+      "type": "character",
+      "name": "Duḥśalā",
+      "aliases": [
+        "Duhshala",
+        "Dussala"
+      ],
+      "epithets": [
+        "The only sister of the hundred"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The single daughter born with Gāndhārī's hundred sons, married to Jayadratha of Sindhu. Years after the war she comes to the field with her orphaned grandson in her arms, and Arjuna lowers his bow.",
+      "sources": [
+        "MBh:Adi.116",
+        "MBh:Adi.117",
+        "MBh:Ashvamedhika.78"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "upapandavas",
+      "type": "character",
+      "name": "The Upapāṇḍavas",
+      "aliases": [
+        "Upapandavas",
+        "Prativindhya",
+        "Sutasoma",
+        "Shrutakarma",
+        "Shatanika",
+        "Shrutasena"
+      ],
+      "epithets": [
+        "The five sons of Draupadī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Draupadī's five sons, one by each of the Pāṇḍavas, who fight through the whole war and are killed asleep in their tents by Aśvatthāmā on the night after it ends.",
+      "sources": [
+        "MBh:Adi.223",
+        "MBh:Sauptika.8"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "bhurishravas",
+      "type": "character",
+      "name": "Bhūriśravas",
+      "aliases": [
+        "Bhurishravas"
+      ],
+      "epithets": [
+        "Prince of the Bāhlīkas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Grandson of Bāhlīka, who has Sātyaki at his feet when an arrow from Arjuna takes off his arm. He sits down in prayer to die, and Sātyaki beheads him as both armies cry out.",
+      "sources": [
+        "MBh:Drona.141",
+        "MBh:Drona.142"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "susharman",
+      "type": "character",
+      "name": "Suśarman",
+      "aliases": [
+        "Susharman"
+      ],
+      "epithets": [
+        "King of the Trigartas",
+        "Leader of the sworn"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The king of Trigarta, who with his brothers swears before the fire to kill Arjuna or not return, and so draws him away from the field on the day Abhimanyu dies.",
+      "sources": [
+        "MBh:Virata.30",
+        "MBh:Virata.33",
+        "MBh:Drona.17"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "vrishasena",
+      "type": "character",
+      "name": "Vṛṣasena",
+      "aliases": [
+        "Vrishasena"
+      ],
+      "epithets": [
+        "Son of Karṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "Karṇa's eldest son, a fine archer, slain by Arjuna before his father's eyes on the seventeenth day, just before the two rivals meet for the last time.",
+      "sources": [
+        "MBh:Karna.85",
+        "MBh:Drona.168"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "adhiratha",
+      "type": "character",
+      "name": "Adhiratha and Rādhā",
+      "aliases": [
+        "Adhiratha",
+        "Radha of Anga"
+      ],
+      "epithets": [
+        "Foster-parents of Karṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The charioteer and his wife who find a basket on the river with a child in golden armour, and raise him as their own. When Karṇa learns his birth he will not leave them for a throne.",
+      "sources": [
+        "MBh:Vana.307",
+        "MBh:Vana.308",
+        "MBh:Udyoga.141"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "dhaumya",
+      "type": "figure",
+      "name": "Dhaumya",
+      "aliases": [
+        "Dhaumya"
+      ],
+      "epithets": [
+        "Priest of the Pāṇḍavas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The sage the Pāṇḍavas choose as their priest, who teaches Yudhiṣṭhira the hundred and eight names of the Sun in the forest and the art of living unnoticed at a king's court.",
+      "sources": [
+        "MBh:Adi.185",
+        "MBh:Vana.3",
+        "MBh:Virata.4"
+      ],
+      "tags": [
+        "rishi",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "chitrangada-queen",
+      "type": "character",
+      "name": "Citrāṅgadā",
+      "aliases": [
+        "Chitrangada"
+      ],
+      "epithets": [
+        "Princess of Maṇipūra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara",
+      "description": "The only child of the king of Maṇipūra, raised as heir to the throne. Arjuna weds her on the promise that their son will stay and rule after her father.",
+      "sources": [
+        "MBh:Adi.217",
+        "MBh:Adi.219",
+        "MBh:Ashvamedhika.79"
+      ],
+      "tags": [
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "madhavi",
+      "type": "character",
+      "name": "Mādhavī",
+      "aliases": [
+        "Madhavi"
+      ],
+      "epithets": [
+        "Daughter of Yayāti"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "Yayāti's daughter, given to Gālava in place of the horses he sought, who bears a son to each of four kings and then chooses the forest for her husband. Her merit and her sons' restore her father to heaven.",
+      "sources": [
+        "MBh:Udyoga.115",
+        "MBh:Udyoga.120",
+        "MBh:Udyoga.121"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ]
+    },
+    {
+      "id": "savitri-princess",
+      "type": "character",
+      "name": "Sāvitrī",
+      "aliases": [
+        "Savitri",
+        "wife of Satyavan"
+      ],
+      "epithets": [
+        "She who won her husband back from Death"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The princess of Madra who chooses Satyavān knowing he has one year to live, follows Yama when he takes him, and by wise words wins back first her father-in-law's sight and kingdom, and last her husband.",
+      "sources": [
+        "MBh:Vana.291",
+        "MBh:Vana.292",
+        "MBh:Vana.295",
+        "MBh:Vana.296"
+      ],
+      "tags": [
+        "devotee"
+      ]
+    },
+    {
+      "id": "satyavan",
+      "type": "character",
+      "name": "Satyavān",
+      "aliases": [
+        "Satyavan"
+      ],
+      "epithets": [
+        "The woodcutter prince"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The truthful son of a blind, exiled king, who lays his head in Sāvitrī's lap while cutting wood on the last day of his life, and wakes as if from sleep.",
+      "sources": [
+        "MBh:Vana.292",
+        "MBh:Vana.295",
+        "MBh:Vana.296"
+      ],
+      "tags": [
+        "epic"
+      ]
+    }
+  ]
+}

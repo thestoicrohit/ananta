@@ -1,0 +1,409 @@
+# kin
+sumitra|companion_of|kaushalya|Ram:Ayodhya.44|Sumitrā comforts the grieving Kausalyā.
+ganga|sibling_of|parvati|Ram:Bala.35|Himavān's two daughters, Gaṅgā the elder and Umā the younger.
+ahalya|devotee_of|rama|RCM:Bala|
+ruma|consort_of|sugriva|Ram:Kish.10|
+tara-kishkindha|companion_of|sugriva|Ram:Kish.33|
+malyavan|sibling_of|sumali|Ram:Uttara.5|Three brothers: Mālyavān, Sumālin and Mālin.
+mali|sibling_of|sumali|Ram:Uttara.5|Three brothers: Mālyavān, Sumālin and Mālin.
+malyavan|companion_of|ravana|Ram:Yuddha.35|The old grandfather counsels Rāvaṇa to give Sītā back.
+trishira|companion_of|khara|Ram:Aranya.27|
+akampana|serves|ravana|Ram:Yuddha.55|
+akampana|slain_by|hanuman|Ram:Yuddha.56|
+vidyujjihva|serves|ravana|Ram:Yuddha.31|He shapes the illusion of Rāma's severed head.
+trijata|companion_of|sita|Ram:Sundara.27|She tells the guards her dream of Rāma's victory.
+trijata|serves|ravana|Ram:Yuddha.47|
+svayamprabha|companion_of|hanuman|Ram:Kish.52|
+khara|sibling_of|dushana|Ram:Aranya.22|
+khara|sibling_of|surpanakha|Ram:Aranya.18|
+surpanakha|enemy_of|lakshmana|Ram:Aranya.18|
+surpanakha|set_in|panchavati|Ram:Aranya.17|
+maricha|serves|ravana|Ram:Aranya.42|He becomes the golden deer.
+jambavan|companion_of|hanuman|Ram:Kish.66|The old bear reminds Hanumān of his own strength.
+angada|companion_of|hanuman|Ram:Kish.50|
+nala-vanara|serves|rama|Ram:Yuddha.22|The builder of the bridge to Laṅkā.
+nila|serves|sugriva|Ram:Yuddha.4|
+sushena|serves|sugriva|Ram:Yuddha.50|
+gavaksha|serves|sugriva|Ram:Yuddha.26|
+mainda|serves|sugriva|Ram:Yuddha.26|
+dvivida|companion_of|narakasura|BhP:10.67|The ape avenges his friend Naraka.
+shatabali|serves|sugriva|Ram:Kish.43|
+guha|companion_of|bharata|Ram:Ayodhya.84|
+vibhishana|sibling_of|ravana|Ram:Uttara.9|
+vibhishana|companion_of|rama|Ram:Yuddha.18|
+kumbhakarna|sibling_of|ravana|Ram:Uttara.9|
+mandodari|child_of|mayasura|Ram:Uttara.12|
+sampati|sibling_of|jatayu|Ram:Kish.56|
+jatayu|enemy_of|ravana|Ram:Aranya.51|
+jatayu|companion_of|rama|Ram:Aranya.14|
+nandini|serves|vasishtha|MBh:Adi.177|
+mandhata|descendant_of|ikshvaku|BhP:9.6|
+kakutstha|descendant_of|ikshvaku|BhP:9.6|
+kakutstha|companion_of|indra|BhP:9.6|Indra became a bull and the king rode upon his hump.
+raghu|descendant_of|ikshvaku|BhP:9.10|
+harishchandra|descendant_of|mandhata|BhP:9.7|
+sagara|descendant_of|harishchandra|BhP:9.8|
+ikshvaku|child_of|vaivasvata-manu|BhP:9.1|
+# mahabharata
+duryodhana|companion_of|karna|MBh:Adi.138|Duryodhana makes the charioteer's son king of Aṅga.
+duryodhana|disciple_of|balarama|MBh:Adi.141|
+shakuni|sibling_of|gandhari|MBh:Adi.110|
+shakuni|companion_of|duryodhana|MBh:Sabha.48|
+shakuni|slain_by|sahadeva|MBh:Shalya.28|
+kripa|companion_of|ashwatthama|MBh:Sauptika.5|
+kripa|enemy_of|karna|MBh:Adi.138|
+vidura|sibling_of|dhritarashtra|MBh:Adi.106|
+vidura|companion_of|yudhishthira|MBh:Adi.147|He warns Yudhiṣṭhira in riddling speech of the house of lac.
+sanjaya|serves|dhritarashtra|MBh:Bhishma.2|
+sanjaya|disciple_of|vyasa|MBh:Bhishma.2|Vyāsa gives him the sight by which he tells the war.
+dushasana|enemy_of|draupadi|MBh:Sabha.66|
+dushasana|sibling_of|duryodhana|MBh:Adi.117|
+ekalavya|disciple_of|drona|MBh:Adi.134|
+karna|disciple_of|parashurama|MBh:Shanti.2|
+karna|enemy_of|arjuna|MBh:Adi.138|
+bhishma|disciple_of|parashurama|MBh:Udyoga.181|
+bhishma|sibling_of|vichitravirya|MBh:Adi.101|
+satyaki|disciple_of|arjuna|MBh:Drona.110|
+satyaki|companion_of|krishna|MBh:Udyoga.81|
+dhrishtadyumna|sibling_of|draupadi|MBh:Adi.169|
+shikhandi|sibling_of|dhrishtadyumna|MBh:Bhishma.50|
+shalya|serves|karna|MBh:Karna.35|The king of Madra drives Karṇa's chariot and wounds him with words.
+shalya|sibling_of|madri|MBh:Adi.113|
+shalya|slain_by|yudhishthira|MBh:Shalya.17|
+jayadratha|enemy_of|draupadi|MBh:Vana.266|
+bhagadatta|child_of|narakasura|BhP:10.59|
+bhagadatta|slain_by|arjuna|MBh:Drona.27|
+abhimanyu|child_of|subhadra|MBh:Adi.223|
+ghatotkacha|companion_of|draupadi|MBh:Vana.145|He carries her over the mountains.
+hidimbi|companion_of|kunti|MBh:Adi.157|
+arjuna|companion_of|krishna|MBh:Adi.224|
+jarasandha|companion_of|shishupala|MBh:Sabha.14|
+jarasandha|companion_of|kamsa|BhP:10.50|
+shishupala|companion_of|dantavakra|BhP:10.78|
+rukmi|sibling_of|rukmini|BhP:10.54|
+rukmi|companion_of|shishupala|BhP:10.53|
+ugrasena|descendant_of|yadu|BhP:9.24|
+akrura|companion_of|krishna|BhP:10.39|
+satrajit|devotee_of|surya|BhP:10.56|
+kalindi|child_of|surya|BhP:10.58|
+kalindi|identified_with|yamuna|BhP:10.58|
+kalindi|companion_of|arjuna|BhP:10.58|
+mitravinda|companion_of|lakshmana-queen|BhP:10.83|
+bhadra|companion_of|lakshmana-queen|BhP:10.83|
+satyabhama|companion_of|draupadi|MBh:Vana.231|
+samba|companion_of|duryodhana|BhP:10.68|He carries off Duryodhana's daughter Lakṣmaṇā.
+nahusha|descendant_of|pururavas|BhP:9.17|
+kuru|descendant_of|puru|MBh:Adi.94|
+shantanu|descendant_of|kuru|MBh:Adi.95|
+turvasu|sibling_of|yadu|BhP:9.18|
+druhyu|sibling_of|anu|BhP:9.18|
+puru|sibling_of|yadu|BhP:9.18|
+yayati|enemy_of|shukracharya|BhP:9.18|
+hastinapura|abode_of|bhishma|MBh:Adi.100|
+hastinapura|abode_of|dhritarashtra|MBh:Adi.119|
+indraprastha|abode_of|yudhishthira|MBh:Adi.209|
+mayasura|serves|yudhishthira|MBh:Sabha.1|He builds the hall of wonders for the Pāṇḍavas.
+iravan|enemy_of|shakuni|MBh:Bhishma.91|
+babhruvahana|enemy_of|arjuna|MBh:Ashvamedhika.79|
+janamejaya|enemy_of|takshaka|MBh:Adi.50|
+# gods & celestials
+airavata|serves|indra|BhP:8.8|
+airavata|appears_in|samudra-manthan|BhP:8.8|
+uchchaihshravas|appears_in|garuda-amrita|MBh:Adi.20|The sisters' wager was on the colour of his tail.
+uchchaihshravas|serves|mahabali|BhP:8.8|
+kamadhenu|companion_of|vasishtha|Ram:Bala.52|
+yakshas|serves|kubera|BhP:4.10|
+guhyakas|serves|kubera|BhP:4.10|
+guhyakas|companion_of|yakshas|BhP:4.10|
+kinnaras|companion_of|gandharvas|BhP:4.10|
+vidyadharas|companion_of|siddhas|BhP:3.10|
+rambha|enemy_of|vishvamitra|Ram:Bala.64|
+rambha|enemy_of|ravana|Ram:Uttara.26|
+urvashi|companion_of|arjuna|MBh:Vana.46|
+tilottama|serves|brahma|MBh:Adi.213|
+menaka|serves|indra|MBh:Adi.71|
+chitraratha|enemy_of|arjuna|MBh:Adi.172|
+chitraratha|companion_of|arjuna|MBh:Adi.172|
+tumburu|companion_of|narada|BhP:7.4|
+bhringi|companion_of|nandi|LP:1.103|
+nandi|serves|shiva|BhP:4.2|
+nandi|enemy_of|daksha|BhP:4.2|
+virabhadra|slays|daksha|BhP:4.5|
+virabhadra|enemy_of|bhrigu|BhP:4.5|
+shiva-ganas|companion_of|nandi|BhP:4.5|
+rati|companion_of|pradyumna|BhP:10.55|She raises the child in Śambara's kitchen, knowing him for Kāma reborn.
+rati|appears_in|bhagavata-purana|BhP:10.55|
+kama|enemy_of|shiva|Ram:Bala.23|
+parjanya|appears_in|rig-veda|RV:5.83|
+nirriti|appears_in|atharva-veda|AV:6.63|
+aruna|sibling_of|garuda|MBh:Adi.31|
+revanta|companion_of|guhyakas|MkP:78|
+ishana|identified_with|shiva|ViP:1.8|
+vetala|companion_of|shiva-ganas|BhP:10.63|
+matangi|appears_in|dasha-mahavidya-origin|DBP:7.28|
+bagalamukhi|appears_in|dasha-mahavidya-origin|DBP:7.28|
+kamala|appears_in|dasha-mahavidya-origin|DBP:7.28|
+dhumavati|appears_in|dasha-mahavidya-origin|DBP:7.28|
+bhairavi|appears_in|dasha-mahavidya-origin|DBP:7.28|
+bhuvaneshwari|appears_in|dasha-mahavidya-origin|DBP:7.28|
+sindhu|appears_in|rig-veda|RV:10.75|
+yamuna|appears_in|rig-veda|RV:10.75|
+yamuna|companion_of|ganga|RV:10.75|
+panchavati|set_in|godavari|Ram:Aranya.15|Rāma's hut stood near the river's bank.
+vindhya|enemy_of|meru|MBh:Vana.104|
+vindhya|devotee_of|agastya|MBh:Vana.104|The mountain bowed to Agastya and has waited, bowed, ever since.
+mandara|appears_in|samudra-manthan|BhP:8.6|
+mandara|companion_of|kurma|BhP:8.7|
+tapti|child_of|surya|MBh:Adi.173|
+tapti|companion_of|vasishtha|MBh:Adi.175|He goes up to the Sun to ask her hand for King Saṁvaraṇa.
+vindhyavasini|set_in|vindhya|DM:11|
+jambudvipa|set_in|bhu-loka|BhP:5.16|
+meru|set_in|jambudvipa|BhP:5.16|
+trikuta|appears_in|gajendra-moksha|BhP:8.2|
+chitrakuta|abode_of|rama|Ram:Ayodhya.56|
+dandaka|appears_in|ramayana|Ram:Aranya.1|
+dandaka|abode_of|agastya|Ram:Aranya.12|
+naimisharanya|abode_of|shaunaka|BhP:1.1|
+naimisharanya|appears_in|bhagavata-purana|BhP:1.1|
+pushkar|appears_in|mahabharata|MBh:Vana.82|
+mathura|abode_of|kamsa|BhP:10.1|
+mathura|appears_in|bhagavata-purana|BhP:10.1|
+govardhana|appears_in|bhagavata-purana|BhP:10.24|
+badrinath|abode_of|nara-narayana|BhP:11.4|
+badrinath|abode_of|uddhava|BhP:11.29|
+goloka|abode_of|radha|BvP:2.1|
+sudarshana|enemy_of|durvasa|BhP:9.4|
+sudarshana|companion_of|ambarisha|BhP:9.4|
+vishvaksena|serves|vishnu|BhP:8.21|
+yajna|descendant_of|svayambhuva-manu|BhP:8.1|
+buddha|appears_in|bhagavata-purana|BhP:1.3|
+kalki|appears_in|bhagavata-purana|BhP:12.2|
+rasatala|abode_of|nivatakavachas|BhP:5.24|
+patala|abode_of|vasuki|BhP:5.24|
+atala|appears_in|bhagavata-purana|BhP:5.24|
+one-universe|appears_in|bhagavata-purana|BhP:3.11|
+causal-ocean|appears_in|bhagavata-purana|BhP:11.4|
+satya-yuga|appears_in|bhagavata-purana|BhP:12.3|
+kali-yuga|appears_in|bhagavata-purana|BhP:12.2|
+yama|appears_in|ajamila-moksha|BhP:6.3|
+# sages
+kratu|sibling_of|pulaha|BhP:3.12|
+angiras|sibling_of|atri|BhP:3.12|
+marichi|sibling_of|pulastya|BhP:3.12|
+lopamudra|appears_in|rig-veda|RV:1.179|
+gargi|appears_in|brihadaranyaka-upanishad|BrU:3.6|
+gargi|companion_of|yajnavalkya|BrU:3.6|
+gargi|companion_of|janaka|BrU:3.1|
+satyakama|appears_in|chandogya-upanishad|ChU:4.4|
+nachiketa|disciple_of|yama|KathU:1.1|
+shvetaketu|appears_in|chandogya-upanishad|ChU:6.1|
+vasishtha|enemy_of|vishvamitra|Ram:Bala.54|
+parashara|descendant_of|vasishtha|ViP:1.1|
+vyasa|child_of|satyavati|MBh:Adi.63|
+shukadeva|companion_of|parikshit|BhP:1.19|
+narada|companion_of|vyasa|BhP:1.5|
+ashtavakra|companion_of|janaka|MBh:Vana.133|
+priyavrata|sibling_of|uttanapada|BhP:4.8|
+dhara|sibling_of|prabhasa|MBh:Adi.66|
+devayani|enemy_of|sharmishtha|BhP:9.18|
+kacha|disciple_of|shukracharya|MBh:Adi.76|
+jamadagni|companion_of|kamadhenu|BhP:9.15|
+renuka|appears_in|bhagavata-purana|BhP:9.16|
+kaitabha|sibling_of|madhu|DM:1|
+hiranyaksha|sibling_of|hiranyakashipu|BhP:3.17|
+namuchi|companion_of|indra|MBh:Shalya.43|
+shukracharya|serves|mahabali|BhP:8.19|
+kamsa|rebirth_of|kalanemi|BhP:10.1|
+rahu|enemy_of|chandra|BhP:8.9|
+vidura|companion_of|uddhava|BhP:3.1|
+# ages & texts
+brahma-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+padma-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+vamana-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+kurma-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+matsya-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+agni-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+narada-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+bhavishya-purana|appears_in|vishnu-purana|ViP:3.6|Named in the Viṣṇu Purāṇa’s list of the eighteen.
+# families inside Beings & Creatures
+akupara|companion_of|pravarakarna|MBh:Vana.198|The owl and the tortoise are asked, one after the other, if they remember King Indradyumna.
+panis|companion_of|vala|RV:6.39|
+sunda-upasunda|descendant_of|hiranyakashipu|MBh:Adi.211|
+nishumbha|sibling_of|shumbha|DM:5|
+raktabija|serves|shumbha|DM:8|
+hayagriva-asura|child_of|danu|BhP:6.6|
+shambara|child_of|danu|BhP:6.6|
+shankhachuda-asura|descendant_of|viprachitti|SiP:Rudra.5.27|
+nivatakavachas|companion_of|kalakeyas|BhP:8.10|They fight side by side in the war of gods and asuras.
+# jyotirlingas and their founding stories
+somnath|boon|chandra|SiP:Kotirudra.14|The Moon, wasting under Dakṣa's curse, worships Śiva here and is restored to wax and wane.
+omkareshwar|boon|vindhya|SiP:Kotirudra.18|The mountain Vindhya worshipped Śiva here, longing to outgrow Meru.
+kedarnath|companion_of|nara-narayana|SiP:Kotirudra.19|At the prayer of Nara and Nārāyaṇa, Śiva stayed at Kedāra.
+bhimashankar|companion_of|kumbhakarna|SiP:Kotirudra.20|Its demon Bhīma is told of as a son of Kumbhakarṇa.
+trimbakeshwar|companion_of|gautama|SiP:Kotirudra.26|Śiva and the river Godāvarī came here for the sage Gautama.
+trimbakeshwar|companion_of|godavari|SiP:Kotirudra.26|The Godāvarī rises beside it.
+vaidyanath|companion_of|ravana|SiP:Kotirudra.28|Rāvaṇa set down the liṅga he was carrying home, and could not lift it again.
+rameshwaram|companion_of|rama|SiP:Kotirudra.31|Rāma worships Śiva on the shore before crossing to Laṅkā.
+rameshwaram|companion_of|setu-bandha|SiP:Kotirudra.31|
+# holy places
+manasarovar|companion_of|kailasa|Ram:Bala.24|The lake that Brahmā made with his mind, on Mount Kailāsa.
+manasarovar|emanates_from|brahma|Ram:Bala.24|
+pushkar|companion_of|brahma|MBh:Vana.82|
+pushkar|companion_of|vishvamitra-menaka|Ram:Bala.63|It was at Puṣkara that Menakā found the sage.
+haridwar|companion_of|daksha-yajna|BhP:4.2|Dakṣa's sacrifice is set at Gaṅgādvāra in later tellings; here the Ganges leaves the hills.
+narmada|companion_of|omkareshwar|MsP:186|
+narmada|companion_of|kartavirya|Ram:Uttara.32|The thousand-armed king dammed the river with his arms.
+kamakhya|companion_of|narakasura|KalP:36|Naraka of Prāgjyotiṣa is made guardian of the shrine.
+chidambaram|companion_of|manikkavacakar|PPur:1|
+srirangam|companion_of|ramanuja|DP:1|
+tirupati|companion_of|annamacharya|DP:1|
+puri|companion_of|caitanya|CC:Madhya.1|
+pandharpur|companion_of|tukaram|TukG:1|
+dakshineswar|abode_of|kali|DM:7|Kālī is the goddess of its temple.
+shringeri|companion_of|vidyaranya|Panch:1.1|He was head of the monastery there.
+hinglaj|appears_in|daksha-yajna|DBP:7.30|
+kalighat|appears_in|daksha-yajna|DBP:7.30|
+jwalamukhi|appears_in|daksha-yajna|DBP:7.30|
+devi-realm|appears_in|devi-bhagavata-purana|DBP:12.10|
+# the nine forms follow one another
+chandraghanta|followed_by|kushmanda|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+shailaputri|followed_by|brahmacharini|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+brahmacharini|followed_by|chandraghanta|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+kushmanda|followed_by|skandamata|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+skandamata|followed_by|katyayani|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+katyayani|followed_by|kalaratri|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+kalaratri|followed_by|mahagauri|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+mahagauri|followed_by|siddhidatri|DM:Kavaca|The nine forms, in the order the Kavaca names them.
+bhadrakali|appears_in|daksha-yajna|SiP:Rudra.Sati|She goes with Vīrabhadra to Dakṣa's sacrifice.
+bhadrakali|companion_of|virabhadra|SiP:Rudra.Sati|
+yoginis|companion_of|saptamatrika|AgP:52|
+shitala|companion_of|mariamman|SthP:regional|North and south, the goddess who brings and cools fever.
+devasena|companion_of|valli|SkP:1.1|The two brides of Skanda.
+shanmukha|child_of|shiva|SiP:1.1|
+dakshinamurti|companion_of|kumaras|SiP:Kailasa.1|The silent teacher, with the four sages at his feet.
+ardhanarishvara|emanates_from|parvati|SiP:Rudra.Parvati|
+ashtalakshmi|companion_of|vishnu|BhP:8.8|
+mangala|child_of|prithvi|SiP:Rudra.Parvati|Born where a drop of Śiva's sweat fell, and raised by the Earth.
+# teachers, saints, poets
+jnaneshwar|companion_of|namdev|SkP:1.1|The two Vārakarī saints are remembered as friends on the road.
+eknath|companion_of|jnaneshwar|BhP:11.1|He gave the Jñāneśvarī its settled text.
+tukaram|companion_of|namdev|TukG:1|He says that Nāmdev came to him in a dream and bade him sing.
+allama-prabhu|companion_of|basava|SiP:1|
+akka-mahadevi|companion_of|allama-prabhu|SiP:1|
+akka-mahadevi|companion_of|basava|SiP:1|
+purandara-dasa|companion_of|kanaka-dasa|SkP:1.1|
+tyagaraja|companion_of|muthuswami-dikshitar|LSN:1|The Trinity of Carnatic music, born in the same town.
+tyagaraja|companion_of|syama-sastri|LSN:1|The Trinity of Carnatic music, born in the same town.
+muthuswami-dikshitar|companion_of|syama-sastri|LSN:1|The Trinity of Carnatic music, born in the same town.
+muthuswami-dikshitar|companion_of|navagraha|LSN:1|He wrote a song for each of the planets.
+ravidas|companion_of|kabir|BG:9.32|
+mirabai|disciple_of|ravidas|BG:9.32|So tradition, and several songs under her name, tell it.
+narsinh-mehta|companion_of|rasa-lila|BhP:10.33|
+sekkizhar|companion_of|chidambaram|PPur:1|The Periya Purāṇam was first recited in its hall.
+lalleshwari|companion_of|abhinavagupta|VBT:1|Two voices of Kashmir's Śaiva path.
+vedanta-desika|companion_of|ramanuja|BrS:1.1|He defends Rāmānuja's reading.
+gaudapada|companion_of|shankara|MKar:1.1|Śaṅkara honours him as his teacher's teacher.
+nimbarka|comments_on|brahma-sutra|BrS:1.1.1|
+vallabha|comments_on|brahma-sutra|BrS:1.1.1|
+surdas|disciple_of|vallabha|BhP:10.1|So the Puṣṭimārga remembers it.
+madhusudana-saraswati|comments_on|bhagavad-gita|BG:18.66|
+vivekananda|companion_of|katha-upanishad|KathU:1.3.14|“Arise, awake” was his watchword.
+ramana-maharshi|companion_of|vivekachudamani|VC:1|He put it into Tamil prose.
+annamacharya|companion_of|purandara-dasa|DP:1|
+bhadrachala-ramadas|companion_of|tyagaraja|Ram:Bala.1|
+kanada|companion_of|nyaya-sutra|VsS:1.1|Logic and atomism became sister schools.
+yoga-sutra|companion_of|samkhya-karika|YS:1.2|The practice and the theory of one vision.
+nyaya-sutra|companion_of|vaisheshika-sutra|NyS:1.1.1|Logic and atomism became sister schools.
+pancharatra|companion_of|vaikhanasa|Panc:1|The two ritual traditions of Vaiṣṇava temples.
+kaivalya-upanishad|companion_of|shvetashvatara-upanishad|Kaiv:1|
+tirumurai|companion_of|thevaram|TM:1.1|
+thiruvasagam|part_of|tirumurai|TVch:1|
+kabir-bijak|companion_of|ravidas|Kab:1|
+mirabai-padavali|companion_of|krishna|Mira:1|
+narada-bhakti-sutra|companion_of|bhagavata-purana|NBS:1|
+tukaram-gatha|companion_of|vithoba|TukG:1|
+tantraloka|companion_of|shiva-sutras|TanL:1.1|
+soundarya-lahari|companion_of|tripura-sundari|SL:1|
+bhaja-govindam|companion_of|krishna|BGo:1|
+shiva-tandava-stotra|companion_of|nataraja|STS:1|
+vedanga-jyotisha|companion_of|surya-siddhanta|VJ:1|
+bhaskara-ii|companion_of|brahmagupta|Lila:1|He builds on Brahmagupta's work.
+yaska|companion_of|rig-veda|Nir:1.1|He explains the old words of the hymns.
+pingala|companion_of|panini|Pin:1.1|
+kautilya|companion_of|manusmriti|AS:1.1|
+bharata-muni|companion_of|gandharvaveda|NS:1.1|
+bharata-muni|companion_of|brahma|NS:1.1|Brahmā gives him the fifth Veda, the art of drama.
+kalpa|companion_of|shiksha|MunU:1.1.5|Two of the six limbs of the Veda.
+shiksha|companion_of|vyakarana|MunU:1.1.5|Two of the six limbs of the Veda.
+# creatures
+virupaksha-elephant|followed_by|mahapadma-elephant|Ram:Bala.40|Sagara's sons meet them one by one as they dig round the earth.
+mahapadma-elephant|followed_by|saumanasa|Ram:Bala.40|Sagara's sons meet them one by one as they dig round the earth.
+saumanasa|followed_by|bhadra-elephant|Ram:Bala.40|Sagara's sons meet them one by one as they dig round the earth.
+hidimba|sibling_of|hidimbi|MBh:Adi.155|
+kirmira|sibling_of|bakasura|MBh:Vana.11|
+kirmira|companion_of|hidimba|MBh:Vana.11|
+jatasura|enemy_of|draupadi|MBh:Vana.156|
+adhiratha|companion_of|dhritarashtra|MBh:Vana.307|
+rantideva|descendant_of|bharata-emperor|BhP:9.21|
+dundubha|companion_of|ruru|MBh:Adi.10|The harmless snake who was once a sage, and whom Ruru spares.
+mrigi|sibling_of|mrigamanda|Ram:Aranya.14|
+hari-mother|sibling_of|sharduli|Ram:Aranya.14|
+matangi-mother|sibling_of|bhadramada|Ram:Aranya.14|
+lankini|boon|brahma|Ram:Sundara.3|
+jayanta|enemy_of|indrajit|Ram:Uttara.28|
+ruma|enemy_of|vali|Ram:Kish.18|He had taken her from his brother.
+parjanya|companion_of|indra|RV:7.101|
+nachiketa-yama|companion_of|yama|KathU:1.1|
+shabari|companion_of|kabandha|Ram:Aranya.73|Kabandha, set free, sends Rāma to her.
+vishvaksena|appears_in|pancharatra|Panc:1|
+pashupati|companion_of|kirata|SiP:Vayaviya.1|
+!arjuna|companion_of|krishna|MBh:Adi.224|Friends since Draupadī's wedding; together they feed the Khāṇḍava forest to Agni.
+!uddhava|companion_of|krishna|BhP:10.46|His dearest friend and minister, sent to comfort Vraja.
+!satyaki|companion_of|krishna|MBh:Udyoga.81|
+!sugriva|companion_of|rama|Ram:Kish.5|They swear friendship with fire as witness.
+!vibhishana|companion_of|rama|Ram:Yuddha.18|
+!hanuman|serves|sugriva|Ram:Kish.3|
+!lakshmana|companion_of|rama|Ram:Ayodhya.31|
+!garuda|serves|vishnu|MBh:Adi.33|Viṣṇu asks him to be his mount and the emblem on his banner.
+!draupadi|companion_of|krishna|MBh:Vana.12|
+!vali|sibling_of|sugriva|Ram:Kish.9|
+!nandi|serves|shiva|BhP:4.2|
+santoshi-ma|child_of|riddhi-siddhi|SthP:regional|In the modern popular telling she is born to Gaṇeśa and his two consorts.
+aiyanar|identified_with|ayyappa|SthP:regional|Both are Śāstā, the son of Hari and Hara; village and hill shrine keep different forms.
+aiyanar|child_of|mohini|SthP:regional|
+madurai|abode_of|madurai-veeran|SthP:regional|
+gugga|linked_with|ramdevji|SthP:regional|Counted together among the five Pīrs of Rajasthan.
+gugga|linked_with|nagas|SthP:regional|Called upon as lord over snakes and their venom.
+jhulelal|linked_with|sindhu|SthP:regional|He rises from the waters of the Indus.
+dharma-thakur|linked_with|kurma|SthP:regional|Worshipped in the form of a tortoise-stone.
+chhathi-maiya|identified_with|shashthi|BvP:1|
+khandoba|identified_with|bhairava|SthP:regional|Worshipped at Jejuri as Mārtaṇḍa Bhairava.
+bhikshatana|identified_with|bhairava|SiP:Kotirudra.12|Both wander with Brahmā's skull as a begging bowl.
+pujani|linked_with|bhishma|MBh:Shanti.139|Bhīṣma tells her story to Yudhiṣṭhira.
+kapota|linked_with|bhishma|MBh:Shanti.143|Bhīṣma tells the story to show what is owed to a guest.
+golden-mongoose|linked_with|yudhishthira|MBh:Ashvamedhika.90|He comes to the king's great sacrifice, and laughs at it.
+vastoshpati|linked_with|sarama|RV:7.55|The hymn to the house speaks next to the watchdog, Saramā's son.
+kshetrapati|linked_with|sita|RV:4.57|The same hymn blesses Sītā, the furrow.
+simhika-sea|linked_with|surasa|Ram:Sundara.1|Two trials of Hanumān's one leap.
+suparshva|linked_with|sita|Ram:Kish.59|He saw her carried across the sky.
+paundraka|linked_with|varanasi|BhP:10.66|The king of Kāśī was his ally, and the discus burned the city.
+puranjana|linked_with|narada|BhP:4.25|Nārada tells the parable.
+bhramaramba-pitha|linked_with|mallikarjuna|SthP:regional|Goddess and jyotirliṅga share the one hill.
+bhramaramba-pitha|abode_of|bhramari|SthP:regional|
+tripureshwari-pitha|abode_of|tripura-sundari|SthP:regional|
+jayanti-pitha|linked_with|sati|DBP:7.30|
+jogulamba-pitha|linked_with|yoginis|SthP:regional|
+sharada-pitha|abode_of|saraswati|SthP:regional|
+sharada-pitha|linked_with|shankara|SthP:regional|Tradition has him take the seat of all-knowledge here.
+naina-devi-pitha|linked_with|sati|DBP:7.30|
+tarapith|abode_of|tara|SthP:regional|
+vinayaki|linked_with|yoginis|AgP:50|She stands among the Yoginīs in their circular temples.
+nageshwar|linked_with|dvaraka|SiP:Kotirudra.1|
+amarnath|linked_with|parvati|SthP:regional|Here she heard the secret of immortality.
+vaishno-devi|abode_of|lakshmi|SthP:regional|
+vaishno-devi|abode_of|kali|SthP:regional|
+vaishno-devi|abode_of|saraswati|SthP:regional|
+kanchipuram|linked_with|shankara|SthP:regional|
+madurai|abode_of|shiva|SthP:regional|As Sundareśvara, Mīnākṣī's bridegroom.
+kaveri|linked_with|srirangam|SthP:regional|The river parts to hold the temple-island.
+kaveri|identified_with|lopamudra|SthP:regional|In the river's own legend Agastya's wife becomes the Kāverī.

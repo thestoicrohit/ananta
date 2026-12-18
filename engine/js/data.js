@@ -44,6 +44,8 @@ const NODE_FILES = [
   "solar-dynasty", "solar-tales",
   // content expansion — wave 20
   "sacred-geography",
+  // beings from the texts (2026-12-18): one file per universe
+  "new-beings", "new-cosmos", "new-epic", "new-vishnu", "new-brahma", "new-ramayana", "new-devi",
 ];
 
 const DATA_BASE = "../data";
@@ -147,6 +149,11 @@ const INVERSE_LABEL = {
   identified_with: "identified with",
   presided_by: "presides over",
   born_under: "birth star of",
+  sibling_of: "sibling of",
+  serves: "served by",
+  companion_of: "companion of",
+  descendant_of: "ancestor of",
+  linked_with: "linked with",
 };
 
 const FORWARD_LABEL = {
@@ -174,6 +181,11 @@ const FORWARD_LABEL = {
   identified_with: "identified with",
   presided_by: "presided over by",
   born_under: "born under",
+  sibling_of: "sibling of",
+  serves: "serves",
+  companion_of: "companion of",
+  descendant_of: "descendant of",
+  linked_with: "linked with",
 };
 
 // Every node shows a picture. A node with no faithful artwork of its own borrows the cited
@@ -186,7 +198,9 @@ const REL_ART = { // [score when node is `from`, score when node is `to`]
   narrated_in: [4, 8], comments_on: [5, 3], disciple_of: [5, 4], devotee_of: [5, 3], boon: [5, 5],
   curse_consequence: [5, 5], slays: [4, 5], slain_by: [5, 4], enemy_of: [4, 4], child_of: [4, 3],
   followed_by: [2, 2], critiques: [2, 2], presided_by: [3, 1], born_under: [2, 1],
+  sibling_of: [4, 4], serves: [4, 3], companion_of: [4, 4], descendant_of: [3, 2], linked_with: [4, 4],
 };
+const PEOPLE = new Set(["deity", "avatar", "character", "figure"]);
 function assignRelatedArt(nodes, adjacency) {
   const own = (n) => n?.media?.image && !n.media.related;
   for (const n of nodes.values()) {
@@ -194,7 +208,9 @@ function assignRelatedArt(nodes, adjacency) {
     let best = null, bestS = -1;
     for (const a of adjacency.get(n.id) || []) {
       const o = nodes.get(a.other); if (!own(o)) continue;
-      const w = (REL_ART[a.edge.relation] || [1, 1])[a.dir === "out" ? 0 : 1];
+      let w = (REL_ART[a.edge.relation] || [1, 1])[a.dir === "out" ? 0 : 1];
+      // a person is better shown by someone they knew than by a photograph of their town
+      if (o.type === "place" && PEOPLE.has(n.type)) w = Math.min(w, 2);
       const s = w * 10 + Math.min((adjacency.get(o.id) || []).length, 9);
       if (s > bestS) { bestS = s; best = a; }
     }

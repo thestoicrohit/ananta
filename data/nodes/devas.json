@@ -4,7 +4,6 @@
     {
       "id": "indra",
       "type": "deity",
-      "domain": "deva",
       "name": "Indra",
       "aliases": [
         "Śakra",
@@ -40,7 +39,6 @@
     {
       "id": "agni",
       "type": "deity",
-      "domain": "deva",
       "name": "Agni",
       "aliases": [
         "Vahni",
@@ -72,7 +70,6 @@
     {
       "id": "vayu",
       "type": "deity",
-      "domain": "deva",
       "name": "Vāyu",
       "aliases": [
         "Pavana",
@@ -104,7 +101,6 @@
     {
       "id": "varuna",
       "type": "deity",
-      "domain": "deva",
       "name": "Varuṇa",
       "aliases": [
         "Pracetas"
@@ -134,7 +130,6 @@
     {
       "id": "yama",
       "type": "deity",
-      "domain": "deva",
       "name": "Yama",
       "aliases": [
         "Dharmarāja",
@@ -168,7 +163,6 @@
     {
       "id": "kubera",
       "type": "deity",
-      "domain": "deva",
       "name": "Kubera",
       "aliases": [
         "Vaiśravaṇa",
@@ -201,7 +195,6 @@
     {
       "id": "kama",
       "type": "deity",
-      "domain": "deva",
       "name": "Kāmadeva",
       "aliases": [
         "Kāma",
@@ -233,7 +226,6 @@
     {
       "id": "ashvins",
       "type": "deity",
-      "domain": "deva",
       "name": "Aśvins",
       "aliases": [
         "Ashwini Kumaras",
@@ -263,7 +255,6 @@
     {
       "id": "navagraha",
       "type": "deity",
-      "domain": "stars",
       "name": "Navagraha",
       "aliases": [
         "The Nine Grahas",
@@ -294,7 +285,6 @@
     {
       "id": "surya",
       "type": "deity",
-      "domain": "stars",
       "name": "Sūrya",
       "aliases": [
         "Āditya",
@@ -327,7 +317,6 @@
     {
       "id": "chandra",
       "type": "deity",
-      "domain": "stars",
       "name": "Chandra",
       "aliases": [
         "Soma",
@@ -361,7 +350,6 @@
     {
       "id": "mangala",
       "type": "deity",
-      "domain": "stars",
       "name": "Maṅgala",
       "aliases": [
         "Kuja",
@@ -391,7 +379,6 @@
     {
       "id": "budha",
       "type": "deity",
-      "domain": "stars",
       "name": "Budha",
       "aliases": [
         "Mercury"
@@ -420,7 +407,6 @@
     {
       "id": "brihaspati",
       "type": "deity",
-      "domain": "stars",
       "name": "Bṛhaspati",
       "aliases": [
         "Guru",
@@ -452,7 +438,6 @@
     {
       "id": "shukra",
       "type": "deity",
-      "domain": "stars",
       "name": "Śukra",
       "aliases": [
         "Shukracharya",
@@ -485,7 +470,6 @@
     {
       "id": "shani",
       "type": "deity",
-      "domain": "stars",
       "name": "Śani",
       "aliases": [
         "Shani",
@@ -515,7 +499,6 @@
     {
       "id": "rahu",
       "type": "deity",
-      "domain": "stars",
       "name": "Rāhu",
       "aliases": [
         "The north lunar node"
@@ -545,7 +528,6 @@
     {
       "id": "ketu",
       "type": "deity",
-      "domain": "stars",
       "name": "Ketu",
       "aliases": [
         "The south lunar node"

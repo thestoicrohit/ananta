@@ -1,0 +1,2174 @@
+{
+  "nodes": [
+    {
+      "id": "krodhavasha",
+      "type": "character",
+      "name": "Krodhavaśā",
+      "aliases": [
+        "Krodhavasha",
+        "Krodhavasa"
+      ],
+      "epithets": [
+        "Mother of beasts and serpents",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The wrathful wife of Kaśyapa. In the Rāmāyaṇa ten daughters are born of her, and from them the deer, bears, lions, tigers, elephants, cattle and serpents of the world.",
+      "sources": [
+        "Ram:Aranya.14",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "creature",
+        "progenitor"
+      ]
+    },
+    {
+      "id": "tamra",
+      "type": "character",
+      "name": "Tāmrā",
+      "aliases": [
+        "Tamra"
+      ],
+      "epithets": [
+        "Mother of the birds",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A wife of Kaśyapa and mother of the birds of prey. The Rāmāyaṇa names her five daughters, from whom owls, hawks, vultures, swans and parrots descend.",
+      "sources": [
+        "Ram:Aranya.14",
+        "BhP:6.6",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "progenitor",
+        "bird"
+      ]
+    },
+    {
+      "id": "surasa",
+      "type": "deity",
+      "name": "Surasā",
+      "aliases": [
+        "Surasa"
+      ],
+      "epithets": [
+        "Mother of the nāgas",
+        "The test upon the ocean"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Mother of the nāgas. At the gods' request she rises from the sea as a demoness to test Hanumān, who grows vast, then tiny, slips in and out of her mouth, and wins her blessing.",
+      "sources": [
+        "Ram:Sundara.1",
+        "Ram:Aranya.14",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "creature",
+        "serpent",
+        "ramayana"
+      ]
+    },
+    {
+      "id": "arishta-wife",
+      "type": "character",
+      "name": "Ariṣṭā",
+      "aliases": [
+        "Arishta"
+      ],
+      "epithets": [
+        "Mother of the gandharvas",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "The wife of Kaśyapa from whom, in the Bhāgavata's account, the gandharvas, the singers of heaven, are born.",
+      "sources": [
+        "BhP:6.6"
+      ],
+      "tags": [
+        "progenitor"
+      ]
+    },
+    {
+      "id": "muni-wife",
+      "type": "character",
+      "name": "Muni",
+      "aliases": [
+        "Muni wife of Kashyapa"
+      ],
+      "epithets": [
+        "Mother of the apsarases",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "The wife of Kaśyapa from whom, in the Bhāgavata's account, the hosts of apsarases are born.",
+      "sources": [
+        "BhP:6.6"
+      ],
+      "tags": [
+        "progenitor"
+      ]
+    },
+    {
+      "id": "timi",
+      "type": "character",
+      "name": "Timi",
+      "aliases": [
+        "Timi mother of fishes"
+      ],
+      "epithets": [
+        "Mother of all that lives in water",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "The wife of Kaśyapa from whom the creatures of the water are born: the fishes, the makaras and all that swims.",
+      "sources": [
+        "BhP:6.6"
+      ],
+      "tags": [
+        "creature",
+        "progenitor",
+        "water"
+      ]
+    },
+    {
+      "id": "sarama",
+      "type": "deity",
+      "name": "Saramā",
+      "aliases": [
+        "Sarama",
+        "Devashuni"
+      ],
+      "epithets": [
+        "The hound of the gods",
+        "Finder of the stolen cows"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The gods' hound, who tracks the stolen cattle across the river Rasā and refuses the Paṇis' bribes. The Bhāgavata makes her mother of the beasts of prey; in the Mahābhārata she curses Janamejaya for the beating of her pup.",
+      "sources": [
+        "RV:10.108",
+        "RV:1.62",
+        "BhP:6.6",
+        "MBh:Adi.3"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "dog"
+      ]
+    },
+    {
+      "id": "shyama-shabala",
+      "type": "character",
+      "name": "Śyāma and Śabala",
+      "aliases": [
+        "Shyama",
+        "Shabala",
+        "Sarameya",
+        "Yama's dogs"
+      ],
+      "epithets": [
+        "The two four-eyed hounds",
+        "Watchers of the path"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Yama's two hounds, sons of Saramā, four-eyed and broad-nosed, one dark and one brindled. They guard the path of the dead, and the hymn prays that they let the departed pass in safety.",
+      "sources": [
+        "RV:10.14"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "dog"
+      ]
+    },
+    {
+      "id": "panis",
+      "type": "character",
+      "name": "The Paṇis",
+      "aliases": [
+        "Panis",
+        "Pani"
+      ],
+      "epithets": [
+        "Hoarders of the cows",
+        "Dwellers beyond the Rasā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The misers of the Veda, who hide the cows of light in a rock beyond the river Rasā and try to win over Saramā when she finds them.",
+      "sources": [
+        "RV:10.108",
+        "RV:6.53"
+      ],
+      "tags": [
+        "vedic",
+        "asura"
+      ]
+    },
+    {
+      "id": "vala",
+      "type": "character",
+      "name": "Vala",
+      "aliases": [
+        "Vala asura"
+      ],
+      "epithets": [
+        "The enclosing cave",
+        "Keeper of the stolen light"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The stony enclosure, spoken of as a living foe, in which the cows were shut away. Bṛhaspati breaks it open with his roar, and the light comes out.",
+      "sources": [
+        "RV:10.68",
+        "RV:3.53",
+        "RV:8.14"
+      ],
+      "tags": [
+        "vedic",
+        "asura"
+      ]
+    },
+    {
+      "id": "shushna",
+      "type": "character",
+      "name": "Śuṣṇa",
+      "aliases": [
+        "Shushna"
+      ],
+      "epithets": [
+        "The drought-demon",
+        "The hissing one"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The demon of drought, whom Indra strikes down on behalf of Kutsa so that the waters may run again.",
+      "sources": [
+        "RV:1.51",
+        "RV:10.22",
+        "RV:6.20"
+      ],
+      "tags": [
+        "vedic",
+        "asura"
+      ]
+    },
+    {
+      "id": "dadhikra",
+      "type": "deity",
+      "name": "Dadhikrā",
+      "aliases": [
+        "Dadhikra",
+        "Dadhikravan"
+      ],
+      "epithets": [
+        "The winged steed of dawn"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The divine horse of the Ṛgveda, swift as an eagle and victorious in the race, praised at daybreak together with Uṣas and Agni.",
+      "sources": [
+        "RV:4.38",
+        "RV:4.39",
+        "RV:4.40"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "horse"
+      ]
+    },
+    {
+      "id": "tarkshya",
+      "type": "deity",
+      "name": "Tārkṣya",
+      "aliases": [
+        "Tarkshya"
+      ],
+      "epithets": [
+        "The god-driven swift one"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The swift and mighty being invoked for a safe journey in the Ṛgveda, where he is described in the likeness of a victorious steed. Later texts make the name one of Garuḍa's.",
+      "sources": [
+        "RV:10.178",
+        "RV:1.89"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "bird"
+      ]
+    },
+    {
+      "id": "shyena",
+      "type": "deity",
+      "name": "Śyena",
+      "aliases": [
+        "Shyena",
+        "the Soma hawk"
+      ],
+      "epithets": [
+        "The hawk who brought the Soma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The hawk who carries the Soma down from the highest heaven to Manu and Indra, losing a feather to the archer Kṛśānu on the way.",
+      "sources": [
+        "RV:4.26",
+        "RV:4.27"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "bird"
+      ]
+    },
+    {
+      "id": "etasha",
+      "type": "character",
+      "name": "Etaśa",
+      "aliases": [
+        "Etasha"
+      ],
+      "epithets": [
+        "The horse of the Sun"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The swift steed that draws the wheel of the Sun across the sky in the Vedic hymns.",
+      "sources": [
+        "RV:7.60",
+        "RV:9.64",
+        "RV:1.121"
+      ],
+      "tags": [
+        "creature",
+        "vedic",
+        "horse"
+      ]
+    },
+    {
+      "id": "krauncha-mother",
+      "type": "character",
+      "name": "Krauñcī",
+      "aliases": [
+        "Kraunchi"
+      ],
+      "epithets": [
+        "Mother of the owls"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Tāmrā, from whom the owls are born, as Jaṭāyu tells Rāma when he recites the lineage of all creatures.",
+      "sources": [
+        "Ram:Aranya.14"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "bhasi",
+      "type": "character",
+      "name": "Bhāsī",
+      "aliases": [
+        "Bhasi"
+      ],
+      "epithets": [
+        "Mother of the bhāsa vultures"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Tāmrā and mother of the bhāsa birds, in the lineage of creatures told by Jaṭāyu.",
+      "sources": [
+        "Ram:Aranya.14"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "shyeni",
+      "type": "character",
+      "name": "Śyenī",
+      "aliases": [
+        "Shyeni"
+      ],
+      "epithets": [
+        "Mother of hawks and vultures"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Tāmrā and mother of the hawks and vultures. Jaṭāyu names her as the mother of himself and his elder brother Sampāti, by Aruṇa, the Sun's charioteer.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "dhritarashtri",
+      "type": "character",
+      "name": "Dhṛtarāṣṭrī",
+      "aliases": [
+        "Dhritarashtri"
+      ],
+      "epithets": [
+        "Mother of swans and water-birds"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Tāmrā, from whom come the swans, the geese and the cakravāka birds.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "shuki",
+      "type": "character",
+      "name": "Śukī",
+      "aliases": [
+        "Shuki"
+      ],
+      "epithets": [
+        "Mother of the parrots"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Tāmrā and mother of the parrots. In the Rāmāyaṇa's lineage Vinatā, the mother of Garuḍa, descends from her through Natā.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "mrigi",
+      "type": "character",
+      "name": "Mṛgī",
+      "aliases": [
+        "Mrigi"
+      ],
+      "epithets": [
+        "Mother of the deer"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā, from whom all the deer are born.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "mrigamanda",
+      "type": "character",
+      "name": "Mṛgamandā",
+      "aliases": [
+        "Mrigamanda"
+      ],
+      "epithets": [
+        "Mother of bears and yaks"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā and mother of the bears, the sṛmaras and the camara yaks.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "hari-mother",
+      "type": "character",
+      "name": "Harī",
+      "aliases": [
+        "Hari mother of lions"
+      ],
+      "epithets": [
+        "Mother of lions and monkeys"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā, from whom come the lions and the swift monkeys.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "bhadramada",
+      "type": "character",
+      "name": "Bhadramadā",
+      "aliases": [
+        "Bhadramada",
+        "Bhadramanas"
+      ],
+      "epithets": [
+        "Grandmother of Airāvata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā. Her daughter Irāvatī bears the great elephant Airāvata, who guards the world.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "matangi-mother",
+      "type": "character",
+      "name": "Mātaṅgī",
+      "aliases": [
+        "Matangi mother of elephants"
+      ],
+      "epithets": [
+        "Mother of the elephants"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā and mother of the elephants; not to be confused with the Mahāvidyā of the same name.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "sharduli",
+      "type": "character",
+      "name": "Śārdūlī",
+      "aliases": [
+        "Sharduli"
+      ],
+      "epithets": [
+        "Mother of the tigers"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā, from whom the tigers and the long-tailed langurs are born.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "shveta-mother",
+      "type": "character",
+      "name": "Śvetā",
+      "aliases": [
+        "Shveta"
+      ],
+      "epithets": [
+        "Mother of the elephants of the quarters"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Daughter of Krodhavaśā and mother of the elephants who hold up the quarters of the world.",
+      "sources": [
+        "Ram:Aranya.14",
+        "MBh:Adi.66"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "diggajas",
+      "type": "deity",
+      "name": "The Diggajas",
+      "aliases": [
+        "Diggaja",
+        "Elephants of the quarters"
+      ],
+      "epithets": [
+        "Bearers of the quarters of the earth"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The great elephants who stand at the quarters beneath the earth and hold it up. Sagara's sons meet four of them as they dig in search of the stolen horse; when one shakes his weary head, the earth quakes.",
+      "sources": [
+        "Ram:Bala.40"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "virupaksha-elephant",
+      "type": "character",
+      "name": "Virūpākṣa",
+      "aliases": [
+        "Virupaksha the elephant"
+      ],
+      "epithets": [
+        "Elephant of the east"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The elephant of the eastern quarter, who bears the whole earth with its mountains and forests upon his head.",
+      "sources": [
+        "Ram:Bala.40"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "mahapadma-elephant",
+      "type": "character",
+      "name": "Mahāpadma",
+      "aliases": [
+        "Mahapadma the elephant"
+      ],
+      "epithets": [
+        "Elephant of the south"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The elephant of the southern quarter, huge as a mountain, whom the sons of Sagara honour before they dig on.",
+      "sources": [
+        "Ram:Bala.40"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "saumanasa",
+      "type": "character",
+      "name": "Saumanasa",
+      "aliases": [
+        "Saumanasa elephant"
+      ],
+      "epithets": [
+        "Elephant of the west"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The elephant of the western quarter, found by the sons of Sagara beneath the earth.",
+      "sources": [
+        "Ram:Bala.40"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "bhadra-elephant",
+      "type": "character",
+      "name": "Bhadra",
+      "aliases": [
+        "Bhadra the elephant"
+      ],
+      "epithets": [
+        "The snow-white elephant of the north"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The elephant of the northern quarter, white as snow, the last whom Sagara's sons greet before they come upon the sage Kapila.",
+      "sources": [
+        "Ram:Bala.40"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "supratika",
+      "type": "character",
+      "name": "Supratīka",
+      "aliases": [
+        "Supratika the elephant"
+      ],
+      "epithets": [
+        "The brother turned elephant"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A sage who quarrelled with his brother Vibhāvasu over their inheritance until each cursed the other. He became a vast elephant, still fighting by the lake when Garuḍa carried both away as food.",
+      "sources": [
+        "MBh:Adi.29"
+      ],
+      "tags": [
+        "creature",
+        "elephant"
+      ]
+    },
+    {
+      "id": "vibhavasu-tortoise",
+      "type": "character",
+      "name": "Vibhāvasu the Tortoise",
+      "aliases": [
+        "Vibhavasu"
+      ],
+      "epithets": [
+        "The brother turned tortoise"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The elder brother, quick to anger, cursed to be a tortoise many leagues across. Kaśyapa points Garuḍa to him and the elephant as a meal fit for his strength.",
+      "sources": [
+        "MBh:Adi.29"
+      ],
+      "tags": [
+        "creature",
+        "water"
+      ]
+    },
+    {
+      "id": "akupara",
+      "type": "character",
+      "name": "Akūpāra",
+      "aliases": [
+        "Akupara",
+        "the undying tortoise"
+      ],
+      "epithets": [
+        "The tortoise who remembered"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The ancient tortoise of Lake Indradyumna. When the king Indradyumna falls from heaven because no one recalls him, the tortoise alone weeps and remembers his gifts, and the king is taken up again.",
+      "sources": [
+        "MBh:Vana.198"
+      ],
+      "tags": [
+        "creature",
+        "water"
+      ]
+    },
+    {
+      "id": "pravarakarna",
+      "type": "character",
+      "name": "Prāvārakarṇa",
+      "aliases": [
+        "Pravarakarna",
+        "the owl of Himavat"
+      ],
+      "epithets": [
+        "The ancient owl of the Himālaya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The long-lived owl of the Himālaya whom King Indradyumna asks, 'Do you know me?' He does not, but leads the king on to an older crane, and the crane to the tortoise Akūpāra.",
+      "sources": [
+        "MBh:Vana.198"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "rajadharman",
+      "type": "character",
+      "name": "Rājadharman",
+      "aliases": [
+        "Rajadharman",
+        "Nadijangha"
+      ],
+      "epithets": [
+        "The prince of cranes",
+        "Son of Kaśyapa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A noble crane, friend of Brahmā, who shelters and enriches a poor traveller named Gautama, and is killed by him for food. Restored to life, he asks Indra to revive even his killer.",
+      "sources": [
+        "MBh:Shanti.169",
+        "MBh:Shanti.172",
+        "MBh:Shanti.173"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "pujani",
+      "type": "character",
+      "name": "Pūjanī",
+      "aliases": [
+        "Pujani"
+      ],
+      "epithets": [
+        "The wise bird of Brahmadatta's palace"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A bird who lived long in King Brahmadatta's palace. When the prince kills her fledgling she puts out his eyes, then explains to the king why trust, once broken, cannot be mended by soft words.",
+      "sources": [
+        "MBh:Shanti.139"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "palita",
+      "type": "character",
+      "name": "Palita the Mouse",
+      "aliases": [
+        "Palita"
+      ],
+      "epithets": [
+        "The mouse who befriended a cat"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The wise mouse who, with an owl above and a mongoose below, saves himself by freeing a cat from a hunter's net, yet times the last cut with care. Bhīṣma tells the tale to teach when enemies may be allies.",
+      "sources": [
+        "MBh:Shanti.138"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "lomasha-cat",
+      "type": "character",
+      "name": "Lomaśa the Cat",
+      "aliases": [
+        "Lomasa the cat"
+      ],
+      "epithets": [
+        "The cat in the snare"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The cat caught in a hunter's net beneath a banyan tree, who shelters the mouse Palita in return for his freedom, and afterwards cannot coax him near again.",
+      "sources": [
+        "MBh:Shanti.138"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "kapota",
+      "type": "character",
+      "name": "The Pigeon and His Wife",
+      "aliases": [
+        "Kapota",
+        "the pigeon couple"
+      ],
+      "epithets": [
+        "Hosts who gave themselves"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A pigeon whose mate lies in a fowler's cage. She bids him honour the freezing hunter as a guest; having nothing else to offer, he enters the fire himself, and she follows. The fowler gives up his trade.",
+      "sources": [
+        "MBh:Shanti.143",
+        "MBh:Shanti.145",
+        "MBh:Shanti.146",
+        "MBh:Shanti.149"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "golden-mongoose",
+      "type": "character",
+      "name": "The Golden Mongoose",
+      "aliases": [
+        "Nakula",
+        "half-golden mongoose"
+      ],
+      "epithets": [
+        "The judge of Yudhiṣṭhira's sacrifice"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "A mongoose with one side of gold, who rolls on the ground of Yudhiṣṭhira's horse sacrifice and declares it worth less than the handful of barley flour a starving family once gave to a guest.",
+      "sources": [
+        "MBh:Ashvamedhika.90",
+        "MBh:Ashvamedhika.92"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "mandapala",
+      "type": "figure",
+      "name": "Mandapāla",
+      "aliases": [
+        "Mandapala"
+      ],
+      "epithets": [
+        "The sage who became a bird"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "A sage refused heaven because he had no children, who took the body of a śārṅgaka bird and fathered four sons. When the Khāṇḍava forest burned he won Agni's promise to spare them.",
+      "sources": [
+        "MBh:Adi.231",
+        "MBh:Adi.235"
+      ],
+      "tags": [
+        "creature",
+        "bird",
+        "rishi"
+      ]
+    },
+    {
+      "id": "jarita",
+      "type": "character",
+      "name": "Jaritā",
+      "aliases": [
+        "Jarita"
+      ],
+      "epithets": [
+        "The mother bird of Khāṇḍava"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The śārṅgaka bird whose four nestlings are too young to fly when fire takes the Khāṇḍava forest. They send her away to save herself, then praise Agni in hymns until he passes them by.",
+      "sources": [
+        "MBh:Adi.232",
+        "MBh:Adi.235"
+      ],
+      "tags": [
+        "creature",
+        "bird"
+      ]
+    },
+    {
+      "id": "ashvasena",
+      "type": "character",
+      "name": "Aśvasena",
+      "aliases": [
+        "Ashvasena"
+      ],
+      "epithets": [
+        "Takṣaka's surviving son"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "Takṣaka's son, who alone of his kin escapes the burning of Khāṇḍava: his mother swallows him and is slain by Arjuna, and the hatred lasts a lifetime.",
+      "sources": [
+        "MBh:Adi.229",
+        "MBh:Adi.230"
+      ],
+      "tags": [
+        "serpent"
+      ]
+    },
+    {
+      "id": "ulupi",
+      "type": "character",
+      "name": "Ulūpī",
+      "aliases": [
+        "Ulupi"
+      ],
+      "epithets": [
+        "Princess of the nāgas",
+        "Wife of Arjuna"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The nāga princess who draws Arjuna under the waters of the Gaṅgā and marries him; mother of Irāvān. Years later she restores him to life with a serpent gem after Babhruvāhana strikes him down.",
+      "sources": [
+        "MBh:Adi.216",
+        "MBh:Ashvamedhika.79",
+        "MBh:Ashvamedhika.80"
+      ],
+      "tags": [
+        "serpent",
+        "epic"
+      ]
+    },
+    {
+      "id": "aryaka",
+      "type": "character",
+      "name": "Āryaka",
+      "aliases": [
+        "Aryaka"
+      ],
+      "epithets": [
+        "The nāga elder"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The old nāga chief, kin of Kuntī's line, who recognises the poisoned boy Bhīma in the serpent world and has him drink the nectar that gives the strength of many elephants.",
+      "sources": [
+        "MBh:Adi.128",
+        "MBh:Udyoga.103"
+      ],
+      "tags": [
+        "serpent"
+      ]
+    },
+    {
+      "id": "sumukha",
+      "type": "character",
+      "name": "Sumukha",
+      "aliases": [
+        "Sumukha the naga"
+      ],
+      "epithets": [
+        "Grandson of Āryaka",
+        "Son-in-law of Mātali"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The handsome nāga chosen by Mātali for his daughter Guṇakeśī. Garuḍa had sworn to eat him, until Viṣṇu humbled Garuḍa's pride and laid Sumukha on his breast.",
+      "sources": [
+        "MBh:Udyoga.103",
+        "MBh:Udyoga.104",
+        "MBh:Udyoga.105"
+      ],
+      "tags": [
+        "serpent"
+      ]
+    },
+    {
+      "id": "dundubha",
+      "type": "figure",
+      "name": "Ḍuṇḍubha",
+      "aliases": [
+        "Dundubha",
+        "Sahasrapat"
+      ],
+      "epithets": [
+        "The harmless snake who was a sage"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A harmless snake whom Ruru is about to kill in his war on all serpents. He was the sage Sahasrapāt, cursed for frightening a friend with a toy snake, and he teaches Ruru that harmlessness is the highest law.",
+      "sources": [
+        "MBh:Adi.9",
+        "MBh:Adi.10",
+        "MBh:Adi.11"
+      ],
+      "tags": [
+        "serpent",
+        "rishi"
+      ]
+    },
+    {
+      "id": "shambara",
+      "type": "character",
+      "name": "Śambara",
+      "aliases": [
+        "Shambara",
+        "Kalasambara"
+      ],
+      "epithets": [
+        "Master of a hundred illusions"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The master of illusion who steals the newborn Pradyumna and throws him into the sea. A fish carries the child back to the demon's own kitchen, and the boy grows up to slay him.",
+      "sources": [
+        "BhP:10.55"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "balvala",
+      "type": "character",
+      "name": "Balvala",
+      "aliases": [
+        "Balvala",
+        "Valvala"
+      ],
+      "epithets": [
+        "The defiler of Naimiṣa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "Ilvala's son, who fouls the sacrifices of the Naimiṣa sages on every festival day. Balarāma draws him from the sky with his plough and ends him with his pestle.",
+      "sources": [
+        "BhP:10.78",
+        "BhP:10.79"
+      ],
+      "tags": [
+        "asura",
+        "krishna"
+      ]
+    },
+    {
+      "id": "maniman",
+      "type": "character",
+      "name": "Maṇimān",
+      "aliases": [
+        "Maniman"
+      ],
+      "epithets": [
+        "Friend of Kubera"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "Kubera's friend, who once spat upon the sage Agastya from the sky and so drew a curse. He falls to Bhīma on Mount Gandhamādana, and Kubera is freed of the curse they shared.",
+      "sources": [
+        "MBh:Vana.159",
+        "MBh:Vana.160"
+      ],
+      "tags": [
+        "rakshasa",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "ilvala",
+      "type": "character",
+      "name": "Ilvala",
+      "aliases": [
+        "Ilvala of Manimati"
+      ],
+      "epithets": [
+        "The demon who cooked his brother"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The asura who turns his brother Vātāpi into a ram, feeds him to brahmins, and calls him back through their bellies. He meets his match when the guest is Agastya.",
+      "sources": [
+        "MBh:Vana.96",
+        "MBh:Vana.99",
+        "Ram:Aranya.11"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "vatapi",
+      "type": "character",
+      "name": "Vātāpi",
+      "aliases": [
+        "Vatapi"
+      ],
+      "epithets": [
+        "The ram who never came back"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Ilvala's brother, eaten again and again as a ram and reborn each time through the body of the guest, until Agastya pats his belly and says that Vātāpi is digested.",
+      "sources": [
+        "MBh:Vana.96",
+        "MBh:Vana.99",
+        "Ram:Aranya.11"
+      ],
+      "tags": [
+        "asura",
+        "beast"
+      ]
+    },
+    {
+      "id": "sunda-upasunda",
+      "type": "character",
+      "name": "Sunda and Upasunda",
+      "aliases": [
+        "Sunda",
+        "Upasunda"
+      ],
+      "epithets": [
+        "The brothers who shared all things"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Two asura brothers so devoted that they win the boon of dying only by each other's hand. The gods make the nymph Tilottamā, and the two who shared one throne and one bed kill each other for her.",
+      "sources": [
+        "MBh:Adi.211",
+        "MBh:Adi.212",
+        "MBh:Adi.213",
+        "MBh:Adi.214"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "nivatakavachas",
+      "type": "character",
+      "name": "The Nivātakavacas",
+      "aliases": [
+        "Nivatakavachas"
+      ],
+      "epithets": [
+        "The clad in unbreakable mail",
+        "Dwellers beneath the sea"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "Thirty million Dānavas who live in a city under the ocean, safe from the gods by Brahmā's boon. Arjuna destroys them as the fee Indra asks for teaching him the heavenly weapons.",
+      "sources": [
+        "MBh:Vana.168",
+        "MBh:Vana.169",
+        "MBh:Vana.171",
+        "MBh:Vana.172"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "kalakeyas",
+      "type": "character",
+      "name": "The Kālakeyas",
+      "aliases": [
+        "Kalakeyas",
+        "Kaleyas"
+      ],
+      "epithets": [
+        "Demons who hid in the sea"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The host that served Vṛtra. After his death they hide in the ocean by day and slay sages by night, until Agastya drinks the sea dry and leaves them nowhere to hide.",
+      "sources": [
+        "MBh:Vana.101",
+        "MBh:Vana.102",
+        "MBh:Vana.104",
+        "MBh:Vana.105"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "dhundhu",
+      "type": "character",
+      "name": "Dhundhu",
+      "aliases": [
+        "Dhundhu asura"
+      ],
+      "epithets": [
+        "The fire beneath the sand"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Son of Madhu and Kaiṭabha, who lies buried under a desert of sand, and whose yearly breath shakes the earth with smoke and flame until King Kuvalāśva digs him out.",
+      "sources": [
+        "MBh:Vana.201",
+        "MBh:Vana.203"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "kuvalashva",
+      "type": "figure",
+      "name": "Kuvalāśva",
+      "aliases": [
+        "Kuvalashva",
+        "Dhundhumara"
+      ],
+      "epithets": [
+        "Dhundhumāra, the slayer of Dhundhu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A king of the solar line who, at the sage Uttaṅka's plea and filled with Viṣṇu's strength, digs through the sands with his sons and slays Dhundhu, winning the name Dhundhumāra.",
+      "sources": [
+        "MBh:Vana.201",
+        "MBh:Vana.203"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ]
+    },
+    {
+      "id": "puloma-rakshasa",
+      "type": "character",
+      "name": "Puloman",
+      "aliases": [
+        "Puloma rakshasa"
+      ],
+      "epithets": [
+        "The thief of Bhṛgu's wife"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The rākṣasa who carries off Bhṛgu's wife Pulomā, once promised to him. Her unborn son Cyavana drops from the womb blazing like the sun, and the demon falls to ash.",
+      "sources": [
+        "MBh:Adi.5",
+        "MBh:Adi.6"
+      ],
+      "tags": [
+        "rakshasa"
+      ]
+    },
+    {
+      "id": "mada",
+      "type": "character",
+      "name": "Mada",
+      "aliases": [
+        "Mada",
+        "demon of intoxication"
+      ],
+      "epithets": [
+        "Intoxication made flesh"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The vast, gaping monster whom Cyavana creates when Indra raises his thunderbolt against him. When Indra yields, the sage divides Mada among drink, women, dice and the hunt.",
+      "sources": [
+        "MBh:Vana.124",
+        "MBh:Vana.125"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "tripurasuras",
+      "type": "character",
+      "name": "The Lords of Tripura",
+      "aliases": [
+        "Tarakaksha",
+        "Kamalaksha",
+        "Vidyunmali"
+      ],
+      "epithets": [
+        "Three brothers of three flying cities"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Tārakākṣa, Kamalākṣa and Vidyunmālī, sons of Tāraka, who hold three cities of iron, silver and gold that can fall only to a single arrow when they stand in one line. Śiva looses that arrow.",
+      "sources": [
+        "MBh:Drona.202",
+        "SiP:Rudra.5.1"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "gajasura",
+      "type": "character",
+      "name": "Gajāsura",
+      "aliases": [
+        "Gajasura"
+      ],
+      "epithets": [
+        "The elephant demon"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "beings",
+      "description": "The elephant demon whom Śiva slays near Kāśī. At his dying wish Śiva wears his hide as a garment, and is called Kṛttivāsa, the one clothed in skin.",
+      "sources": [
+        "SiP:Rudra.5.57"
+      ],
+      "tags": [
+        "asura",
+        "elephant"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shankhachuda-asura",
+      "type": "character",
+      "name": "Śaṅkhacūḍa",
+      "aliases": [
+        "Shankhachuda"
+      ],
+      "epithets": [
+        "The husband of Tulasī"
+      ],
+      "tradition": [
+        "shaiva",
+        "shakta"
+      ],
+      "domain": "beings",
+      "description": "The Dānava king protected by a sacred armour and by his wife's faithfulness. Śiva can slay him only when both are taken from him; in truth he was Sudāmā, a companion of Kṛṣṇa, under Rādhā's curse.",
+      "sources": [
+        "DBP:9.18",
+        "DBP:9.22",
+        "DBP:9.23",
+        "SiP:Rudra.5.27"
+      ],
+      "tags": [
+        "asura",
+        "devotee"
+      ],
+      "verify": true
+    },
+    {
+      "id": "durgamasura",
+      "type": "character",
+      "name": "Durgamāsura",
+      "aliases": [
+        "Durgamasura",
+        "Durgama"
+      ],
+      "epithets": [
+        "The thief of the Vedas"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "beings",
+      "description": "The demon who wins the Vedas from Brahmā, so that rites cease and rain fails for a hundred years. The Goddess feeds the world from her own body as Śākambharī and slays him, and is named Durgā.",
+      "sources": [
+        "DBP:7.28"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "arunasura",
+      "type": "character",
+      "name": "Aruṇāsura",
+      "aliases": [
+        "Arunasura",
+        "Aruna daitya"
+      ],
+      "epithets": [
+        "The demon undone by bees"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "beings",
+      "description": "A daitya who can be killed by no weapon, no man or woman, nothing with two feet or four. The Goddess comes as Bhrāmarī and sends swarms of six-footed bees.",
+      "sources": [
+        "DBP:10.13"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "hayagriva-asura",
+      "type": "character",
+      "name": "Hayagrīva the Asura",
+      "aliases": [
+        "Hayagriva danava"
+      ],
+      "epithets": [
+        "The horse-headed thief"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "beings",
+      "description": "The horse-necked demon who steals the Vedas as they fall from sleepy Brahmā's mouth. In the Bhāgavata Viṣṇu slays him as the Fish; in the Devī Bhāgavata, as a god with a horse's head like his own.",
+      "sources": [
+        "BhP:8.24",
+        "DBP:1.5"
+      ],
+      "tags": [
+        "asura",
+        "horse"
+      ]
+    },
+    {
+      "id": "bhandasura",
+      "type": "character",
+      "name": "Bhaṇḍāsura",
+      "aliases": [
+        "Bhandasura"
+      ],
+      "epithets": [
+        "The demon born of Kāma's ashes"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "beings",
+      "description": "The demon shaped from the ashes of the burnt Kāma, who drains the world of its vigour. Lalitā rides against him with her army of Śaktis and burns him and his city with the weapon of Kāmeśvara.",
+      "sources": [
+        "BndP:Lalitopakhyana.12",
+        "BndP:Lalitopakhyana.29",
+        "LSN:65"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chanda-munda",
+      "type": "character",
+      "name": "Caṇḍa and Muṇḍa",
+      "aliases": [
+        "Chanda",
+        "Munda"
+      ],
+      "epithets": [
+        "Generals of Śumbha"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The two generals sent to drag the Goddess from her mountain. Kālī springs from her darkened brow, brings back their heads, and is named Cāmuṇḍā for it.",
+      "sources": [
+        "DM:7",
+        "MkP:87"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "dhumralochana",
+      "type": "character",
+      "name": "Dhūmralocana",
+      "aliases": [
+        "Dhumralochana"
+      ],
+      "epithets": [
+        "The smoke-eyed"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The smoke-eyed commander who threatens to bring the Goddess by the hair, and is burnt to ash by the single syllable hum.",
+      "sources": [
+        "DM:6",
+        "MkP:86"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "chikshura",
+      "type": "character",
+      "name": "Cikṣura",
+      "aliases": [
+        "Chikshura"
+      ],
+      "epithets": [
+        "Mahiṣa's great general"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The commander of Mahiṣa's army, who showers the Goddess with arrows like rain on Mount Meru until her spear breaks him and his own into a hundred pieces.",
+      "sources": [
+        "DM:2",
+        "DM:3",
+        "MkP:82",
+        "MkP:83"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "chamara",
+      "type": "character",
+      "name": "Cāmara",
+      "aliases": [
+        "Chamara"
+      ],
+      "epithets": [
+        "The general on the elephant"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "Mahiṣa's general who rides to war on an elephant. The Goddess's lion leaps upon its head, grapples with him to the ground and strikes off his head with one blow of the paw.",
+      "sources": [
+        "DM:3",
+        "MkP:83"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "devi-lion",
+      "type": "deity",
+      "name": "The Lion of Devī",
+      "aliases": [
+        "Devi's lion",
+        "Simha"
+      ],
+      "epithets": [
+        "The mount given by Himavān"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The lion whom Himavān gives to the Goddess when the gods arm her against Mahiṣa. He shakes his mane and moves through the demon host like fire through a forest.",
+      "sources": [
+        "DM:2",
+        "DM:3",
+        "MkP:82"
+      ],
+      "tags": [
+        "creature",
+        "beast"
+      ]
+    },
+    {
+      "id": "lavanasura",
+      "type": "character",
+      "name": "Lavaṇāsura",
+      "aliases": [
+        "Lavanasura",
+        "Lavana"
+      ],
+      "epithets": [
+        "The lord of Madhuvana"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "treta",
+      "description": "Heir to Śiva's own trident, invincible while he holds it. Śatrughna meets him when he returns from the hunt without it, slays him, and founds the city of Mathurā.",
+      "sources": [
+        "Ram:Uttara.61",
+        "Ram:Uttara.69"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jvara",
+      "type": "deity",
+      "name": "The Two Fevers",
+      "aliases": [
+        "Jvara",
+        "Shiva-jvara",
+        "Vishnu-jvara"
+      ],
+      "epithets": [
+        "Fever of Śiva and fever of Viṣṇu"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "In the battle for Bāṇa's city Śiva sends out a three-headed, three-footed Fever that burns the ten directions. Kṛṣṇa answers with a fever of cold, and the burning one begs his shelter.",
+      "sources": [
+        "BhP:10.63"
+      ],
+      "tags": [
+        "creature"
+      ]
+    },
+    {
+      "id": "kali-spirit",
+      "type": "deity",
+      "name": "Kali, Spirit of the Age",
+      "aliases": [
+        "Kali Purusha",
+        "the demon Kali"
+      ],
+      "epithets": [
+        "Spirit of the dark age",
+        "Lord of dice"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "kali",
+      "description": "The spirit of strife who enters Nala and ruins him at dice. In the Bhāgavata King Parīkṣit catches him beating the bull of Dharma and grants him only gambling, drink, lust, slaughter and gold to dwell in.",
+      "sources": [
+        "MBh:Vana.58",
+        "MBh:Vana.59",
+        "MBh:Vana.72",
+        "BhP:1.17"
+      ],
+      "tags": [
+        "asura"
+      ]
+    },
+    {
+      "id": "manibhadra",
+      "type": "deity",
+      "name": "Maṇibhadra",
+      "aliases": [
+        "Manibhadra"
+      ],
+      "epithets": [
+        "Chief of the yakṣas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "A chief of the yakṣas in Kubera's court, called on by travelling merchants to bring their caravans safely through the wild.",
+      "sources": [
+        "MBh:Vana.64",
+        "MBh:Shanti.271",
+        "MBh:Sabha.10"
+      ],
+      "tags": [
+        "yaksha"
+      ]
+    },
+    {
+      "id": "sthuna",
+      "type": "character",
+      "name": "Sthūṇa",
+      "aliases": [
+        "Sthuna",
+        "Sthunakarna"
+      ],
+      "epithets": [
+        "The yakṣa who lent his manhood"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The kind forest yakṣa who exchanges his sex with Śikhaṇḍī for a time. Kubera, angry at finding him so, decrees that the exchange will last until Śikhaṇḍī's death.",
+      "sources": [
+        "MBh:Udyoga.194",
+        "MBh:Udyoga.195"
+      ],
+      "tags": [
+        "yaksha",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "vishvavasu",
+      "type": "character",
+      "name": "Viśvāvasu",
+      "aliases": [
+        "Vishvavasu"
+      ],
+      "epithets": [
+        "The celestial gandharva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The gandharva who is asked in the wedding hymn to leave the bride to her husband. In the Mahābhārata he comes to the sage Yājñavalkya with twenty-five questions about the Self.",
+      "sources": [
+        "RV:10.85",
+        "RV:10.139",
+        "MBh:Shanti.319"
+      ],
+      "tags": [
+        "gandharva",
+        "vedic"
+      ]
+    },
+    {
+      "id": "chitrasena",
+      "type": "character",
+      "name": "Citrasena",
+      "aliases": [
+        "Chitrasena the gandharva"
+      ],
+      "epithets": [
+        "Teacher of song and dance"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The gandharva who teaches Arjuna music and dance in heaven, and who later takes Duryodhana captive in the forest, only to give him up at Arjuna's word.",
+      "sources": [
+        "MBh:Vana.44",
+        "MBh:Vana.45",
+        "MBh:Vana.239",
+        "MBh:Vana.243"
+      ],
+      "tags": [
+        "gandharva",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "varga",
+      "type": "character",
+      "name": "Vargā and Her Friends",
+      "aliases": [
+        "Varga",
+        "Saurabheyi",
+        "Samichi",
+        "Budbuda",
+        "Lata"
+      ],
+      "epithets": [
+        "Five apsarases turned crocodiles"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "Five apsarases cursed to be crocodiles in five holy pools of the south for tempting a hermit. Arjuna bathes where none dare to, is seized, drags the beast ashore, and each becomes a woman again.",
+      "sources": [
+        "MBh:Adi.218",
+        "MBh:Adi.219"
+      ],
+      "tags": [
+        "apsara",
+        "water",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "ghritachi",
+      "type": "character",
+      "name": "Ghṛtācī",
+      "aliases": [
+        "Ghritachi"
+      ],
+      "epithets": [
+        "The apsaras of the sages"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "description": "The apsaras whose passing beauty brings two great births without a mother's womb: Droṇa from Bharadvāja's vessel, and Śuka from Vyāsa's fire-sticks, when she flies by as a parrot.",
+      "sources": [
+        "MBh:Adi.131",
+        "MBh:Shanti.325"
+      ],
+      "tags": [
+        "apsara"
+      ]
+    },
+    {
+      "id": "adrika",
+      "type": "character",
+      "name": "Adrikā",
+      "aliases": [
+        "Adrika"
+      ],
+      "epithets": [
+        "The apsaras who was a fish"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "dvapara",
+      "description": "The apsaras turned into a fish of the Yamunā by a brahmin's curse, who bears Satyavatī and her brother and is then set free.",
+      "sources": [
+        "MBh:Adi.63"
+      ],
+      "tags": [
+        "apsara",
+        "water",
+        "mahabharata"
+      ]
+    },
+    {
+      "id": "pramlocha",
+      "type": "character",
+      "name": "Pramlocā",
+      "aliases": [
+        "Pramlocha"
+      ],
+      "epithets": [
+        "The nymph of a hundred years"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "The apsaras sent by Indra to break the sage Kaṇḍu's penance. A century passes with her, and it seems to him a single day.",
+      "sources": [
+        "ViP:1.15"
+      ],
+      "tags": [
+        "apsara"
+      ]
+    },
+    {
+      "id": "marisha",
+      "type": "character",
+      "name": "Māriṣā",
+      "aliases": [
+        "Marisha"
+      ],
+      "epithets": [
+        "Daughter of the trees"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "The maiden born of the apsaras Pramlocā's sweat caught on the leaves and reared by the trees and the Moon. Given to the ten Pracetases, she bears Dakṣa in his second birth.",
+      "sources": [
+        "ViP:1.15",
+        "BhP:4.30"
+      ],
+      "tags": [
+        "progenitor"
+      ]
+    },
+    {
+      "id": "hema",
+      "type": "character",
+      "name": "Hemā",
+      "aliases": [
+        "Hema"
+      ],
+      "epithets": [
+        "The apsaras of the golden cave"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "beings",
+      "yuga": "treta",
+      "description": "The apsaras beloved of Maya, for whom he built the golden cave where Hanumān and his companions wander lost, kept now by her friend Svayaṁprabhā.",
+      "sources": [
+        "Ram:Kish.51"
+      ],
+      "tags": [
+        "apsara",
+        "ramayana"
+      ]
+    },
+    {
+      "id": "vindhyavali",
+      "type": "character",
+      "name": "Vindhyāvalī",
+      "aliases": [
+        "Vindhyavali"
+      ],
+      "epithets": [
+        "Wife of Bali"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "beings",
+      "description": "Bali's queen, who brings water in a golden jar to wash the dwarf's feet, and who, when her husband is bound, bows and says that the worlds were the Lord's own plaything and never his to give.",
+      "sources": [
+        "BhP:8.20",
+        "BhP:8.22"
+      ],
+      "tags": [
+        "asura",
+        "devotee"
+      ]
+    }
+  ]
+}

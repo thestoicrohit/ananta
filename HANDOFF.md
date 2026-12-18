@@ -1,5 +1,31 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **Ten universes · 232 beings from the texts · a web of kinship (2026-12-18, verified live desktop + phone):**
+> - **Universes: 15 → 10.** The user had asked for one or two more, so five of the seven new ones were folded
+>   back. The two that stay: `ramayana` (The Rāmāyaṇa, sun Rāma) and `beings` (Beings & Creatures, sun Kaśyapa:
+>   asuras, nāgas, gandharvas, apsarases, the mothers of the animals, Vedic and fable creatures).
+>   `epic` is labelled "The Mahābhārata". Colours, names and suns: `DOMAIN_*` in `cosmos.js`; validator `DOMAINS`.
+>   **A universe missing from `ISLAND_ANGLE` is silently not placed** — add it there first.
+> - **232 new nodes** in `data/nodes/new-<universe>.json`, each with English, Hindi and chapter citations.
+>   Source lines: `tools/beings-src/a1–a4.txt` (`id|type|Name|aliases|epithets|universe|yuga|sources|tags|links|EN|HI`),
+>   with `fix.txt` and `links.txt`. Demons tied to one epic live in that epic's universe, not in `beings`.
+> - **Links: 2,341 in all** (new ids `n-…`), about 350 of them between topics that were already here; single-link topics were
+>   targeted first. New relations: `sibling_of`, `serves`, `companion_of`, `descendant_of`, and `linked_with` for
+>   shrines, texts and poets of one school (never call those companions). Family panel and Ask read siblings;
+>   Ask also answers "who serves…", "friends of…", "ancestors of…".
+> - **Citations were machine-checked**: each cited chapter was searched for the names (GRETIL Bhāgavata, Ṛgveda,
+>   Viṣṇu P., Mārkaṇḍeya P., Harivaṁśa; Ganguli Mahābhārata; valmikiramayan.net for six kāṇḍas). What could not be
+>   checked (Devī Bhāgavata, Śiva P., Lalitopākhyāna, Uttarakāṇḍa…) carries `verify: true`.
+> - **Layout:** a body now prefers its own parent or company (`child_of` / `part_of`) over the galaxy's sun, so
+>   families gather (Tāmrā's bird-daughters round Tāmrā). Bearings re-searched for ten.
+> - **Chronicle 346 → 434 moments**: `tools/lives-src/wave_beings.txt` (88), and the new beings were added to the
+>   `who` of older moments that already named them.
+> - Borrowed pictures: a person is no longer shown by a photograph of a place when a person will do.
+>   Sugrīva had been wearing a portrait labelled "Vali"; corrected.
+>   34 new pictures, each looked at by eye: **704 own, 317 borrowed and labelled, 0 without**.
+> - Single-link topics: 9 left, on purpose (no honest second link found).
+> - `sw.js` v23, What's New 2026-12-18e.
+
 > **The Sacred Year · Go anywhere · nakṣatra deities (2026-12-18, verified live desktop + phone):**
 > - **The Sacred Year** (`engine/js/year.js`, key **Y**, `#/year[/<festival-id>]`, toolbar 🪔): the coming
 >   year as a wheel — real amānta lunar months (adhika months detected and shown dashed), every new/full
