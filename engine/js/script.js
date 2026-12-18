@@ -9,7 +9,7 @@ const HI = {
   // toolbar
   "Surprise": "अचरज", "Stories": "कथाएँ", "Trace": "पथ", "Quiz": "प्रश्नोत्तरी", "Beheld": "दर्शन",
   "Saved": "सहेजे", "Narrate": "वाचन", "Ambience": "नाद", "Guide": "मार्गदर्शन",
-  "Chronicle": "इतिवृत्त", "Gallery": "चित्रशाला", "Sacred Year": "पर्व", "More": "और", "Path": "साधना", "Atlas": "मानचित्र",
+  "Chronicle": "इतिवृत्त", "Learn": "जानें", "Gallery": "चित्रशाला", "Sacred Year": "पर्व", "More": "और", "Path": "साधना", "Atlas": "मानचित्र",
   // the Sacred Year & Go anywhere
   "Today": "आज", "Sky": "आकाश", "✧ See in the sky": "✧ आकाश में देखें", "❁ See in the worlds": "❁ लोकों में देखें", "❁ Scroll through all the worlds ↓": "❁ सब लोकों से होकर जाएँ ↓", "Stars": "तारे", "⌂ Back to the universes": "⌂ ब्रह्मांडों पर लौटें", "Verse of the day": "आज का श्लोक", "Verse for this day": "इस दिन का श्लोक", "Guided journeys": "मार्गदर्शित यात्राएँ", "All journeys": "सभी यात्राएँ", "Journey complete": "यात्रा पूर्ण",
   "The Sacred Year": "पावन वर्ष", "📅 Add to my calendar": "📅 मेरे कैलेंडर में जोड़ें", "↗ Share this day": "↗ यह दिन साझा करें", "✧ Play the story": "✧ कथा देखें", "📍 Near me": "📍 मेरे पास", "✦ Your birth star": "✦ आपका जन्म-नक्षत्र", "✦ Read my sky": "✦ मेरा आकाश पढ़ें", "Your birth star": "आपका जन्म-नक्षत्र",

@@ -25,7 +25,9 @@ import { SacredYear, daysUntil, whenWords } from "./year.js";
 import { SkyView } from "./skyview.js";
 import { WorldsView } from "./worlds.js";
 import { HeavensView } from "./heavens.js";
-import { Travel } from "./travel.js";
+import { ABOUT, Travel } from "./travel.js";
+import { Kin } from "./kin.js";
+import { Learn } from "./learn.js";
 import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
@@ -68,6 +70,7 @@ async function boot() {
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
   startFocusManners();
   startPicFit(); // every framed picture shown whole
+  let learn = null; // the families of each universe, as a scroll
   let chronicle = null; // the scroll-told Chronicle of the cosmos
   let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
   let preview = null; // glance card (hover / long-press) — created once the engine exists
@@ -167,7 +170,7 @@ async function boot() {
     ownHash = target;
     // moving about inside one full view, or obeying an address just given, adds nothing to the Back button:
     // Back leaves the view in one press
-    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky|worlds|stars)$/.test(k) ? k : null; };
+    const view = (x) => { const k = /^#\/([a-z]+)/.exec(x)?.[1]; return /^(chronicle|life|age)$/.test(k) ? "chronicle" : /^(year|atlas|gallery|sky|worlds|stars|learn)$/.test(k) ? k : null; };
     if (applying || (view(target) && view(target) === view(location.hash))) history.replaceState(history.state, "", target);
     else location.hash = target;
   }
@@ -178,6 +181,9 @@ async function boot() {
     const p = parseHash(h);
     const chronHash = p && (p.kind === "chronicle" || p.kind === "life" || p.kind === "age" || (p.kind === "n" && p.val === "chronicle"));
     if (chronicle?.isOpen() && !chronHash) chronicle.close();
+    const learnHash = p && (p.kind === "learn" || (p.kind === "n" && p.val === "learn"));
+    if (learn?.isOpen() && !learnHash) learn.close();
+    if (learnHash && learn) { ui.close(); learn.open(...(p.kind === "learn" ? p.val.split("/") : [])); return; }
     const galHash = p && (p.kind === "gallery" || (p.kind === "n" && p.val === "gallery"));
     if (gallery?.isOpen() && !galHash) gallery.close();
     if (galHash && gallery?.ready) { ui.close(); gallery.open(p.kind === "gallery" ? p.val : null); return; }
@@ -409,7 +415,26 @@ async function boot() {
       if ((e.key === "k" || e.key === "K") && !document.body.classList.contains("gal-open") && !year?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) b.onclick();
     });
   }
-  const travel = new Travel(engine, graph, journey, { onMeet: (id) => { engine.cancelTour(); engine.locate(id); }, colors: DOMAIN_COLOR, voice,
+  // ---------- Learn: who is who, family by family; the same families colour the names on the map ----------
+  const kin = (engine.kin = new Kin(graph.all(), (n) => engine._domain(n)));
+  learn = new Learn(graph, engine, ui, { kin, voice, about: ABOUT, list: [...engine.islandCenter.keys()].sort((a, b) => Object.keys(ABOUT).indexOf(a) - Object.keys(ABOUT).indexOf(b)),
+    nameOf: (id) => { const n = graph.get(id); return !n ? id : engine.script === "deva" ? devaName(n) : n.name; },
+    onOpenBeing: (id) => engine.locate(id), setHash: (f) => setHash(f),
+    onClose: () => { if (/^#\/learn/.test(location.hash)) setHash(cardHash()); },
+  });
+  window.__learn = learn;
+  {
+    const lo = learn.open.bind(learn); learn.open = (...a) => { engine.cancelTour(); for (const v of [chronicle, atlas, gallery, year, skyview, worlds, heavens]) if (v?.isOpen?.()) v.close(); return lo(...a); };
+    for (const v of [chronicle, atlas, gallery, skyview, worlds, heavens]) { const o = v.open.bind(v); v.open = (...a) => { learn.close(); return o(...a); }; }
+    const b = document.createElement("button"); b.className = "tool tool-learn"; b.innerHTML = `<span class="tool-ico">❁</span><span class="tool-label">Learn</span>`;
+    b.dataset.tip = "Learn who is who — every universe, family by family, as one scroll (B)"; b.setAttribute("aria-label", "Learn who is who, family by family"); b.onclick = () => learn.open(engine.nearUniverse() || "saints");
+    utility.querySelector(".tg-play")?.prepend(b);
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || ""; if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "b" || e.key === "B") && !document.querySelector("body.gal-open, body.chron-open, .coach, .share-modal.open, .codex.open, .yr.open, .atlas.open")) b.onclick();
+    });
+  }
+  const travel = new Travel(engine, graph, journey, { onLearn: (...a) => learn.open(...a), kin, onMeet: (id) => { engine.cancelTour(); engine.locate(id); }, colors: DOMAIN_COLOR, voice,
     nameOf: (id) => { const n = graph.get(id); return !n ? id : engine.script === "deva" ? devaName(n) : n.name; },
     picture: (n, box) => { const own = () => { box.innerHTML = ui._emblem(n).innerHTML; }; if (!n.media?.image) return own(); const im = document.createElement("img"); im.alt = ""; im.onerror = own; setThumb(im, n.media.image); box.appendChild(im); } });
   { const show = ui.show.bind(ui); ui.show = (id) => { show(id); travel.pager(id, ui.$panel); }; }
@@ -529,6 +554,7 @@ async function boot() {
     ...(year?.ready ? [{ ico: "✦", label: "Your birth star", sub: "The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
     ...(atlas?.ready ? [{ ico: "📍", label: "Sacred places near me", sub: "The Atlas finds the holy places closest to you — your location stays on this device", run: () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); } }] : []),
     { ico: "⌂", label: "Home — the whole cosmos", sub: "Back out to every galaxy (Esc)", run: () => goHome() },
+    { ico: "❁", label: "Learn who is who", sub: "Every universe, family by family, as one scroll (B)", key: "B", run: () => learn.open(engine.nearUniverse() || "saints") },
     { ico: "➤", label: "All the universes", sub: "Choose any of the eleven and fly there (U)", key: "U", run: () => travel.openList() },
     { ico: "⌕", label: "Search", sub: "Find a being by name (/)", key: "/", run: () => ui.$search.focus() },
     { ico: "⌨", label: "Keyboard shortcuts", sub: "Every key at a glance (?)", key: "?", run: () => window.dispatchEvent(new KeyboardEvent("keydown", { key: "?" })) },
@@ -704,6 +730,7 @@ async function boot() {
       labelled(m);
       const was = graph.hindi; await graph.setHindi(m === "deva");
       if (was === graph.hindi) return;
+      learn.relang();
       if (document.querySelector("#panel.open") && ui.current) { const y = ui.$panel.scrollTop; ui.show(ui.current); ui.$panel.scrollTop = y; }
       if (year?.isOpen?.() && year.mode === "today") year._limbs();
     };
@@ -958,11 +985,12 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18l";
+  const WN_VER = "2026-12-18m";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["❁", "Learn who is who", "Every name on the map now wears the colour of its family. Scroll through a family one by one, the map flying along, then see what you remember.", () => learn.open("saints")],
       ["➤", "Easier to travel", "A small bar carries you from one universe to the next, or to someone you have not met. Signposts at the edge point to what is near. Zoom out of a being to step back.", () => travel.openList()],
       ["▶", "Show me around", "In any universe, sit back and be flown past its best-known beings, one by one. Every card now leads to the next.", () => travel.around(travel.dom || "brahma")],
       ["✶", "The Book of Stars", "The stars behind the map are now the real ones: all 88 constellations, every star the eye can see, comets where they stand today, and the next meteor shower. The sky stays dim; shooting stars and breaking fireballs light it up.", () => heavens.open()],

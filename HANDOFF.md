@@ -1,5 +1,14 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **2026-12-18 · Families, their colours, and Learn**
+> - `kin.js`: every being has one family in its universe (78 in all) and each family one colour. The saints take their rings and petals, the ages and worlds their
+>   figure's own colours; elsewhere a family is picked by tags, type or id (first rule that fits). `engine.kin.color(id)` colours the names and halos on the map.
+>   A new being falls into a family by its tags; check it lands well. Star cores still show the kind (see the Key).
+> - **Learn** (`learn.js`, key **B**, `#/learn/<universe>/<family>/<being>`): extends Chronicle, so it shares its column, keys, film and narration (`_watch`, `_said`, `_pause`).
+>   Read beings are kept in `ananta.learn` (stayed 1.5 s). Up to three questions close a family; a name in a clue is blanked. Doors: rail, travel bar, foot of every card, Ctrl K.
+> - `names-hi.json`: 183 more usual Hindi spellings (कबीर, not कबीर्). Add one for any name ending in a bare consonant.
+> - `sw.js` v32, What's New 2026-12-18m. Not tried on a real phone.
+>
 > **Getting about (2026-12-18, viewed on desktop + emulated phone, English + Hindi):**
 > - **`engine/js/travel.js`**: the travel bar (before, where you are, after, "Meet someone new"), signposts at the screen's edge toward universes out of view,
 >   and the list of all eleven with how many you have met. Keys **[ ]** and **U**. The bar replaces the old "Back to the universes" pill.

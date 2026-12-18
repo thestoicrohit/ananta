@@ -224,7 +224,11 @@ export class Chronicle {
     document.body.appendChild(root);
     Object.assign(this, { root, col, scroller, rail, fill, playBtn: play });
 
-    // ---------- observers ----------
+    this._watch();
+  }
+  // what is in view, how far the reader has come, and a hand that stops the film
+  _watch() {
+    const scroller = this.scroller;
     this._reveal = new IntersectionObserver((ents) => {
       for (const en of ents) if (en.isIntersecting) en.target.classList.add("in");
     }, { root: scroller, threshold: 0.18 });
@@ -396,6 +400,8 @@ export class Chronicle {
   }
 
   // ---------- the film ----------
+  _said(s) { return s?.kind === "ev" ? `${s.ev.title}. ${s.ev.summary || ""}` : s?.kind === "era" ? `${s.era.name}. ${s.era.blurb || ""}` : null; }
+  _pause(s) { return s?.kind === "intro" ? 1800 : s?.kind === "era" ? 4200 : 7000; }
   play() {
     if (!this.isOpen()) this.open();
     this.playing = true;
@@ -405,9 +411,9 @@ export class Chronicle {
     const step = async () => {
       if (tok !== this._tok || !this.playing) return;
       const s = this.sections[this.active];
-      const text = s?.kind === "ev" ? `${s.ev.title}. ${s.ev.summary || ""}` : s?.kind === "era" ? `${s.era.name}. ${s.era.blurb || ""}` : null;
+      const text = this._said(s);
       if (text && this.voice?.enabled) await this.voice.speak(text);
-      else await new Promise((r) => setTimeout(r, s?.kind === "intro" ? 1800 : s?.kind === "era" ? 4200 : 7000));
+      else await new Promise((r) => setTimeout(r, this._pause(s)));
       if (tok !== this._tok || !this.playing) return;
       if (this.active >= this.sections.length - 1) { this.stop(); return; }
       this._auto = true; this.next(); setTimeout(() => { this._auto = false; }, 900);

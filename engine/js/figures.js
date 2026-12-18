@@ -10,7 +10,7 @@ const TAU = Math.PI * 2, TOP = -Math.PI / 2;
 const K = 1.7; // the Worlds stand apart with the sky to themselves, so they are drawn large
 export const TOWER_VIEW = { left: 330 * K, right: 205 * K, half: (8 * 86 + 50) * K }; // what the Lokas view must hold, names aside
 const STEP = 86;             // height between one world and the next
-const TOWER = ["satyaloka", "tapa-loka", "jana-loka", "mahar-loka", "svarga", "bhuvar-loka", "bhu-loka",
+export const TOWER = ["satyaloka", "tapa-loka", "jana-loka", "mahar-loka", "svarga", "bhuvar-loka", "bhu-loka",
   "atala", "vitala", "sutala", "talatala", "mahatala", "rasatala", "patala", "naraka", "ananta-shesha", "maha-vishnu"];
 const MID = (TOWER.length - 1) / 2; // the world that sits at the middle of the egg
 // those who stand beside a world: [whose level, how far to the side]
@@ -41,13 +41,13 @@ const STARS = ["ashvini", "bharani", "krittika", "rohini", "mrigashira", "ardra"
   "uttara-ashadha", "shravana", "dhanishtha", "shatabhisha", "purva-bhadrapada", "uttara-bhadrapada", "revati"];
 const R_GRAHA = 830, R_STAR = 965, EGG = 1030;
 
-const AGES = [ // share of the great age, and the colour the Lord wears in it (BhP 11.5)
+export const AGES = [ // share of the great age, and the colour the Lord wears in it (BhP 11.5)
   { id: "satya-yuga", part: 4, color: "#f3ead2" }, { id: "treta-yuga", part: 3, color: "#e0735a" },
   { id: "dvapara-yuga", part: 2, color: "#6fa3c9" }, { id: "kali-yuga", part: 1, color: "#7d6aa8" },
 ];
-const MANUS = ["svayambhuva-manu", "svarochisha-manu", "uttama-manu", "tamasa-manu", "raivata-manu", "chakshusha-manu", "vaivasvata-manu",
+export const MANUS = ["svayambhuva-manu", "svarochisha-manu", "uttama-manu", "tamasa-manu", "raivata-manu", "chakshusha-manu", "vaivasvata-manu",
   "savarni-manu", "daksha-savarni-manu", "brahma-savarni-manu", "dharma-savarni-manu", "rudra-savarni-manu", "deva-savarni-manu", "indra-savarni-manu"];
-const MEASURES = ["paramanu", "truti", "nimesha", "muhurta", "ahoratra", "paksha", "masa", "ritu", "ayana", "samvatsara", "divya-varsha",
+export const MEASURES = ["paramanu", "truti", "nimesha", "muhurta", "ahoratra", "paksha", "masa", "ritu", "ayana", "samvatsara", "divya-varsha",
   "yuga-sandhya", "mahayuga", "manvantara", "brahma-day", "brahma-night", "parardha",
   "nitya-pralaya", "naimittika-pralaya", "prakritika-pralaya", "atyantika-pralaya"];
 const R_AGE = 235, AGE_W = 58, R_MANU = 455, R_MEASURE = 680, RIM = 770;
@@ -55,7 +55,7 @@ const WHEEL = TAU / (40 * 60 * 1000), STAR_TURN = TAU / (30 * 60 * 1000); // one
 
 // ---- the assembly of saints: Vyāsa at the heart; round him the seers of the Veda, then those whom the texts place in the
 // first three ages, ring by ring; and the saints of our own age as a lotus of eight petals, each petal one family of teaching ----
-const RINGS = [
+export const RINGS = [
   { R: 225, color: "#f3ead2", en: "Seers of the Veda", hi: "वेद के ऋषि", ids: `gritsamada vamadeva kanva ghosha apala yajnavalkya maitreyi gargi uddalaka shvetaketu
     nachiketa nachiketa-yama satyakama raikva shandilya mahidasa patanjali kanada` },
   { R: 352, color: "#f0d58c", en: "Satya Yuga", hi: "सत्य युग", ids: `kumaras sanatkumara narada daksha marichi angiras pulastya pulaha kratu bhrigu atri anasuya
@@ -65,7 +65,7 @@ const RINGS = [
   { R: 596, color: "#6fa3c9", en: "Dvāpara Yuga", hi: "द्वापर युग", ids: `parashara maitreya shukadeva jaimini paila vaishampayana sumantu lomaharshana ugrashravas shaunaka naimisharanya
     garga sandipani sudama dhaumya upamanyu uttanka lomasha devala mandavya shamika vidura-jaratkaru ruru pramadvara dharmavyadha` },
 ];
-const PETALS = [
+export const PETALS = [
   { color: "#5fa8dc", en: "Āḻvārs & Śrīvaiṣṇavas", hi: "आळ्वार और श्रीवैष्णव", ids: `poygai-alvar bhutattalvar peyalvar tirumazhisai nammalvar madhurakavi periyalvar andal kulasekhara
     tondaradippodi tiruppan tirumangai-alvar nathamuni yamunacharya ramanuja pillai-lokacharya vedanta-desika manavala-mamuni` },
   { color: "#e58a5a", en: "Singers & Dāsas of the South", hi: "दक्षिण के गायक और दास", ids: `madhva jayatirtha vyasatirtha purandara-dasa kanaka-dasa vadiraja raghavendra vijaya-dasa
@@ -143,7 +143,7 @@ for (const f of Object.values(FIGURES)) for (const [id, b] of f.at) if (NOTES[id
 const rgba = (hex, a) => `rgba(${parseInt(hex.slice(1, 3), 16)},${parseInt(hex.slice(3, 5), 16)},${parseInt(hex.slice(5, 7), 16)},${a})`;
 const mix = (p, q, k) => "#" + [1, 3, 5].map((i) => Math.round(parseInt(p.slice(i, i + 2), 16) * (1 - k) + parseInt(q.slice(i, i + 2), 16) * k).toString(16).padStart(2, "0")).join("");
 // gold-white at the top, the green of the earth in the middle, deep violet below
-const worldColor = (i) => (i <= 6 ? mix("#ffe9b0", "#8fcf9a", i / 6) : mix("#8fcf9a", "#6a4fa3", Math.min(1, (i - 6) / 8)));
+export const worldColor = (i) => (i <= 6 ? mix("#ffe9b0", "#8fcf9a", i / 6) : mix("#8fcf9a", "#6a4fa3", Math.min(1, (i - 6) / 8)));
 
 export function drawCosmos(ctx, c, t, scale, fade) {
   const px = 1 / scale / K;

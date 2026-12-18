@@ -2,7 +2,7 @@
 // to someone there you have not met, or out to the list of all eleven. Signposts at the edge of the sky name the
 // universes that lie just out of view. Keys: [ and ] step from one to the next, U opens the list.
 const ORDER = ["brahma", "vishnu", "shiva", "devi", "ramayana", "epic", "saints", "beings", "time", "library", "cosmos"];
-const ABOUT = {
+export const ABOUT = {
   brahma: ["The Trimūrti, Indra and the devas who keep the world", "त्रिमूर्ति, इंद्र और संसार को चलाने वाले देव"],
   vishnu: ["Viṣṇu, his avatāras and those who love him", "विष्णु, उनके अवतार और भक्त"],
   shiva: ["Śiva, his household and his fierce forms", "शिव, उनका परिवार और उग्र रूप"],
@@ -19,15 +19,15 @@ const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
 export class Travel {
-  constructor(engine, graph, journey, { onMeet, colors, nameOf, picture, voice }) {
-    Object.assign(this, { engine, graph, journey, onMeet, colors, nameOf, picture, voice }); this.key = ""; this.posts = new Map();
+  constructor(engine, graph, journey, { onMeet, onLearn, kin, colors, nameOf, picture, voice }) {
+    Object.assign(this, { engine, graph, journey, onMeet, onLearn, kin, colors, nameOf, picture, voice }); this.key = ""; this.posts = new Map();
     this.list = ORDER.filter((d) => engine.islandCenter?.has(d)); this.folk = new Map(this.list.map((d) => [d, []]));
     for (const n of graph.nodes.values()) this.folk.get(engine._domain(n))?.push(n.id);
     this.walk = new Map(this.list.map((d) => [d, this._order(d)])); this.last = (journey.state.history || []).find((id) => graph.get(id));
     const bar = (this.bar = h("nav", "travel")); bar.setAttribute("aria-label", "Travel between the universes");
     const step = (d, ch) => { const b = h("button", "tv-step", ch); b.onclick = () => this.step(d); return b; };
-    this.prev = step(-1, "‹"); this.next = step(1, "›"); this.name = h("button", "tv-name"); this.name.onclick = () => this.act(); this.meet = h("button", "tv-new"); this.meet.onclick = () => (this.last && this.state === "far" ? this.onMeet(this.last) : this.someone()); this.show = h("button", "tv-show"); this.show.onclick = () => this.around(this.dom);
-    bar.append(this.prev, this.name, this.next, this.show, this.meet); this.talk = h("section", "tv-tour"); this.talk.setAttribute("aria-live", "polite"); this.edge = h("div", "tv-edge"); document.body.append(this.edge, bar, this.talk);
+    this.prev = step(-1, "‹"); this.next = step(1, "›"); this.name = h("button", "tv-name"); this.name.onclick = () => this.act(); this.meet = h("button", "tv-new"); this.meet.onclick = () => (this.last && this.state === "far" ? this.onMeet(this.last) : this.someone()); this.show = h("button", "tv-show"); this.show.onclick = () => this.around(this.dom); this.study = h("button", "tv-show tv-learn"); this.study.onclick = () => this.onLearn(this.dom);
+    bar.append(this.prev, this.name, this.next, this.show, this.study, this.meet); this.talk = h("section", "tv-tour"); this.talk.setAttribute("aria-live", "polite"); this.edge = h("div", "tv-edge"); document.body.append(this.edge, bar, this.talk);
     setInterval(() => this.tick(), 160); this.draw = this.draw.bind(this);
     window.addEventListener("keydown", (e) => {
       if (this.sheet && e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); this.closeList(); return; }
@@ -56,6 +56,8 @@ export class Travel {
   pager(id, panel) {
     this.card = id; this.last = null; this.endTour(); panel.querySelector(".tv-pager")?.remove(); const n = this.graph.get(id), w = n && this.walk.get(this.engine._domain(n)); if (!w || w.length < 2) return; const i = w.indexOf(id), foot = h("nav", "tv-pager"); foot.setAttribute("aria-label", this.t("Others in this universe", "इस ब्रह्मांड के अन्य"));
     for (const d of [-1, 1]) { const o = w[(i + d + w.length) % w.length], b = h("button"), nm = this.nameOf(o); b.append(h("i", null, d < 0 ? "‹" : "›"), h("span", null, nm)); b.setAttribute("aria-label", d < 0 ? this.t(`Before: ${nm}`, `पिछला: ${nm}`) : this.t(`Next: ${nm}`, `अगला: ${nm}`)); b.onclick = () => this.turn(d); foot.append(b); }
+    const f = this.kin?.of.get(id); panel.querySelector(".tv-fam")?.remove();
+    if (f) { const b = h("button", "tv-fam"); b.style.setProperty("--c", this.kin.color(id)); b.append(h("i"), h("b", null, this.t(f.en, f.hi)), h("span", null, this.t(`Read all ${f.ids.length} →`, `सभी ${f.ids.length} पढ़ें →`))); b.onclick = () => this.onLearn(f.dom, f.key, id); panel.append(b); }
     panel.append(foot);
   }
   turn(d) { const id = this.card, n = this.graph.get(id), w = n && this.walk.get(this.engine._domain(n)); if (!w) return; const o = w[(w.indexOf(id) + d + w.length) % w.length]; this.engine.cancelTour(); if (this.engine.root) this.engine.focus(o); else this.onMeet(o); }
@@ -75,7 +77,7 @@ export class Travel {
       const a = h("div", "tv-acts"); a.append(btn("go", T(`Show me ${e._uni(next)}`, `${e._uni(next)} दिखाएँ`), null, () => this.around(next)), btn("", T("Look around myself", "मैं स्वयं देखूँगा"), null, () => this.endTour())); s.append(a); k.append(s, x); k.classList.add("on"); e.endVisit(); e._flyToGalaxy(t.d, true); return;
     }
     const id = t.ids[i], o = this.graph.get(id), pic = h("div", "tv-pic"); this.picture(o, pic); let line = (this.graph.about(o) || "").split(/(?<=[.;।])\s/)[0]; if (line.length > 190) line = line.slice(0, 187).replace(/\s\S*$/, "") + "…";
-    const s = h("div", "tv-say"), a = h("div", "tv-acts"), dots = h("div", "tv-dots"); t.ids.forEach((_, j) => dots.append(h("i", j === i ? "on" : j < i ? "past" : ""))); s.append(h("h3", null, this.nameOf(id)), h("p", null, line));
+    const s = h("div", "tv-say"), a = h("div", "tv-acts"), dots = h("div", "tv-dots"); t.ids.forEach((_, j) => dots.append(h("i", j === i ? "on" : j < i ? "past" : ""))); { const t3 = h("h3", null, this.nameOf(id)), c3 = this.kin?.color(id); if (c3) t3.style.color = c3; s.append(t3, h("p", null, line)); }
     t.btn = btn("tv-play", "", "", () => this.hold()); a.append(btn("tv-n", "‹", T("Back one", "पिछला"), () => this.stop(i - 1, true)), t.btn, btn("tv-n", "›", T("Next", "अगला"), () => this.stop(i + 1, true)), btn("go", T("Open", "खोलें"), null, () => { this.endTour(); this.onMeet(id); }), dots); s.append(a); k.append(pic, s, x); k.classList.add("on");
     k.querySelector(".tv-n").disabled = !i; e.visit(id); this._said = `${this.nameOf(id)}. ${line}`; t.ms = clamp(4200 + line.length * 42, 6000, 12000); this._run();
   }
@@ -100,7 +102,7 @@ export class Travel {
       else if (state === "in") put(T(`Back to ${e._uni(dom)}`, `${e._uni(dom)} पर लौटें`)); else put(e._uni(dom), T(`${this.met(dom)} of ${this.folk.get(dom).length} met`, `${this.folk.get(dom).length} में से ${this.met(dom)} से मिले`));
       this.name.setAttribute("aria-label", this.name.textContent + (state === "at" ? T(". Open the list of universes", "। सूची खोलें") : "")); this.name.dataset.tip = state === "at" || state === "far" ? T("All the universes (U)", "सभी ब्रह्मांड (U)") : "";
       this.prev.setAttribute("aria-label", T("The universe before", "पिछला ब्रह्मांड")); this.next.setAttribute("aria-label", T("The next universe", "अगला ब्रह्मांड")); this.prev.dataset.tip = "["; this.next.dataset.tip = "]";
-      const go = state === "far" && this.last && this.nameOf(this.last); this.meet.textContent = go ? T(`↩ Back to ${go}`, `↩ ${go} पर लौटें`) : T("✧ Meet someone new", "✧ किसी नए से मिलें"); this.show.textContent = T("▶ Show me around", "▶ मुझे घुमाएँ"); this.show.hidden = state !== "at"; this.meet.hidden = state === "lost" || (dom && this.met(dom) === this.folk.get(dom).length);
+      const go = state === "far" && this.last && this.nameOf(this.last); this.meet.textContent = go ? T(`↩ Back to ${go}`, `↩ ${go} पर लौटें`) : T("✧ Meet someone new", "✧ किसी नए से मिलें"); this.show.textContent = T("▶ Show me around", "▶ मुझे घुमाएँ"); this.show.hidden = this.study.hidden = state !== "at"; this.study.textContent = T("❁ Learn", "❁ जानें"); this.study.setAttribute("aria-label", T("Learn who is who here, family by family", "यहाँ कौन कौन है, परिवार के अनुसार जानें")); this.meet.hidden = state === "lost" || (dom && this.met(dom) === this.folk.get(dom).length);
     }
     const posts = on && !this.tour && !e.root && !(e.isPanelOpen && e.isPanelOpen()) && state !== "lost" && e.cam.scale > (e._homeScale || 0.05) * 1.7;
     if (posts !== this.posting) { this.posting = posts; this.edge.classList.toggle("on", posts); if (posts) requestAnimationFrame(this.draw); }

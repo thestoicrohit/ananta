@@ -192,6 +192,7 @@ export class ViewEngine {
   }
 
   // public: which universe a node belongs to, and that universe's signature colour
+  colorOfUniverse(d) { return DOMAIN_COLOR[d] || "#e8c07d"; }
   domainOf(id) { const n = this.graph.get(id); return n ? this._domain(n) : "cosmos"; }
   domainColor(id) { const n = this.graph.get(id); return (n && DOMAIN_COLOR[this._domain(n)]) || "#e8c07d"; }
   // which universe a node belongs to — for the trail's "Cosmos › <Universe> › …" step
@@ -1592,10 +1593,10 @@ export class ViewEngine {
       this._labelBoxes.push({ id: L.n.id, l: box.l, r: box.r, t: box.t, b: box.b });
       const shown = this.reducedMotion || L.force ? 1 : Math.min(1, (names.get(L.n.id) || 0) + 0.07); // names arrive softly
       names.set(L.n.id, shown); seenNow.add(L.n.id);
-      ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.35 + L.a * 0.65);
+      ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.48 + L.a * 0.52);
       ctx.strokeStyle = "rgba(6,8,14,0.85)"; ctx.lineWidth = 3;
       ctx.strokeText(name, sx + beside, top);
-      ctx.fillStyle = L.sel ? "#fff4d6" : (big ? "#f1e6cc" : "#dfe8ea");
+      ctx.fillStyle = (!L.sel && this.kin?.color(L.n.id)) || (L.sel ? "#fff4d6" : big ? "#f1e6cc" : "#dfe8ea"); // in the colour of its family
       if (f?.here) ctx.fillStyle = "#ffd98a";
       ctx.fillText(name, sx + beside, top);
       if (note) {
@@ -1622,7 +1623,7 @@ export class ViewEngine {
     ctx.globalAlpha = alpha;
     // its light: pre-painted, so hundreds cost little. The great ones have rays and breathe slowly.
     const m = this.mandala.get(n.id), great = !this.lens && (isCore || (m && (m.isRoot || m.rl <= 1)) || n.id === this.root);
-    const dc = DOMAIN_COLOR[this._domain(n)] || col; // the node's universe hue
+    const dc = this.kin?.color(n.id) || DOMAIN_COLOR[this._domain(n)] || col; // its family's colour, or the node's universe hue
     const breathe = great && !this.reducedMotion ? 1 + 0.06 * Math.sin(performance.now() / 1900 + (m?.seed || 0) * TAU) : 1;
     const glowR = r * (this.lens ? 2.6 : STAR_REACH) * (isCore ? 1.5 : great ? 1.25 : 1) * breathe;
     ctx.drawImage(starSprite(isCore ? "#ffe2a0" : col, isCore ? "#e8b765" : dc, great), p.x - glowR, p.y - glowR, glowR * 2, glowR * 2);
@@ -1670,7 +1671,7 @@ export class ViewEngine {
       ctx.beginPath(); ctx.arc(p.x, p.y, r + 7 / this.cam.scale, 0, TAU); ctx.stroke();
     }
     if (label) {
-      ctx.fillStyle = "#edf2f3";
+      ctx.fillStyle = this.kin?.color(n.id) || "#edf2f3";
       const fs = clamp(13 / this.cam.scale, 9 / this.cam.scale, r * 1.6);
       ctx.font = `${selected ? 600 : 400} ${fs}px Georgia, serif`;
       ctx.textAlign = "center"; ctx.textBaseline = "top";
