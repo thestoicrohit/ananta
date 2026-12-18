@@ -31,9 +31,11 @@ const EKADASHI = ["Kāmadā", "Varūthinī", "Mohinī", "Aparā", "Nirjalā", "Y
 const OBS_KINDS = [["ekadashi", "🌿 Ekādaśīs"], ["purnima", "🌕 Full moons"], ["amavasya", "🌑 New moons"]];
 export const RASHI = ["Meṣa", "Vṛṣabha", "Mithuna", "Karka", "Siṁha", "Kanyā", "Tulā", "Vṛścika", "Dhanu", "Makara", "Kumbha", "Mīna"];
 const OBS_ICON = { ekadashi: "🌿", purnima: "🌕", amavasya: "🌑" };
-function observances(festivals, MONTHS) {
+export function observances(festivals, MONTHS) {
   const taken = new Set(festivals.filter((f) => f.solar == null).map((f) => `${f.month}-${f.tithi}`));
-  const out = [];
+  const out = [["Padminī", 11], ["Paramā", 26]].map(([n, t]) => ({ id: `ekadashi-adhika-${t}`, kind: "ekadashi", name: `${n} Ekādaśī`,
+    aka: n === "Padminī" ? ["Padmini Ekadashi"] : ["Parama Ekadashi"], month: null, tithi: t, adhika: "only", nodes: ["vishnu"],
+    why: `The ${t === 11 ? "bright" : "dark"} Ekādaśī of an adhika month — it comes only in the years that carry an extra month.` }));
   for (let m = 0; m < 12; m++) {
     for (const [t, k] of [[11, 0], [26, 1]]) {
       if (taken.has(`${m}-${t}`)) continue;

@@ -169,7 +169,10 @@ try {
       if (!(Number.isInteger(f.month) && f.month >= 0 && f.month <= 11)) err(`${where}: month must be 0–11`);
       if (!(Number.isInteger(f.tithi) && f.tithi >= 1 && f.tithi <= 30)) err(`${where}: tithi must be 1–30`);
     }
-    if (f.at && !["sunrise", "midday", "afternoon", "dusk", "midnight"].includes(f.at)) err(`${where}: unknown observance time "${f.at}"`);
+    if (f.at && !["sunrise", "forenoon", "midday", "afternoon", "dusk", "evening", "midnight"].includes(f.at)) err(`${where}: unknown observance time "${f.at}"`);
+    if (f.adhika != null && f.adhika !== true && f.adhika !== "only") err(`${where}: adhika must be true or "only"`);
+    if (f.star && !nodes.has(f.star)) err(`${where}: star "${f.star}" does not exist`);
+    if (f.dayAfter && !fy.festivals.some((g) => g.id === f.dayAfter)) err(`${where}: dayAfter "${f.dayAfter}" does not exist`);
     if (!Array.isArray(f.nodes) || !f.nodes.length) err(`${where}: needs at least one node`);
     for (const id of f.nodes || []) if (!nodes.has(id)) err(`${where}: node "${id}" does not exist`);
     if (f.places != null) {

@@ -812,3 +812,13 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
   data, not instructions.
 
 > - (2026-12-18 late) Place cards show festivals kept there; Ask 'festivals in Kashi/at Puri' lists them; Ask index now also indexes both halves of names like 'Kāśī (Vārāṇasī)'. NEXT: verify on live after push; optional ideas — more festival places, nakṣatra Ask polish.
+
+> - **Calendar corrected against published dates (2026-12-18, morning).** The earlier festival dates had only been compared
+>   from memory; against Drik Panchang (New Delhi) a number were a day or more off (Holikā/Holī, Gaṅgā Dussehrā in an
+>   adhika year, Akṣaya Tṛtīyā, Janmāṣṭamī 2027, Mahālayā …). `sky.js`: 25-term Moon (new moons within ~2 min), real
+>   sunrise/sunset, and per-festival custom fields in festivals.json: `at` (+ forenoon, evening), `last`, `adhika`, `bhadra`,
+>   `star`, `dayAfter` — explained above `sacredYear()`. Ekādaśī two-sunrise / no-Dvādaśī rules; Padminī + Paramā in adhika months.
+>   **`node tools/calendar-test.mjs`** (~3 s): 302 of 303 published dates 2025–2028. Known difference: Śītalā Aṣṭamī 2028.
+>   Not checked against any source: the ~18 festivals that page does not list (Matsya, Kūrma, Varāha, Kalki, Vāmana,
+>   Gaṇeśa Jayantī, Lalitā, Annapūrṇā, Balarāma as Hal Ṣaṣṭhī …). Run this test after ANY change to sky.js or festivals.json.
+>   Year computes in ~65 ms (was ~670 before the month lookup was reused). sw v16.

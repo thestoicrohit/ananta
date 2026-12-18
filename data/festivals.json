@@ -66,6 +66,7 @@
     {
       "id": "akshaya-tritiya",
       "name": "Akṣaya Tṛtīyā · Paraśurāma Jayantī",
+      "at": "forenoon",
       "month": 1,
       "tithi": 3,
       "nodes": [
@@ -82,6 +83,7 @@
       "id": "narasimha-jayanti",
       "name": "Narasiṁha Jayantī",
       "at": "dusk",
+      "last": true,
       "month": 1,
       "tithi": 14,
       "nodes": [
@@ -111,6 +113,7 @@
       "name": "Gaṅgā Dussehrā",
       "month": 2,
       "tithi": 10,
+      "adhika": true,
       "nodes": [
         "ganga",
         "bhagiratha",
@@ -125,6 +128,7 @@
     {
       "id": "vata-purnima",
       "name": "Vaṭa Pūrṇimā",
+      "at": "afternoon",
       "month": 2,
       "tithi": 15,
       "nodes": [
@@ -197,6 +201,7 @@
       "at": "midnight",
       "month": 4,
       "tithi": 23,
+      "star": "rohini",
       "nodes": [
         "krishna",
         "devaki",
@@ -369,6 +374,7 @@
     {
       "id": "navaratri-9",
       "name": "Mahā Navamī · Siddhidātrī",
+      "at": "midday",
       "month": 6,
       "tithi": 9,
       "nodes": [
@@ -401,6 +407,7 @@
     {
       "id": "sharad-purnima",
       "name": "Śarad Pūrṇimā",
+      "at": "midnight",
       "month": 6,
       "tithi": 15,
       "nodes": [
@@ -576,6 +583,7 @@
     {
       "id": "datta-jayanti",
       "name": "Datta Jayantī",
+      "at": "dusk",
       "month": 8,
       "tithi": 15,
       "nodes": [
@@ -608,6 +616,7 @@
     {
       "id": "vasant-panchami",
       "name": "Vasanta Pañcamī",
+      "at": "midday",
       "month": 10,
       "tithi": 5,
       "nodes": [
@@ -632,6 +641,7 @@
     {
       "id": "bhishma-ashtami",
       "name": "Bhīṣma Aṣṭamī",
+      "at": "midday",
       "month": 10,
       "tithi": 8,
       "nodes": [
@@ -668,6 +678,7 @@
       "at": "dusk",
       "month": 11,
       "tithi": 15,
+      "bhadra": true,
       "nodes": [
         "holika-dahana",
         "prahlada",
@@ -684,6 +695,7 @@
       "name": "Holī",
       "month": 11,
       "tithi": 16,
+      "dayAfter": "holika-dahan",
       "nodes": [
         "krishna",
         "radha",
@@ -730,6 +742,7 @@
     {
       "id": "ganga-saptami",
       "name": "Gaṅgā Saptamī",
+      "at": "midday",
       "month": 1,
       "tithi": 7,
       "nodes": [
@@ -747,6 +760,7 @@
     {
       "id": "sita-navami",
       "name": "Sītā Navamī",
+      "at": "midday",
       "month": 1,
       "tithi": 9,
       "nodes": [
@@ -797,7 +811,7 @@
         "Lalahi Chhath"
       ],
       "why": "Balarāma, the plough-bearer, Kṛṣṇa’s elder brother.",
-      "note": "Bhādrapada Kṛṣṇa Ṣaṣṭhī in the north’s month-reckoning; some regions keep it on Śrāvaṇa Pūrṇimā instead."
+      "note": "Kept as Hal Ṣaṣṭhī two days before Janmāṣṭamī. Other calendars place Balarāma’s birth on Bhādrapada Śukla Ṣaṣṭhī, a fortnight later, or on Śrāvaṇa Pūrṇimā."
     },
     {
       "id": "varaha-jayanti",
@@ -831,6 +845,7 @@
     {
       "id": "mahalaya",
       "name": "Mahālayā",
+      "at": "afternoon",
       "month": 5,
       "tithi": 30,
       "nodes": [
@@ -860,6 +875,7 @@
     {
       "id": "kalabhairava-jayanti",
       "name": "Kālabhairava Jayantī",
+      "at": "evening",
       "month": 7,
       "tithi": 23,
       "nodes": [
@@ -963,6 +979,7 @@
     {
       "id": "rishi-panchami",
       "name": "Ṛṣi Pañcamī",
+      "at": "midday",
       "month": 5,
       "tithi": 5,
       "nodes": [
