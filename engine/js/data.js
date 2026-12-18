@@ -45,7 +45,7 @@ const NODE_FILES = [
   // content expansion — wave 20
   "sacred-geography",
   // beings from the texts (2026-12-18): one file per universe
-  "new-beings", "new-cosmos", "new-epic", "new-vishnu", "new-brahma", "new-ramayana", "new-devi",
+  "new-beings", "new-cosmos", "new-epic", "new-vishnu", "new-brahma", "new-ramayana", "new-devi", "new-time",
 ];
 
 const DATA_BASE = "../data";
@@ -70,10 +70,13 @@ export async function loadGraph() {
     }
   });
 
+  let universesHi = {};
   // optional media manifest — real artwork + attribution, merged over node data.
   // Keeps content files clean: image paths & credits live in one place (data/media.json).
   try {
-    const mediaDoc = await fetchJson(`${DATA_BASE}/media.json`);
+    const [mediaDoc, hiNames] = await Promise.all([fetchJson(`${DATA_BASE}/media.json`), fetchJson(`${DATA_BASE}/names-hi.json`).catch(() => ({}))]);
+    for (const [id, s] of Object.entries(hiNames.names || {})) { const n = nodes.get(id); if (n) n.nameHi = s; }
+    universesHi = hiNames.universes || {};
     for (const [id, m] of Object.entries(mediaDoc.art || {})) {
       const n = nodes.get(id);
       if (n) n.media = { ...(n.media || {}), ...m };
@@ -107,6 +110,7 @@ export async function loadGraph() {
   try { graph.festivals = await fetchJson(`${DATA_BASE}/festivals.json`); } catch { graph.festivals = null; } // the Sacred Year (optional)
   // Hindi descriptions are fetched only when a reader turns Hindi on
   graph.hindi = false; let hiDoc = null;
+  graph.universesHi = universesHi;
   graph.setHindi = async (on) => {
     if (on && !hiDoc) { try { hiDoc = (await fetchJson(`${DATA_BASE}/hi.json`)).nodes || {}; } catch { on = false; } }
     graph.hindi = on;

@@ -8,7 +8,7 @@ const KEY = "satmos.journey.v2";
 export const COLLECTIONS = [
   { key: "trimurti", name: "The Trimūrti", ids: ["brahma", "vishnu", "shiva"] },
   { key: "dashavatara", name: "The Ten Descents", pred: (n) => n.type === "avatar" },
-  { key: "yugas", name: "The Four Ages", pred: (n) => n.type === "yuga" },
+  { key: "yugas", name: "The Four Ages", pred: (n) => n.type === "yuga" && !!n.meta?.order },
   { key: "vedas", name: "The Four Vedas", ids: ["rig-veda", "sama-veda", "yajur-veda", "atharva-veda"] },
   { key: "lokas", name: "The Worlds", pred: (n) => n.type === "loka" },
   { key: "pandavas", name: "The Five Pāṇḍavas", ids: ["yudhishthira", "bhima", "arjuna", "nakula", "sahadeva"] },

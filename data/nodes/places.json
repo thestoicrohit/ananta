@@ -63,7 +63,7 @@
     },
     {
       "id": "satyaloka",
-      "type": "place",
+      "type": "loka",
       "name": "Satyaloka",
       "aliases": [
         "Brahmaloka"
@@ -78,6 +78,7 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
+      "domain": "cosmos",
       "description": "The highest of the seven upper lokas, abode of Brahmā the creator, the sages and the Prajāpatis. From here creation is set in motion within the universe.",
       "sources": [
         "BhP:2.5.39",

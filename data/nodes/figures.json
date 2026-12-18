@@ -267,35 +267,6 @@
       "_verifyNote": "Bhṛgu's test of the Trimūrti: BhP 10.89 (and Padma Purāṇa). Confirm."
     },
     {
-      "id": "manu",
-      "type": "figure",
-      "name": "Svāyambhuva Manu",
-      "aliases": [
-        "Manu"
-      ],
-      "epithets": [
-        "The first man",
-        "Progenitor of humankind",
-        "Father of the Manvantara"
-      ],
-      "tradition": [
-        "pan-hindu"
-      ],
-      "yuga": null,
-      "tier": null,
-      "description": "The first Manu, son of Brahmā, progenitor of humankind and the first lawgiver; each cosmic age (manvantara) is ruled by a Manu. The Manusmṛti is ascribed to him; Matsya saves him from the deluge.",
-      "sources": [
-        "BhP:3.12.54",
-        "Manu:1.1",
-        "BhP:8.24"
-      ],
-      "tags": [
-        "manu",
-        "progenitor"
-      ],
-      "verify": true
-    },
-    {
       "id": "vasishtha",
       "type": "figure",
       "name": "Vasiṣṭha",

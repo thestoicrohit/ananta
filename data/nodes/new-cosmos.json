@@ -691,6 +691,206 @@
       "tags": [
         "priest"
       ]
+    },
+    {
+      "id": "naraka",
+      "type": "loka",
+      "name": "Naraka",
+      "aliases": [
+        "Naraka",
+        "Hells",
+        "The Hells"
+      ],
+      "epithets": [
+        "The realms of reckoning",
+        "Below the earth, above the waters"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The places of suffering in the south, beneath the earth and above the waters, where Yama has each deed answered for. The Bhāgavata names twenty-eight, and none is for ever: when the debt is paid, the being is born again.",
+      "sources": [
+        "BhP:5.26",
+        "ViP:2.6"
+      ],
+      "tags": [
+        "cosmography"
+      ]
+    },
+    {
+      "id": "plaksha-dvipa",
+      "type": "place",
+      "name": "Plakṣadvīpa",
+      "aliases": [
+        "Plakshadvipa"
+      ],
+      "epithets": [
+        "The second island",
+        "Land of the golden fig tree"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The island beyond the salt sea, named for its golden plakṣa tree and ringed by a sea of sugarcane juice. Its people worship the Sun.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "shalmali-dvipa",
+      "type": "place",
+      "name": "Śālmalidvīpa",
+      "aliases": [
+        "Shalmalidvipa"
+      ],
+      "epithets": [
+        "The third island",
+        "Where Garuḍa nests"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The island of the great silk-cotton tree in which Garuḍa is said to live, ringed by a sea of wine. Its people worship the Moon.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "kusha-dvipa",
+      "type": "place",
+      "name": "Kuśadvīpa",
+      "aliases": [
+        "Kushadvipa"
+      ],
+      "epithets": [
+        "The fourth island",
+        "Land of the shining grass"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The island lit by a clump of kuśa grass that glows like a second fire, ringed by a sea of ghee. Its people worship Agni.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "krauncha-dvipa",
+      "type": "place",
+      "name": "Krauñcadvīpa",
+      "aliases": [
+        "Kraunchadvipa"
+      ],
+      "epithets": [
+        "The fifth island",
+        "Land of the pierced mountain"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The island of Mount Krauñca, whose slopes Skanda's weapon tore and which the sea of milk healed. Its people worship the Lord as water.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "shaka-dvipa",
+      "type": "place",
+      "name": "Śākadvīpa",
+      "aliases": [
+        "Shakadvipa"
+      ],
+      "epithets": [
+        "The sixth island",
+        "Land of the fragrant tree"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The island that its great śāka tree fills with fragrance, ringed by a sea of curds. Its people worship the Lord as the wind, by holding the breath.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "pushkara-dvipa",
+      "type": "place",
+      "name": "Puṣkaradvīpa",
+      "aliases": [
+        "Pushkaradvipa"
+      ],
+      "epithets": [
+        "The seventh island",
+        "Land of the golden lotus"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The outermost island, where a lotus of countless golden petals is Brahmā's seat, parted by the ring of Mount Mānasottara and bounded by a sea of sweet water.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography",
+        "dvipa"
+      ]
+    },
+    {
+      "id": "lokaloka",
+      "type": "place",
+      "name": "Lokāloka",
+      "aliases": [
+        "Lokaloka"
+      ],
+      "epithets": [
+        "The mountain between light and dark",
+        "Edge of the world"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "cosmos",
+      "description": "The mountain wall at the rim of the world. The light of the sun and stars reaches this side of it, and nothing has ever lit the other.",
+      "sources": [
+        "BhP:5.20",
+        "ViP:2.4"
+      ],
+      "tags": [
+        "cosmography"
+      ]
     }
   ]
 }

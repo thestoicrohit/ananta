@@ -1029,7 +1029,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A mongoose with one side of gold, who rolls on the ground of Yudhiṣṭhira's horse sacrifice and declares it worth less than the handful of barley flour a starving family once gave to a guest.",
       "sources": [
         "MBh:Ashvamedhika.90",
@@ -1054,7 +1054,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A sage refused heaven because he had no children, who took the body of a śārṅgaka bird and fathered four sons. When the Khāṇḍava forest burned he won Agni's promise to spare them.",
       "sources": [
         "MBh:Adi.231",
@@ -1080,7 +1080,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The śārṅgaka bird whose four nestlings are too young to fly when fire takes the Khāṇḍava forest. They send her away to save herself, then praise Agni in hymns until he passes them by.",
       "sources": [
         "MBh:Adi.232",
@@ -1105,7 +1105,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Takṣaka's son, who alone of his kin escapes the burning of Khāṇḍava: his mother swallows him and is slain by Arjuna, and the hatred lasts a lifetime.",
       "sources": [
         "MBh:Adi.229",
@@ -1130,7 +1130,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The nāga princess who draws Arjuna under the waters of the Gaṅgā and marries him; mother of Irāvān. Years later she restores him to life with a serpent gem after Babhruvāhana strikes him down.",
       "sources": [
         "MBh:Adi.216",
@@ -1156,7 +1156,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The old nāga chief, kin of Kuntī's line, who recognises the poisoned boy Bhīma in the serpent world and has him drink the nectar that gives the strength of many elephants.",
       "sources": [
         "MBh:Adi.128",
@@ -1232,7 +1232,7 @@
         "vaishnava"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The master of illusion who steals the newborn Pradyumna and throws him into the sea. A fish carries the child back to the demon's own kitchen, and the boy grows up to slay him.",
       "sources": [
         "BhP:10.55"
@@ -1257,7 +1257,7 @@
         "vaishnava"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Ilvala's son, who fouls the sacrifices of the Naimiṣa sages on every festival day. Balarāma draws him from the sky with his plough and ends him with his pestle.",
       "sources": [
         "BhP:10.78",
@@ -1282,7 +1282,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Kubera's friend, who once spat upon the sage Agastya from the sky and so drew a curse. He falls to Bhīma on Mount Gandhamādana, and Kubera is freed of the curse they shared.",
       "sources": [
         "MBh:Vana.159",
@@ -1383,7 +1383,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Thirty million Dānavas who live in a city under the ocean, safe from the gods by Brahmā's boon. Arjuna destroys them as the fee Indra asks for teaching him the heavenly weapons.",
       "sources": [
         "MBh:Vana.168",
@@ -1832,7 +1832,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "treta",
+      "yuga": "treta-yuga",
       "description": "Heir to Śiva's own trident, invincible while he holds it. Śatrughna meets him when he returns from the hunt without it, slays him, and founds the city of Mathurā.",
       "sources": [
         "Ram:Uttara.61",
@@ -1859,7 +1859,7 @@
         "vaishnava"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "In the battle for Bāṇa's city Śiva sends out a three-headed, three-footed Fever that burns the ten directions. Kṛṣṇa answers with a fever of cold, and the burning one begs his shelter.",
       "sources": [
         "BhP:10.63"
@@ -1885,7 +1885,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "kali",
+      "yuga": "kali-yuga",
       "description": "The spirit of strife who enters Nala and ruins him at dice. In the Bhāgavata King Parīkṣit catches him beating the bull of Dharma and grants him only gambling, drink, lust, slaughter and gold to dwell in.",
       "sources": [
         "MBh:Vana.58",
@@ -1936,7 +1936,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The kind forest yakṣa who exchanges his sex with Śikhaṇḍī for a time. Kubera, angry at finding him so, decrees that the exchange will last until Śikhaṇḍī's death.",
       "sources": [
         "MBh:Udyoga.194",
@@ -1986,7 +1986,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The gandharva who teaches Arjuna music and dance in heaven, and who later takes Duryodhana captive in the forest, only to give him up at Arjuna's word.",
       "sources": [
         "MBh:Vana.44",
@@ -2017,7 +2017,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Five apsarases cursed to be crocodiles in five holy pools of the south for tempting a hermit. Arjuna bathes where none dare to, is seized, drags the beast ashore, and each becomes a woman again.",
       "sources": [
         "MBh:Adi.218",
@@ -2066,7 +2066,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The apsaras turned into a fish of the Yamunā by a brahmin's curse, who bears Satyavatī and her brother and is then set free.",
       "sources": [
         "MBh:Adi.63"
@@ -2136,7 +2136,7 @@
         "pan-hindu"
       ],
       "domain": "beings",
-      "yuga": "treta",
+      "yuga": "treta-yuga",
       "description": "The apsaras beloved of Maya, for whom he built the golden cave where Hanumān and his companions wander lost, kept now by her friend Svayaṁprabhā.",
       "sources": [
         "Ram:Kish.51"

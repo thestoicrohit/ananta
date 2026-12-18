@@ -13,7 +13,7 @@ export class DeepTime {
     this.handlers = handlers; // { onEpoch(id), onPick(id), onClose() }
     this.root = document.getElementById("deeptime");
 
-    this.yugas = graph.all().filter((n) => n.type === "yuga")
+    this.yugas = graph.all().filter((n) => n.type === "yuga" && n.meta?.order)
       .sort((a, b) => (a.meta?.order || 0) - (b.meta?.order || 0));
     let acc = 0;
     this.segs = this.yugas.map((y) => {

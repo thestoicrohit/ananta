@@ -66,5 +66,5 @@ export function toDevanagari(input) {
 // convenience: the Devanāgarī for a node's display name (falls back to the name itself)
 export function devaName(node) {
   if (!node) return "";
-  return toDevanagari(node.name || "");
+  return node.nameHi || toDevanagari(node.name || "") || node.name || "";
 }

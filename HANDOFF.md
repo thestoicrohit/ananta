@@ -1,5 +1,22 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **The wheel of time · the tower of worlds · Hindi names (2026-12-18, verified live desktop + phone):**
+> - Now **1,062 topics, 2,438 links**; pictures 703 own, 359 borrowed and labelled, 0 without. Still ten universes.
+> - **`engine/js/figures.js`** (new): `cosmos` and `time` are no longer bubble-trees but fixed figures.
+>   *The Cosmos*: the 14 lokas stacked on one axis over Naraka, Ananta-Śeṣa and Mahā-Viṣṇu, with the grahas and the
+>   27 nakṣatras ringed round it. *The Ages*: the four yugas as arcs 4:3:2:1 round Kāla, then the 14 Manus,
+>   then the measures of time from paramāṇu to parārdha and the four pralayas. Captions: `NOTES` [English, Hindi, here?].
+>   The rings are a diagram, not the distances or order of heights given in the texts.
+>   A new loka, Manu or measure must be added to the lists there to get its place in the figure.
+> - The Yugas lens is the whole `time` universe; the Lokas lens frames the tower (`_fitTower`).
+>   **Only nodes with `meta.order` are the four ages**; other `yuga`-type nodes are measures of time.
+> - 42 new topics, from `tools/beings-src/a5.txt` (mostly `data/nodes/new-time.json`, `new-cosmos.json`).
+>   The old `manu` node mixed two Manus: merged into `svayambhuva-manu` / `vaivasvata-manu`. `satyaloka` is a loka in `cosmos`.
+> - Fixed: 104 beings had age codes like `dvapara` instead of `dvapara-yuga`, so By age showed them as timeless.
+> - **`data/names-hi.json`** (new): Hindi names for 137 topics and all ten universes. English-worded names
+>   used to be blank or mangled in Hindi mode. A new topic with an English-worded name needs a line here.
+> - `ISLAND_ANGLE` re-searched (extent 5829 → 4749). `sw.js` v24, What's New 2026-12-18f.
+
 > **Ten universes · 232 beings from the texts · a web of kinship (2026-12-18, verified live desktop + phone):**
 > - **Universes: 15 → 10.** The user had asked for one or two more, so five of the seven new ones were folded
 >   back. The two that stay: `ramayana` (The Rāmāyaṇa, sun Rāma) and `beings` (Beings & Creatures, sun Kaśyapa:

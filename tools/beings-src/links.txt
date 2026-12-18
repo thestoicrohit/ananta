@@ -407,3 +407,23 @@ kanchipuram|linked_with|shankara|SthP:regional|
 madurai|abode_of|shiva|SthP:regional|As Sundareśvara, Mīnākṣī's bridegroom.
 kaveri|linked_with|srirangam|SthP:regional|The river parts to hold the temple-island.
 kaveri|identified_with|lopamudra|SthP:regional|In the river's own legend Agastya's wife becomes the Kāverī.
+svayambhuva-manu|linked_with|manvantara|BhP:8.1|His is the first reign.
+vaivasvata-manu|linked_with|manvantara|BhP:8.13|His is the present reign, the seventh.
+chakshusha-manu|followed_by|vaivasvata-manu|BhP:8.5|
+matsya|set_in|satya-yuga|BhP:8.24|
+kurma|set_in|satya-yuga|BhP:8.7|
+varaha|set_in|satya-yuga|BhP:3.13|
+narasimha|set_in|satya-yuga|BhP:7.8|
+vamana|set_in|treta-yuga|BhP:8.18|
+parashurama|set_in|treta-yuga|BhP:9.15|
+buddha|set_in|kali-yuga|BhP:1.3|
+samudra-manthan|set_in|satya-yuga|BhP:8.7|
+kala-samhara|linked_with|kala|SthP:regional|Śiva as the one who makes an end even of Time.
+satyaloka|abode_of|brahma|BhP:2.5|
+tapa-loka|part_of|one-universe|ViP:2.7|
+satyaloka|part_of|one-universe|ViP:2.7|
+patala|followed_by|naraka|BhP:5.26|
+meru|linked_with|jambudvipa|BhP:5.16|It stands at the centre of the island.
+one-universe|linked_with|mahayuga|BhP:3.11|
+varaha|linked_with|brahma-day|BhP:3.11|The present day of Brahmā is named for the Boar.
+priyavrata|linked_with|jambudvipa|BhP:5.1|The ruts of his chariot wheels became the seven seas between the islands.

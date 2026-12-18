@@ -9,6 +9,7 @@
 // mandala revolves slowly around the source. Network & Timeline are alternate layouts.
 
 import { starSprite, orbSprite, STAR_REACH, galaxySprite, BEND, along, thread, threadOfLight, DeepSky, flightPath, easeFlight } from "./look.js";
+import { FIGURES, DRAW, TOWER_VIEW } from "./figures.js";
 
 const TYPE_COLOR = {
   deity: "#e8c07d", avatar: "#d8a657", character: "#c58a63", figure: "#b0a0b8",
@@ -33,7 +34,7 @@ const DOMAIN_COLOR = {
 const DOMAINS = new Set(Object.keys(DOMAIN_COLOR));
 // the sun each universe turns around, where the best-connected being would not be the natural one
 const DOMAIN_SUN = {
-  ramayana: "rama", epic: "arjuna",
+  ramayana: "rama", epic: "arjuna", time: "kala", cosmos: "maha-vishnu",
   beings: "kashyapa", // husband of Aditi, Diti, Danu, Kadrū, Vinatā…: father of gods, asuras, serpents, birds and beasts
 };
 const DOMAIN_LABEL = {
@@ -75,8 +76,8 @@ const GALAXY_DRIFT = (Math.PI * 2) / (16 * 60 * 1000); // ~one revolution every 
 // where each universe sits. "cosmos" is the centre; the rest ring evenly around it.
 // Bearings and order were searched offline for the tightest cluster (after adding many beings, search again).
 const ISLAND_ANGLE = {
-  vishnu: 139, library: 74, time: 82, devi: 222, brahma: 43,
-  beings: 290, shiva: 266, ramayana: 208, epic: 323,
+  library: 3, vishnu: 158, ramayana: 302, devi: 209, shiva: 191,
+  beings: 248, epic: 47, brahma: 88, time: 308,
 };
 // the deeper a body sits in the hierarchy, the closer you must zoom to see it;
 // suns and the great deities always shine so every galaxy reads from afar.
@@ -158,7 +159,7 @@ export class ViewEngine {
     if (typeof n.revealLevel === "number") return n.revealLevel; // data-driven override
     if (TRIMURTI.has(n.id)) return 1;
     if (MAJOR_DEITIES.has(n.id) || DEITY_WORLDS.has(n.id) || STRUCTURE.has(n.id)) return 2;
-    if (n.type === "yuga") return 2;
+    if (n.type === "yuga") return n.meta?.order ? 2 : 3; // the four ages; then the measures of time
     if (n.type === "avatar") return 3;
     if (n.type === "loka" || n.id === "meru") return 3;
     if (n.type === "deity") return 3;   // the remaining Devas, Durgā, Kālī, planets
@@ -193,8 +194,10 @@ export class ViewEngine {
   universeOf(id) {
     const n = this.graph.get(id); if (!n) return null;
     const dom = this._domain(n);
-    return { dom, label: DOMAIN_LABEL[dom] || dom, color: DOMAIN_COLOR[dom] || "#e8c07d" };
+    return { dom, label: this._uni(dom), color: DOMAIN_COLOR[dom] || "#e8c07d" };
   }
+
+  _uni(dom) { return (this.script === "deva" && this.graph.universesHi?.[dom]) || DOMAIN_LABEL[dom] || dom; }
 
   _layoutMandala() {
     const nodes = this.graph.all();
@@ -222,6 +225,7 @@ export class ViewEngine {
       if (sun > 0) list.unshift(...list.splice(sun, 1));
       const root = list[0];
       const inDom = new Set(list.map((n) => n.id));
+      const fig = FIGURES[dom], fixed = (id) => !!fig && fig.at.has(id); // a universe with a shape of its own (figures.js)
       parent.set(root.id, null); depth.set(root.id, 0); assigned.add(root.id);
       // In rank order, each body joins its most important already-placed kin. A body whose kin are
       // all still unplaced waits for a later sweep instead of falling straight onto the sun — so a
@@ -232,6 +236,7 @@ export class ViewEngine {
         for (const nb of this.graph.neighbors(n.id)) {
           const pid = nb.node.id;
           if (!assigned.has(pid) || !inDom.has(pid)) continue;
+          if (fixed(pid) && pid !== root.id && !fixed(n.id) && !fig.hubs.has(pid)) continue; // nothing orbits a world of the tower or a star on its wheel
           if (cap && (depth.get(pid) || 0) >= MAX_ORBIT_DEPTH) continue;
           // a body's own mother, father or company comes before the sun itself, so Tāmrā's
           // daughters gather round Tāmrā and not in one crowded ring round Kaśyapa
@@ -256,17 +261,27 @@ export class ViewEngine {
       // any still unplaced anchors on the sun, its own kin can then gather round it.
       for (const n of waiting) if (!assigned.has(n.id) && !join(n, true)) orbitSun(n);
 
+      // in a figure, a body left alone on the rim joins its company there
+      if (fig?.gather) {
+        const hasKids = new Set(parent.values());
+        for (const n of list.slice(1)) {
+          const to = fig.gather(n);
+          if (parent.get(n.id) === root.id && !fixed(n.id) && !hasKids.has(n.id) && n.id !== to && inDom.has(to)) { parent.set(n.id, to); depth.set(n.id, 2); }
+        }
+      }
+
       // one mandala entry per node; the bubble-tree pass below fills in localR / localAngle
       for (const n of list) {
         const pid = parent.get(n.id);
         this.mandala.set(n.id, {
           dom, parent: pid, depth: depth.get(n.id) || 0, localR: 0, localAngle: 0,
           rl: this._revealLevel(n), seed: hash(n.id), isRoot: pid == null,
+          fig: fixed(n.id) ? fig.at.get(n.id) : null, onRim: !!fig && pid === root.id,
         });
       }
       const childrenOf = new Map();
       for (const n of list) {
-        const p = parent.get(n.id); if (p == null) continue;
+        const p = parent.get(n.id); if (p == null || fixed(n.id)) continue;
         if (!childrenOf.has(p)) childrenOf.set(p, []);
         childrenOf.get(p).push(n.id);
       }
@@ -278,7 +293,7 @@ export class ViewEngine {
       // so no two sub-trees can touch. Returns the radius of the disc this sub-tree fills.
       const place = (id, d) => {
         const kids = childrenOf.get(id);
-        const selfR = this._baseRadius(id, parent.get(id) == null);
+        const selfR = fig && id === root.id ? fig.core : this._baseRadius(id, parent.get(id) == null);
         if (!kids || !kids.length) return selfR;
         const rho = kids.map((k) => place(k, d + 1));               // each child's sub-tree radius
         const w = rho.map((cr) => 2 * cr * SUBTREE_SPREAD + RING_GAP); // arc each child reserves
@@ -297,6 +312,7 @@ export class ViewEngine {
         return R + maxChild;
       };
       this.islandMaxR.set(dom, place(root.id, 0));
+      if (fig) for (const n of list) if (fixed(n.id) && n.id !== root.id) place(n.id, 1); // those who gather round a body of the figure
     }
 
     // --- SPACE THE GALAXIES so no two universes overlap ---
@@ -413,6 +429,7 @@ export class ViewEngine {
       const ra = this._revealAlpha(id);
       if (ra <= 0.05) continue;
       const onPath = lit && lit.has(id) && lit.has(m.parent);
+      if (!onPath && (m.fig || m.onRim)) continue; // the figure itself shows how these belong together
       if (onPath) {
         ctx.globalAlpha = (m.parent === this.hover ? Math.min(0.3, 3 / (this._childrenOf.get(m.parent)?.length || 1)) : 0.5) * ra; // a sun with sixty planets stays a web, not a burst
         ctx.strokeStyle = "#e9cf98";
@@ -444,8 +461,13 @@ export class ViewEngine {
     const map = new Map();
     for (const id of this._depthOrder) {
       const m = this.mandala.get(id); if (!m) continue;
-      if (m.isRoot) { const c = this.islandCenter.get(m.dom) || { x: 0, y: 0 }; map.set(id, { x: c.x, y: c.y }); continue; }
-      const p = map.get(m.parent) || this.islandCenter.get(m.dom) || { x: 0, y: 0 };
+      if (m.isRoot || m.fig) {
+        const c = this.islandCenter.get(m.dom) || { x: 0, y: 0 }, f = m.fig;
+        if (f && f.R) { const a = f.a + t * f.w; map.set(id, { x: c.x + Math.cos(a) * f.R, y: c.y + Math.sin(a) * f.R }); }
+        else map.set(id, { x: c.x + (f?.x || 0), y: c.y + (f?.y || 0) });
+        continue;
+      }
+      const p = (!m.onRim && map.get(m.parent)) || this.islandCenter.get(m.dom) || { x: 0, y: 0 };
       const omega = Math.min(ORBIT_SPEED_K / Math.pow(Math.max(m.localR, 40), 1.5), ORBIT_SPEED_MAX); // near=fast, far=slow
       const a = m.localAngle + t * omega;
       const r = m.localR + Math.sin(t * 0.0005 + m.seed * TAU) * 3;
@@ -478,6 +500,7 @@ export class ViewEngine {
   _nodeRadius(n) {
     if (this.root && n.id === this.root) return (TYPE_RADIUS[n.type] || 6) * 2.4; // centre of a sub-cosmos
     const m = this.mandala.get(n.id);
+    if (m?.fig && this.mode === "cosmos" && !this.root) return m.fig.size;
     const rl = m?.rl ?? 3;
     let factor = rl === 0 ? 2.6 : rl === 1 ? 1.9 : rl === 2 ? 1.4 : 1;
     if (m && m.isRoot) factor = Math.max(factor, 1.8); // a galaxy's sun
@@ -538,7 +561,7 @@ export class ViewEngine {
 
   // ---------- timeline ----------
   _layoutTimeline() {
-    const yugas = this.graph.all().filter((n) => n.type === "yuga")
+    const yugas = this.graph.all().filter((n) => n.meta?.order && n.type === "yuga")
       .sort((a, b) => (a.meta?.order ?? 0) - (b.meta?.order ?? 0));
     const colW = 320, map = new Map();
     const bands = new Map();
@@ -546,7 +569,7 @@ export class ViewEngine {
     const timelessX = yugas.length * colW;
     const stack = new Map();
     for (const n of this.graph.all()) {
-      if (n.type === "yuga") continue;
+      if (bands.has(n.id)) continue;
       let x = n.yuga && bands.has(n.yuga) ? bands.get(n.yuga) : timelessX;
       const k = stack.get(x) || 0; stack.set(x, k + 1);
       map.set(n.id, { x: x + ((k % 3) * 85 - 85), y: -200 + k * 40 });
@@ -571,8 +594,8 @@ export class ViewEngine {
   // does a node belong to the currently active lens's theme?
   _lensMatch(n) {
     switch (this.lens) {
-      case "yuga":  return n.type === "yuga";
-      case "loka":  return n.type === "loka";
+      case "yuga":  return this._domain(n) === "time";
+      case "loka":  { const f = this.mandala.get(n.id)?.fig; return !!(f?.tower || f?.beside); }
       case "place": return n.type === "place" && !(n.tags && n.tags.includes("nakshatra"));
       case "graha": return GRAHAS.has(n.id);
       default:      return false;
@@ -588,7 +611,9 @@ export class ViewEngine {
     this.lens = next;
     const t = this._clock != null ? this._clock : (performance.now() - this.t0);
     this.positions = this._mandalaPositions(t);
-    if (this.lens) this._fitTo((n) => this._lensMatch(n));
+    if (this.lens === "yuga") this._flyToGalaxy("time", true);
+    else if (this.lens === "loka") this._fitTower();
+    else if (this.lens) this._fitTo((n) => this._lensMatch(n));
     else this._frameMultiverse();
     this._zoomLock = performance.now() + 400;
     if (this.handlers.onLens) this.handlers.onLens(this.lens);
@@ -627,6 +652,13 @@ export class ViewEngine {
     this.camTarget.scale = scale;
     this.camTarget.x = (minX + maxX) / 2;
     this.camTarget.y = (minY + maxY) / 2 + (h / 2 - bandCenterY) / scale;
+  }
+
+  // the whole tower of worlds in the free sky, with room on its right for the names
+  _fitTower() {
+    const c = this.islandCenter.get("cosmos"), v = this._freeSky(), b = TOWER_VIEW, phone = v.w < 500, names = phone ? 150 : 210;
+    const s = clamp(Math.min((v.h - (phone ? 70 : 100)) / (2 * b.half), (v.w - names - (phone ? 26 : 0)) / (b.left + b.right)), 0.12, 1.1);
+    this.camTarget = { x: c.x + (b.right - b.left) / 2 + (names - (phone ? 26 : 0)) / 2 / s - v.dx / s, y: c.y - (v.dy + (phone ? 20 : -30)) / s, scale: s };
   }
 
   // deep-time: mark the current age and glide the timeline to its column
@@ -673,7 +705,7 @@ export class ViewEngine {
   // suns and great deities always shine; deeper bodies resolve as you zoom IN.
   _depthAlpha(m) {
     if (!m) return 1;
-    if (m.isRoot || m.rl <= 2) return 1;
+    if (m.isRoot || m.rl <= 2 || m.fig) return 1;
     const thr = DEPTH_REVEAL[m.depth] ?? DEPTH_REVEAL_DEEP;
     return clamp((this.cam.scale - (thr - REVEAL_BAND)) / REVEAL_BAND, 0, 1);
   }
@@ -875,6 +907,7 @@ export class ViewEngine {
         this._drawRevealRings(ctx, t);
         this._drawOrbitLinks(ctx);
       }
+      this._drawFigures(ctx, t);
     } else { this._lit = null; }
     if (this.mode === "timeline") this._drawTimelineBands(ctx);
 
@@ -916,13 +949,13 @@ export class ViewEngine {
   }
 
   // glide the camera to frame a whole universe
-  _flyToGalaxy(dom) {
+  _flyToGalaxy(dom, quiet) {
     const c = this.islandCenter.get(dom); if (!c) return;
-    const r = (this.islandMaxR.get(dom) || 300) + 140;
+    const r = FIGURES[dom] ? FIGURES[dom].core + 115 : (this.islandMaxR.get(dom) || 300) + 140;
     const v = this._freeSky(), s = clamp(Math.min(v.w, v.h) / (2 * r), 0.08, 2.0);
     this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - v.dy / s; this.camTarget.scale = s;
     this._zoomLock = performance.now() + 450;
-    if (this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
+    if (!quiet && this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
   }
 
   _minimapToWorld(sx, sy) {
@@ -1115,12 +1148,12 @@ export class ViewEngine {
       ctx.fillStyle = hexA(DOMAIN_COLOR[curDom] || "#e8c07d", 0.95);
       ctx.fillText("▸ " + (rn ? rn.name : ""), box.x, box.y + box.h + 6);
       ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.5)";
-      ctx.fillText("in " + (DOMAIN_LABEL[curDom] || curDom) + " · click map to leave", box.x, box.y + box.h + 22);
+      ctx.fillText("in " + this._uni(curDom) + " · click map to leave", box.x, box.y + box.h + 22);
     } else {
       if (curDom) {
         ctx.font = "600 12px Georgia, serif";
         ctx.fillStyle = hexA(DOMAIN_COLOR[curDom] || "#e8c07d", 0.95);
-        ctx.fillText("● " + (DOMAIN_LABEL[curDom] || curDom), box.x, box.y + box.h + 6);
+        ctx.fillText("● " + this._uni(curDom), box.x, box.y + box.h + 6);
       }
       ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.42)";
       ctx.fillText("click the map to travel", box.x, box.y + box.h + 22);
@@ -1182,6 +1215,18 @@ export class ViewEngine {
 
   // the orbit each family travels — one faint circle per parent, drawn through its children's ring.
   // Brightens for the lineage under the cursor; hidden until its bodies begin to resolve on zoom.
+  // the wheel of time and the tower of worlds, under their bodies
+  _drawFigures(ctx, t) {
+    const vb = this._vb, sc = this.cam.scale, lensDom = { yuga: "time", loka: "cosmos", graha: "cosmos" }[this.lens];
+    for (const dom of Object.keys(DRAW)) {
+      const c = this.islandCenter.get(dom); if (!c || (this.lens && dom !== lensDom)) continue;
+      const R = FIGURES[dom].core + 40;
+      if (c.x + R < vb.l || c.x - R > vb.r || c.y + R < vb.t || c.y - R > vb.b) continue;
+      const fade = clamp((sc * R - 90) / 160, 0, 1) * (this._lit ? 0.55 : 1) * (this.lens === "graha" ? 0.35 : 1); // from afar a galaxy like the rest
+      if (fade > 0.02) DRAW[dom](ctx, c, t, sc, fade);
+    }
+  }
+
   _drawRevealRings(ctx, t) {
     const pos = this.positions; if (!pos) return;
     const lit = this._lit;
@@ -1190,10 +1235,10 @@ export class ViewEngine {
     for (const [pid, kids] of this._childrenOf) {
       if (!kids || !kids.length) continue;
       const pp = pos.get(pid); if (!pp) continue;
-      const m0 = this.mandala.get(kids[0]); if (!m0 || !m0.localR) continue;
+      const first = kids.find((k) => !this.mandala.get(k)?.fig), m0 = this.mandala.get(first); if (!m0 || !m0.localR || m0.onRim) continue;
       const R = m0.localR;
       if (vb && (pp.x + R < vb.l || pp.x - R > vb.r || pp.y + R < vb.t || pp.y - R > vb.b)) continue; // ring off-screen
-      const ra = this._revealAlpha(kids[0]);
+      const ra = this._revealAlpha(first);
       if (ra <= 0.04) continue;
       const onPath = lit && lit.has(pid);
       ctx.beginPath(); ctx.arc(pp.x, pp.y, m0.localR, 0, TAU);
@@ -1266,7 +1311,7 @@ export class ViewEngine {
     for (const [dom, c] of this.islandCenter) {
       const x = (c.x - this.cam.x) * sc + W / 2, y = (c.y - this.cam.y) * sc + H / 2, R = (this.islandMaxR.get(dom) || 140) * sc;
       if (x + R < -80 || x - R > W + 80 || y + R < -40 || y - R > H + 40) continue;
-      const text = phone && near < 0.5 ? DOMAIN_LABEL[dom].replace(/^The /, "") : DOMAIN_LABEL[dom];
+      const full = this._uni(dom), text = phone && near < 0.5 ? full.replace(/^The /, "") : full;
       all.push({ dom, x, y, R, text, w: ctx.measureText(text).width / 2 + 5 });
     }
     all.sort((a, b) => Math.hypot(a.x - W / 2, a.y - H / 2) - Math.hypot(b.x - W / 2, b.y - H / 2)); // the crowded middle chooses first
@@ -1416,7 +1461,7 @@ export class ViewEngine {
       const eligible = force || (!far && (lensHit ? this.cam.scale >= 0.2 : (!this.lens && a > 0.12 && screenR >= (mm?.isRoot ? 0.5 : mmRl <= 2 ? 0.8 : 1.15))));
       if (eligible) {
         const rl = mmRl;
-        const pri = (sel ? 1e6 : 0) + (hov ? 5e5 : 0) + (onPath ? 1e5 : 0) + (lensHit ? 1e4 : 0) + (mm?.isRoot ? 400 : 0) + (5 - rl) * 40 + screenR * 3 + a * 10;
+        const pri = (sel ? 1e6 : 0) + (hov ? 5e5 : 0) + (onPath ? 1e5 : 0) + (lensHit ? 1e4 : 0) + (mm?.fig ? (mm.fig.tower ? 900 : 500) : 0) + (mm?.isRoot ? 400 : 0) + (5 - rl) * 40 + screenR * 3 + a * 10;
         lq.push({ n, p, r, a, sel, force: sel || hov, pri, rl });
       }
       this._drawBody(ctx, n, p, sel, false, r, a);
@@ -1462,9 +1507,13 @@ export class ViewEngine {
       ctx.font = `${L.sel ? 600 : (big ? 500 : 400)} ${fs}px Georgia, serif`;
       const name = this.script === "deva" ? this._deva(L.n) : L.n.name;
       const tw = ctx.measureText(name).width;
-      const top = sy + L.r * sc + 3;
-      const box = { l: sx - tw / 2 - 2, r: sx + tw / 2 + 2, t: top - 1, b: top + fs + 2 };
-      const roomy = names.has(L.n.id) ? 0 : air; // a name already showing holds its place, so names do not flicker
+      const f = !this.root && this.mode === "cosmos" ? this.mandala.get(L.n.id)?.fig : null;
+      const beside = f?.side ? tw / 2 + f.side * sc + 7 : 0; // the worlds of the tower carry their names at their side
+      const note = f?.note && sc >= (beside ? 0.3 : 0.42) ? f.note[this.script === "deva" ? 1 : 0] : null; // a few words more, once there is room
+      const top = beside ? sy - (note ? fs * 0.95 : fs / 2) : sy + L.r * sc + 3;
+      const box = { l: sx + beside - tw / 2 - 2, r: sx + beside + tw / 2 + 2, t: top - 1, b: top + fs + 2 };
+      const roomy = names.has(L.n.id) || f ? 0 : air; // a name already showing holds its place, so names do not flicker
+      if (note) box.b += fs;
       if (!L.force && hit({ l: box.l - roomy, r: box.r + roomy, t: box.t - roomy, b: box.b + roomy })) continue;
       placed.push(box); count++;
       this._labelBoxes.push({ id: L.n.id, l: box.l, r: box.r, t: box.t, b: box.b });
@@ -1472,9 +1521,16 @@ export class ViewEngine {
       names.set(L.n.id, shown); seenNow.add(L.n.id);
       ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.35 + L.a * 0.65);
       ctx.strokeStyle = "rgba(6,8,14,0.85)"; ctx.lineWidth = 3;
-      ctx.strokeText(name, sx, top);
+      ctx.strokeText(name, sx + beside, top);
       ctx.fillStyle = L.sel ? "#fff4d6" : (big ? "#f1e6cc" : "#dfe8ea");
-      ctx.fillText(name, sx, top);
+      if (f?.here) ctx.fillStyle = "#ffd98a";
+      ctx.fillText(name, sx + beside, top);
+      if (note) {
+        ctx.font = "italic 10px Georgia, serif"; ctx.fillStyle = f.here ? "rgba(255,217,138,0.95)" : "rgba(200,210,220,0.72)";
+        if (beside) ctx.textAlign = "left";
+        const nx = beside ? sx + beside - tw / 2 : sx;
+        ctx.strokeText(note, nx, top + fs + 1); ctx.fillText(note, nx, top + fs + 1); ctx.textAlign = "center";
+      }
     }
     for (const id of names.keys()) if (!seenNow.has(id)) names.delete(id);
     ctx.globalAlpha = 1; ctx.font = "italic 11px Georgia, serif"; ctx.textBaseline = "middle";

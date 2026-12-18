@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v23";
+const CACHE = "ananta-cache-v24";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
@@ -12,12 +12,12 @@ self.addEventListener("install", (e) => {
     caches.open(CACHE).then((c) => Promise.all([
       "./", "./index.html", "./css/app.css", "./css/glass.css", "./js/chronicle.js", "./js/atlas.js", "./js/pilgrim.js", "./js/picfit.js", "./js/gallery.js", "./js/year.js", "./js/palette.js", "./js/mansions.js", "./js/thumb.js", "./js/panchanga.js", "./js/focus.js", "../assets/hero-creation-960.webp", "./manifest.webmanifest",
       "./icon.svg", "./js/ambient.js", "./js/app.js", "./js/ask.js",
-      "./js/compare.js", "./js/cosmos.js", "./js/look.js", "./js/cosmos3d.js", "./js/data.js",
+      "./js/compare.js", "./js/cosmos.js", "./js/look.js", "./js/figures.js", "./js/cosmos3d.js", "./js/data.js",
       "./js/deeptime.js", "./js/intro.js", "./js/journey.js", "./js/lifeline.js",
       "./js/pathfinder.js", "./js/preview.js", "./js/quiz.js", "./js/story.js", "./js/sky.js", "./js/script.js",
       "./js/translit.js", "./js/ui.js", "./js/voice.js", "./js/welcome.js",
       "../data/sources.json", "../data/edges/edges.json", "../data/verses.json", "../data/media.json",
-      "../data/tours.json", "../data/lives.json", "../data/geo.json", "../data/festivals.json", "../data/hi.json", "../data/nodes/new-beings.json", "../data/nodes/new-cosmos.json", "../data/nodes/new-epic.json", "../data/nodes/new-vishnu.json", "../data/nodes/new-brahma.json", "../data/nodes/new-ramayana.json", "../data/nodes/new-devi.json", "../data/nodes/aditi-host.json", "../data/nodes/asura-dynasty.json",
+      "../data/tours.json", "../data/lives.json", "../data/geo.json", "../data/festivals.json", "../data/hi.json", "../data/names-hi.json", "../data/nodes/new-beings.json", "../data/nodes/new-time.json", "../data/nodes/new-cosmos.json", "../data/nodes/new-epic.json", "../data/nodes/new-vishnu.json", "../data/nodes/new-brahma.json", "../data/nodes/new-ramayana.json", "../data/nodes/new-devi.json", "../data/nodes/aditi-host.json", "../data/nodes/asura-dynasty.json",
       "../data/nodes/asura-tales.json", "../data/nodes/asuras.json", "../data/nodes/avatars.json", "../data/nodes/celestials.json",
       "../data/nodes/characters.json", "../data/nodes/cosmology.json", "../data/nodes/cosmos3.json", "../data/nodes/deities.json",
       "../data/nodes/devas.json", "../data/nodes/devi-episodes.json", "../data/nodes/dham.json", "../data/nodes/dynasties.json",

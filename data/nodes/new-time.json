@@ -1,0 +1,843 @@
+{
+  "nodes": [
+    {
+      "id": "kala",
+      "type": "deity",
+      "name": "Kāla",
+      "aliases": [
+        "Kala",
+        "Kalachakra",
+        "Time",
+        "Wheel of Time"
+      ],
+      "epithets": [
+        "Time itself",
+        "The power that turns the ages"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Time as a power of the Lord, unseen and unresting, known only by what it moves. It runs from the passing of sunlight over one atom to the whole life of Brahmā. In the Gītā Kṛṣṇa says, I am Time.",
+      "sources": [
+        "BhP:3.11",
+        "BhP:12.4",
+        "BG:11.32"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "mahayuga",
+      "type": "yuga",
+      "name": "Mahāyuga",
+      "aliases": [
+        "Mahayuga",
+        "Caturyuga",
+        "Chaturyuga"
+      ],
+      "epithets": [
+        "The four ages together",
+        "Twelve thousand years of the gods"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "One full turn of the four ages, in the proportion four, three, two, one. It lasts 12,000 years of the gods, which is 4,320,000 human years, counting the twilights before and after each age.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "yuga-sandhya",
+      "type": "yuga",
+      "name": "Yuga Sandhyā",
+      "aliases": [
+        "Yuga Sandhya",
+        "Sandhyamsha"
+      ],
+      "epithets": [
+        "The twilight between ages"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The dawn and dusk that stand at either end of every yuga, each a tenth of its length. The texts call only the span between the two twilights the yuga proper.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "manvantara",
+      "type": "yuga",
+      "name": "Manvantara",
+      "aliases": [
+        "Reign of a Manu"
+      ],
+      "epithets": [
+        "The reign of one Manu",
+        "Seventy-one turns of the ages"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The reign of one Manu, a little over seventy-one mahāyugas, or 306,720,000 human years. With each Manu come a new Indra, new gods, new seven sages and a descent of Hari.",
+      "sources": [
+        "BhP:3.11",
+        "BhP:8.1",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "brahma-day",
+      "type": "yuga",
+      "name": "Day of Brahmā",
+      "aliases": [
+        "Day of Brahma",
+        "Kalpa of Brahma",
+        "Brahma Kalpa"
+      ],
+      "epithets": [
+        "A kalpa",
+        "A thousand turns of the ages"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "A kalpa: one thousand mahāyugas, or 4,320,000,000 human years, in which fourteen Manus reign in turn. Our present day is called the Vārāha, the kalpa of the Boar.",
+      "sources": [
+        "BhP:3.11",
+        "BhP:12.4",
+        "ViP:1.3",
+        "BG:8.17"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "brahma-night",
+      "type": "yuga",
+      "name": "Night of Brahmā",
+      "aliases": [
+        "Night of Brahma"
+      ],
+      "epithets": [
+        "The sleep between creations"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "As long as his day. The three lower worlds are burned by the fire from Saṅkarṣaṇa's mouth and drowned, the dwellers of Maharloka rise to Janaloka, and Hari sleeps on the serpent upon a single ocean.",
+      "sources": [
+        "BhP:3.11",
+        "BhP:12.4",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "parardha",
+      "type": "yuga",
+      "name": "Parārdha",
+      "aliases": [
+        "Parardha",
+        "Life of Brahma"
+      ],
+      "epithets": [
+        "Half the life of Brahmā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Half of Brahmā's hundred years, each made of his own days and nights. The first half is gone, and it closed with the Pādma, the kalpa of the lotus. The second has just begun.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "divya-varsha",
+      "type": "yuga",
+      "name": "Year of the Gods",
+      "aliases": [
+        "Divya Varsha",
+        "Divine Year"
+      ],
+      "epithets": [
+        "Three hundred and sixty human years"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The gods count a human year as one day and night, the sun's northern course their day and the southern their night. The yugas are measured in such years.",
+      "sources": [
+        "ViP:1.3",
+        "BhP:3.11"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "paramanu",
+      "type": "yuga",
+      "name": "Paramāṇu",
+      "aliases": [
+        "Paramanu",
+        "Atom of Time"
+      ],
+      "epithets": [
+        "The atom of time"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The least of all things, which cannot be divided, and the least of all times: the moment the sun takes to pass over it. The Bhāgavata begins its whole reckoning here.",
+      "sources": [
+        "BhP:3.11"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "truti",
+      "type": "yuga",
+      "name": "Truṭi",
+      "aliases": [
+        "Truti"
+      ],
+      "epithets": [
+        "Sunlight crossing three motes of dust"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The time the sun needs to cross three trasareṇu, the motes one sees dancing in a ray that falls through a lattice. A hundred of them make a vedha.",
+      "sources": [
+        "BhP:3.11"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "nimesha",
+      "type": "yuga",
+      "name": "Nimeṣa",
+      "aliases": [
+        "Nimesha"
+      ],
+      "epithets": [
+        "The blink of an eye"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "One blink of the eye. The gods are called animiṣa, the unblinking, for they are not bound by it, and so is Time itself.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "muhurta",
+      "type": "yuga",
+      "name": "Muhūrta",
+      "aliases": [
+        "Muhurta"
+      ],
+      "epithets": [
+        "A thirtieth of a day"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Thirty muhūrtas make a day and a night, so each is forty-eight minutes. Weddings, journeys and rites are still begun in a chosen muhūrta.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "ahoratra",
+      "type": "yuga",
+      "name": "Ahorātra",
+      "aliases": [
+        "Ahoratra",
+        "Day and Night"
+      ],
+      "epithets": [
+        "A day and a night"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "One day and night of human beings, made of eight watches, four of light and four of dark.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "paksha",
+      "type": "yuga",
+      "name": "Pakṣa",
+      "aliases": [
+        "Paksha",
+        "Fortnight"
+      ],
+      "epithets": [
+        "The bright and the dark fortnight"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Fifteen days of the moon, called śukla while it waxes and kṛṣṇa while it wanes. The festivals are fixed by the day of the fortnight.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "masa",
+      "type": "yuga",
+      "name": "Māsa",
+      "aliases": [
+        "Masa",
+        "Month"
+      ],
+      "epithets": [
+        "Two fortnights",
+        "A day of the ancestors"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "A month of two fortnights, which for the Pitṛs, the ancestors, is a single day and night.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "ritu",
+      "type": "yuga",
+      "name": "Ṛtu",
+      "aliases": [
+        "Ritu",
+        "Season",
+        "Shad Ritu"
+      ],
+      "epithets": [
+        "The six seasons"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Two months make a season, and six seasons a year: spring, summer, rains, autumn, early winter and the cold. The Bhāgavata paints the rains and the autumn of Vṛndāvana with Kṛṣṇa walking through them.",
+      "sources": [
+        "BhP:3.11",
+        "BhP:10.20",
+        "ViP:2.8"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "ayana",
+      "type": "yuga",
+      "name": "Ayana",
+      "aliases": [
+        "Uttarayana",
+        "Dakshinayana"
+      ],
+      "epithets": [
+        "The sun's northern and southern course"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "Half a year, while the sun travels north or south. The northern course is the gods' daytime, and Bhīṣma lay waiting on his bed of arrows for it to begin.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:1.3",
+        "BG:8.24"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "samvatsara",
+      "type": "yuga",
+      "name": "Saṁvatsara",
+      "aliases": [
+        "Samvatsara",
+        "Year"
+      ],
+      "epithets": [
+        "The year, the sun's one round"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The year, in which the sun completes its round of the sky. A human life is measured as a hundred of them.",
+      "sources": [
+        "BhP:3.11",
+        "ViP:2.8"
+      ],
+      "tags": [
+        "time",
+        "measure"
+      ]
+    },
+    {
+      "id": "nitya-pralaya",
+      "type": "yuga",
+      "name": "Nitya Pralaya",
+      "aliases": [
+        "Constant Dissolution"
+      ],
+      "epithets": [
+        "The dissolution of every moment"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The ending that never stops. All beings from Brahmā down are made and unmade at every instant, carried on the stream of time, as unseen as the moving of the stars.",
+      "sources": [
+        "BhP:12.4"
+      ],
+      "tags": [
+        "time",
+        "pralaya"
+      ]
+    },
+    {
+      "id": "naimittika-pralaya",
+      "type": "yuga",
+      "name": "Naimittika Pralaya",
+      "aliases": [
+        "Occasional Dissolution"
+      ],
+      "epithets": [
+        "The dissolution at Brahmā's nightfall"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The ending that comes when Brahmā's day is over. The three worlds dissolve, and he sleeps with the universe drawn into himself.",
+      "sources": [
+        "BhP:12.4",
+        "ViP:1.3"
+      ],
+      "tags": [
+        "time",
+        "pralaya"
+      ]
+    },
+    {
+      "id": "prakritika-pralaya",
+      "type": "yuga",
+      "name": "Prākṛtika Pralaya",
+      "aliases": [
+        "Prakritika Pralaya",
+        "Mahapralaya"
+      ],
+      "epithets": [
+        "The great dissolution"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The ending of the universe itself, when Brahmā's two halves of life are spent. Earth melts into water, water into fire, fire into air, air into space, until only the unmanifest is left.",
+      "sources": [
+        "BhP:12.4"
+      ],
+      "tags": [
+        "time",
+        "pralaya"
+      ]
+    },
+    {
+      "id": "atyantika-pralaya",
+      "type": "yuga",
+      "name": "Ātyantika Pralaya",
+      "aliases": [
+        "Atyantika Pralaya",
+        "Final Dissolution"
+      ],
+      "epithets": [
+        "Liberation, the ending with no return"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The one ending that is final: with the sword of discernment a person cuts the knot of the false self and rests in the Lord. The Bhāgavata counts liberation itself among the dissolutions.",
+      "sources": [
+        "BhP:12.4"
+      ],
+      "tags": [
+        "time",
+        "pralaya"
+      ]
+    },
+    {
+      "id": "svarochisha-manu",
+      "type": "figure",
+      "name": "Svārociṣa Manu",
+      "aliases": [
+        "Svarochisha Manu"
+      ],
+      "epithets": [
+        "The second Manu",
+        "Son of Agni"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The second of the fourteen Manus, son of Agni. In his time the Lord was born as Vibhu, who lived all his life in chastity and taught it to eighty-eight thousand sages.",
+      "sources": [
+        "BhP:8.1"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "uttama-manu",
+      "type": "figure",
+      "name": "Uttama Manu",
+      "aliases": [
+        "Uttama Manu"
+      ],
+      "epithets": [
+        "The third Manu",
+        "Son of Priyavrata"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The third Manu, son of Priyavrata. The seven sages of his age were sons of Vasiṣṭha, and the Lord came as Satyasena to destroy those who broke their word.",
+      "sources": [
+        "BhP:8.1"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "tamasa-manu",
+      "type": "figure",
+      "name": "Tāmasa Manu",
+      "aliases": [
+        "Tamasa Manu"
+      ],
+      "epithets": [
+        "The fourth Manu",
+        "Brother of Uttama"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The fourth Manu, brother of Uttama. It was in his reign that Hari came for Gajendra and freed him from the crocodile.",
+      "sources": [
+        "BhP:8.1"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "raivata-manu",
+      "type": "figure",
+      "name": "Raivata Manu",
+      "aliases": [
+        "Raivata Manu"
+      ],
+      "epithets": [
+        "The fifth Manu",
+        "Brother of Tāmasa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The fifth Manu, brother of Tāmasa. In his time the Lord was born of Vikuṇṭhā, and at Lakṣmī's wish he made the world called Vaikuṇṭha.",
+      "sources": [
+        "BhP:8.5"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "chakshusha-manu",
+      "type": "figure",
+      "name": "Cākṣuṣa Manu",
+      "aliases": [
+        "Chakshusha Manu"
+      ],
+      "epithets": [
+        "The sixth Manu",
+        "Son of Cakṣus"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The sixth Manu. In his reign the Lord, as Ajita, had the ocean churned for nectar and bore Mount Mandara on his back as the tortoise.",
+      "sources": [
+        "BhP:8.5"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "savarni-manu",
+      "type": "figure",
+      "name": "Sāvarṇi Manu",
+      "aliases": [
+        "Savarni Manu"
+      ],
+      "epithets": [
+        "The eighth Manu, yet to come"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "time",
+      "description": "The next Manu, the Sun's son by Chāyā. Bali will be his Indra, and Vyāsa, Kṛpa, Aśvatthāman and Paraśurāma will be among his seven sages. The Devī Māhātmya says that King Suratha is to be reborn as this Manu.",
+      "sources": [
+        "BhP:8.13",
+        "DM:1",
+        "DM:13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "daksha-savarni-manu",
+      "type": "figure",
+      "name": "Dakṣasāvarṇi Manu",
+      "aliases": [
+        "Daksha Savarni Manu"
+      ],
+      "epithets": [
+        "The ninth Manu, yet to come",
+        "Son of Varuṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The ninth Manu, a son of Varuṇa, still to come. Adbhuta will be the Indra of his time, and the Lord will be born as Ṛṣabha.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "brahma-savarni-manu",
+      "type": "figure",
+      "name": "Brahmasāvarṇi Manu",
+      "aliases": [
+        "Brahma Savarni Manu"
+      ],
+      "epithets": [
+        "The tenth Manu, yet to come"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The tenth Manu, son of Upaśloka. Śambhu will be his Indra, and the Lord as Viṣvaksena will be his friend.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "dharma-savarni-manu",
+      "type": "figure",
+      "name": "Dharmasāvarṇi Manu",
+      "aliases": [
+        "Dharma Savarni Manu"
+      ],
+      "epithets": [
+        "The eleventh Manu, yet to come"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The eleventh Manu, a master of himself. Vaidhṛta will be his Indra, and Hari will uphold the three worlds as Dharmasetu, the bridge of dharma.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "rudra-savarni-manu",
+      "type": "figure",
+      "name": "Rudrasāvarṇi Manu",
+      "aliases": [
+        "Rudra Savarni Manu"
+      ],
+      "epithets": [
+        "The twelfth Manu, yet to come"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The twelfth Manu. Ṛtadhāman will be his Indra, and a portion of Hari named Svadhāman will guard his reign.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "deva-savarni-manu",
+      "type": "figure",
+      "name": "Devasāvarṇi Manu",
+      "aliases": [
+        "Deva Savarni Manu"
+      ],
+      "epithets": [
+        "The thirteenth Manu, yet to come"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The thirteenth Manu. Divaspati will be his Indra, and the Lord will come as Yogeśvara, the master of yoga.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    },
+    {
+      "id": "indra-savarni-manu",
+      "type": "figure",
+      "name": "Indrasāvarṇi Manu",
+      "aliases": [
+        "Indra Savarni Manu"
+      ],
+      "epithets": [
+        "The last Manu of this day of Brahmā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "time",
+      "description": "The fourteenth and last Manu of this day of Brahmā. The Lord will be born as Bṛhadbhānu and spread again the threads of the rites, and after him comes the night.",
+      "sources": [
+        "BhP:8.13"
+      ],
+      "tags": [
+        "manu",
+        "time"
+      ]
+    }
+  ]
+}

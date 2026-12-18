@@ -93,7 +93,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Kaṁsa's servant who comes to Gokula as a whirlwind and lifts the infant Kṛṣṇa into the sky. The child grows too heavy to bear, grips his throat, and brings him down dead upon a rock.",
       "sources": [
         "BhP:10.7"
@@ -118,7 +118,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The cart beneath which the infant Kṛṣṇa is laid, and which he overturns with one kick of his tiny foot. The Bhāgavata tells of a cart; later tellings place a demon of Kaṁsa's within it.",
       "sources": [
         "BhP:10.7"
@@ -142,7 +142,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A demon who hides among the calves of Vṛndāvana in the shape of one of them. Kṛṣṇa points him out to Balarāma, catches him by the hind legs and whirls him into a tree.",
       "sources": [
         "BhP:10.11"
@@ -169,7 +169,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A huge crane who swallows Kṛṣṇa and must spit him out, for he burns like fire. The boy seizes the two halves of the beak and splits them like a blade of grass.",
       "sources": [
         "BhP:10.11",
@@ -196,7 +196,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Brother of Pūtanā and Baka, who lies across the path as a python so vast that the cowherd boys walk into his mouth, taking it for a cave. Kṛṣṇa enters too, grows within his throat, and frees them all.",
       "sources": [
         "BhP:10.12"
@@ -221,7 +221,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The demon in the form of an ass who keeps everyone from the ripe fruit of the Tāla forest. Balarāma takes him by the hind legs and throws him to the top of a palm.",
       "sources": [
         "BhP:10.15"
@@ -247,7 +247,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A demon who joins the cowherds' game in disguise and, having lost, must carry Balarāma on his back. He runs off with him and swells to his true size, until one blow of Balarāma's fist breaks his skull.",
       "sources": [
         "BhP:10.18"
@@ -271,7 +271,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A servant of Kubera who drives off the women of Vraja on a night of song. Kṛṣṇa runs him down and gives the jewel from his crest to Balarāma.",
       "sources": [
         "BhP:10.34"
@@ -296,7 +296,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The demon who comes to Vraja as a monstrous bull, tearing the earth with his hooves. Kṛṣṇa takes him by the horns, throws him down and kills him with his own horn.",
       "sources": [
         "BhP:10.36"
@@ -322,7 +322,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The last demon Kaṁsa sends to Vraja, a horse swift as thought. Kṛṣṇa thrusts an arm into his mouth, and the arm grows until the horse bursts; from this comes the name Keśava in one tradition.",
       "sources": [
         "BhP:10.37"
@@ -349,7 +349,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Son of Maya and master of illusion, who joins the boys' game of sheep and thieves and shuts his playmates in a cave one by one, until Kṛṣṇa catches him.",
       "sources": [
         "BhP:10.37"
@@ -373,7 +373,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The huge elephant set at the gate of the wrestling arena in Mathurā to crush Kṛṣṇa. The boy brings him down, pulls out a tusk, and walks into the arena with it on his shoulder.",
       "sources": [
         "BhP:10.43"
@@ -398,7 +398,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The champion of Kaṁsa's court who challenges the boy Kṛṣṇa to a wrestling match before all Mathurā, and is whirled by the arms and thrown lifeless to the ground.",
       "sources": [
         "BhP:10.43",
@@ -422,7 +422,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Kaṁsa's second wrestler, matched against Balarāma and felled by the palm of his hand.",
       "sources": [
         "BhP:10.44"
@@ -445,7 +445,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The five-headed demon who sleeps in the moat of Naraka's city and guards it with a web of snares. For slaying him Kṛṣṇa is called Murāri, the foe of Mura.",
       "sources": [
         "BhP:10.59"
@@ -470,7 +470,7 @@
         "pan-hindu"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "A friend of Śiśupāla who wins from Śiva the flying city Saubha and besieges Dvārakā from the air, until Kṛṣṇa shatters the city with his mace and beheads him.",
       "sources": [
         "BhP:10.76",
@@ -495,7 +495,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The king of Karūṣa, flattered into thinking himself the true Vāsudeva, who wears a false disc and conch and orders Kṛṣṇa to give up the name. He dies fighting him, and having thought of him always, attains his form.",
       "sources": [
         "BhP:10.66"
@@ -518,7 +518,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The Yavana warrior who chases the unarmed Kṛṣṇa into a cave and kicks awake the sleeping king Mucukunda, whose first glance burns him to ash.",
       "sources": [
         "BhP:10.50",
@@ -598,7 +598,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "satya",
+      "yuga": "satya-yuga",
       "description": "The five-year-old prince, pushed from his father's lap by a stepmother, who goes alone to the forest to find the Lord. He wins the fixed place round which all the stars turn.",
       "sources": [
         "BhP:4.8",
@@ -625,7 +625,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "satya",
+      "yuga": "satya-yuga",
       "description": "The neglected queen who does not answer her son's hurt with anger, but tells him to seek the lotus feet of the Lord. When Dhruva rises to heaven he looks for her, and sees her going before him.",
       "sources": [
         "BhP:4.8",
@@ -649,7 +649,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "satya",
+      "yuga": "satya-yuga",
       "description": "The beloved wife of Uttānapāda, whose cruel words to a little boy, that he should have been born from her womb, send him out to find God.",
       "sources": [
         "BhP:4.8"
@@ -672,7 +672,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "satya",
+      "yuga": "satya-yuga",
       "description": "The tyrant who forbids all worship but his own. The sages kill him with the syllable hum, and from his churned arm is born Pṛthu, the first true king.",
       "sources": [
         "BhP:4.13",
@@ -769,7 +769,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The solar king who guarded the gods so long that his family had passed away, and asked only for sleep. Woken by Kālayavana's kick, his glance burns the intruder, and then he sees Kṛṣṇa.",
       "sources": [
         "BhP:10.51"
@@ -869,7 +869,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The daughter of King Kakudmī, who took her to Brahmā's court to ask for a husband. While they waited for a song to end twenty-seven ages passed on earth, and she was given to Balarāma.",
       "sources": [
         "BhP:9.3",
@@ -894,7 +894,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Vasudeva's wife who shelters in Nanda's village. Yogamāyā carries the unborn Balarāma from Devakī's womb to hers, and so he is called Saṅkarṣaṇa, the one drawn across.",
       "sources": [
         "BhP:10.2",
@@ -920,7 +920,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "Kaṁsa's maid, bent in three places, who gives the sandal paste meant for the king to Kṛṣṇa. He presses her feet with his own, lifts her chin with two fingers, and she stands straight and lovely.",
       "sources": [
         "BhP:10.42",
@@ -945,7 +945,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The teacher of Avantī from whom the two brothers learn the sixty-four arts in as many days. As his fee he asks for his son, lost in the sea, and Kṛṣṇa brings the boy back from the house of Yama.",
       "sources": [
         "BhP:10.45",
@@ -969,7 +969,7 @@
         "vaishnava"
       ],
       "domain": "vishnu",
-      "yuga": "dvapara",
+      "yuga": "dvapara-yuga",
       "description": "The demon who lives in the sea in the shape of a conch. Kṛṣṇa slays him in search of his teacher's son, does not find the boy, and takes the shell: the Pāñcajanya, which he blows at Kurukṣetra.",
       "sources": [
         "BhP:10.45"

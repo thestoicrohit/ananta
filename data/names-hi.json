@@ -1,0 +1,43 @@
+{
+  "_comment": "Hindi names for topics whose English-worded name cannot be transliterated letter by letter. Everything else is transliterated by engine/js/translit.js.",
+  "universes": {
+    "vishnu": "वैष्णव", "epic": "महाभारत", "shiva": "शैव", "devi": "शाक्त", "brahma": "ऋषि और सृष्टि",
+    "cosmos": "ब्रह्मांड", "time": "कालचक्र", "library": "ग्रंथालय", "ramayana": "रामायण", "beings": "प्राणी और जीव"
+  },
+  "names": {
+    "holika-dahana": "होलिका दहन", "sanjivani-vidya": "कच और संजीवनी विद्या", "causal-ocean": "कारण सागर", "multiverse": "अनंत ब्रह्मांड",
+    "one-universe": "एक ब्रह्मांड", "trimurti": "त्रिमूर्ति", "meru": "मेरु पर्वत", "durga-birth-tejas": "दुर्गा का प्राकट्य",
+    "shumbha-nishumbha-war": "शुंभ-निशुंभ युद्ध", "dasha-mahavidya-origin": "दस महाविद्याओं का प्राकट्य", "chinnamasta-origin": "छिन्नमस्ता की कथा",
+    "dandaka": "दंडक वन", "ekalavya-dakshina": "एकलव्य का अँगूठा", "barbarika-shishdaan": "बर्बरीक का शीशदान", "aravan-sacrifice": "अरावन का बलिदान",
+    "lava-kusha-ashvamedha": "लव, कुश और अश्व", "ramayana-war": "सीता के लिए युद्ध", "ahalya-redemption": "अहल्या का उद्धार",
+    "kurukshetra-war": "कुरुक्षेत्र का युद्ध", "gita-upadesha": "अर्जुन को कृष्ण का गीतोपदेश", "game-of-dice": "द्यूत क्रीड़ा",
+    "draupadi-vastraharana": "द्रौपदी वस्त्रहरण", "abhimanyu-chakravyuha": "चक्रव्यूह में अभिमन्यु", "rasa-lila": "रास लीला",
+    "govardhana-lila": "गोवर्धन लीला", "kaliya-mardana": "कालिय मर्दन", "shiva-parvati-vivaha": "शिव-पार्वती विवाह", "tripura-dahana": "त्रिपुर दहन",
+    "savitri-satyavan": "सावित्री और सत्यवान", "nachiketa-yama": "नचिकेता और यम", "markandeya-immortal": "मार्कंडेय की मृत्यु पर विजय",
+    "vamana-bali": "वामन के तीन पग", "prahlada-narasimha": "प्रह्लाद और नृसिंह", "dhruva-tapasya": "ध्रुव और ध्रुवतारा", "ajamila-moksha": "अजामिल का उद्धार",
+    "sudama-krishna": "सुदामा के चावल", "nala-damayanti": "नल और दमयंती", "shakuntala-ring": "शकुंतला और खोई अँगूठी", "yayati-youth": "ययाति का यौवन",
+    "amba-shikhandi": "अंबा का प्रतिशोध", "vishvamitra-menaka": "विश्वामित्र और मेनका", "rukmini-harana": "रुक्मिणी हरण", "syamantaka": "स्यमंतक मणि",
+    "kiratarjuniya": "किरात शिव और अर्जुन", "trishanku": "त्रिशंकु का स्वर्ग", "shibi": "राजा शिबि और कबूतर", "kacha-devayani": "कच और देवयानी",
+    "ganesha-birth": "गणेश का जन्म", "kartikeya-birth": "कार्तिकेय का जन्म", "rishyasringa": "ऋष्यशृंग और वर्षा", "ambarisha": "अंबरीष और सुदर्शन चक्र",
+    "kumaras": "चार कुमार", "nagnajiti-bulls": "सात बैलों का दमन", "usha-aniruddha": "उषा और अनिरुद्ध", "ravana-boon": "रावण का वरदान",
+    "yayati-curse": "ययाति का शाप", "pururavas-urvashi": "पुरूरवा और उर्वशी", "sarpa-satra": "सर्पसत्र", "garuda-amrita": "गरुड़ और अमृत",
+    "shyama-shabala": "श्याम और शबल", "panis": "पणि", "diggajas": "दिग्गज", "vibhavasu-tortoise": "विभावसु कछुआ", "palita": "पलित चूहा",
+    "lomasha-cat": "लोमश बिलाव", "kapota": "कबूतर और कबूतरी", "golden-mongoose": "स्वर्ण नेवला", "sunda-upasunda": "सुंद और उपसुंद",
+    "nivatakavachas": "निवातकवच", "kalakeyas": "कालकेय", "tripurasuras": "त्रिपुर के स्वामी", "hayagriva-asura": "हयग्रीव असुर",
+    "chanda-munda": "चंड और मुंड", "devi-lion": "देवी का सिंह", "jvara": "दो ज्वर", "kali-spirit": "कलि, युग का पुरुष", "varga": "वर्गा और उसकी सखियाँ",
+    "shamika": "शमीक और शृंगी", "ribhus": "ऋभु", "suratha": "राजा सुरथ", "samadhi-vaishya": "समाधि वैश्य", "dharma-dog": "स्वर्गद्वार का कुत्ता",
+    "bakasura": "एकचक्रा का बकासुर", "upapandavas": "उपपांडव", "adhiratha": "अधिरथ और राधा", "simhika-sea": "समुद्र की सिंहिका",
+    "shardula-spy": "शुक और सारण", "sarama-vibhishana": "विभीषण-पत्नी सरमा", "brahma-day": "ब्रह्मा का दिन", "brahma-night": "ब्रह्मा की रात",
+    "divya-varsha": "दिव्य वर्ष", "huhu": "हूहू ग्राह", "bakasura-crane": "बगुला बकासुर", "shankhachuda-yaksha": "शंखचूड़ यक्ष",
+    "nalakubara": "नलकूबर और मणिग्रीव", "adityas": "आदित्य", "rudras": "रुद्र", "vasus": "वसु", "maruts": "मरुत", "apsaras": "अप्सराएँ",
+    "gandharvas": "गंधर्व", "nagas": "नाग", "pitrs": "पितर", "vishvedevas": "विश्वेदेव", "tara-kishkindha": "तारा (किष्किंधा)",
+    "mandara": "मंदर पर्वत", "vindhya": "विंध्य", "trikuta": "त्रिकूट पर्वत", "sindhu": "सिंधु", "tapti": "ताप्ती",
+    "saptamatrika-raktabija": "मातृकाएँ और रक्तबीज", "saptamatrika": "सप्तमातृका", "shiva-ganas": "शिव के गण", "yoginis": "योगिनियाँ",
+    "mango-race": "विश्व की परिक्रमा", "gangavatarana": "गंगावतरण", "harishchandra-trial": "हरिश्चंद्र की परीक्षा", "creation-sequence": "सृष्टि का क्रम",
+    "prajapati-creation": "जीवन कैसे बना, प्रजापति सृष्टि", "daksha-yajna": "दक्ष यज्ञ", "gajendra-moksha": "गजेंद्र मोक्ष", "upanishads-108": "108 उपनिषद",
+    "upapuranas-18": "अठारह उपपुराण", "kabir-bijak": "कबीर का बीजक", "mirabai-padavali": "मीराबाई की पदावली", "setu-bandha": "लंका का सेतु",
+    "sanjivani-parvata": "संजीवनी पर्वत", "nala-vanara": "नल (सेतु निर्माता)", "vasu-curse": "वसुओं का शाप", "manasarovar": "मानस सरोवर",
+    "tripureshwari-pitha": "त्रिपुरेश्वरी (उदयपुर)", "jayanti-pitha": "जयंती (नर्तियांग)", "jogulamba-pitha": "जोगुलांबा (आलमपुर)",
+    "sharada-pitha": "शारदा पीठ (कश्मीर)", "bhaskara-ii": "भास्कर द्वितीय", "mahakaleshwar": "महाकालेश्वर (उज्जैन)", "madurai-veeran": "मदुरै वीरन"
+  }
+}

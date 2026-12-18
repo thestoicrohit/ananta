@@ -31,7 +31,7 @@ const HI = {
   "The Mahābhārata": "महाभारत", "Dawn of Kali": "कलियुग का आरंभ",
   // misc
   "Key ▾": "कुंजी ▾", "◉ Key ▸": "◉ कुंजी ▸", "Deity": "देवता", "Avatāra": "अवतार", "Story": "कथा", "Character": "पात्र",
-  "Text": "ग्रंथ", "Loka": "लोक", "Yuga": "युग", "Figure": "ऋषि/संत", "Compare two beings": "दो की तुलना",
+  "Text": "ग्रंथ", "Loka": "लोक", "Yuga": "युग", "Age & time": "युग और काल", "Figure": "ऋषि/संत", "Compare two beings": "दो की तुलना",
 };
 const PH = {
   "Search — Narasimha, Bhāgavata, Kurukṣetra…": "खोजें — नरसिंह, भागवत, कुरुक्षेत्र…",

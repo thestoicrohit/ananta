@@ -2,7 +2,7 @@
 // Groups edges by relation, resolves citations to full text titles, surfaces tellings.
 
 import { setThumb } from "./thumb.js";
-import { toDevanagari } from "./translit.js";
+import { devaName } from "./translit.js";
 import { foldText } from "./data.js";
 
 const TRADITION_LABEL = {
@@ -360,7 +360,7 @@ export class UI {
     p.appendChild(kicker);
 
     p.appendChild(el("h1", "node-name", n.name));
-    const deva = toDevanagari(n.name);
+    const deva = devaName(n);
     if (deva && deva !== n.name) p.appendChild(el("div", "node-deva", deva));
     if (n.epithets?.length) p.appendChild(el("div", "epithets", n.epithets.join(" · ")));
 
@@ -1006,7 +1006,7 @@ function sep(ch) { return el("span", "crumb-sep", ch); }
 
 const TYPE_LABELS = {
   deity: "Deity", avatar: "Avatāra", character: "Character", figure: "Figure",
-  text: "Text", story: "Story", place: "Place", loka: "Loka", yuga: "Yuga",
+  text: "Text", story: "Story", place: "Place", loka: "Loka", yuga: "Age & time",
 };
 function typeLabel(t) { return TYPE_LABELS[t] || t; }
 

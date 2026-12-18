@@ -841,11 +841,13 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-18e";
+  const WN_VER = "2026-12-18f";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
+      ["☸", "The wheel of time", "The four ages, the fourteen Manus, and time from one atom to the life of Brahmā, drawn as one turning wheel.", () => engine._flyToGalaxy("time")],
+      ["🪷", "The tower of worlds", "Fourteen worlds rising from Viṣṇu, with the planets and the 27 stars wheeling round them.", () => engine._flyToGalaxy("cosmos")],
       ["🐘", "230 new beings", "Creatures, demons, dawn-goddesses and forgotten queens, each from a cited chapter — and two universes: the Rāmāyaṇa, and Beings & Creatures.", () => engine._flyToGalaxy("beings")],
       ["🌱", "Guided journeys", "Who is Śiva? The life of Kṛṣṇa? Seventeen short paths; the map carries you along each one.", () => story.openChooser()],
       year?.ready && ["☀", "Today, with a verse", "Sunrise, tithi, nakṣatra and the hours of the day for your city — and a verse from the scriptures.", () => year.openToday()],
