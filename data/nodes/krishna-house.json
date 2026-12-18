@@ -1,22 +1,390 @@
 {
   "_comment": "Wave 11 — the household and dynasty of Kṛṣṇa: the eight queens (Aṣṭabhāryā), the descendants, and the Vṛṣṇi elders. Domain 'vishnu'. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "satyabhama", "type": "character", "name": "Satyabhāmā", "aliases": ["Satyabhama"], "epithets": ["The proud queen of Dvārakā", "Daughter of Satrājit"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The fiery, spirited queen of Kṛṣṇa, daughter of Satrājit, given to him with the Syamantaka affair; it was her complaint that drew Kṛṣṇa to war on Narakāsura, and she who rode his chariot and loosed the arrow that helped end the demon — later made to part with the pārijāta tree she coveted from heaven.", "sources": ["BhP:10.56"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "jambavati", "type": "character", "name": "Jāmbavatī", "aliases": ["Jambavati"], "epithets": ["Daughter of the bear-king", "Mother of Sāmba"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The daughter of Jāmbavān the bear-king, won by Kṛṣṇa when he entered the cave after the Syamantaka gem and fought her father for twenty-eight days until Jāmbavān knew him as Rāma returned, and gave him both the jewel and his daughter; mother of the ill-fated Sāmba.", "sources": ["BhP:10.56"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "kalindi", "type": "character", "name": "Kālindī", "aliases": ["Kalindi"], "epithets": ["The Yamunā as a bride", "The queen of the dark water"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The river-goddess Yamunā (Kālindī) in mortal form, found by Kṛṣṇa doing penance on her own banks for his hand; one of the eight chief queens, the still dark water made his bride.", "sources": ["BhP:10.58"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "mitravinda", "type": "character", "name": "Mitravindā", "aliases": ["Mitravinda"], "epithets": ["The princess of Avantī", "Won at her own svayaṁvara"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The princess of Avantī, Kṛṣṇa's cousin, who chose him at her svayaṁvara; he carried her off before the assembled kings as her own brothers protested — the fourth of the eight principal queens.", "sources": ["BhP:10.58"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "nagnajiti", "type": "character", "name": "Nāgnajitī", "aliases": ["Nagnajiti", "Satya"], "epithets": ["Princess of Kośala", "Won by taming seven bulls"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The princess of Kośala, whose father would give her only to the man who could subdue seven fierce, sharp-horned bulls; Kṛṣṇa took seven forms and mastered them all at once, and won her — the queen also called Satyā.", "sources": ["BhP:10.58"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "bhadra", "type": "character", "name": "Bhadrā", "aliases": ["Bhadra"], "epithets": ["Princess of Kekaya", "The devoted cousin-queen"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The princess of Kekaya, Kṛṣṇa's cousin, given to him by her own brothers who loved him; one of the eight principal queens of Dvārakā.", "sources": ["BhP:10.58"], "tags": ["yadava", "ashtabharya"], "verify": true },
-    { "id": "lakshmana-queen", "type": "character", "name": "Lakṣmaṇā", "aliases": ["Lakshmana (queen)", "Madra princess"], "epithets": ["Princess of Madra", "Won by the fish-target"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The princess of Madra, won by Kṛṣṇa at a svayaṁvara of the fish-target like Arjuna's winning of Draupadī; the eighth of the chief queens of Dvārakā.", "sources": ["BhP:10.58"], "tags": ["yadava", "ashtabharya"], "verify": true },
-
-    { "id": "pradyumna", "type": "character", "name": "Pradyumna", "aliases": ["Pradyumna"], "epithets": ["Son of Kṛṣṇa and Rukmiṇī", "Kāma reborn"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The eldest son of Kṛṣṇa and Rukmiṇī, held to be the god of love Kāma reborn after Śiva burned him; stolen as an infant by the demon Śambara and cast into the sea, he was swallowed by a fish, raised in the demon's own house by Māyāvatī (Rati), and slew Śambara to return.", "sources": ["BhP:10.55"], "tags": ["yadava"], "verify": true },
-    { "id": "aniruddha", "type": "character", "name": "Aniruddha", "aliases": ["Aniruddha"], "epithets": ["Grandson of Kṛṣṇa", "Beloved of Uṣā"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The son of Pradyumna and grandson of Kṛṣṇa, carried off by magic to the palace of Uṣā, daughter of the thousand-armed Bāṇāsura; his capture there brought Kṛṣṇa to war against Bāṇa and his protector Śiva.", "sources": ["BhP:10.61"], "tags": ["yadava"], "verify": true },
-    { "id": "samba", "type": "character", "name": "Sāmba", "aliases": ["Samba"], "epithets": ["Son of Kṛṣṇa and Jāmbavatī", "Bringer of the Yādava curse"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "A mischievous son of Kṛṣṇa and Jāmbavatī whose prank upon the sages — dressed as a pregnant woman and asking what he would bear — drew the curse of an iron club that would destroy the Yādava race, fulfilling Gāndhārī's sorrow and the end of the dynasty.", "sources": ["BhP:11.1"], "tags": ["yadava"], "verify": true },
-    { "id": "usha", "type": "character", "name": "Uṣā", "aliases": ["Usha", "Osha"], "epithets": ["Daughter of Bāṇāsura", "The dawn who dreamed of Aniruddha"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The daughter of the asura Bāṇa, who fell in love with Aniruddha seen only in a dream and had her companion Citralekhā spirit him to her chamber; her love set off the great war between Kṛṣṇa and her father's protector Śiva.", "sources": ["BhP:10.62"], "tags": ["yadava"], "verify": true },
-
-    { "id": "ugrasena", "type": "character", "name": "Ugrasena", "aliases": ["Ugrasena"], "epithets": ["King of the Yādavas", "Father of Kaṁsa, restored by Kṛṣṇa"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The rightful king of Mathurā whom his own son Kaṁsa deposed and imprisoned; when Kṛṣṇa slew Kaṁsa he set Ugrasena again upon the throne, and the old king ruled the Yādavas through the age of Kṛṣṇa's glory.", "sources": ["BhP:10.36"], "tags": ["yadava"], "verify": true },
-    { "id": "akrura", "type": "character", "name": "Akrūra", "aliases": ["Akrura"], "epithets": ["The noble messenger", "Keeper of the Syamantaka"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The virtuous Yādava elder and devotee whom Kaṁsa sent to bring Kṛṣṇa and Balarāma from Vṛndāvana to Mathurā — the journey of parting from the gopīs; later keeper of the Syamantaka gem, he beheld Kṛṣṇa's divine form on the road.", "sources": ["BhP:10.57"], "tags": ["yadava"], "verify": true },
-    { "id": "satrajit", "type": "character", "name": "Satrājit", "aliases": ["Satrajit"], "epithets": ["Lord of the Syamantaka", "Father of Satyabhāmā"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The Yādava noble who won from Sūrya the sun-bright Syamantaka gem that yielded gold each day; his refusal to share it, and the suspicion that fell on Kṛṣṇa when it was lost, set off the whole Syamantaka affair, ending in his gift of both the jewel and his daughter Satyabhāmā.", "sources": ["BhP:10.56"], "tags": ["yadava"], "verify": true },
-    { "id": "rukmi", "type": "character", "name": "Rukmī", "aliases": ["Rukmi"], "epithets": ["Proud brother of Rukmiṇī", "The foe who would not forgive"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "The haughty prince of Vidarbha who promised his sister Rukmiṇī to Śiśupāla and pursued Kṛṣṇa when she was carried off; spared but shamed, his head half-shaved, he nursed his grudge for a lifetime until Balarāma killed him at last over a game of dice.", "sources": ["BhP:10.54"], "tags": ["yadava"], "verify": true }
+    {
+      "id": "satyabhama",
+      "type": "character",
+      "name": "Satyabhāmā",
+      "aliases": [
+        "Satyabhama"
+      ],
+      "epithets": [
+        "The proud queen of Dvārakā",
+        "Daughter of Satrājit"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The fiery, spirited queen of Kṛṣṇa, daughter of Satrājit, given to him with the Syamantaka affair; it was her complaint that drew Kṛṣṇa to war on Narakāsura, and she who rode his chariot and loosed the arrow that helped end the demon — later made to part with the pārijāta tree she coveted from heaven.",
+      "sources": [
+        "BhP:10.56"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jambavati",
+      "type": "character",
+      "name": "Jāmbavatī",
+      "aliases": [
+        "Jambavati"
+      ],
+      "epithets": [
+        "Daughter of the bear-king",
+        "Mother of Sāmba"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The daughter of Jāmbavān the bear-king, won by Kṛṣṇa when he entered the cave after the Syamantaka gem and fought her father for twenty-eight days until Jāmbavān knew him as Rāma returned, and gave him both the jewel and his daughter; mother of the ill-fated Sāmba.",
+      "sources": [
+        "BhP:10.56"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kalindi",
+      "type": "character",
+      "name": "Kālindī",
+      "aliases": [
+        "Kalindi"
+      ],
+      "epithets": [
+        "The Yamunā as a bride",
+        "The queen of the dark water"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The river-goddess Yamunā (Kālindī) in mortal form, found by Kṛṣṇa doing penance on her own banks for his hand; one of the eight chief queens, the still dark water made his bride.",
+      "sources": [
+        "BhP:10.58"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mitravinda",
+      "type": "character",
+      "name": "Mitravindā",
+      "aliases": [
+        "Mitravinda"
+      ],
+      "epithets": [
+        "The princess of Avantī",
+        "Won at her own svayaṁvara"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The princess of Avantī, Kṛṣṇa's cousin, who chose him at her svayaṁvara; he carried her off before the assembled kings as her own brothers protested — the fourth of the eight principal queens.",
+      "sources": [
+        "BhP:10.58"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nagnajiti",
+      "type": "character",
+      "name": "Nāgnajitī",
+      "aliases": [
+        "Nagnajiti",
+        "Satya"
+      ],
+      "epithets": [
+        "Princess of Kośala",
+        "Won by taming seven bulls"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The princess of Kośala, whose father would give her only to the man who could subdue seven fierce, sharp-horned bulls; Kṛṣṇa took seven forms and mastered them all at once, and won her — the queen also called Satyā.",
+      "sources": [
+        "BhP:10.58"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhadra",
+      "type": "character",
+      "name": "Bhadrā",
+      "aliases": [
+        "Bhadra"
+      ],
+      "epithets": [
+        "Princess of Kekaya",
+        "The devoted cousin-queen"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The princess of Kekaya, Kṛṣṇa's cousin, given to him by her own brothers who loved him; one of the eight principal queens of Dvārakā.",
+      "sources": [
+        "BhP:10.58"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "lakshmana-queen",
+      "type": "character",
+      "name": "Lakṣmaṇā",
+      "aliases": [
+        "Lakshmana (queen)",
+        "Madra princess"
+      ],
+      "epithets": [
+        "Princess of Madra",
+        "Won by the fish-target"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The princess of Madra, won by Kṛṣṇa at a svayaṁvara of the fish-target like Arjuna's winning of Draupadī; the eighth of the chief queens of Dvārakā.",
+      "sources": [
+        "BhP:10.58"
+      ],
+      "tags": [
+        "yadava",
+        "ashtabharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pradyumna",
+      "type": "character",
+      "name": "Pradyumna",
+      "aliases": [
+        "Pradyumna"
+      ],
+      "epithets": [
+        "Son of Kṛṣṇa and Rukmiṇī",
+        "Kāma reborn"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The eldest son of Kṛṣṇa and Rukmiṇī, held to be the god of love Kāma reborn after Śiva burned him; stolen as an infant by the demon Śambara and cast into the sea, he was swallowed by a fish, raised in the demon's own house by Māyāvatī (Rati), and slew Śambara to return.",
+      "sources": [
+        "BhP:10.55"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aniruddha",
+      "type": "character",
+      "name": "Aniruddha",
+      "aliases": [
+        "Aniruddha"
+      ],
+      "epithets": [
+        "Grandson of Kṛṣṇa",
+        "Beloved of Uṣā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The son of Pradyumna and grandson of Kṛṣṇa, carried off by magic to the palace of Uṣā, daughter of the thousand-armed Bāṇāsura; his capture there brought Kṛṣṇa to war against Bāṇa and his protector Śiva.",
+      "sources": [
+        "BhP:10.61"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "samba",
+      "type": "character",
+      "name": "Sāmba",
+      "aliases": [
+        "Samba"
+      ],
+      "epithets": [
+        "Son of Kṛṣṇa and Jāmbavatī",
+        "Bringer of the Yādava curse"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "A mischievous son of Kṛṣṇa and Jāmbavatī whose prank upon the sages — dressed as a pregnant woman and asking what he would bear — drew the curse of an iron club that would destroy the Yādava race, fulfilling Gāndhārī's sorrow and the end of the dynasty.",
+      "sources": [
+        "BhP:11.1"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "usha",
+      "type": "character",
+      "name": "Uṣā",
+      "aliases": [
+        "Usha",
+        "Osha"
+      ],
+      "epithets": [
+        "Daughter of Bāṇāsura",
+        "The dawn who dreamed of Aniruddha"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The daughter of the asura Bāṇa, who fell in love with Aniruddha seen only in a dream and had her companion Citralekhā spirit him to her chamber; her love set off the great war between Kṛṣṇa and her father's protector Śiva.",
+      "sources": [
+        "BhP:10.62"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ugrasena",
+      "type": "character",
+      "name": "Ugrasena",
+      "aliases": [
+        "Ugrasena"
+      ],
+      "epithets": [
+        "King of the Yādavas",
+        "Father of Kaṁsa, restored by Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The rightful king of Mathurā whom his own son Kaṁsa deposed and imprisoned; when Kṛṣṇa slew Kaṁsa he set Ugrasena again upon the throne, and the old king ruled the Yādavas through the age of Kṛṣṇa's glory.",
+      "sources": [
+        "BhP:10.36"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "akrura",
+      "type": "character",
+      "name": "Akrūra",
+      "aliases": [
+        "Akrura"
+      ],
+      "epithets": [
+        "The noble messenger",
+        "Keeper of the Syamantaka"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The virtuous Yādava elder and devotee whom Kaṁsa sent to bring Kṛṣṇa and Balarāma from Vṛndāvana to Mathurā — the journey of parting from the gopīs; later keeper of the Syamantaka gem, he beheld Kṛṣṇa's divine form on the road.",
+      "sources": [
+        "BhP:10.57"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "satrajit",
+      "type": "character",
+      "name": "Satrājit",
+      "aliases": [
+        "Satrajit"
+      ],
+      "epithets": [
+        "Lord of the Syamantaka",
+        "Father of Satyabhāmā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The Yādava noble who won from Sūrya the sun-bright Syamantaka gem that yielded gold each day; his refusal to share it, and the suspicion that fell on Kṛṣṇa when it was lost, set off the whole Syamantaka affair, ending in his gift of both the jewel and his daughter Satyabhāmā.",
+      "sources": [
+        "BhP:10.56"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rukmi",
+      "type": "character",
+      "name": "Rukmī",
+      "aliases": [
+        "Rukmi"
+      ],
+      "epithets": [
+        "Proud brother of Rukmiṇī",
+        "The foe who would not forgive"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "The haughty prince of Vidarbha who promised his sister Rukmiṇī to Śiśupāla and pursued Kṛṣṇa when she was carried off; spared but shamed, his head half-shaved, he nursed his grudge for a lifetime until Balarāma killed him at last over a game of dice.",
+      "sources": [
+        "BhP:10.54"
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    }
   ]
 }

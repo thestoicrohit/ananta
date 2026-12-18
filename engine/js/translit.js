@@ -29,8 +29,13 @@ const TWO = new Set(["kh", "gh", "ch", "jh", "ṭh", "ḍh", "th", "dh", "ph", "
 function isVowel(t) { return Object.prototype.hasOwnProperty.call(VMATRA, t); }
 function isCons(t) { return Object.prototype.hasOwnProperty.call(CONS, t); }
 
+// an English title ("The Boon of Rāvaṇa", "Kṛṣṇa's Song to Arjuna") has no honest Devanāgarī
+// spelling: transliterating it letter by letter gives nonsense, so such names get none
+const ENGLISH = /(^|[\s(-])(the|mount|of|and|to|in|on|at|by|for|from|with|into|over|a|an|his|her|their|who|how|why|song|boon|birth|game|race|tale|story|war|curse|trial|great|king|queen|lord|death|return|wedding|marriage|slaying|churning|lifting|ocean|river|mountain|city|age|ages|sons|daughters|brothers|bulls|dice|stealing|theft|night|day|rescue|exile|battle|vow|gift|test|fall|rise|dance|drinks|eats|meets|breaks|crosses)(?=$|[\s,:-])|'|\u2019/i;
+export function isSanskritName(input) { return !!input && !ENGLISH.test(String(input)); }
+
 export function toDevanagari(input) {
-  if (!input) return "";
+  if (!input || ENGLISH.test(String(input))) return "";
   const s = String(input).toLowerCase().normalize("NFC");
   // tokenize: aspirates & diphthongs are 2-char; everything else 1 char
   const toks = [];

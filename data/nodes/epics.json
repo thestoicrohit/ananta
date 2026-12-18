@@ -1,57 +1,1335 @@
 {
   "_comment": "The casts of the two Itihāsas and the Kṛṣṇa cycle. type=character; domain=epic; yuga ties each to its age so they fall into the right Timeline band. Loci are approximate and flagged verify.",
   "nodes": [
-    { "id": "yudhishthira", "type": "character", "name": "Yudhiṣṭhira", "aliases": ["Dharmaraja", "Ajatashatru"], "epithets": ["The just king", "Son of Dharma", "The eldest Pāṇḍava"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The eldest Pāṇḍava, son of Yama (Dharma), whose unswerving truth and justice make him the rightful emperor; his one lapse at dice costs the brothers their kingdom and launches the war.", "sources": ["MBh:Sabha.58", "MBh:Shanti.1"], "tags": ["pandava"], "verify": true },
-    { "id": "bhima", "type": "character", "name": "Bhīma", "aliases": ["Bhimasena", "Vrikodara"], "epithets": ["The mighty", "Son of Vāyu", "Slayer of the Kauravas"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The second Pāṇḍava, son of Vāyu, of boundless strength and appetite; he slays Duḥśāsana and all hundred Kauravas and crushes Jarāsandha, keeping his vow of vengeance for Draupadī.", "sources": ["MBh:Sabha.24", "MBh:Shalya.58"], "tags": ["pandava"], "verify": true },
-    { "id": "nakula", "type": "character", "name": "Nakula", "aliases": ["Nakula"], "epithets": ["The handsome", "Master of horses", "Son of the Aśvins"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The fourth Pāṇḍava, son of the Aśvins through Mādrī, famed for his beauty and his skill with horses and the sword.", "sources": ["MBh:Adi.67", "MBh:Virata.9"], "tags": ["pandava"], "verify": true },
-    { "id": "sahadeva", "type": "character", "name": "Sahadeva", "aliases": ["Sahadeva"], "epithets": ["The wise", "Knower of the stars", "Son of the Aśvins"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The youngest Pāṇḍava, twin of Nakula, learned in astrology and cattle; he foresees the war yet is bound to silence, and slays Śakuni who caused it.", "sources": ["MBh:Adi.67", "MBh:Shalya.27"], "tags": ["pandava"], "verify": true },
-    { "id": "draupadi", "type": "character", "name": "Draupadī", "aliases": ["Pañcālī", "Kṛṣṇā", "Yājñasenī"], "epithets": ["Born of fire", "Queen of the Pāṇḍavas", "She of the unbound hair"], "tradition": ["pan-hindu", "shakta"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The fire-born princess of Pāñcāla, wife of the five Pāṇḍavas, whose humiliation in the dice-hall — her sari saved by Kṛṣṇa — and her unbound vow of vengeance drive the epic to war.", "sources": ["MBh:Sabha.60", "MBh:Adi.189"], "tags": ["pandava", "goddess"], "verify": true },
-    { "id": "kunti", "type": "character", "name": "Kuntī", "aliases": ["Pṛthā"], "epithets": ["Mother of the Pāṇḍavas", "She of the boon of sons"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Mother of the three elder Pāṇḍavas and, by a maiden's boon from Durvāsā, of Karṇa by the sun-god; her steadfastness holds the brothers together through exile.", "sources": ["MBh:Adi.111", "MBh:Udyoga.144"], "tags": ["pandava"], "verify": true },
-    { "id": "pandu", "type": "character", "name": "Pāṇḍu", "aliases": ["Pandu"], "epithets": ["The pale king", "Father of the Pāṇḍavas"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "King of Hastināpura, cursed to die if he embraces his wife, who fathers the Pāṇḍavas through the gods and dies in the forest in a moment's forgetting.", "sources": ["MBh:Adi.113", "MBh:Adi.125"], "tags": ["kuru"], "verify": true },
-    { "id": "abhimanyu", "type": "character", "name": "Abhimanyu", "aliases": ["Saubhadra"], "epithets": ["Son of Arjuna", "Breaker of the chakravyūha"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The young son of Arjuna and Subhadrā who learns to pierce the spiral battle-array (cakravyūha) but not to leave it, and dies surrounded on the thirteenth day; father of Parīkṣit.", "sources": ["MBh:Drona.34", "MBh:Drona.48"], "tags": ["pandava"], "verify": true },
-    { "id": "subhadra", "type": "character", "name": "Subhadrā", "aliases": ["Subhadra"], "epithets": ["Sister of Kṛṣṇa", "Wife of Arjuna"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Sister of Kṛṣṇa and Balarāma, wed to Arjuna by a loving elopement blessed by Kṛṣṇa; mother of Abhimanyu and worshipped at Purī beside Jagannātha.", "sources": ["MBh:Adi.219", "BhP:10.86"], "tags": ["pandava", "vishnu-family"], "verify": true },
-    { "id": "ghatotkacha", "type": "character", "name": "Ghaṭotkaca", "aliases": ["Ghatotkacha"], "epithets": ["Son of Bhīma", "Lord of the rākṣasas"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The rākṣasa son of Bhīma and Hiḍimbā, who turns the night-battle for the Pāṇḍavas and draws upon himself Karṇa's one infallible weapon, dying so that Arjuna might live.", "sources": ["MBh:Drona.174", "MBh:Adi.155"], "tags": ["pandava"], "verify": true },
-    { "id": "parikshit", "type": "character", "name": "Parīkṣit", "aliases": ["Parikshit"], "epithets": ["The sole heir of the Kurus", "Hearer of the Bhāgavata"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "kali-yuga", "description": "Grandson of Arjuna, saved in the womb by Kṛṣṇa from Aśvatthāman's weapon; cursed to die in seven days by a serpent, he hears the whole Bhāgavata Purāṇa from Śuka and attains liberation.", "sources": ["BhP:1.18", "BhP:1.19"], "tags": ["kuru"], "verify": true },
-
-    { "id": "dhritarashtra", "type": "character", "name": "Dhṛtarāṣṭra", "aliases": ["Dhritarashtra"], "epithets": ["The blind king", "Father of the Kauravas"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The blind king of Hastināpura whose love for his son Duryodhana blinds his judgment too, letting the war he dreads come to pass; hearer of Sañjaya's battle-report.", "sources": ["MBh:Adi.1", "MBh:Bhishma.1"], "tags": ["kuru", "kaurava"], "verify": true },
-    { "id": "gandhari", "type": "character", "name": "Gāndhārī", "aliases": ["Gandhari"], "epithets": ["The blindfolded queen", "Mother of a hundred sons"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Queen of Hastināpura who binds her own eyes to share her husband's blindness; mother of the hundred Kauravas, whose grief-curse upon Kṛṣṇa ends the Yādava line.", "sources": ["MBh:Adi.110", "MBh:Stri.25"], "tags": ["kuru", "kaurava"], "verify": true },
-    { "id": "duryodhana", "type": "character", "name": "Duryodhana", "aliases": ["Suyodhana"], "epithets": ["The eldest Kaurava", "The unyielding"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The eldest son of Dhṛtarāṣṭra, whose envy of the Pāṇḍavas and refusal to yield even a needle-point of land brings on the war; he falls at last to Bhīma's mace.", "sources": ["MBh:Udyoga.127", "MBh:Shalya.58"], "tags": ["kaurava"], "verify": true },
-    { "id": "dushasana", "type": "character", "name": "Duḥśāsana", "aliases": ["Dushasana"], "epithets": ["The second Kaurava", "Dragger of Draupadī"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Brother of Duryodhana who drags Draupadī by the hair into the dice-hall and tries to disrobe her; Bhīma keeps his vow to drink the blood of his torn breast.", "sources": ["MBh:Sabha.60", "MBh:Karna.61"], "tags": ["kaurava"], "verify": true },
-    { "id": "karna", "type": "character", "name": "Karṇa", "aliases": ["Radheya", "Vasusena", "Angaraja"], "epithets": ["Son of the sun", "The great giver", "Friend of Duryodhana"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The first-born of Kuntī by the sun-god, cast away and raised by a charioteer; peerless in arms and generosity, bound by loyalty to Duryodhana, he falls to his unknowing brother Arjuna.", "sources": ["MBh:Karna.90", "MBh:Vana.300"], "tags": ["kaurava", "tragic"], "verify": true },
-    { "id": "bhishma", "type": "character", "name": "Bhīṣma", "aliases": ["Devavrata", "Gangaputra", "Pitamaha"], "epithets": ["The grandsire", "He of the terrible vow", "Chooser of his own death"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Son of Gaṅgā and the eighth Vasu reborn, who vows lifelong celibacy to let his father remarry; the invincible grandsire who falls on a bed of arrows and chooses the hour of his death, teaching dharma to the end.", "sources": ["MBh:Adi.100", "MBh:Anushasana.1"], "tags": ["kuru"], "verify": true },
-    { "id": "drona", "type": "character", "name": "Droṇa", "aliases": ["Dronacharya"], "epithets": ["Teacher of the princes", "The brahmin-warrior"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The brahmin master-at-arms who trains both Pāṇḍavas and Kauravas; commander of the Kaurava host, felled when a half-truth about his son's death makes him lay down his bow.", "sources": ["MBh:Adi.131", "MBh:Drona.192"], "tags": ["kaurava", "teacher"], "verify": true },
-    { "id": "kripa", "type": "character", "name": "Kṛpa", "aliases": ["Kripacharya"], "epithets": ["The immortal teacher", "Born of a reed"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The brahmin preceptor of the Kuru princes, brother-in-law of Droṇa and one of the chiraṁjīvīs who survive the war; a teacher for the new age.", "sources": ["MBh:Adi.129", "MBh:Sauptika.16"], "tags": ["teacher"], "verify": true },
-    { "id": "ashwatthama", "type": "character", "name": "Aśvatthāman", "aliases": ["Ashwatthama"], "epithets": ["Son of Droṇa", "The cursed immortal"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The fierce son of Droṇa who slaughters the sleeping Pāṇḍava camp and looses the Brahmaśira at Uttarā's womb; cursed by Kṛṣṇa to wander the earth, festering and deathless, till the end of the age.", "sources": ["MBh:Sauptika.8", "MBh:Sauptika.16"], "tags": ["kaurava", "chiranjivi"], "verify": true },
-    { "id": "shakuni", "type": "character", "name": "Śakuni", "aliases": ["Shakuni", "Saubala"], "epithets": ["The gambler of Gāndhāra", "Master of the loaded dice"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The cunning uncle of the Kauravas whose crooked dice win the Pāṇḍavas' kingdom and queen, nursing a grudge that engineers the whole catastrophe.", "sources": ["MBh:Sabha.51", "MBh:Shalya.27"], "tags": ["kaurava"], "verify": true },
-    { "id": "vidura", "type": "character", "name": "Vidura", "aliases": ["Vidura"], "epithets": ["The wise minister", "Dharma incarnate", "The honest counsellor"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Half-brother of Dhṛtarāṣṭra, born of a serving-maid and an incarnation of Dharma; the one honest voice in the Kuru court, whose counsel (the Vidura Nīti) is unheeded.", "sources": ["MBh:Udyoga.33", "MBh:Adi.107"], "tags": ["kuru", "wise"], "verify": true },
-
-    { "id": "devaki", "type": "character", "name": "Devakī", "aliases": ["Devaki"], "epithets": ["Mother of Kṛṣṇa"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The imprisoned mother of Kṛṣṇa, sister of the tyrant Kaṁsa who kills her first six children; the eighth, Kṛṣṇa, is carried away to safety the night he is born.", "sources": ["BhP:10.1", "BhP:10.3"], "tags": ["krishna-cycle"], "verify": true },
-    { "id": "vasudeva", "type": "character", "name": "Vasudeva", "aliases": ["Anakadundubhi"], "epithets": ["Father of Kṛṣṇa"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Father of Kṛṣṇa, who carries the newborn across the flooding Yamunā to Gokula while the guards sleep and the river parts; father also of Balarāma and Subhadrā.", "sources": ["BhP:10.3", "BhP:10.4"], "tags": ["krishna-cycle"], "verify": true },
-    { "id": "nanda", "type": "character", "name": "Nanda", "aliases": ["Nanda Baba"], "epithets": ["Foster-father of Kṛṣṇa", "Chief of Gokula"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The cowherd chief of Gokula who raises Kṛṣṇa as his own, his home the scene of the child-god's every mischief and marvel.", "sources": ["BhP:10.5", "BhP:10.8"], "tags": ["krishna-cycle"], "verify": true },
-    { "id": "yashoda", "type": "character", "name": "Yaśodā", "aliases": ["Yashoda"], "epithets": ["Foster-mother of Kṛṣṇa", "She who saw the universe in his mouth"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The cowherd mother who raises Kṛṣṇa in Gokula; binding him for mischief, she beholds all the worlds within his open mouth — love and the infinite in one child.", "sources": ["BhP:10.7", "BhP:10.8"], "tags": ["krishna-cycle"], "verify": true },
-    { "id": "rukmini", "type": "character", "name": "Rukmiṇī", "aliases": ["Rukmini"], "epithets": ["Chief queen of Kṛṣṇa", "Lakṣmī in Dvārakā"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Princess of Vidarbha and an incarnation of Lakṣmī, who sends Kṛṣṇa a letter and is carried off by him from her own wedding to another; first and foremost of his queens.", "sources": ["BhP:10.52", "BhP:10.53"], "tags": ["krishna-cycle", "consort"], "verify": true },
-    { "id": "uddhava", "type": "character", "name": "Uddhava", "aliases": ["Uddhava"], "epithets": ["Friend and minister of Kṛṣṇa", "Hearer of the last teaching"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The dear friend and counsellor of Kṛṣṇa who receives his final discourse (the Uddhava Gītā) before the Lord departs the earth.", "sources": ["BhP:11.6", "BhP:3.4"], "tags": ["krishna-cycle", "devotee"], "verify": true },
-    { "id": "kamsa", "type": "character", "name": "Kaṁsa", "aliases": ["Kansa", "Kamsa"], "epithets": ["The tyrant of Mathurā", "Uncle and enemy of Kṛṣṇa"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The usurping tyrant of Mathurā, foretold to die by his sister Devakī's eighth son; his every attempt on the child Kṛṣṇa fails until Kṛṣṇa at last drags him from his throne.", "sources": ["BhP:10.1", "BhP:10.44"], "tags": ["krishna-cycle", "asura"], "verify": true },
-    { "id": "putana", "type": "character", "name": "Pūtanā", "aliases": ["Putana"], "epithets": ["The demoness of the poisoned breast"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The child-killing demoness sent by Kaṁsa to nurse the infant Kṛṣṇa with her poisoned breast; he drains her life instead, and for the gift of her milk is granted a mother's liberation.", "sources": ["BhP:10.6"], "tags": ["krishna-cycle", "asura"], "verify": true },
-    { "id": "jarasandha", "type": "character", "name": "Jarāsandha", "aliases": ["Jarasandha"], "epithets": ["King of Magadha", "The twice-born joined"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The mighty king of Magadha, born in two halves and joined by the ogress Jarā, who besieges Mathurā seventeen times; Bhīma tears him in two at Kṛṣṇa's cue.", "sources": ["BhP:10.72", "MBh:Sabha.24"], "tags": ["asura"], "verify": true },
-    { "id": "narakasura", "type": "character", "name": "Narakāsura", "aliases": ["Bhaumāsura"], "epithets": ["Son of the earth", "Demon of Prāgjyotiṣa"], "tradition": ["vaishnava"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The demon son of Bhūdevī who steals the earrings of Aditi and imprisons sixteen thousand princesses; Kṛṣṇa slays him, and his death is kept as Naraka Caturdaśī at Dīpāvalī.", "sources": ["BhP:10.59", "ViP:5.29"], "tags": ["asura"], "verify": true },
-
-    { "id": "lakshmana", "type": "character", "name": "Lakṣmaṇa", "aliases": ["Lakshmana", "Saumitri"], "epithets": ["The devoted brother", "Incarnation of Ananta-Śeṣa"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The inseparable younger brother of Rāma who follows him into exile, serves him sleeplessly through fourteen years, and strikes down Indrajit in the war for Sītā.", "sources": ["Ram:Ayodhya.31", "Ram:Yuddha.91"], "tags": ["ramayana", "ikshvaku"], "verify": true },
-    { "id": "bharata", "type": "character", "name": "Bharata", "aliases": ["Bharata"], "epithets": ["The regent of the sandals", "Model of renunciation"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "Brother of Rāma, whose mother's scheming wins him the throne he refuses; he rules Ayodhyā as regent for fourteen years with Rāma's sandals on the throne, an ascetic in the king's place.", "sources": ["Ram:Ayodhya.112", "Ram:Yuddha.127"], "tags": ["ramayana", "ikshvaku"], "verify": true },
-    { "id": "shatrughna", "type": "character", "name": "Śatrughna", "aliases": ["Shatrughna"], "epithets": ["Slayer of foes", "Youngest of the brothers"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The youngest son of Daśaratha, devoted companion of Bharata, who slays the demon Lavaṇa and founds Mathurā.", "sources": ["Ram:Ayodhya.1", "Ram:Uttara.70"], "tags": ["ramayana", "ikshvaku"], "verify": true },
-    { "id": "dasharatha", "type": "character", "name": "Daśaratha", "aliases": ["Dasharatha"], "epithets": ["King of Ayodhyā", "Father of Rāma"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The aged king of Ayodhyā who, bound by an old boon to Kaikeyī, must exile his beloved Rāma and dies of grief at the parting.", "sources": ["Ram:Ayodhya.12", "Ram:Ayodhya.64"], "tags": ["ramayana", "ikshvaku"], "verify": true },
-    { "id": "kaikeyi", "type": "character", "name": "Kaikeyī", "aliases": ["Kaikeyi"], "epithets": ["Queen of the two boons", "Mother of Bharata"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The favourite queen of Daśaratha who, turned by her maid Mantharā, calls in two old boons to send Rāma into exile and crown her son — the hinge on which the epic turns.", "sources": ["Ram:Ayodhya.10", "Ram:Ayodhya.11"], "tags": ["ramayana"], "verify": true },
-    { "id": "janaka", "type": "character", "name": "Janaka", "aliases": ["Sīradhvaja", "Videha"], "epithets": ["The philosopher-king of Mithilā", "Father of Sītā", "The liberated-in-life"], "tradition": ["pan-hindu", "advaita"], "domain": "epic", "yuga": "treta-yuga", "description": "The royal sage of Mithilā, father of Sītā, who rules while wholly detached (videha); the archetype of the jīvanmukta and interlocutor of sages in the Upaniṣads.", "sources": ["Ram:Bala.66", "BrU:4.3"], "tags": ["ramayana", "sage-king"], "verify": true },
-    { "id": "mandodari", "type": "character", "name": "Mandodarī", "aliases": ["Mandodari"], "epithets": ["Queen of Laṅkā", "The virtuous wife of Rāvaṇa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The wise and virtuous chief queen of Rāvaṇa who counsels him in vain to return Sītā; counted among the five ideal women (pañca-kanyā).", "sources": ["Ram:Yuddha.111", "Ram:Sundara.10"], "tags": ["ramayana"], "verify": true },
-    { "id": "vibhishana", "type": "character", "name": "Vibhīṣaṇa", "aliases": ["Vibhishana"], "epithets": ["The righteous rākṣasa", "Brother of Rāvaṇa", "King of Laṅkā"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The dharma-keeping brother of Rāvaṇa who, counselling the return of Sītā and spurned, crosses to Rāma and is crowned king of Laṅkā after the war; one of the chiraṁjīvīs.", "sources": ["Ram:Yuddha.17", "Ram:Yuddha.112"], "tags": ["ramayana", "chiranjivi"], "verify": true },
-    { "id": "indrajit", "type": "character", "name": "Indrajit", "aliases": ["Meghanāda"], "epithets": ["Conqueror of Indra", "Son of Rāvaṇa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The mighty son of Rāvaṇa who once defeated Indra himself; master of illusory warfare and the Brahmāstra, he binds Rāma and Lakṣmaṇa with serpent-arrows before Lakṣmaṇa slays him at the unfinished rite.", "sources": ["Ram:Yuddha.44", "Ram:Yuddha.90"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "jatayu", "type": "character", "name": "Jaṭāyu", "aliases": ["Jatayu"], "epithets": ["The vulture king", "Friend of Daśaratha", "Martyr for Sītā"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The aged vulture-king who tries to stop Rāvaṇa carrying off Sītā and, mortally wounded, lives only to tell Rāma the way the demon fled — honoured with the rites of a father.", "sources": ["Ram:Aranya.50", "Ram:Aranya.68"], "tags": ["ramayana"], "verify": true },
-    { "id": "angada", "type": "character", "name": "Aṅgada", "aliases": ["Angada"], "epithets": ["Son of Vālī", "Envoy to Laṅkā"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The vānara prince, son of Vālī, whose unbudging foot in Rāvaṇa's court shames the demon's whole army; a leader of the search for Sītā and the war.", "sources": ["Ram:Yuddha.41", "Ram:Kish.67"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "jambavan", "type": "character", "name": "Jāmbavān", "aliases": ["Jambavan", "Jambavantha"], "epithets": ["The bear-king", "Elder of the vānaras", "He who saw many ages"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The ancient bear-king who reminds Hanumān of his own strength and counsels Rāma's host; long-lived, he later wrestles Kṛṣṇa over the Syamantaka jewel and gives him his daughter Jāmbavatī.", "sources": ["Ram:Kish.66", "BhP:10.56"], "tags": ["ramayana", "chiranjivi"], "verify": true },
-    { "id": "surpanakha", "type": "character", "name": "Śūrpaṇakhā", "aliases": ["Surpanakha"], "epithets": ["Sister of Rāvaṇa", "The spark of the war"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The rākṣasī sister of Rāvaṇa whose advances on Rāma and Lakṣmaṇa end with her disfigurement, igniting the chain of vengeance that leads to Sītā's abduction.", "sources": ["Ram:Aranya.17", "Ram:Aranya.18"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "maricha", "type": "character", "name": "Mārīca", "aliases": ["Maricha"], "epithets": ["The golden deer", "The reluctant demon"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The rākṣasa whom Rāvaṇa forces to take the form of a golden deer to lure Rāma from the hermitage, opening the way for Sītā's abduction; slain by Rāma's arrow.", "sources": ["Ram:Aranya.40", "Ram:Aranya.44"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "shabari", "type": "character", "name": "Śabarī", "aliases": ["Shabari"], "epithets": ["The devoted ascetic", "She who waited for Rāma"], "tradition": ["vaishnava", "pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The old tribal ascetic who waits a lifetime to offer Rāma berries she has tasted to be sure they are sweet; her pure devotion makes her the model of bhakti beyond birth or rite.", "sources": ["Ram:Aranya.74"], "tags": ["ramayana", "devotee"], "verify": true },
-    { "id": "ahalya", "type": "character", "name": "Ahalyā", "aliases": ["Ahalya"], "epithets": ["The stone redeemed", "Wife of Gautama"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The wife of sage Gautama, turned to stone by his curse for Indra's deceit, and freed by the dust of Rāma's feet — the first sign of his redeeming power; one of the pañca-kanyā.", "sources": ["Ram:Bala.48", "Ram:Bala.49"], "tags": ["ramayana"], "verify": true },
-    { "id": "tataka", "type": "character", "name": "Tāṭakā", "aliases": ["Tataka", "Taraka"], "epithets": ["The forest demoness", "First to fall to Rāma"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The yakṣiṇī turned ravaging demoness of the forest, the first being Rāma slays at Viśvāmitra's command, clearing the sages' sacrifice.", "sources": ["Ram:Bala.25", "Ram:Bala.26"], "tags": ["ramayana", "rakshasa"], "verify": true }
+    {
+      "id": "yudhishthira",
+      "type": "character",
+      "name": "Yudhiṣṭhira",
+      "aliases": [
+        "Dharmaraja",
+        "Ajatashatru"
+      ],
+      "epithets": [
+        "The just king",
+        "Son of Dharma",
+        "The eldest Pāṇḍava"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The eldest Pāṇḍava, son of Yama (Dharma), whose unswerving truth and justice make him the rightful emperor; his one lapse at dice costs the brothers their kingdom and launches the war.",
+      "sources": [
+        "MBh:Sabha.58",
+        "MBh:Shanti.1"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhima",
+      "type": "character",
+      "name": "Bhīma",
+      "aliases": [
+        "Bhimasena",
+        "Vrikodara"
+      ],
+      "epithets": [
+        "The mighty",
+        "Son of Vāyu",
+        "Slayer of the Kauravas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The second Pāṇḍava, son of Vāyu, of boundless strength and appetite; he slays Duḥśāsana and all hundred Kauravas and crushes Jarāsandha, keeping his vow of vengeance for Draupadī.",
+      "sources": [
+        "MBh:Sabha.24",
+        "MBh:Shalya.58"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nakula",
+      "type": "character",
+      "name": "Nakula",
+      "aliases": [
+        "Nakula"
+      ],
+      "epithets": [
+        "The handsome",
+        "Master of horses",
+        "Son of the Aśvins"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The fourth Pāṇḍava, son of the Aśvins through Mādrī, famed for his beauty and his skill with horses and the sword.",
+      "sources": [
+        "MBh:Adi.67",
+        "MBh:Virata.9"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sahadeva",
+      "type": "character",
+      "name": "Sahadeva",
+      "aliases": [
+        "Sahadeva"
+      ],
+      "epithets": [
+        "The wise",
+        "Knower of the stars",
+        "Son of the Aśvins"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The youngest Pāṇḍava, twin of Nakula, learned in astrology and cattle; he foresees the war yet is bound to silence, and slays Śakuni who caused it.",
+      "sources": [
+        "MBh:Adi.67",
+        "MBh:Shalya.27"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "draupadi",
+      "type": "character",
+      "name": "Draupadī",
+      "aliases": [
+        "Pañcālī",
+        "Kṛṣṇā",
+        "Yājñasenī"
+      ],
+      "epithets": [
+        "Born of fire",
+        "Queen of the Pāṇḍavas",
+        "She of the unbound hair"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "shakta"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The fire-born princess of Pāñcāla, wife of the five Pāṇḍavas, whose humiliation in the dice-hall — her sari saved by Kṛṣṇa — and her unbound vow of vengeance drive the epic to war.",
+      "sources": [
+        "MBh:Sabha.60",
+        "MBh:Adi.189"
+      ],
+      "tags": [
+        "pandava",
+        "goddess"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kunti",
+      "type": "character",
+      "name": "Kuntī",
+      "aliases": [
+        "Pṛthā"
+      ],
+      "epithets": [
+        "Mother of the Pāṇḍavas",
+        "She of the boon of sons"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Mother of the three elder Pāṇḍavas and, by a maiden's boon from Durvāsā, of Karṇa by the sun-god; her steadfastness holds the brothers together through exile.",
+      "sources": [
+        "MBh:Adi.111",
+        "MBh:Udyoga.144"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pandu",
+      "type": "character",
+      "name": "Pāṇḍu",
+      "aliases": [
+        "Pandu"
+      ],
+      "epithets": [
+        "The pale king",
+        "Father of the Pāṇḍavas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "King of Hastināpura, cursed to die if he embraces his wife, who fathers the Pāṇḍavas through the gods and dies in the forest in a moment's forgetting.",
+      "sources": [
+        "MBh:Adi.113",
+        "MBh:Adi.125"
+      ],
+      "tags": [
+        "kuru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "abhimanyu",
+      "type": "character",
+      "name": "Abhimanyu",
+      "aliases": [
+        "Saubhadra"
+      ],
+      "epithets": [
+        "Son of Arjuna",
+        "Breaker of the chakravyūha"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The young son of Arjuna and Subhadrā who learns to pierce the spiral battle-array (cakravyūha) but not to leave it, and dies surrounded on the thirteenth day; father of Parīkṣit.",
+      "sources": [
+        "MBh:Drona.34",
+        "MBh:Drona.48"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "subhadra",
+      "type": "character",
+      "name": "Subhadrā",
+      "aliases": [
+        "Subhadra"
+      ],
+      "epithets": [
+        "Sister of Kṛṣṇa",
+        "Wife of Arjuna"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Sister of Kṛṣṇa and Balarāma, wed to Arjuna by a loving elopement blessed by Kṛṣṇa; mother of Abhimanyu and worshipped at Purī beside Jagannātha.",
+      "sources": [
+        "MBh:Adi.219",
+        "BhP:10.86"
+      ],
+      "tags": [
+        "pandava",
+        "vishnu-family"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ghatotkacha",
+      "type": "character",
+      "name": "Ghaṭotkaca",
+      "aliases": [
+        "Ghatotkacha"
+      ],
+      "epithets": [
+        "Son of Bhīma",
+        "Lord of the rākṣasas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The rākṣasa son of Bhīma and Hiḍimbā, who turns the night-battle for the Pāṇḍavas and draws upon himself Karṇa's one infallible weapon, dying so that Arjuna might live.",
+      "sources": [
+        "MBh:Drona.174",
+        "MBh:Adi.155"
+      ],
+      "tags": [
+        "pandava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "parikshit",
+      "type": "character",
+      "name": "Parīkṣit",
+      "aliases": [
+        "Parikshit"
+      ],
+      "epithets": [
+        "The sole heir of the Kurus",
+        "Hearer of the Bhāgavata"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "kali-yuga",
+      "description": "Grandson of Arjuna, saved in the womb by Kṛṣṇa from Aśvatthāman's weapon; cursed to die in seven days by a serpent, he hears the whole Bhāgavata Purāṇa from Śuka and attains liberation.",
+      "sources": [
+        "BhP:1.18",
+        "BhP:1.19"
+      ],
+      "tags": [
+        "kuru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dhritarashtra",
+      "type": "character",
+      "name": "Dhṛtarāṣṭra",
+      "aliases": [
+        "Dhritarashtra"
+      ],
+      "epithets": [
+        "The blind king",
+        "Father of the Kauravas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The blind king of Hastināpura whose love for his son Duryodhana blinds his judgment too, letting the war he dreads come to pass; hearer of Sañjaya's battle-report.",
+      "sources": [
+        "MBh:Adi.1",
+        "MBh:Bhishma.1"
+      ],
+      "tags": [
+        "kuru",
+        "kaurava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gandhari",
+      "type": "character",
+      "name": "Gāndhārī",
+      "aliases": [
+        "Gandhari"
+      ],
+      "epithets": [
+        "The blindfolded queen",
+        "Mother of a hundred sons"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Queen of Hastināpura who binds her own eyes to share her husband's blindness; mother of the hundred Kauravas, whose grief-curse upon Kṛṣṇa ends the Yādava line.",
+      "sources": [
+        "MBh:Adi.110",
+        "MBh:Stri.25"
+      ],
+      "tags": [
+        "kuru",
+        "kaurava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "duryodhana",
+      "type": "character",
+      "name": "Duryodhana",
+      "aliases": [
+        "Suyodhana"
+      ],
+      "epithets": [
+        "The eldest Kaurava",
+        "The unyielding"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The eldest son of Dhṛtarāṣṭra, whose envy of the Pāṇḍavas and refusal to yield even a needle-point of land brings on the war; he falls at last to Bhīma's mace.",
+      "sources": [
+        "MBh:Udyoga.127",
+        "MBh:Shalya.58"
+      ],
+      "tags": [
+        "kaurava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dushasana",
+      "type": "character",
+      "name": "Duḥśāsana",
+      "aliases": [
+        "Dushasana"
+      ],
+      "epithets": [
+        "The second Kaurava",
+        "Dragger of Draupadī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Brother of Duryodhana who drags Draupadī by the hair into the dice-hall and tries to disrobe her; Bhīma keeps his vow to drink the blood of his torn breast.",
+      "sources": [
+        "MBh:Sabha.60",
+        "MBh:Karna.61"
+      ],
+      "tags": [
+        "kaurava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "karna",
+      "type": "character",
+      "name": "Karṇa",
+      "aliases": [
+        "Radheya",
+        "Vasusena",
+        "Angaraja"
+      ],
+      "epithets": [
+        "Son of the sun",
+        "The great giver",
+        "Friend of Duryodhana"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The first-born of Kuntī by the sun-god, cast away and raised by a charioteer; peerless in arms and generosity, bound by loyalty to Duryodhana, he falls to his unknowing brother Arjuna.",
+      "sources": [
+        "MBh:Karna.90",
+        "MBh:Vana.300"
+      ],
+      "tags": [
+        "kaurava",
+        "tragic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhishma",
+      "type": "character",
+      "name": "Bhīṣma",
+      "aliases": [
+        "Devavrata",
+        "Gangaputra",
+        "Pitamaha"
+      ],
+      "epithets": [
+        "The grandsire",
+        "He of the terrible vow",
+        "Chooser of his own death"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Son of Gaṅgā and the eighth Vasu reborn, who vows lifelong celibacy to let his father remarry; the invincible grandsire who falls on a bed of arrows and chooses the hour of his death, teaching dharma to the end.",
+      "sources": [
+        "MBh:Adi.100",
+        "MBh:Anushasana.1"
+      ],
+      "tags": [
+        "kuru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "drona",
+      "type": "character",
+      "name": "Droṇa",
+      "aliases": [
+        "Dronacharya"
+      ],
+      "epithets": [
+        "Teacher of the princes",
+        "The brahmin-warrior"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The brahmin master-at-arms who trains both Pāṇḍavas and Kauravas; commander of the Kaurava host, felled when a half-truth about his son's death makes him lay down his bow.",
+      "sources": [
+        "MBh:Adi.131",
+        "MBh:Drona.192"
+      ],
+      "tags": [
+        "kaurava",
+        "teacher"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kripa",
+      "type": "character",
+      "name": "Kṛpa",
+      "aliases": [
+        "Kripacharya"
+      ],
+      "epithets": [
+        "The immortal teacher",
+        "Born of a reed"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The brahmin preceptor of the Kuru princes, brother-in-law of Droṇa and one of the chiraṁjīvīs who survive the war; a teacher for the new age.",
+      "sources": [
+        "MBh:Adi.129",
+        "MBh:Sauptika.16"
+      ],
+      "tags": [
+        "teacher"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ashwatthama",
+      "type": "character",
+      "name": "Aśvatthāman",
+      "aliases": [
+        "Ashwatthama"
+      ],
+      "epithets": [
+        "Son of Droṇa",
+        "The cursed immortal"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The fierce son of Droṇa who slaughters the sleeping Pāṇḍava camp and looses the Brahmaśira at Uttarā's womb; cursed by Kṛṣṇa to wander the earth, festering and deathless, till the end of the age.",
+      "sources": [
+        "MBh:Sauptika.8",
+        "MBh:Sauptika.16"
+      ],
+      "tags": [
+        "kaurava",
+        "chiranjivi"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shakuni",
+      "type": "character",
+      "name": "Śakuni",
+      "aliases": [
+        "Shakuni",
+        "Saubala"
+      ],
+      "epithets": [
+        "The gambler of Gāndhāra",
+        "Master of the loaded dice"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The cunning uncle of the Kauravas whose crooked dice win the Pāṇḍavas' kingdom and queen, nursing a grudge that engineers the whole catastrophe.",
+      "sources": [
+        "MBh:Sabha.51",
+        "MBh:Shalya.27"
+      ],
+      "tags": [
+        "kaurava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vidura",
+      "type": "character",
+      "name": "Vidura",
+      "aliases": [
+        "Vidura"
+      ],
+      "epithets": [
+        "The wise minister",
+        "Dharma incarnate",
+        "The honest counsellor"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Half-brother of Dhṛtarāṣṭra, born of a serving-maid and an incarnation of Dharma; the one honest voice in the Kuru court, whose counsel (the Vidura Nīti) is unheeded.",
+      "sources": [
+        "MBh:Udyoga.33",
+        "MBh:Adi.107"
+      ],
+      "tags": [
+        "kuru",
+        "wise"
+      ],
+      "verify": true
+    },
+    {
+      "id": "devaki",
+      "type": "character",
+      "name": "Devakī",
+      "aliases": [
+        "Devaki"
+      ],
+      "epithets": [
+        "Mother of Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The imprisoned mother of Kṛṣṇa, sister of the tyrant Kaṁsa who kills her first six children; the eighth, Kṛṣṇa, is carried away to safety the night he is born.",
+      "sources": [
+        "BhP:10.1",
+        "BhP:10.3"
+      ],
+      "tags": [
+        "krishna-cycle"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vasudeva",
+      "type": "character",
+      "name": "Vasudeva",
+      "aliases": [
+        "Anakadundubhi"
+      ],
+      "epithets": [
+        "Father of Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Father of Kṛṣṇa, who carries the newborn across the flooding Yamunā to Gokula while the guards sleep and the river parts; father also of Balarāma and Subhadrā.",
+      "sources": [
+        "BhP:10.3",
+        "BhP:10.4"
+      ],
+      "tags": [
+        "krishna-cycle"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nanda",
+      "type": "character",
+      "name": "Nanda",
+      "aliases": [
+        "Nanda Baba"
+      ],
+      "epithets": [
+        "Foster-father of Kṛṣṇa",
+        "Chief of Gokula"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The cowherd chief of Gokula who raises Kṛṣṇa as his own, his home the scene of the child-god's every mischief and marvel.",
+      "sources": [
+        "BhP:10.5",
+        "BhP:10.8"
+      ],
+      "tags": [
+        "krishna-cycle"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yashoda",
+      "type": "character",
+      "name": "Yaśodā",
+      "aliases": [
+        "Yashoda"
+      ],
+      "epithets": [
+        "Foster-mother of Kṛṣṇa",
+        "She who saw the universe in his mouth"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The cowherd mother who raises Kṛṣṇa in Gokula; binding him for mischief, she beholds all the worlds within his open mouth — love and the infinite in one child.",
+      "sources": [
+        "BhP:10.7",
+        "BhP:10.8"
+      ],
+      "tags": [
+        "krishna-cycle"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rukmini",
+      "type": "character",
+      "name": "Rukmiṇī",
+      "aliases": [
+        "Rukmini"
+      ],
+      "epithets": [
+        "Chief queen of Kṛṣṇa",
+        "Lakṣmī in Dvārakā"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Princess of Vidarbha and an incarnation of Lakṣmī, who sends Kṛṣṇa a letter and is carried off by him from her own wedding to another; first and foremost of his queens.",
+      "sources": [
+        "BhP:10.52",
+        "BhP:10.53"
+      ],
+      "tags": [
+        "krishna-cycle",
+        "consort"
+      ],
+      "verify": true
+    },
+    {
+      "id": "uddhava",
+      "type": "character",
+      "name": "Uddhava",
+      "aliases": [
+        "Uddhava"
+      ],
+      "epithets": [
+        "Friend and minister of Kṛṣṇa",
+        "Hearer of the last teaching"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The dear friend and counsellor of Kṛṣṇa who receives his final discourse (the Uddhava Gītā) before the Lord departs the earth.",
+      "sources": [
+        "BhP:11.6",
+        "BhP:3.4"
+      ],
+      "tags": [
+        "krishna-cycle",
+        "devotee"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kamsa",
+      "type": "character",
+      "name": "Kaṁsa",
+      "aliases": [
+        "Kansa",
+        "Kamsa"
+      ],
+      "epithets": [
+        "The tyrant of Mathurā",
+        "Uncle and enemy of Kṛṣṇa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The usurping tyrant of Mathurā, foretold to die by his sister Devakī's eighth son; his every attempt on the child Kṛṣṇa fails until Kṛṣṇa at last drags him from his throne.",
+      "sources": [
+        "BhP:10.1",
+        "BhP:10.44"
+      ],
+      "tags": [
+        "krishna-cycle",
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "putana",
+      "type": "character",
+      "name": "Pūtanā",
+      "aliases": [
+        "Putana"
+      ],
+      "epithets": [
+        "The demoness of the poisoned breast"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The child-killing demoness sent by Kaṁsa to nurse the infant Kṛṣṇa with her poisoned breast; he drains her life instead, and for the gift of her milk is granted a mother's liberation.",
+      "sources": [
+        "BhP:10.6"
+      ],
+      "tags": [
+        "krishna-cycle",
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jarasandha",
+      "type": "character",
+      "name": "Jarāsandha",
+      "aliases": [
+        "Jarasandha"
+      ],
+      "epithets": [
+        "King of Magadha",
+        "The twice-born joined"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The mighty king of Magadha, born in two halves and joined by the ogress Jarā, who besieges Mathurā seventeen times; Bhīma tears him in two at Kṛṣṇa's cue.",
+      "sources": [
+        "BhP:10.72",
+        "MBh:Sabha.24"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "narakasura",
+      "type": "character",
+      "name": "Narakāsura",
+      "aliases": [
+        "Bhaumāsura"
+      ],
+      "epithets": [
+        "Son of the earth",
+        "Demon of Prāgjyotiṣa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The demon son of Bhūdevī who steals the earrings of Aditi and imprisons sixteen thousand princesses; Kṛṣṇa slays him, and his death is kept as Naraka Caturdaśī at Dīpāvalī.",
+      "sources": [
+        "BhP:10.59",
+        "ViP:5.29"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "lakshmana",
+      "type": "character",
+      "name": "Lakṣmaṇa",
+      "aliases": [
+        "Lakshmana",
+        "Saumitri"
+      ],
+      "epithets": [
+        "The devoted brother",
+        "Incarnation of Ananta-Śeṣa"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The inseparable younger brother of Rāma who follows him into exile, serves him sleeplessly through fourteen years, and strikes down Indrajit in the war for Sītā.",
+      "sources": [
+        "Ram:Ayodhya.31",
+        "Ram:Yuddha.91"
+      ],
+      "tags": [
+        "ramayana",
+        "ikshvaku"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bharata",
+      "type": "character",
+      "name": "Bharata",
+      "aliases": [
+        "Bharata"
+      ],
+      "epithets": [
+        "The regent of the sandals",
+        "Model of renunciation"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "Brother of Rāma, whose mother's scheming wins him the throne he refuses; he rules Ayodhyā as regent for fourteen years with Rāma's sandals on the throne, an ascetic in the king's place.",
+      "sources": [
+        "Ram:Ayodhya.112",
+        "Ram:Yuddha.127"
+      ],
+      "tags": [
+        "ramayana",
+        "ikshvaku"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shatrughna",
+      "type": "character",
+      "name": "Śatrughna",
+      "aliases": [
+        "Shatrughna"
+      ],
+      "epithets": [
+        "Slayer of foes",
+        "Youngest of the brothers"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The youngest son of Daśaratha, devoted companion of Bharata, who slays the demon Lavaṇa and founds Mathurā.",
+      "sources": [
+        "Ram:Ayodhya.1",
+        "Ram:Uttara.70"
+      ],
+      "tags": [
+        "ramayana",
+        "ikshvaku"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dasharatha",
+      "type": "character",
+      "name": "Daśaratha",
+      "aliases": [
+        "Dasharatha"
+      ],
+      "epithets": [
+        "King of Ayodhyā",
+        "Father of Rāma"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The aged king of Ayodhyā who, bound by an old boon to Kaikeyī, must exile his beloved Rāma and dies of grief at the parting.",
+      "sources": [
+        "Ram:Ayodhya.12",
+        "Ram:Ayodhya.64"
+      ],
+      "tags": [
+        "ramayana",
+        "ikshvaku"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kaikeyi",
+      "type": "character",
+      "name": "Kaikeyī",
+      "aliases": [
+        "Kaikeyi"
+      ],
+      "epithets": [
+        "Queen of the two boons",
+        "Mother of Bharata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The favourite queen of Daśaratha who, turned by her maid Mantharā, calls in two old boons to send Rāma into exile and crown her son — the hinge on which the epic turns.",
+      "sources": [
+        "Ram:Ayodhya.10",
+        "Ram:Ayodhya.11"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "janaka",
+      "type": "character",
+      "name": "Janaka",
+      "aliases": [
+        "Sīradhvaja",
+        "Videha"
+      ],
+      "epithets": [
+        "The philosopher-king of Mithilā",
+        "Father of Sītā",
+        "The liberated-in-life"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The royal sage of Mithilā, father of Sītā, who rules while wholly detached (videha); the archetype of the jīvanmukta and interlocutor of sages in the Upaniṣads.",
+      "sources": [
+        "Ram:Bala.66",
+        "BrU:4.3"
+      ],
+      "tags": [
+        "ramayana",
+        "sage-king"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mandodari",
+      "type": "character",
+      "name": "Mandodarī",
+      "aliases": [
+        "Mandodari"
+      ],
+      "epithets": [
+        "Queen of Laṅkā",
+        "The virtuous wife of Rāvaṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The wise and virtuous chief queen of Rāvaṇa who counsels him in vain to return Sītā; counted among the five ideal women (pañca-kanyā).",
+      "sources": [
+        "Ram:Yuddha.111",
+        "Ram:Sundara.10"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vibhishana",
+      "type": "character",
+      "name": "Vibhīṣaṇa",
+      "aliases": [
+        "Vibhishana"
+      ],
+      "epithets": [
+        "The righteous rākṣasa",
+        "Brother of Rāvaṇa",
+        "King of Laṅkā"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The dharma-keeping brother of Rāvaṇa who, counselling the return of Sītā and spurned, crosses to Rāma and is crowned king of Laṅkā after the war; one of the chiraṁjīvīs.",
+      "sources": [
+        "Ram:Yuddha.17",
+        "Ram:Yuddha.112"
+      ],
+      "tags": [
+        "ramayana",
+        "chiranjivi"
+      ],
+      "verify": true
+    },
+    {
+      "id": "indrajit",
+      "type": "character",
+      "name": "Indrajit",
+      "aliases": [
+        "Meghanāda"
+      ],
+      "epithets": [
+        "Conqueror of Indra",
+        "Son of Rāvaṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The mighty son of Rāvaṇa who once defeated Indra himself; master of illusory warfare and the Brahmāstra, he binds Rāma and Lakṣmaṇa with serpent-arrows before Lakṣmaṇa slays him at the unfinished rite.",
+      "sources": [
+        "Ram:Yuddha.44",
+        "Ram:Yuddha.90"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jatayu",
+      "type": "character",
+      "name": "Jaṭāyu",
+      "aliases": [
+        "Jatayu"
+      ],
+      "epithets": [
+        "The vulture king",
+        "Friend of Daśaratha",
+        "Martyr for Sītā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The aged vulture-king who tries to stop Rāvaṇa carrying off Sītā and, mortally wounded, lives only to tell Rāma the way the demon fled — honoured with the rites of a father.",
+      "sources": [
+        "Ram:Aranya.50",
+        "Ram:Aranya.68"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "angada",
+      "type": "character",
+      "name": "Aṅgada",
+      "aliases": [
+        "Angada"
+      ],
+      "epithets": [
+        "Son of Vālī",
+        "Envoy to Laṅkā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The vānara prince, son of Vālī, whose unbudging foot in Rāvaṇa's court shames the demon's whole army; a leader of the search for Sītā and the war.",
+      "sources": [
+        "Ram:Yuddha.41",
+        "Ram:Kish.67"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jambavan",
+      "type": "character",
+      "name": "Jāmbavān",
+      "aliases": [
+        "Jambavan",
+        "Jambavantha"
+      ],
+      "epithets": [
+        "The bear-king",
+        "Elder of the vānaras",
+        "He who saw many ages"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The ancient bear-king who reminds Hanumān of his own strength and counsels Rāma's host; long-lived, he later wrestles Kṛṣṇa over the Syamantaka jewel and gives him his daughter Jāmbavatī.",
+      "sources": [
+        "Ram:Kish.66",
+        "BhP:10.56"
+      ],
+      "tags": [
+        "ramayana",
+        "chiranjivi"
+      ],
+      "verify": true
+    },
+    {
+      "id": "surpanakha",
+      "type": "character",
+      "name": "Śūrpaṇakhā",
+      "aliases": [
+        "Surpanakha"
+      ],
+      "epithets": [
+        "Sister of Rāvaṇa",
+        "The spark of the war"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The rākṣasī sister of Rāvaṇa whose advances on Rāma and Lakṣmaṇa end with her disfigurement, igniting the chain of vengeance that leads to Sītā's abduction.",
+      "sources": [
+        "Ram:Aranya.17",
+        "Ram:Aranya.18"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "maricha",
+      "type": "character",
+      "name": "Mārīca",
+      "aliases": [
+        "Maricha"
+      ],
+      "epithets": [
+        "The golden deer",
+        "The reluctant demon"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The rākṣasa whom Rāvaṇa forces to take the form of a golden deer to lure Rāma from the hermitage, opening the way for Sītā's abduction; slain by Rāma's arrow.",
+      "sources": [
+        "Ram:Aranya.40",
+        "Ram:Aranya.44"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shabari",
+      "type": "character",
+      "name": "Śabarī",
+      "aliases": [
+        "Shabari"
+      ],
+      "epithets": [
+        "The devoted ascetic",
+        "She who waited for Rāma"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The old tribal ascetic who waits a lifetime to offer Rāma berries she has tasted to be sure they are sweet; her pure devotion makes her the model of bhakti beyond birth or rite.",
+      "sources": [
+        "Ram:Aranya.74"
+      ],
+      "tags": [
+        "ramayana",
+        "devotee"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ahalya",
+      "type": "character",
+      "name": "Ahalyā",
+      "aliases": [
+        "Ahalya"
+      ],
+      "epithets": [
+        "The stone redeemed",
+        "Wife of Gautama"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The wife of sage Gautama, turned to stone by his curse for Indra's deceit, and freed by the dust of Rāma's feet — the first sign of his redeeming power; one of the pañca-kanyā.",
+      "sources": [
+        "Ram:Bala.48",
+        "Ram:Bala.49"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tataka",
+      "type": "character",
+      "name": "Tāṭakā",
+      "aliases": [
+        "Tataka",
+        "Taraka"
+      ],
+      "epithets": [
+        "The forest demoness",
+        "First to fall to Rāma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The yakṣiṇī turned ravaging demoness of the forest, the first being Rāma slays at Viśvāmitra's command, clearing the sages' sacrifice.",
+      "sources": [
+        "Ram:Bala.25",
+        "Ram:Bala.26"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    }
   ]
 }

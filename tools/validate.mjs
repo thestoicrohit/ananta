@@ -23,6 +23,7 @@ const RELATIONS = new Set([
   "avatar_of", "incarnation_of", "emanates_from", "consort_of", "child_of",
   "appears_in", "narrated_in", "rebirth_of", "curse_consequence", "boon",
   "slays", "slain_by", "devotee_of", "enemy_of",
+  "abode_of", "part_of", "followed_by", "set_in", "disciple_of", "comments_on", "critiques", "identified_with", "presided_by", "born_under",
 ]);
 
 const errors = [];
@@ -153,6 +154,32 @@ try {
     if (!Array.isArray(r.pts) || r.pts.length < 2) err(`geo.json river "${r.id}": needs at least two points`);
   }
 } catch (e) { if (e.code !== "ENOENT") err(`geo.json: ${e.message}`); }
+
+// --- the Sacred Year (data/festivals.json) ---
+try {
+  const fy = JSON.parse(readFileSync(join(DATA, "festivals.json"), "utf8"));
+  if (!Array.isArray(fy.months) || fy.months.length !== 12) err(`festivals.json: "months" must list the 12 lunar months`);
+  const fids = new Set();
+  for (const f of fy.festivals || []) {
+    const where = `festivals.json "${f.id}"`;
+    if (!f.id || fids.has(f.id)) err(`${where}: missing or duplicate id`); fids.add(f.id);
+    if (!f.name || !f.why) err(`${where}: needs a name and a why`);
+    if (f.solar != null) { if (!(Number.isInteger(f.solar) && f.solar >= 0 && f.solar <= 11)) err(`${where}: solar must be a sign 0–11`); }
+    else {
+      if (!(Number.isInteger(f.month) && f.month >= 0 && f.month <= 11)) err(`${where}: month must be 0–11`);
+      if (!(Number.isInteger(f.tithi) && f.tithi >= 1 && f.tithi <= 30)) err(`${where}: tithi must be 1–30`);
+    }
+    if (f.at && !["sunrise", "midday", "afternoon", "dusk", "midnight"].includes(f.at)) err(`${where}: unknown observance time "${f.at}"`);
+    if (!Array.isArray(f.nodes) || !f.nodes.length) err(`${where}: needs at least one node`);
+    for (const id of f.nodes || []) if (!nodes.has(id)) err(`${where}: node "${id}" does not exist`);
+    if (f.places != null) {
+      let geoPlaces = {};
+      try { geoPlaces = JSON.parse(readFileSync(join(DATA, "geo.json"), "utf8")).places || {}; } catch {}
+      if (!Array.isArray(f.places)) err(`${where}: "places" must be a list of geo.json place ids`);
+      else for (const pid of f.places) if (!geoPlaces[pid]) err(`${where}: place "${pid}" is not in geo.json`);
+    }
+  }
+} catch (e) { if (e.code !== "ENOENT") err(`festivals.json: ${e.message}`); }
 
 // --- lives / timeline (data/lives.json) ---
 let lifeEvents = 0;

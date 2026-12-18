@@ -1,31 +1,596 @@
 {
   "_comment": "Wave 3 — the Manus and the solar (Sūryavaṁśa) and lunar (Candravaṁśa) lineages that run down to Rāma and Kṛṣṇa. type=figure for the ancestor-kings and sages, character for the epic personae. yuga places them in Deep Time. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "svayambhuva-manu", "type": "figure", "name": "Svāyambhuva Manu", "aliases": ["Svayambhuva Manu"], "epithets": ["The first Manu", "Son of Brahmā"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "satya-yuga", "description": "The first of the fourteen Manus, born of Brahmā, progenitor of humankind in the first age, whose daughters and sons seed the lineages of gods and men; to him the Manu-smṛti is ascribed.", "sources": ["BhP:3.12", "Manu:1.1"], "tags": ["manu", "primeval"], "verify": true },
-    { "id": "priyavrata", "type": "figure", "name": "Priyavrata", "aliases": ["Priyavrata"], "epithets": ["Son of the first Manu", "Who carved the seven continents"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "satya-yuga", "description": "The mighty son of Svāyambhuva Manu whose chariot-wheels, circling the earth seven times, cut the furrows that became the seven seas and seven continents of the world.", "sources": ["BhP:5.1"], "tags": ["primeval"], "verify": true },
-    { "id": "uttanapada", "type": "figure", "name": "Uttānapāda", "aliases": ["Uttanapada"], "epithets": ["Father of Dhruva", "Son of the first Manu"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "satya-yuga", "description": "The son of Svāyambhuva Manu whose rejection of his small son Dhruva drove the boy to the forest and to the tapas that won him the pole-star.", "sources": ["BhP:4.8"], "tags": ["primeval"], "verify": true },
-    { "id": "vaivasvata-manu", "type": "figure", "name": "Vaivasvata Manu", "aliases": ["Shraddhadeva", "Satyavrata"], "epithets": ["The Manu of this age", "Whom Matsya saved from the flood"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "satya-yuga", "description": "The Manu of the present cycle, son of Vivasvān, whom Viṣṇu as the fish Matsya warned of the deluge and drew to safety in a boat tied to his horn — the Indian Noah and father of the solar line.", "sources": ["BhP:8.24", "MP:1"], "tags": ["manu", "primeval"], "verify": true },
-
-    { "id": "ikshvaku", "type": "figure", "name": "Ikṣvāku", "aliases": ["Ikshvaku"], "epithets": ["Founder of the solar dynasty", "First king of Ayodhyā"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The eldest son of Vaivasvata Manu and founder of the Sūryavaṁśa, the solar dynasty of Ayodhyā from which Rāma would one day be born.", "sources": ["Ram:Bala.70", "BhP:9.6"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "sagara", "type": "figure", "name": "Sagara", "aliases": ["Sagara"], "epithets": ["King of the sixty thousand sons", "For whom the sea is named"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The solar king whose sixty thousand sons, digging for the sacrificial horse, were burnt to ash by the sage Kapila's glance — ashes that await the heavenly Gaṅgā to be redeemed.", "sources": ["Ram:Bala.38", "BhP:9.8"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "bhagiratha", "type": "figure", "name": "Bhagīratha", "aliases": ["Bhagiratha"], "epithets": ["Who brought the Gaṅgā to earth", "Redeemer of his ancestors"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The solar king whose age of tapas won the descent of Gaṅgā from heaven to liberate the ashes of Sagara's sons; from his labour comes the word bhagīratha-prayatna, a herculean effort.", "sources": ["Ram:Bala.43", "BhP:9.9"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "dilipa", "type": "figure", "name": "Dilīpa", "aliases": ["Dilipa"], "epithets": ["The cow-serving king", "Ancestor of Raghu"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The solar king who served the divine cow Nandinī with perfect devotion to win a son, Raghu, after whom the dynasty is proudly named Raghuvaṁśa.", "sources": ["BhP:9.9"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "raghu", "type": "figure", "name": "Raghu", "aliases": ["Raghu"], "epithets": ["The dynasty's namesake", "The all-conquering king"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The glorious solar emperor whose conquests and boundless generosity gave the line its proud name Raghuvaṁśa — 'the race of Raghu' — the house of Rāma.", "sources": ["BhP:9.10"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "harishchandra", "type": "figure", "name": "Hariścandra", "aliases": ["Harishchandra"], "epithets": ["The king who never lied", "Who gave away all for truth"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The solar king so bound to truth that he surrendered kingdom, wife and son and became a keeper of the cremation-ground rather than break his word — the very measure of satya.", "sources": ["MkP:7", "AiB:7.3"], "tags": ["solar-dynasty"], "verify": true },
-
-    { "id": "pururava", "type": "figure", "name": "Purūravas", "aliases": ["Pururava"], "epithets": ["Founder of the lunar dynasty", "Lover of Urvaśī"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The first king of the Candravaṁśa, son of Budha and Iḻā, whose love for the apsarā Urvaśī and her loss is one of the oldest tales of the tradition, sung from the Ṛgveda on.", "sources": ["RV:10.95", "BhP:9.14"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "nahusha", "type": "figure", "name": "Nahuṣa", "aliases": ["Nahusha"], "epithets": ["The king who became Indra and fell", "Cursed to a serpent"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The lunar king raised to Indra's throne who, grown arrogant, had the sages bear his palanquin and kicked Agastya — and for that pride was cursed to crawl the earth as a python.", "sources": ["MBh:Udyoga.11", "BhP:9.18"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "yayati", "type": "figure", "name": "Yayāti", "aliases": ["Yayati"], "epithets": ["Who borrowed his son's youth", "The ever-unsated king"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The lunar king cursed to old age who took his son Puru's youth to drink the world's pleasures, and at last learned that desire is never quenched by indulgence but only by renouncing it.", "sources": ["MBh:Adi.81", "BhP:9.18"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "puru", "type": "figure", "name": "Puru", "aliases": ["Puru"], "epithets": ["Who gave his youth to his father", "Ancestor of the Kurus"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The youngest son of Yayāti who alone gave up his youth to his father and so inherited the throne, ancestor of the Pauravas, the Kurus and the heroes of the Mahābhārata.", "sources": ["MBh:Adi.85", "BhP:9.19"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "dushyanta", "type": "character", "name": "Duṣyanta", "aliases": ["Dushyanta"], "epithets": ["King who forgot Śakuntalā", "Father of Bharata"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The lunar king who wed Śakuntalā in the forest and, under a sage's curse, forgot her until a lost ring restored his memory; father of the emperor Bharata.", "sources": ["MBh:Adi.68"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "shakuntala", "type": "character", "name": "Śakuntalā", "aliases": ["Shakuntala"], "epithets": ["The forest-born queen", "Mother of Bharata"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The daughter of Viśvāmitra and the apsarā Menakā, raised by the sage Kaṇva, whose love for Duṣyanta and long wait is immortalised in Kālidāsa's play; mother of Bharata.", "sources": ["MBh:Adi.68"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "bharata-emperor", "type": "figure", "name": "Bharata (Cakravartin)", "aliases": ["Bharata son of Śakuntalā", "Sarvadamana"], "epithets": ["The emperor for whom Bhārata is named", "Who played with lion cubs"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The mighty son of Duṣyanta and Śakuntalā, world-emperor and tamer of lions, for whom the land itself is named Bhārata and the dynasty the Bhāratas.", "sources": ["MBh:Adi.69"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "kuru", "type": "figure", "name": "Kuru", "aliases": ["Kuru"], "epithets": ["Founder of the Kuru line", "For whom Kurukṣetra is named"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The ancestor-king of the Bhārata line who ploughed and hallowed the field of Kurukṣetra, giving his name both to the dynasty and to the plain of the great war.", "sources": ["MBh:Adi.94"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "shantanu", "type": "figure", "name": "Śāntanu", "aliases": ["Shantanu"], "epithets": ["Husband of Gaṅgā", "Father of Bhīṣma"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The Kuru king who wed the river-goddess Gaṅgā and fathered Bhīṣma, and later wed the fisher-maiden Satyavatī — the marriage whose vow set the Mahābhārata in motion.", "sources": ["MBh:Adi.94", "MBh:Adi.100"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "satyavati", "type": "character", "name": "Satyavatī", "aliases": ["Satyavati", "Matsyagandhā"], "epithets": ["The fisher-queen of the Kurus", "Mother of Vyāsa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The fisherman's daughter who bore Vyāsa to the sage Parāśara and later wed Śāntanu, grandmother of the Kaurava and Pāṇḍava princes — the thread binding sage and dynasty.", "sources": ["MBh:Adi.100", "MBh:Adi.105"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "amba", "type": "character", "name": "Ambā", "aliases": ["Amba"], "epithets": ["The princess wronged by Bhīṣma", "Reborn to be his death"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The princess of Kāśī seized and then rejected through Bhīṣma's vow, whose burning for vengeance carried her through fire and rebirth to return as Śikhaṇḍī, the instrument of his fall.", "sources": ["MBh:Udyoga.170"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "shikhandi", "type": "character", "name": "Śikhaṇḍī", "aliases": ["Shikhandi"], "epithets": ["Ambā reborn", "Before whom Bhīṣma would not fight"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The warrior born of Drupada, who was Ambā reborn; recognising the former woman, Bhīṣma lowered his bow, and behind Śikhaṇḍī Arjuna loosed the arrows that felled the grandsire.", "sources": ["MBh:Bhishma.108"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "nala", "type": "character", "name": "Nala", "aliases": ["Nala"], "epithets": ["The king lost to dice", "Husband of Damayantī"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The virtuous king of Niṣadha who, possessed by Kali, gambled away his kingdom and abandoned Damayantī in the forest, before their faith reunited them — a tale told to console Yudhiṣṭhira.", "sources": ["MBh:Vana.53"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "damayanti", "type": "character", "name": "Damayantī", "aliases": ["Damayanti"], "epithets": ["The faithful queen of Niṣadha", "Who chose Nala over the gods"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "The princess of Vidarbha who at her svayaṁvara chose the mortal Nala even over the four gods who took his form, and whose unshaken love drew him back from ruin.", "sources": ["MBh:Vana.53"], "tags": ["lunar-dynasty"], "verify": true }
+    {
+      "id": "svayambhuva-manu",
+      "type": "figure",
+      "name": "Svāyambhuva Manu",
+      "aliases": [
+        "Svayambhuva Manu"
+      ],
+      "epithets": [
+        "The first Manu",
+        "Son of Brahmā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "satya-yuga",
+      "description": "The first of the fourteen Manus, born of Brahmā, progenitor of humankind in the first age, whose daughters and sons seed the lineages of gods and men; to him the Manu-smṛti is ascribed.",
+      "sources": [
+        "BhP:3.12",
+        "Manu:1.1"
+      ],
+      "tags": [
+        "manu",
+        "primeval"
+      ],
+      "verify": true
+    },
+    {
+      "id": "priyavrata",
+      "type": "figure",
+      "name": "Priyavrata",
+      "aliases": [
+        "Priyavrata"
+      ],
+      "epithets": [
+        "Son of the first Manu",
+        "Who carved the seven continents"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "satya-yuga",
+      "description": "The mighty son of Svāyambhuva Manu whose chariot-wheels, circling the earth seven times, cut the furrows that became the seven seas and seven continents of the world.",
+      "sources": [
+        "BhP:5.1"
+      ],
+      "tags": [
+        "primeval"
+      ],
+      "verify": true
+    },
+    {
+      "id": "uttanapada",
+      "type": "figure",
+      "name": "Uttānapāda",
+      "aliases": [
+        "Uttanapada"
+      ],
+      "epithets": [
+        "Father of Dhruva",
+        "Son of the first Manu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "satya-yuga",
+      "description": "The son of Svāyambhuva Manu whose rejection of his small son Dhruva drove the boy to the forest and to the tapas that won him the pole-star.",
+      "sources": [
+        "BhP:4.8"
+      ],
+      "tags": [
+        "primeval"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vaivasvata-manu",
+      "type": "figure",
+      "name": "Vaivasvata Manu",
+      "aliases": [
+        "Shraddhadeva",
+        "Satyavrata"
+      ],
+      "epithets": [
+        "The Manu of this age",
+        "Whom Matsya saved from the flood"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "satya-yuga",
+      "description": "The Manu of the present cycle, son of Vivasvān, whom Viṣṇu as the fish Matsya warned of the deluge and drew to safety in a boat tied to his horn — the Indian Noah and father of the solar line.",
+      "sources": [
+        "BhP:8.24",
+        "MP:1"
+      ],
+      "tags": [
+        "manu",
+        "primeval"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ikshvaku",
+      "type": "figure",
+      "name": "Ikṣvāku",
+      "aliases": [
+        "Ikshvaku"
+      ],
+      "epithets": [
+        "Founder of the solar dynasty",
+        "First king of Ayodhyā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The eldest son of Vaivasvata Manu and founder of the Sūryavaṁśa, the solar dynasty of Ayodhyā from which Rāma would one day be born.",
+      "sources": [
+        "Ram:Bala.70",
+        "BhP:9.6"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sagara",
+      "type": "figure",
+      "name": "Sagara",
+      "aliases": [
+        "Sagara"
+      ],
+      "epithets": [
+        "King of the sixty thousand sons",
+        "For whom the sea is named"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The solar king whose sixty thousand sons, digging for the sacrificial horse, were burnt to ash by the sage Kapila's glance — ashes that await the heavenly Gaṅgā to be redeemed.",
+      "sources": [
+        "Ram:Bala.38",
+        "BhP:9.8"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhagiratha",
+      "type": "figure",
+      "name": "Bhagīratha",
+      "aliases": [
+        "Bhagiratha"
+      ],
+      "epithets": [
+        "Who brought the Gaṅgā to earth",
+        "Redeemer of his ancestors"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The solar king whose age of tapas won the descent of Gaṅgā from heaven to liberate the ashes of Sagara's sons; from his labour comes the word bhagīratha-prayatna, a herculean effort.",
+      "sources": [
+        "Ram:Bala.43",
+        "BhP:9.9"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dilipa",
+      "type": "figure",
+      "name": "Dilīpa",
+      "aliases": [
+        "Dilipa"
+      ],
+      "epithets": [
+        "The cow-serving king",
+        "Ancestor of Raghu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The solar king who served the divine cow Nandinī with perfect devotion to win a son, Raghu, after whom the dynasty is proudly named Raghuvaṁśa.",
+      "sources": [
+        "BhP:9.9"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "raghu",
+      "type": "figure",
+      "name": "Raghu",
+      "aliases": [
+        "Raghu"
+      ],
+      "epithets": [
+        "The dynasty's namesake",
+        "The all-conquering king"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The glorious solar emperor whose conquests and boundless generosity gave the line its proud name Raghuvaṁśa — 'the race of Raghu' — the house of Rāma.",
+      "sources": [
+        "BhP:9.10"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "harishchandra",
+      "type": "figure",
+      "name": "Hariścandra",
+      "aliases": [
+        "Harishchandra"
+      ],
+      "epithets": [
+        "The king who never lied",
+        "Who gave away all for truth"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The solar king so bound to truth that he surrendered kingdom, wife and son and became a keeper of the cremation-ground rather than break his word — the very measure of satya.",
+      "sources": [
+        "MkP:7",
+        "AiB:7.3"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nahusha",
+      "type": "figure",
+      "name": "Nahuṣa",
+      "aliases": [
+        "Nahusha"
+      ],
+      "epithets": [
+        "The king who became Indra and fell",
+        "Cursed to a serpent"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The lunar king raised to Indra's throne who, grown arrogant, had the sages bear his palanquin and kicked Agastya — and for that pride was cursed to crawl the earth as a python.",
+      "sources": [
+        "MBh:Udyoga.11",
+        "BhP:9.18"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yayati",
+      "type": "figure",
+      "name": "Yayāti",
+      "aliases": [
+        "Yayati"
+      ],
+      "epithets": [
+        "Who borrowed his son's youth",
+        "The ever-unsated king"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The lunar king cursed to old age who took his son Puru's youth to drink the world's pleasures, and at last learned that desire is never quenched by indulgence but only by renouncing it.",
+      "sources": [
+        "MBh:Adi.81",
+        "BhP:9.18"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "puru",
+      "type": "figure",
+      "name": "Puru",
+      "aliases": [
+        "Puru"
+      ],
+      "epithets": [
+        "Who gave his youth to his father",
+        "Ancestor of the Kurus"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The youngest son of Yayāti who alone gave up his youth to his father and so inherited the throne, ancestor of the Pauravas, the Kurus and the heroes of the Mahābhārata.",
+      "sources": [
+        "MBh:Adi.85",
+        "BhP:9.19"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dushyanta",
+      "type": "character",
+      "name": "Duṣyanta",
+      "aliases": [
+        "Dushyanta"
+      ],
+      "epithets": [
+        "King who forgot Śakuntalā",
+        "Father of Bharata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The lunar king who wed Śakuntalā in the forest and, under a sage's curse, forgot her until a lost ring restored his memory; father of the emperor Bharata.",
+      "sources": [
+        "MBh:Adi.68"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shakuntala",
+      "type": "character",
+      "name": "Śakuntalā",
+      "aliases": [
+        "Shakuntala"
+      ],
+      "epithets": [
+        "The forest-born queen",
+        "Mother of Bharata"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The daughter of Viśvāmitra and the apsarā Menakā, raised by the sage Kaṇva, whose love for Duṣyanta and long wait is immortalised in Kālidāsa's play; mother of Bharata.",
+      "sources": [
+        "MBh:Adi.68"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bharata-emperor",
+      "type": "figure",
+      "name": "Bharata (Cakravartin)",
+      "aliases": [
+        "Bharata son of Śakuntalā",
+        "Sarvadamana"
+      ],
+      "epithets": [
+        "The emperor for whom Bhārata is named",
+        "Who played with lion cubs"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The mighty son of Duṣyanta and Śakuntalā, world-emperor and tamer of lions, for whom the land itself is named Bhārata and the dynasty the Bhāratas.",
+      "sources": [
+        "MBh:Adi.69"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kuru",
+      "type": "figure",
+      "name": "Kuru",
+      "aliases": [
+        "Kuru"
+      ],
+      "epithets": [
+        "Founder of the Kuru line",
+        "For whom Kurukṣetra is named"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The ancestor-king of the Bhārata line who ploughed and hallowed the field of Kurukṣetra, giving his name both to the dynasty and to the plain of the great war.",
+      "sources": [
+        "MBh:Adi.94"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shantanu",
+      "type": "figure",
+      "name": "Śāntanu",
+      "aliases": [
+        "Shantanu"
+      ],
+      "epithets": [
+        "Husband of Gaṅgā",
+        "Father of Bhīṣma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The Kuru king who wed the river-goddess Gaṅgā and fathered Bhīṣma, and later wed the fisher-maiden Satyavatī — the marriage whose vow set the Mahābhārata in motion.",
+      "sources": [
+        "MBh:Adi.94",
+        "MBh:Adi.100"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "satyavati",
+      "type": "character",
+      "name": "Satyavatī",
+      "aliases": [
+        "Satyavati",
+        "Matsyagandhā"
+      ],
+      "epithets": [
+        "The fisher-queen of the Kurus",
+        "Mother of Vyāsa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The fisherman's daughter who bore Vyāsa to the sage Parāśara and later wed Śāntanu, grandmother of the Kaurava and Pāṇḍava princes — the thread binding sage and dynasty.",
+      "sources": [
+        "MBh:Adi.100",
+        "MBh:Adi.105"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "amba",
+      "type": "character",
+      "name": "Ambā",
+      "aliases": [
+        "Amba"
+      ],
+      "epithets": [
+        "The princess wronged by Bhīṣma",
+        "Reborn to be his death"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The princess of Kāśī seized and then rejected through Bhīṣma's vow, whose burning for vengeance carried her through fire and rebirth to return as Śikhaṇḍī, the instrument of his fall.",
+      "sources": [
+        "MBh:Udyoga.170"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shikhandi",
+      "type": "character",
+      "name": "Śikhaṇḍī",
+      "aliases": [
+        "Shikhandi"
+      ],
+      "epithets": [
+        "Ambā reborn",
+        "Before whom Bhīṣma would not fight"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The warrior born of Drupada, who was Ambā reborn; recognising the former woman, Bhīṣma lowered his bow, and behind Śikhaṇḍī Arjuna loosed the arrows that felled the grandsire.",
+      "sources": [
+        "MBh:Bhishma.108"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nala",
+      "type": "character",
+      "name": "Nala",
+      "aliases": [
+        "Nala"
+      ],
+      "epithets": [
+        "The king lost to dice",
+        "Husband of Damayantī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The virtuous king of Niṣadha who, possessed by Kali, gambled away his kingdom and abandoned Damayantī in the forest, before their faith reunited them — a tale told to console Yudhiṣṭhira.",
+      "sources": [
+        "MBh:Vana.53"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "damayanti",
+      "type": "character",
+      "name": "Damayantī",
+      "aliases": [
+        "Damayanti"
+      ],
+      "epithets": [
+        "The faithful queen of Niṣadha",
+        "Who chose Nala over the gods"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "The princess of Vidarbha who at her svayaṁvara chose the mortal Nala even over the four gods who took his form, and whose unshaken love drew him back from ruin.",
+      "sources": [
+        "MBh:Vana.53"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    }
   ]
 }

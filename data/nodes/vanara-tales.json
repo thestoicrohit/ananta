@@ -1,7 +1,94 @@
 {
   "_comment": "Wave 16 — two deeds of the vānara host. type=story; telling.tradition is an ARRAY.",
   "nodes": [
-    { "id": "setu-bandha", "type": "story", "name": "The Bridge to Laṅkā", "aliases": ["Setu Bandha", "Rāma Setu", "The building of the bridge"], "epithets": ["The sea bound with floating stones", "The road to the war"], "tradition": ["pan-hindu"], "domain": "epic", "description": "How Rāma's vānara host, under the engineer Nala, raised a causeway of stones across the ocean to reach Laṅkā — the stones that floated, some say, because the name of Rāma was written upon them.", "sources": ["Ram:Yuddha.22"], "tags": ["ramayana"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "When the host reaches the southern shore and the sea bars the way, Rāma sits in fast upon the sand until the ocean-god Varuṇa yields and names the one who can bind him: Nala, son of Viśvakarman. For five days the monkeys tear up hills and trees and hurl them into the water, and Nala orders the mighty span, stone upon floating stone, a hundred leagues to the walls of Laṅkā; over it the whole army crosses to the war. In the folk telling the stones float because 'Rāma' is written on them — and when Rāma himself sets a stone it sinks, for what the Lord's name upholds, his own hand need not.", "sources": ["Ram:Yuddha.22"] } ] },
-    { "id": "sanjivani-parvata", "type": "story", "name": "The Mountain of Healing Herbs", "aliases": ["Sanjivani Parvata", "Hanuman and the Dronagiri"], "epithets": ["The peak carried through the night", "The herb that would not be found"], "tradition": ["pan-hindu"], "domain": "epic", "description": "How Hanuman, sent by the physician Suṣeṇa for the life-giving Saṁjīvanī herb to revive the stricken Lakṣmaṇa, carries back the whole Himalayan peak when the herbs hide themselves from him.", "sources": ["Ram:Yuddha.101"], "tags": ["ramayana"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "When Lakṣmaṇa falls to Indrajit's weapon and the host despairs, the vānara physician Suṣeṇa names the four herbs that grow on the far mountain Mahodaya (Droṇagiri) and bids Hanuman fetch them before dawn. Hanuman flies the length of India to the Himālaya, but the glowing herbs conceal themselves among countless plants; unwilling to lose a moment, he tears the whole luminous peak from its roots and bears it back through the sky to Laṅkā, where Suṣeṇa finds the herbs and revives Lakṣmaṇa and all the fallen host.", "sources": ["Ram:Yuddha.101"] } ] }
+    {
+      "id": "setu-bandha",
+      "type": "story",
+      "name": "The Bridge to Laṅkā",
+      "aliases": [
+        "Setu Bandha",
+        "Rāma Setu",
+        "The building of the bridge",
+        "The Building of the Bridge",
+        "Setubandha"
+      ],
+      "epithets": [
+        "The sea bound with floating stones",
+        "The road to the war",
+        "When the stones floated"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "description": "How Rāma's vānara host, under the engineer Nala, raised a causeway of stones across the ocean to reach Laṅkā — the stones that floated, some say, because the name of Rāma was written upon them.",
+      "sources": [
+        "Ram:Yuddha.22"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "When the host reaches the southern shore and the sea bars the way, Rāma sits in fast upon the sand until the ocean-god Varuṇa yields and names the one who can bind him: Nala, son of Viśvakarman. For five days the monkeys tear up hills and trees and hurl them into the water, and Nala orders the mighty span, stone upon floating stone, a hundred leagues to the walls of Laṅkā; over it the whole army crosses to the war. In the folk telling the stones float because 'Rāma' is written on them — and when Rāma himself sets a stone it sinks, for what the Lord's name upholds, his own hand need not.",
+          "sources": [
+            "Ram:Yuddha.22"
+          ]
+        },
+        {
+          "label": "Vālmīki Rāmāyaṇa",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "tag": "puranic",
+          "summary": "The ocean-god yields to Rāma's threat and reveals that Nala, son of Viśvakarmā, can bridge him; in five days the vānaras raise the setu and the host crosses to Laṅkā.",
+          "sources": [
+            "Ram:Yuddha.22"
+          ],
+          "verify": true
+        }
+      ],
+      "formerIds": [
+        "setu-bandhana"
+      ]
+    },
+    {
+      "id": "sanjivani-parvata",
+      "type": "story",
+      "name": "The Mountain of Healing Herbs",
+      "aliases": [
+        "Sanjivani Parvata",
+        "Hanuman and the Dronagiri"
+      ],
+      "epithets": [
+        "The peak carried through the night",
+        "The herb that would not be found"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "How Hanuman, sent by the physician Suṣeṇa for the life-giving Saṁjīvanī herb to revive the stricken Lakṣmaṇa, carries back the whole Himalayan peak when the herbs hide themselves from him.",
+      "sources": [
+        "Ram:Yuddha.101"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "When Lakṣmaṇa falls to Indrajit's weapon and the host despairs, the vānara physician Suṣeṇa names the four herbs that grow on the far mountain Mahodaya (Droṇagiri) and bids Hanuman fetch them before dawn. Hanuman flies the length of India to the Himālaya, but the glowing herbs conceal themselves among countless plants; unwilling to lose a moment, he tears the whole luminous peak from its roots and bears it back through the sky to Laṅkā, where Suṣeṇa finds the herbs and revives Lakṣmaṇa and all the fallen host.",
+          "sources": [
+            "Ram:Yuddha.101"
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -97,9 +97,11 @@ export async function loadGraph() {
 
   const graph = new Graph(nodes, edges, adjacency, sources, verses);
   graph.tours = tours;
+  assignRelatedArt(nodes, adjacency);
   try { graph.lives = buildLives(await fetchJson(`${DATA_BASE}/lives.json`), nodes, edges); }
   catch { graph.lives = null; } // no timeline data yet — the timeline dock stays hidden
   try { graph.geo = await fetchJson(`${DATA_BASE}/geo.json`); } catch { graph.geo = null; } // the Sacred Atlas (optional)
+  try { graph.festivals = await fetchJson(`${DATA_BASE}/festivals.json`); } catch { graph.festivals = null; } // the Sacred Year (optional)
   return graph;
 }
 
@@ -125,6 +127,16 @@ const INVERSE_LABEL = {
   slain_by: "slays",
   devotee_of: "revered by",
   enemy_of: "enemy of",
+  abode_of: "dwells at",
+  part_of: "includes",
+  followed_by: "follows",
+  set_in: "scene of",
+  disciple_of: "teacher of",
+  comments_on: "explained by",
+  critiques: "critiqued by",
+  identified_with: "identified with",
+  presided_by: "presides over",
+  born_under: "birth star of",
 };
 
 const FORWARD_LABEL = {
@@ -142,7 +154,58 @@ const FORWARD_LABEL = {
   slain_by: "slain by",
   devotee_of: "devotee of",
   enemy_of: "enemy of",
+  abode_of: "abode of",
+  part_of: "one of",
+  followed_by: "followed by",
+  set_in: "set in",
+  disciple_of: "disciple of",
+  comments_on: "explains",
+  critiques: "critiques",
+  identified_with: "identified with",
+  presided_by: "presided over by",
+  born_under: "born under",
 };
+
+// Every node shows a picture. A node with no faithful artwork of its own borrows the cited
+// artwork of its closest kin in the web — the scene it appears in, the god who dwells in a
+// world, the speaker of a text — and the picture is always labelled as that kin's art
+// (media.related), never passed off as a portrait of the node itself.
+const REL_ART = { // [score when node is `from`, score when node is `to`]
+  appears_in: [10, 9], set_in: [7, 8], abode_of: [9, 3], part_of: [6, 8], identified_with: [8, 8],
+  avatar_of: [7, 5], incarnation_of: [7, 5], emanates_from: [6, 4], consort_of: [6, 6], rebirth_of: [6, 5],
+  narrated_in: [4, 8], comments_on: [5, 3], disciple_of: [5, 4], devotee_of: [5, 3], boon: [5, 5],
+  curse_consequence: [5, 5], slays: [4, 5], slain_by: [5, 4], enemy_of: [4, 4], child_of: [4, 3],
+  followed_by: [2, 2], critiques: [2, 2], presided_by: [3, 1], born_under: [2, 1],
+};
+function assignRelatedArt(nodes, adjacency) {
+  const own = (n) => n?.media?.image && !n.media.related;
+  for (const n of nodes.values()) {
+    if (own(n)) continue;
+    let best = null, bestS = -1;
+    for (const a of adjacency.get(n.id) || []) {
+      const o = nodes.get(a.other); if (!own(o)) continue;
+      const w = (REL_ART[a.edge.relation] || [1, 1])[a.dir === "out" ? 0 : 1];
+      const s = w * 10 + Math.min((adjacency.get(o.id) || []).length, 9);
+      if (s > bestS) { bestS = s; best = a; }
+    }
+    if (!best) continue;
+    const o = nodes.get(best.other);
+    const how = (best.dir === "out" ? FORWARD_LABEL : INVERSE_LABEL)[best.edge.relation] || "related to";
+    // the #rel fragment rides along on the image path, so every surface that shows it can label it (picfit.js)
+    n.media = { ...o.media, image: o.media.image + "#rel=" + encodeURIComponent(`${how} ${o.name}`), related: { id: o.id, name: o.name, how } };
+  }
+  // a second, wider step for the few whose every neighbour is itself without art: borrow through that
+  // neighbour, still naming the real relation (and the credit names whose art it really is)
+  for (const n of nodes.values()) {
+    if (n.media?.image) continue;
+    const a = (adjacency.get(n.id) || []).map((x) => ({ x, o: nodes.get(x.other) })).filter(({ o }) => o?.media?.related)
+      .sort((p, q) => (adjacency.get(q.o.id) || []).length - (adjacency.get(p.o.id) || []).length)[0];
+    if (!a) continue;
+    const how = (a.x.dir === "out" ? FORWARD_LABEL : INVERSE_LABEL)[a.x.edge.relation] || "related to";
+    const base = a.o.media.image.replace(/#rel=.*$/, "");
+    n.media = { ...a.o.media, image: base + "#rel=" + encodeURIComponent(`${how} ${a.o.name}`), related: { ...a.o.media.related, via: a.o.id, how } };
+  }
+}
 
 export class Graph {
   constructor(nodes, edges, adjacency, sources, verses = {}) {
@@ -151,10 +214,13 @@ export class Graph {
     this.adjacency = adjacency;
     this.sources = sources;
     this.verses = verses;
+    // merged duplicates keep their old ids as redirects, so old links and saved journeys still resolve
+    this._former = new Map();
+    for (const n of nodes.values()) for (const f of n.formerIds || []) this._former.set(f, n.id);
     this._buildSearchIndex();
   }
 
-  get(id) { return this.nodes.get(id); }
+  get(id) { return this.nodes.get(id) || this.nodes.get(this._former?.get(id)); }
   // the scripture text for a citation, if the reading layer has it
   getVerse(cite) { return this.verses[cite] || null; }
   all() { return [...this.nodes.values()]; }

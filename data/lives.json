@@ -158,10 +158,6 @@
       "solar",
       18
     ],
-    "harishchandra-satya": [
-      "solar",
-      24
-    ],
     "harishchandra-trial": [
       "solar",
       25
@@ -173,10 +169,6 @@
     "ambarisha": [
       "solar",
       36
-    ],
-    "ganga-avatarana": [
-      "solar",
-      60
     ],
     "gangavatarana": [
       "solar",
@@ -193,10 +185,6 @@
     "ahalya-redemption": [
       "ramayana",
       8
-    ],
-    "setu-bandhana": [
-      "ramayana",
-      72
     ],
     "setu-bandha": [
       "ramayana",
@@ -549,6 +537,21 @@
       ]
     },
     {
+      "id": "c-manu-shatarupa",
+      "era": "creation",
+      "at": 30,
+      "title": "The first man and woman",
+      "who": [
+        "manu",
+        "svayambhuva-manu",
+        "brahma"
+      ],
+      "summary": "From Brahmā's own body come two: Svāyambhuva Manu and Śatarūpā, the first man and the first woman, from whom humankind descends.",
+      "sources": [
+        "BhP:3.12.54"
+      ]
+    },
+    {
       "id": "c-varaha-born",
       "era": "creation",
       "at": 50,
@@ -609,6 +612,36 @@
       "sources": [
         "BhP:2.7",
         "BhP:1.3"
+      ]
+    },
+    {
+      "id": "c-pushkar",
+      "era": "creation",
+      "at": 70,
+      "title": "Brahmā's sacrifice at Puṣkara",
+      "who": [
+        "brahma",
+        "gayatri"
+      ],
+      "place": "pushkar",
+      "summary": "Brahmā lets a lotus fall to earth, and where it strikes the lake of Puṣkara springs up; there he performs a great sacrifice — and, his wife Sāvitrī coming late, takes Gāyatrī as consort for the rite.",
+      "sources": [
+        "PP:1.15-17"
+      ],
+      "verify": true
+    },
+    {
+      "id": "c-manasa",
+      "era": "creation",
+      "at": 72,
+      "title": "The lake made in Brahmā's mind",
+      "who": [
+        "brahma"
+      ],
+      "place": "manasarovar",
+      "summary": "Beneath Kailāsa lies a lake first formed in the mind of Brahmā, and so called Mānasa; from it flows the river Sarayū past Ayodhyā.",
+      "sources": [
+        "Ram:Bala.24"
       ]
     },
     {
@@ -757,7 +790,7 @@
       "who": [
         "aditi",
         "kashyapa",
-        "vivasvan",
+        "vivasvat",
         "vivasvat",
         "varuna",
         "mitra",
@@ -978,6 +1011,24 @@
       "sources": [
         "SiP:Rudra.Yuddha",
         "MBh:Karna"
+      ]
+    },
+    {
+      "id": "d-somnath",
+      "era": "devasura",
+      "at": 30,
+      "title": "The Moon's waning curse",
+      "who": [
+        "chandra",
+        "daksha",
+        "shiva"
+      ],
+      "place": "somnath",
+      "summary": "Wed to twenty-seven daughters of Dakṣa, the Moon loves only Rohiṇī; cursed by Dakṣa to waste away, he worships Śiva on the shore of Prabhāsa and is granted to wax again each fortnight, and Śiva abides there as Somanātha, lord of Soma.",
+      "sources": [
+        "BhP:6.6",
+        "SiP:Kotirudra.14",
+        "SkP:Prabhasa.1"
       ]
     },
     {
@@ -1421,8 +1472,14 @@
         "kali",
         "chamunda",
         "raktabija",
-        "saptamatrikas",
-        "durga"
+        "saptamatrika",
+        "durga",
+        "brahmani",
+        "maheshvari",
+        "kaumari",
+        "vaishnavi",
+        "varahi",
+        "indrani"
       ],
       "story": "saptamatrika-raktabija",
       "summary": "Every drop of Raktabīja's blood becomes a new demon until Kālī drinks it; the Mothers fight at her side.",
@@ -1495,6 +1552,24 @@
       "summary": "From the gods' sacrificial fire rises Lalitā Tripurasundarī, radiant as a thousand suns; she weds Kāmeśvara and destroys the demon Bhaṇḍa.",
       "sources": [
         "BndP:Lalitopakhyana"
+      ]
+    },
+    {
+      "id": "d-mallikarjuna",
+      "era": "devasura",
+      "at": 72,
+      "title": "Kārttikeya goes to the Krauñca hill",
+      "who": [
+        "kartikeya",
+        "ganesha",
+        "shiva",
+        "parvati"
+      ],
+      "place": "mallikarjuna",
+      "summary": "When Gaṇeśa is wed first, Kārttikeya leaves Kailāsa in hurt for the Krauñca mountain; his parents follow him south, and on the Śrīśaila hill Śiva and Pārvatī remain as Mallikārjuna and Bhramarāmbā.",
+      "sources": [
+        "SiP:Rudra.Kumara",
+        "SiP:Kotirudra.15"
       ]
     },
     {
@@ -1701,6 +1776,24 @@
       ]
     },
     {
+      "id": "v-trimbak",
+      "era": "vedic",
+      "at": 40,
+      "title": "Gautama brings down the Godāvarī",
+      "who": [
+        "gautama",
+        "ahalya",
+        "shiva",
+        "ganga"
+      ],
+      "place": "trimbakeshwar",
+      "summary": "Falsely blamed for a cow's death, the sage Gautama does penance on the Brahmagiri hill; Śiva comes as Tryambaka, the three-eyed, and lets a stream of Gaṅgā flow there as the Godāvarī.",
+      "sources": [
+        "SiP:Kotirudra.24-26",
+        "BrP:74"
+      ]
+    },
+    {
       "id": "v-virochana",
       "era": "vedic",
       "at": 45,
@@ -1745,6 +1838,22 @@
       "sources": [
         "BhP:5.3-6"
       ]
+    },
+    {
+      "id": "v-omkara",
+      "era": "vedic",
+      "at": 52,
+      "title": "Vindhya's penance at Oṁkāra",
+      "who": [
+        "vindhya",
+        "shiva"
+      ],
+      "place": "omkareshwar",
+      "summary": "The Vindhya mountain, longing to be as great as Meru, worships Śiva for months on the Narmadā; Śiva appears and abides there as Oṁkāreśvara, on the island shaped like the sacred syllable.",
+      "sources": [
+        "SiP:Kotirudra.18"
+      ],
+      "verify": true
     },
     {
       "id": "v-markandeya",
@@ -1900,7 +2009,7 @@
         "rohitashva"
       ],
       "place": "varanasi",
-      "story": "harishchandra-satya",
+      "story": "harishchandra-trial",
       "summary": "Bound by a promise to Viśvāmitra, the king gives up his kingdom, sells his wife and son, and serves at a cremation ground — but does not lie.",
       "sources": [
         "MkP:7-8",
@@ -2092,7 +2201,7 @@
         "brahma"
       ],
       "place": "himavan",
-      "story": "ganga-avatarana",
+      "story": "gangavatarana",
       "summary": "Bhagīratha's penance brings Gaṅgā from heaven; Śiva catches her in his locks, and she flows over the ashes and frees Sagara's sons.",
       "sources": [
         "Ram:Bala",
@@ -2482,6 +2591,22 @@
       "sources": [
         "Ram:Ayodhya"
       ]
+    },
+    {
+      "id": "r-vaidyanath",
+      "era": "ramayana",
+      "at": 18,
+      "title": "Rāvaṇa's liṅga set down",
+      "who": [
+        "ravana",
+        "shiva"
+      ],
+      "place": "vaidyanath",
+      "summary": "Rāvaṇa wins a liṅga from Śiva by fierce penance, on the condition that it is never set down on the way; forced to put it down on the journey to Laṅkā, he cannot lift it again, and Śiva remains there as Vaidyanātha, the divine healer.",
+      "sources": [
+        "SiP:Kotirudra.27-28"
+      ],
+      "verify": true
     },
     {
       "id": "r-exile",
@@ -2886,9 +3011,11 @@
         "hanuman",
         "jambavan"
       ],
-      "summary": "Reminded of his strength by Jāmbavān, Hanumān leaps from Mount Mahendra across the sea.",
+      "place": "trikuta",
+      "summary": "Reminded of his strength by Jāmbavān, Hanumān leaps from Mount Mahendra across the sea and alights on the Trikūṭa hill above Laṅkā.",
       "sources": [
-        "Ram:Sundara"
+        "Ram:Sundara.1",
+        "Ram:Sundara.2"
       ]
     },
     {
@@ -2968,7 +3095,7 @@
         "hanuman"
       ],
       "place": "rameshwaram",
-      "story": "setu-bandhana",
+      "story": "setu-bandha",
       "summary": "When the Ocean yields, the vānara Nala builds the causeway and the army crosses.",
       "sources": [
         "Ram:Yuddha"
@@ -3270,6 +3397,22 @@
       ]
     },
     {
+      "id": "r-bhimashankar",
+      "era": "ramayana",
+      "at": 98,
+      "title": "Bhīma, son of Kumbhakarṇa",
+      "who": [
+        "kumbhakarna",
+        "shiva"
+      ],
+      "place": "bhimashankar",
+      "summary": "Kumbhakarṇa's son Bhīma, grown to avenge his father, torments gods and men; Śiva rises from the earth in the Sahyādri and burns him to ash, staying there as Bhīmaśaṅkara.",
+      "sources": [
+        "SiP:Kotirudra.20-21"
+      ],
+      "verify": true
+    },
+    {
       "id": "r-ascent",
       "era": "ramayana",
       "at": 100,
@@ -3472,6 +3615,29 @@
       "summary": "For stealing Vasiṣṭha's cow the eight Vasus must be born as men; Gaṅgā agrees to be their mother.",
       "sources": [
         "MBh:Adi"
+      ]
+    },
+    {
+      "id": "l-vasus-cow",
+      "era": "lunar",
+      "at": 70,
+      "title": "The Vasus steal Nandinī",
+      "who": [
+        "dyaus",
+        "prabhasa",
+        "dhara",
+        "anila",
+        "anala",
+        "apas",
+        "pratyusha",
+        "dhruva-vasu",
+        "vasishtha",
+        "nandini"
+      ],
+      "story": "vasu-curse",
+      "summary": "Urged by his wife, Dyaus and his seven brothers carry off Vasiṣṭha's wish-cow Nandinī; the sage curses all eight to be born as men — seven to be freed at birth, and Dyaus to live long on earth as Bhīṣma.",
+      "sources": [
+        "MBh:Adi.99"
       ]
     },
     {
@@ -3731,7 +3897,7 @@
         "nanda",
         "yashoda"
       ],
-      "place": "govardhan",
+      "place": "govardhana",
       "story": "govardhana-lila",
       "summary": "Kṛṣṇa turns Vraja's worship from Indra to the hill; when Indra sends the storm he holds Govardhana up for seven days.",
       "sources": [
@@ -4399,6 +4565,42 @@
       ]
     },
     {
+      "id": "m-usha-dream",
+      "era": "mahabharata",
+      "at": 35,
+      "title": "Uṣā's dream",
+      "who": [
+        "usha",
+        "aniruddha",
+        "banasura"
+      ],
+      "story": "usha-aniruddha",
+      "summary": "Bāṇa's daughter Uṣā sees a youth in a dream and loves him; her friend paints the princes of the world until Uṣā knows his face — Aniruddha, Kṛṣṇa's grandson — and he is carried by magic to her chamber in Śoṇitapura.",
+      "sources": [
+        "BhP:10.62"
+      ]
+    },
+    {
+      "id": "m-bana-war",
+      "era": "mahabharata",
+      "at": 36,
+      "title": "Kṛṣṇa against Bāṇa's thousand arms",
+      "who": [
+        "krishna",
+        "banasura",
+        "shiva",
+        "aniruddha",
+        "usha",
+        "pradyumna",
+        "balarama"
+      ],
+      "story": "usha-aniruddha",
+      "summary": "Kṛṣṇa comes to free Aniruddha and Śiva himself fights for his devotee Bāṇa; Kṛṣṇa lops all but four of Bāṇa's thousand arms, spares him at Śiva's plea, and Uṣā weds Aniruddha.",
+      "sources": [
+        "BhP:10.63"
+      ]
+    },
+    {
       "id": "m-kirata",
       "era": "mahabharata",
       "at": 37,
@@ -4582,6 +4784,24 @@
       ]
     },
     {
+      "id": "m-barbarika",
+      "era": "mahabharata",
+      "at": 54,
+      "title": "Barbarīka gives his head",
+      "who": [
+        "barbarika",
+        "krishna",
+        "bhima"
+      ],
+      "place": "kurukshetra",
+      "story": "barbarika-shishdaan",
+      "summary": "Bhīma's grandson, sworn to fight for the weaker side, could end the war with three arrows; Kṛṣṇa asks his head as the offering before battle, and the head, set upon a hill, watches the whole war — worshipped today as Khāṭū Śyām.",
+      "sources": [
+        "SkP:1.2"
+      ],
+      "verify": true
+    },
+    {
       "id": "m-gita",
       "era": "mahabharata",
       "at": 56,
@@ -4602,6 +4822,22 @@
       ]
     },
     {
+      "id": "m-iravan",
+      "era": "mahabharata",
+      "at": 58,
+      "title": "Irāvān falls",
+      "who": [
+        "iravan",
+        "arjuna"
+      ],
+      "place": "kurukshetra",
+      "story": "aravan-sacrifice",
+      "summary": "On the eighth day Arjuna's son by the Nāga princess cuts through the Kaurava horse until the rākṣasa Alambuṣa slays him by sorcery; Tamil tradition remembers him as Aravāṉ, who offered himself for the Pāṇḍavas' victory.",
+      "sources": [
+        "MBh:Bhishma.86"
+      ]
+    },
+    {
       "id": "m-bhishma-fall",
       "era": "mahabharata",
       "at": 60,
@@ -4616,6 +4852,22 @@
       "summary": "On the tenth day, shielded by Śikhaṇḍī, Arjuna fills Bhīṣma with arrows; he lies on the arrow-bed awaiting the solstice.",
       "sources": [
         "MBh:Bhishma"
+      ]
+    },
+    {
+      "id": "m-bhagadatta",
+      "era": "mahabharata",
+      "at": 66,
+      "title": "Bhagadatta's weapon",
+      "who": [
+        "bhagadatta",
+        "arjuna",
+        "krishna"
+      ],
+      "place": "kurukshetra",
+      "summary": "The aged king of Prāgjyotiṣa hurls the Vaiṣṇava weapon at Arjuna; Kṛṣṇa takes it on his own breast, where it becomes a garland, and Arjuna then fells the old king and his great elephant.",
+      "sources": [
+        "MBh:Drona.28-29"
       ]
     },
     {
@@ -4929,7 +5181,7 @@
         "krishna",
         "jara",
         "balarama",
-        "shesha"
+        "ananta-shesha"
       ],
       "summary": "Balarāma leaves his body as a serpent; the hunter Jarā's arrow strikes Kṛṣṇa's foot and he returns to his abode.",
       "sources": [
@@ -4989,6 +5241,23 @@
       ]
     },
     {
+      "id": "k-naimisha",
+      "era": "kali",
+      "at": 2,
+      "title": "The sages of Naimiṣa ask Sūta",
+      "who": [
+        "shaunaka",
+        "vyasa",
+        "krishna"
+      ],
+      "place": "naimisharanya",
+      "summary": "As the Kali age begins, Śaunaka and the sages hold a thousand-year sacrifice in the Naimiṣa forest and ask the bard Sūta to tell of Kṛṣṇa — and he recites the Bhāgavata as he heard it, the frame of the Purāṇas.",
+      "sources": [
+        "BhP:1.1",
+        "BhP:1.2"
+      ]
+    },
+    {
       "id": "k-parikshit-kali",
       "era": "kali",
       "at": 5,
@@ -5045,6 +5314,33 @@
       "sources": [
         "BhP:1.19",
         "BhP:12.6"
+      ]
+    },
+    {
+      "id": "k-panini",
+      "era": "kali",
+      "at": 14,
+      "title": "Pāṇini's grammar",
+      "who": [
+        "panini"
+      ],
+      "summary": "Pāṇini orders the whole of Sanskrit into some four thousand rules of breathtaking economy, the Aṣṭādhyāyī — the grammar every later scholar of the language stands upon.",
+      "sources": [
+        "Ash:1.1.1"
+      ]
+    },
+    {
+      "id": "k-patanjali",
+      "era": "kali",
+      "at": 16,
+      "title": "The Yoga Sūtras",
+      "who": [
+        "patanjali"
+      ],
+      "summary": "Patañjali gathers yoga into terse aphorisms: yoga is the stilling of the movements of the mind, reached by an eightfold path from restraint to absorption.",
+      "sources": [
+        "YS:1.2",
+        "YS:2.29"
       ]
     },
     {
@@ -5134,6 +5430,22 @@
       "sources": [
         "MBh:Adi"
       ]
+    },
+    {
+      "id": "k-meenakshi",
+      "era": "kali",
+      "at": 43,
+      "title": "Mīnākṣī weds Sundareśvara",
+      "who": [
+        "meenakshi",
+        "shiva"
+      ],
+      "place": "madurai",
+      "summary": "Born to the Pāṇḍya king, the warrior-princess Mīnākṣī conquers the three worlds — until on Kailāsa she meets Śiva, and he comes to Madurai as Sundareśvara to wed her.",
+      "sources": [
+        "TVP:Meenakshi"
+      ],
+      "tag": "regional"
     },
     {
       "id": "k-karaikkal",
@@ -5612,6 +5924,21 @@
       ]
     },
     {
+      "id": "k-haridasa",
+      "era": "kali",
+      "at": 83,
+      "title": "Haridāsa's names",
+      "who": [
+        "haridasa",
+        "caitanya"
+      ],
+      "place": "puri",
+      "summary": "Haridāsa, companion of Caitanya, chants the names of Kṛṣṇa three hundred thousand times a day, and will not stop even under the lash.",
+      "sources": [
+        "CC:Antya.3"
+      ]
+    },
+    {
       "id": "k-surdas",
       "era": "kali",
       "at": 83,
@@ -5662,6 +5989,22 @@
       "tag": "regional"
     },
     {
+      "id": "k-kanaka",
+      "era": "kali",
+      "at": 86,
+      "title": "Kanaka's window",
+      "who": [
+        "kanaka-dasa",
+        "krishna"
+      ],
+      "place": "udupi",
+      "summary": "Barred from Uḍupi's temple, Kanaka Dāsa sings outside the back wall; tradition holds that the image of Kṛṣṇa turned to face him through a crack in the wall — the window still shown there.",
+      "sources": [
+        "SthP:Udupi"
+      ],
+      "tag": "regional"
+    },
+    {
       "id": "k-purandara",
       "era": "kali",
       "at": 86,
@@ -5704,6 +6047,22 @@
       "summary": "Tyāgarāja refuses a king's patronage — \"is wealth the joy, or Rāma's presence?\" — and sings his kṛtis to Rāma alone.",
       "sources": [
         "SthP:Tiruvaiyaru"
+      ],
+      "tag": "regional"
+    },
+    {
+      "id": "k-ramakrishna",
+      "era": "kali",
+      "at": 97,
+      "title": "Rāmakṛṣṇa sees the Mother",
+      "who": [
+        "ramakrishna",
+        "kali"
+      ],
+      "place": "dakshineswar",
+      "summary": "The young priest of Dakṣiṇeśvar, desperate for sight of Kālī, seizes the temple sword — and is flooded, by his own account, with a boundless ocean of light that was the Mother.",
+      "sources": [
+        "SthP:Dakshineswar"
       ],
       "tag": "regional"
     },

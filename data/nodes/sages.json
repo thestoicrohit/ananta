@@ -1,25 +1,520 @@
 {
   "_comment": "Ṛṣis, ṛṣikās and the founders of the six darśanas. type=figure; domain=brahma (the sages belong to the creative order). Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "yajnavalkya", "type": "figure", "name": "Yājñavalkya", "aliases": ["Yajnavalkya"], "epithets": ["Sage of the Bṛhadāraṇyaka", "The neti-neti teacher", "Father of Vedānta"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The great Upaniṣadic sage who teaches the Self as that which can only be described as 'not this, not this' (neti neti); his dialogues with Janaka, Gārgī and his wife Maitreyī are the summit of the Bṛhadāraṇyaka.", "sources": ["BrU:2.4", "BrU:4.5"], "tags": ["upanishadic"], "verify": true },
-    { "id": "gargi", "type": "figure", "name": "Gārgī Vācaknavī", "aliases": ["Gargi"], "epithets": ["The woman philosopher", "Questioner of Yājñavalkya"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The brahmavādinī who, in Janaka's assembly, presses Yājñavalkya to the very warp on which all the worlds are woven — the imperishable (akṣara).", "sources": ["BrU:3.6", "BrU:3.8"], "tags": ["upanishadic", "woman-sage"], "verify": true },
-    { "id": "maitreyi", "type": "figure", "name": "Maitreyī", "aliases": ["Maitreyi"], "epithets": ["The wife who chose knowledge", "Seeker of the deathless"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The wife of Yājñavalkya who, offered half his wealth, asks instead for what makes one immortal — receiving the teaching that the Self is to be seen, heard and contemplated.", "sources": ["BrU:2.4", "BrU:4.5"], "tags": ["upanishadic", "woman-sage"], "verify": true },
-    { "id": "uddalaka", "type": "figure", "name": "Uddālaka Āruṇi", "aliases": ["Uddalaka", "Aruni"], "epithets": ["Teacher of 'tat tvam asi'", "Sage of the Chāndogya"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The sage who teaches his son Śvetaketu that all this is one subtle essence, and 'that thou art' (tat tvam asi) — repeated nine times, the heart of the Chāndogya.", "sources": ["ChU:6.1", "ChU:6.8"], "tags": ["upanishadic"], "verify": true },
-    { "id": "shvetaketu", "type": "figure", "name": "Śvetaketu", "aliases": ["Shvetaketu"], "epithets": ["The proud student humbled", "Hearer of 'tat tvam asi'"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The young brahmin who returns from study swollen with learning, only to learn from his father the one thing by which all is known — the Self that he himself is.", "sources": ["ChU:6.1", "ChU:6.12"], "tags": ["upanishadic"], "verify": true },
-    { "id": "nachiketa", "type": "figure", "name": "Naciketas", "aliases": ["Nachiketa"], "epithets": ["The boy who questioned Death", "Seeker of the Kaṭha"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The resolute boy sent to Yama's house, who refuses wealth and long life and wins from Death himself the secret of what lies beyond death — the teaching of the Kaṭha Upaniṣad.", "sources": ["KathU:1.1", "KathU:1.2"], "tags": ["upanishadic", "seeker"], "verify": true },
-    { "id": "satyakama", "type": "figure", "name": "Satyakāma Jābāla", "aliases": ["Satyakama"], "epithets": ["The truthful seeker of unknown birth"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "The boy who, not knowing his father, tells the plain truth and is accepted as a true brahmin for it; taught of Brahman by a bull, a fire, a swan and a diver-bird.", "sources": ["ChU:4.4", "ChU:4.9"], "tags": ["upanishadic"], "verify": true },
-    { "id": "kapila", "type": "figure", "name": "Kapila", "aliases": ["Kapila Muni"], "epithets": ["Founder of Sāṁkhya", "The enumerating sage"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage, named in the Bhāgavata as an avatāra of Viṣṇu, who sets forth the Sāṁkhya analysis of spirit (puruṣa) and nature (prakṛti) and the twenty-five principles; teacher of his mother Devahūti.", "sources": ["BhP:3.25", "SK:1"], "tags": ["darshana", "samkhya"], "verify": true },
-    { "id": "patanjali", "type": "figure", "name": "Patañjali", "aliases": ["Patanjali"], "epithets": ["Compiler of the Yoga Sūtras", "Father of classical Yoga"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage who gathered the science of yoga into the aphorisms of the Yoga Sūtras, defining yoga as the stilling of the mind's movements (citta-vṛtti-nirodha) and the eightfold path.", "sources": ["YS:1.2", "YS:2.29"], "tags": ["darshana", "yoga"], "verify": true },
-    { "id": "kanada", "type": "figure", "name": "Kaṇāda", "aliases": ["Kanada", "Ulūka"], "epithets": ["Founder of Vaiśeṣika", "The atom-counter"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage who founded the Vaiśeṣika darśana, analysing the world into eternal atoms (paramāṇu) and categories of being — an early atomism in the service of liberation.", "sources": ["VsS:1.1"], "tags": ["darshana", "vaisheshika"], "verify": true },
-    { "id": "jaimini", "type": "figure", "name": "Jaimini", "aliases": ["Jaimini"], "epithets": ["Founder of Mīmāṁsā", "Expounder of dharma and ritual"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "A disciple of Vyāsa and founder of the Pūrva Mīmāṁsā, which investigates dharma through the ritual injunctions of the Veda and the eternity of the sacred word.", "sources": ["PMS:1.1"], "tags": ["darshana", "mimamsa"], "verify": true },
-    { "id": "ashtavakra", "type": "figure", "name": "Aṣṭāvakra", "aliases": ["Ashtavakra"], "epithets": ["The eight-bent sage", "Teacher of Janaka"], "tradition": ["advaita"], "domain": "brahma", "description": "The sage born crooked in eight places, who confounds the scholars of Janaka's court and teaches the king the immediate freedom of the Self in the Aṣṭāvakra Gītā.", "sources": ["AshtG:1.1", "MBh:Vana.132"], "tags": ["advaita"], "verify": true },
-    { "id": "dadhichi", "type": "figure", "name": "Dadhīci", "aliases": ["Dadhichi", "Dadhyañc"], "epithets": ["The self-sacrificing sage", "Giver of his bones"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage who gives up his own body so that his bones may be forged into the vajra with which Indra slays Vṛtra — the archetype of sacrifice for the good of all.", "sources": ["BhP:6.9", "BhP:6.10"], "tags": ["sacrifice"], "verify": true },
-    { "id": "chyavana", "type": "figure", "name": "Cyavana", "aliases": ["Chyavana"], "epithets": ["The sage made young", "Son of Bhṛgu"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The aged ṛṣi restored to youth and beauty by the Aśvins, for which he wins them a share of the soma against Indra's will; his name lives in the tonic Cyavanaprāśa.", "sources": ["MBh:Vana.122", "BhP:9.3"], "tags": ["vedic"], "verify": true },
-    { "id": "lopamudra", "type": "figure", "name": "Lopāmudrā", "aliases": ["Lopamudra"], "epithets": ["The ṛṣikā", "Wife of Agastya"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The learned wife of Agastya and a composer of Ṛgvedic hymns, counted among the women seers (ṛṣikā) of the Veda.", "sources": ["RV:1.179"], "tags": ["vedic", "woman-sage"], "verify": true },
-    { "id": "sanatkumara", "type": "figure", "name": "Sanatkumāra", "aliases": ["Sanatkumara", "Skanda (as teacher)"], "epithets": ["Eldest of the Kumāras", "Teacher of Nārada"], "tradition": ["pan-hindu", "advaita"], "domain": "brahma", "description": "One of the four mind-born Kumāras, ever-youthful celibate sages; in the Chāndogya he leads Nārada beyond all learning to the infinite (bhūman) in which alone there is joy.", "sources": ["ChU:7.1", "ChU:7.23"], "tags": ["upanishadic"], "verify": true },
-    { "id": "shaunaka", "type": "figure", "name": "Śaunaka", "aliases": ["Shaunaka"], "epithets": ["Chief of the sages of Naimiṣa", "Hearer of the Purāṇas"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The leader of the twelve-year sacrifice at Naimiṣāraṇya, to whose assembly the bard Sūta recites the Bhāgavata and the Purāṇas — the frame of their telling.", "sources": ["BhP:1.1", "BhP:1.4"], "tags": ["puranic-frame"], "verify": true },
-    { "id": "panini", "type": "figure", "name": "Pāṇini", "aliases": ["Panini"], "epithets": ["The grammarian", "Author of the Aṣṭādhyāyī"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage-grammarian whose Aṣṭādhyāyī sets out the whole of Sanskrit in some four thousand ordered rules — among the most rigorous analyses of language ever composed, said to be revealed by the sound of Śiva's drum.", "sources": ["Ash:1.1.1"], "tags": ["vedanga", "grammar"], "verify": true },
-    { "id": "aryabhata", "type": "figure", "name": "Āryabhaṭa", "aliases": ["Aryabhata"], "epithets": ["The astronomer-sage", "Reckoner of the heavens"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The master of Jyotiṣa whose Āryabhaṭīya reckons the turning of the heavens, the length of the yuga and the earth's own spin — the science of time that measures the cosmic ages.", "sources": ["BhvP:1"], "tags": ["jyotisha"], "verify": true },
-    { "id": "sushruta", "type": "figure", "name": "Suśruta", "aliases": ["Sushruta"], "epithets": ["Father of surgery", "Sage of Āyurveda"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The sage-physician whose Suśruta Saṁhitā founds the surgical science of Āyurveda, the healing knowledge traced to Dhanvantari and the Aśvins.", "sources": ["GP:1.1"], "tags": ["ayurveda"], "verify": true }
+    {
+      "id": "yajnavalkya",
+      "type": "figure",
+      "name": "Yājñavalkya",
+      "aliases": [
+        "Yajnavalkya"
+      ],
+      "epithets": [
+        "Sage of the Bṛhadāraṇyaka",
+        "The neti-neti teacher",
+        "Father of Vedānta"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The great Upaniṣadic sage who teaches the Self as that which can only be described as 'not this, not this' (neti neti); his dialogues with Janaka, Gārgī and his wife Maitreyī are the summit of the Bṛhadāraṇyaka.",
+      "sources": [
+        "BrU:2.4",
+        "BrU:4.5"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gargi",
+      "type": "figure",
+      "name": "Gārgī Vācaknavī",
+      "aliases": [
+        "Gargi"
+      ],
+      "epithets": [
+        "The woman philosopher",
+        "Questioner of Yājñavalkya"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The brahmavādinī who, in Janaka's assembly, presses Yājñavalkya to the very warp on which all the worlds are woven — the imperishable (akṣara).",
+      "sources": [
+        "BrU:3.6",
+        "BrU:3.8"
+      ],
+      "tags": [
+        "upanishadic",
+        "woman-sage"
+      ],
+      "verify": true
+    },
+    {
+      "id": "maitreyi",
+      "type": "figure",
+      "name": "Maitreyī",
+      "aliases": [
+        "Maitreyi"
+      ],
+      "epithets": [
+        "The wife who chose knowledge",
+        "Seeker of the deathless"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The wife of Yājñavalkya who, offered half his wealth, asks instead for what makes one immortal — receiving the teaching that the Self is to be seen, heard and contemplated.",
+      "sources": [
+        "BrU:2.4",
+        "BrU:4.5"
+      ],
+      "tags": [
+        "upanishadic",
+        "woman-sage"
+      ],
+      "verify": true
+    },
+    {
+      "id": "uddalaka",
+      "type": "figure",
+      "name": "Uddālaka Āruṇi",
+      "aliases": [
+        "Uddalaka",
+        "Aruni"
+      ],
+      "epithets": [
+        "Teacher of 'tat tvam asi'",
+        "Sage of the Chāndogya"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The sage who teaches his son Śvetaketu that all this is one subtle essence, and 'that thou art' (tat tvam asi) — repeated nine times, the heart of the Chāndogya.",
+      "sources": [
+        "ChU:6.1",
+        "ChU:6.8"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shvetaketu",
+      "type": "figure",
+      "name": "Śvetaketu",
+      "aliases": [
+        "Shvetaketu"
+      ],
+      "epithets": [
+        "The proud student humbled",
+        "Hearer of 'tat tvam asi'"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The young brahmin who returns from study swollen with learning, only to learn from his father the one thing by which all is known — the Self that he himself is.",
+      "sources": [
+        "ChU:6.1",
+        "ChU:6.12"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nachiketa",
+      "type": "figure",
+      "name": "Naciketas",
+      "aliases": [
+        "Nachiketa"
+      ],
+      "epithets": [
+        "The boy who questioned Death",
+        "Seeker of the Kaṭha"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The resolute boy sent to Yama's house, who refuses wealth and long life and wins from Death himself the secret of what lies beyond death — the teaching of the Kaṭha Upaniṣad.",
+      "sources": [
+        "KathU:1.1",
+        "KathU:1.2"
+      ],
+      "tags": [
+        "upanishadic",
+        "seeker"
+      ],
+      "verify": true
+    },
+    {
+      "id": "satyakama",
+      "type": "figure",
+      "name": "Satyakāma Jābāla",
+      "aliases": [
+        "Satyakama"
+      ],
+      "epithets": [
+        "The truthful seeker of unknown birth"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The boy who, not knowing his father, tells the plain truth and is accepted as a true brahmin for it; taught of Brahman by a bull, a fire, a swan and a diver-bird.",
+      "sources": [
+        "ChU:4.4",
+        "ChU:4.9"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kapila",
+      "type": "figure",
+      "name": "Kapila",
+      "aliases": [
+        "Kapila Muni"
+      ],
+      "epithets": [
+        "Founder of Sāṁkhya",
+        "The enumerating sage"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage, named in the Bhāgavata as an avatāra of Viṣṇu, who sets forth the Sāṁkhya analysis of spirit (puruṣa) and nature (prakṛti) and the twenty-five principles; teacher of his mother Devahūti.",
+      "sources": [
+        "BhP:3.25",
+        "SK:1"
+      ],
+      "tags": [
+        "darshana",
+        "samkhya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "patanjali",
+      "type": "figure",
+      "name": "Patañjali",
+      "aliases": [
+        "Patanjali"
+      ],
+      "epithets": [
+        "Compiler of the Yoga Sūtras",
+        "Father of classical Yoga"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage who gathered the science of yoga into the aphorisms of the Yoga Sūtras, defining yoga as the stilling of the mind's movements (citta-vṛtti-nirodha) and the eightfold path.",
+      "sources": [
+        "YS:1.2",
+        "YS:2.29"
+      ],
+      "tags": [
+        "darshana",
+        "yoga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kanada",
+      "type": "figure",
+      "name": "Kaṇāda",
+      "aliases": [
+        "Kanada",
+        "Ulūka"
+      ],
+      "epithets": [
+        "Founder of Vaiśeṣika",
+        "The atom-counter"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage who founded the Vaiśeṣika darśana, analysing the world into eternal atoms (paramāṇu) and categories of being — an early atomism in the service of liberation.",
+      "sources": [
+        "VsS:1.1"
+      ],
+      "tags": [
+        "darshana",
+        "vaisheshika"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jaimini",
+      "type": "figure",
+      "name": "Jaimini",
+      "aliases": [
+        "Jaimini"
+      ],
+      "epithets": [
+        "Founder of Mīmāṁsā",
+        "Expounder of dharma and ritual"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "A disciple of Vyāsa and founder of the Pūrva Mīmāṁsā, which investigates dharma through the ritual injunctions of the Veda and the eternity of the sacred word.",
+      "sources": [
+        "PMS:1.1"
+      ],
+      "tags": [
+        "darshana",
+        "mimamsa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ashtavakra",
+      "type": "figure",
+      "name": "Aṣṭāvakra",
+      "aliases": [
+        "Ashtavakra"
+      ],
+      "epithets": [
+        "The eight-bent sage",
+        "Teacher of Janaka"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "The sage born crooked in eight places, who confounds the scholars of Janaka's court and teaches the king the immediate freedom of the Self in the Aṣṭāvakra Gītā.",
+      "sources": [
+        "AshtG:1.1",
+        "MBh:Vana.132"
+      ],
+      "tags": [
+        "advaita"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dadhichi",
+      "type": "figure",
+      "name": "Dadhīci",
+      "aliases": [
+        "Dadhichi",
+        "Dadhyañc"
+      ],
+      "epithets": [
+        "The self-sacrificing sage",
+        "Giver of his bones"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage who gives up his own body so that his bones may be forged into the vajra with which Indra slays Vṛtra — the archetype of sacrifice for the good of all.",
+      "sources": [
+        "BhP:6.9",
+        "BhP:6.10"
+      ],
+      "tags": [
+        "sacrifice"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chyavana",
+      "type": "figure",
+      "name": "Cyavana",
+      "aliases": [
+        "Chyavana"
+      ],
+      "epithets": [
+        "The sage made young",
+        "Son of Bhṛgu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The aged ṛṣi restored to youth and beauty by the Aśvins, for which he wins them a share of the soma against Indra's will; his name lives in the tonic Cyavanaprāśa.",
+      "sources": [
+        "MBh:Vana.122",
+        "BhP:9.3"
+      ],
+      "tags": [
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "lopamudra",
+      "type": "figure",
+      "name": "Lopāmudrā",
+      "aliases": [
+        "Lopamudra"
+      ],
+      "epithets": [
+        "The ṛṣikā",
+        "Wife of Agastya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The learned wife of Agastya and a composer of Ṛgvedic hymns, counted among the women seers (ṛṣikā) of the Veda.",
+      "sources": [
+        "RV:1.179"
+      ],
+      "tags": [
+        "vedic",
+        "woman-sage"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sanatkumara",
+      "type": "figure",
+      "name": "Sanatkumāra",
+      "aliases": [
+        "Sanatkumara",
+        "Skanda (as teacher)"
+      ],
+      "epithets": [
+        "Eldest of the Kumāras",
+        "Teacher of Nārada"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "brahma",
+      "description": "One of the four mind-born Kumāras, ever-youthful celibate sages; in the Chāndogya he leads Nārada beyond all learning to the infinite (bhūman) in which alone there is joy.",
+      "sources": [
+        "ChU:7.1",
+        "ChU:7.23"
+      ],
+      "tags": [
+        "upanishadic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shaunaka",
+      "type": "figure",
+      "name": "Śaunaka",
+      "aliases": [
+        "Shaunaka"
+      ],
+      "epithets": [
+        "Chief of the sages of Naimiṣa",
+        "Hearer of the Purāṇas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The leader of the twelve-year sacrifice at Naimiṣāraṇya, to whose assembly the bard Sūta recites the Bhāgavata and the Purāṇas — the frame of their telling.",
+      "sources": [
+        "BhP:1.1",
+        "BhP:1.4"
+      ],
+      "tags": [
+        "puranic-frame"
+      ],
+      "verify": true
+    },
+    {
+      "id": "panini",
+      "type": "figure",
+      "name": "Pāṇini",
+      "aliases": [
+        "Panini"
+      ],
+      "epithets": [
+        "The grammarian",
+        "Author of the Aṣṭādhyāyī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage-grammarian whose Aṣṭādhyāyī sets out the whole of Sanskrit in some four thousand ordered rules — among the most rigorous analyses of language ever composed, said to be revealed by the sound of Śiva's drum.",
+      "sources": [
+        "Ash:1.1.1"
+      ],
+      "tags": [
+        "vedanga",
+        "grammar"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aryabhata",
+      "type": "figure",
+      "name": "Āryabhaṭa",
+      "aliases": [
+        "Aryabhata"
+      ],
+      "epithets": [
+        "The astronomer-sage",
+        "Reckoner of the heavens"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The master of Jyotiṣa whose Āryabhaṭīya reckons the turning of the heavens, the length of the yuga and the earth's own spin — the science of time that measures the cosmic ages.",
+      "sources": [
+        "BhvP:1"
+      ],
+      "tags": [
+        "jyotisha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sushruta",
+      "type": "figure",
+      "name": "Suśruta",
+      "aliases": [
+        "Sushruta"
+      ],
+      "epithets": [
+        "Father of surgery",
+        "Sage of Āyurveda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The sage-physician whose Suśruta Saṁhitā founds the surgical science of Āyurveda, the healing knowledge traced to Dhanvantari and the Aśvins.",
+      "sources": [
+        "GP:1.1"
+      ],
+      "tags": [
+        "ayurveda"
+      ],
+      "verify": true
+    }
   ]
 }

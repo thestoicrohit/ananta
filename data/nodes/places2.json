@@ -1,13 +1,152 @@
 {
   "_comment": "Wave 5 — more sacred sites (Śakti seats and the great maṭhas) and the Manu-smṛti. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "kalighat", "type": "place", "name": "Kālīghāṭ", "aliases": ["Kalighat"], "epithets": ["The Kālī seat of Kolkata", "Where Satī's toes fell"], "tradition": ["shakta"], "domain": "devi", "description": "The great Kālī temple on the old course of the Gaṅgā in Kolkata, counted a Śakti Pīṭha where the toes of Satī's right foot are said to have fallen; the city of Kolkata takes its name from it.", "sources": ["DBP:7", "MbT:11"], "tags": ["shakti-pitha"], "verify": true },
-    { "id": "tarapith", "type": "place", "name": "Tārāpīṭh", "aliases": ["Tarapith"], "epithets": ["Seat of Tārā in Bengal", "The cremation-ground shrine"], "tradition": ["shakta"], "domain": "devi", "description": "The Tantric temple of the goddess Tārā in Bengal, set beside a cremation-ground, a potent Śakti seat famed for the sādhanā of the saint Bāmākhepā.", "sources": ["MbT:11"], "tags": ["shakti-pitha"], "verify": true },
-    { "id": "dakshineswar", "type": "place", "name": "Dakṣiṇeśvar", "aliases": ["Dakshineswar"], "epithets": ["The Kālī temple of Rāmakṛṣṇa", "On the Hooghly's bank"], "tradition": ["shakta"], "domain": "devi", "description": "The riverside Kālī temple near Kolkata where Rāmakṛṣṇa Paramahaṁsa served as priest and had his visions of the Mother, a place made holy in the modern age.", "sources": ["DM:1.1"], "tags": ["temple"], "verify": true },
-    { "id": "hinglaj", "type": "place", "name": "Hiṅglāj", "aliases": ["Hinglaj Mata"], "epithets": ["The westernmost Śakti Pīṭha", "Where Satī's crown fell"], "tradition": ["shakta"], "domain": "devi", "description": "The cave-shrine of the goddess in the Makran desert of the far west, counted the Śakti Pīṭha where the crown of Satī's head (brahmarandhra) is said to have fallen.", "sources": ["DBP:7"], "tags": ["shakti-pitha"], "verify": true },
-    { "id": "shringeri", "type": "place", "name": "Śṛṅgeri", "aliases": ["Sringeri"], "epithets": ["Śaṅkara's southern maṭha", "Seat of Śāradā"], "tradition": ["advaita", "smarta"], "domain": "brahma", "description": "The first of the four maṭhas founded by Ādi Śaṅkara, on the Tuṅgā river in Karnataka, seat of the goddess Śāradā and a living centre of Advaita learning.", "sources": ["BrS:1.1"], "tags": ["matha"], "verify": true },
-    { "id": "udupi", "type": "place", "name": "Uḍupi", "aliases": ["Udupi"], "epithets": ["Madhva's Kṛṣṇa temple", "Seat of Dvaita Vedānta"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The Kṛṣṇa temple in coastal Karnataka founded by Madhva, centre of the Dvaita tradition, where the image is worshipped through a silver-barred window — the Kanakana Kindi of Kanaka Dāsa.", "sources": ["BrS:1.1"], "tags": ["temple", "matha"], "verify": true },
-
-    { "id": "manu-smriti", "type": "text", "name": "Manu-smṛti", "aliases": ["Mānava Dharmaśāstra", "Laws of Manu"], "epithets": ["The archetypal code of dharma", "Ascribed to the first Manu"], "tradition": ["pan-hindu", "smarta"], "domain": "library", "description": "The most influential of the dharmaśāstras, ascribed to Manu, laying out duty, law, caste, the stages of life and cosmic order — a foundational and much-debated text of classical Hindu society.", "sources": ["Manu:1.1"], "tags": ["dharmashastra", "smriti"], "verify": true }
+    {
+      "id": "kalighat",
+      "type": "place",
+      "name": "Kālīghāṭ",
+      "aliases": [
+        "Kalighat"
+      ],
+      "epithets": [
+        "The Kālī seat of Kolkata",
+        "Where Satī's toes fell"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The great Kālī temple on the old course of the Gaṅgā in Kolkata, counted a Śakti Pīṭha where the toes of Satī's right foot are said to have fallen; the city of Kolkata takes its name from it.",
+      "sources": [
+        "DBP:7",
+        "MbT:11"
+      ],
+      "tags": [
+        "shakti-pitha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tarapith",
+      "type": "place",
+      "name": "Tārāpīṭh",
+      "aliases": [
+        "Tarapith"
+      ],
+      "epithets": [
+        "Seat of Tārā in Bengal",
+        "The cremation-ground shrine"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The Tantric temple of the goddess Tārā in Bengal, set beside a cremation-ground, a potent Śakti seat famed for the sādhanā of the saint Bāmākhepā.",
+      "sources": [
+        "MbT:11"
+      ],
+      "tags": [
+        "shakti-pitha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dakshineswar",
+      "type": "place",
+      "name": "Dakṣiṇeśvar",
+      "aliases": [
+        "Dakshineswar"
+      ],
+      "epithets": [
+        "The Kālī temple of Rāmakṛṣṇa",
+        "On the Hooghly's bank"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The riverside Kālī temple near Kolkata where Rāmakṛṣṇa Paramahaṁsa served as priest and had his visions of the Mother, a place made holy in the modern age.",
+      "sources": [
+        "DM:1.1"
+      ],
+      "tags": [
+        "temple"
+      ],
+      "verify": true
+    },
+    {
+      "id": "hinglaj",
+      "type": "place",
+      "name": "Hiṅglāj",
+      "aliases": [
+        "Hinglaj Mata"
+      ],
+      "epithets": [
+        "The westernmost Śakti Pīṭha",
+        "Where Satī's crown fell"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The cave-shrine of the goddess in the Makran desert of the far west, counted the Śakti Pīṭha where the crown of Satī's head (brahmarandhra) is said to have fallen.",
+      "sources": [
+        "DBP:7"
+      ],
+      "tags": [
+        "shakti-pitha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shringeri",
+      "type": "place",
+      "name": "Śṛṅgeri",
+      "aliases": [
+        "Sringeri"
+      ],
+      "epithets": [
+        "Śaṅkara's southern maṭha",
+        "Seat of Śāradā"
+      ],
+      "tradition": [
+        "advaita",
+        "smarta"
+      ],
+      "domain": "brahma",
+      "description": "The first of the four maṭhas founded by Ādi Śaṅkara, on the Tuṅgā river in Karnataka, seat of the goddess Śāradā and a living centre of Advaita learning.",
+      "sources": [
+        "BrS:1.1"
+      ],
+      "tags": [
+        "matha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "udupi",
+      "type": "place",
+      "name": "Uḍupi",
+      "aliases": [
+        "Udupi"
+      ],
+      "epithets": [
+        "Madhva's Kṛṣṇa temple",
+        "Seat of Dvaita Vedānta"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The Kṛṣṇa temple in coastal Karnataka founded by Madhva, centre of the Dvaita tradition, where the image is worshipped through a silver-barred window — the Kanakana Kindi of Kanaka Dāsa.",
+      "sources": [
+        "BrS:1.1"
+      ],
+      "tags": [
+        "temple",
+        "matha"
+      ],
+      "verify": true
+    }
   ]
 }

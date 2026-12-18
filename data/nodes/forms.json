@@ -1,31 +1,610 @@
 {
   "_comment": "Wave 2 — regional, folk and composite divine forms. type=deity; domain steers the sector. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "dattatreya", "type": "deity", "name": "Dattātreya", "aliases": ["Datta", "Avadhūta"], "epithets": ["The three gods in one", "The primordial guru"], "tradition": ["pan-hindu", "advaita"], "domain": "cosmos", "description": "The sage-god who holds Brahmā, Viṣṇu and Śiva in a single three-faced form, son of Atri and Anasūyā; the archetypal avadhūta and guru who learns from twenty-four teachers in nature.", "sources": ["BhP:11.7", "MsP:1"], "tags": ["composite", "guru"], "verify": true },
-    { "id": "harihara", "type": "deity", "name": "Harihara", "aliases": ["Shankaranarayana"], "epithets": ["Viṣṇu and Śiva as one", "Half Hari, half Hara"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The composite deity, one body half Viṣṇu (Hari) and half Śiva (Hara), affirming that the two great gods are finally one — the icon of their reconcilers.", "sources": ["SkP:1.2", "BhP:4.7"], "tags": ["composite"], "verify": true },
-    { "id": "ayyappa", "type": "deity", "name": "Ayyappa", "aliases": ["Hariharaputra", "Manikandan", "Śāstā"], "epithets": ["Son of Hari and Hara", "Lord of Sabarimala"], "tradition": ["shaiva", "vaishnava"], "domain": "shiva", "description": "The forest-god born of Śiva and Viṣṇu-as-Mohinī, raised a prince and enshrined at Sabarimala, drawing a great annual pilgrimage of black-clad devotees after forty days of vows.", "sources": ["SkP:1.3", "BhP:8.12"], "tags": ["regional", "composite"], "verify": true },
-    { "id": "hayagriva", "type": "deity", "name": "Hayagrīva", "aliases": ["Hayagriva"], "epithets": ["The horse-necked lord", "God of knowledge"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The horse-headed form of Viṣṇu who recovers the stolen Vedas from the asuras Madhu and Kaiṭabha; worshipped as the giver of learning and the restorer of sacred knowledge.", "sources": ["BhP:5.18", "MsP:1"], "tags": ["vishnu-form", "knowledge"], "verify": true },
-    { "id": "virabhadra", "type": "deity", "name": "Vīrabhadra", "aliases": ["Virabhadra"], "epithets": ["The wrath of Śiva", "Destroyer of Dakṣa's sacrifice"], "tradition": ["shaiva"], "domain": "shiva", "description": "The terrible warrior born of a lock of Śiva's hair in his grief and rage at Satī's death, who storms and wrecks Dakṣa's sacrifice and beheads Dakṣa himself.", "sources": ["SiP:Rudra.Sati", "BhP:4.5"], "tags": ["shiva-form", "fierce", "daksha-yajna"], "verify": true },
-    { "id": "sudarshana", "type": "deity", "name": "Sudarśana Cakra", "aliases": ["Sudarshana", "Chakrattalvar"], "epithets": ["The discus of Viṣṇu deified", "The wheel of time and will"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The blazing discus of Viṣṇu, worshipped as a deity in its own right — the whirling weapon that beheads Rāhu and guards the devotee, the wheel of divine will and time.", "sources": ["BhP:9.5", "ViP:5.19"], "tags": ["vishnu-form", "weapon"], "verify": true },
-    { "id": "vishvaksena", "type": "deity", "name": "Viṣvaksena", "aliases": ["Vishvaksena", "Senai Mudaliar"], "epithets": ["Commander of Viṣṇu's hosts", "Remover of obstacles in Vaiṣṇava rite"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The commander-in-chief of Viṣṇu's forces, invoked at the start of Vaiṣṇava worship as the remover of obstacles — the Śrī Vaiṣṇava counterpart of Gaṇeśa.", "sources": ["Panc:1", "DP:1"], "tags": ["vishnu-form"], "verify": true },
-    { "id": "ashtalakshmi", "type": "deity", "name": "Aṣṭalakṣmī", "aliases": ["Ashtalakshmi", "The Eight Lakṣmīs"], "epithets": ["The eight forms of fortune"], "tradition": ["vaishnava", "shakta"], "domain": "vishnu", "description": "The eight forms of Lakṣmī — of wealth, grain, courage, progeny, victory, knowledge, abundance and primordial being — the many faces of the goddess of fortune.", "sources": ["PP:1", "BhP:8.8"], "tags": ["lakshmi-form"], "verify": true },
-    { "id": "pashupati", "type": "deity", "name": "Paśupati", "aliases": ["Pashupati"], "epithets": ["Lord of beings", "Lord of Nepal"], "tradition": ["shaiva"], "domain": "shiva", "description": "Śiva as the lord of all living beings (paśu), the herdsman of souls bound in the net of the world; enshrined above all at Paśupatinātha in Kathmandu.", "sources": ["LP:1.70", "SiP:Vayaviya.1"], "tags": ["shiva-form"], "verify": true },
-    { "id": "khandoba", "type": "deity", "name": "Khaṇḍobā", "aliases": ["Khandoba", "Mārtaṇḍa Bhairava", "Malhari"], "epithets": ["The folk Śiva of the Deccan", "Rider of the white horse"], "tradition": ["shaiva"], "domain": "shiva", "description": "The warrior folk-form of Śiva worshipped across Maharashtra and Karnataka, who slays the demons Maṇi and Malla; a Jejuri deity of farmers, shepherds and warriors.", "sources": ["SkP:1.3"], "tags": ["regional", "folk"], "verify": true },
-
-    { "id": "saptamatrikas", "type": "deity", "name": "The Saptamātṛkās", "aliases": ["Sapta Matrikas", "The Seven Mothers"], "epithets": ["The mother-energies of the gods", "Śaktis in battle"], "tradition": ["shakta"], "domain": "devi", "description": "The seven (or eight) mother-goddesses — Brāhmī, Vaiṣṇavī, Māheśvarī, Indrāṇī, Kaumārī, Vārāhī and Cāmuṇḍā — the female powers of the great gods, who issue forth to aid Devī in the war on the asuras.", "sources": ["DM:8.11", "MkP:DM.8"], "tags": ["devi-group"], "verify": true },
-    { "id": "chamunda", "type": "deity", "name": "Cāmuṇḍā", "aliases": ["Chamunda", "Cāmuṇḍī"], "epithets": ["Slayer of Caṇḍa and Muṇḍa", "The gaunt fierce mother"], "tradition": ["shakta"], "domain": "devi", "description": "The emaciated, fierce goddess who springs from Kālī to behead the demon-generals Caṇḍa and Muṇḍa, winning the name Cāmuṇḍā; chief of the Mātṛkās.", "sources": ["DM:7.25", "MkP:DM.7"], "tags": ["devi-form", "fierce"], "verify": true },
-    { "id": "bhadrakali", "type": "deity", "name": "Bhadrakālī", "aliases": ["Bhadrakali"], "epithets": ["The auspicious fierce one", "Born of Śiva's wrath"], "tradition": ["shakta", "shaiva"], "domain": "devi", "description": "The fierce yet protective form of the Goddess, born with Vīrabhadra from Śiva's anger at Dakṣa's sacrifice; a guardian goddess widely worshipped in the south.", "sources": ["DBP:7", "SiP:Rudra.Sati"], "tags": ["devi-form", "fierce"], "verify": true },
-    { "id": "vindhyavasini", "type": "deity", "name": "Vindhyavāsinī", "aliases": ["Vindhyavasini"], "epithets": ["She who dwells in the Vindhyas", "The goddess who slipped from Kaṁsa's hands"], "tradition": ["shakta"], "domain": "devi", "description": "The Goddess who, born as Yogamāyā and dashed by Kaṁsa, rose into the sky to warn him his slayer lived, and took her seat on the Vindhya mountains as a great Śakti Pīṭha.", "sources": ["DBP:7", "BhP:10.4"], "tags": ["devi-form"], "verify": true },
-    { "id": "kamakshi", "type": "deity", "name": "Kāmākṣī", "aliases": ["Kamakshi"], "epithets": ["The goddess of Kāñcī", "She of the loving eyes"], "tradition": ["shakta"], "domain": "devi", "description": "The benign form of the Great Goddess enshrined at Kāñcīpuram, a seat of Śrī Vidyā said to have been consecrated by Śaṅkara, who installed the Śrī Cakra before her.", "sources": ["LSN:1", "BndP:3"], "tags": ["devi-form"], "verify": true },
-    { "id": "meenakshi", "type": "deity", "name": "Mīnākṣī", "aliases": ["Meenakshi", "Angayarkanni"], "epithets": ["The fish-eyed goddess", "Warrior-queen of Madurai"], "tradition": ["shakta", "shaiva"], "domain": "devi", "description": "The warrior-goddess born to the Pāṇḍya king, who conquers the three worlds until she meets Śiva as Sundareśvara and weds him; the ruling deity of Madurai.", "sources": ["SkP:1.3", "LSN:1"], "tags": ["devi-form", "regional"], "verify": true },
-    { "id": "shakambhari", "type": "deity", "name": "Śākambharī", "aliases": ["Shakambhari"], "epithets": ["She who bears the herbs", "Goddess who ended the great famine"], "tradition": ["shakta"], "domain": "devi", "description": "The form of the Goddess who, in a world-famine, nourishes all beings from her own body with vegetables and herbs, bearing the green of the earth.", "sources": ["DM:11.47", "DBP:7"], "tags": ["devi-form"], "verify": true },
-    { "id": "manasa", "type": "deity", "name": "Manasā", "aliases": ["Manasa Devi"], "epithets": ["The serpent goddess of Bengal", "Remover of snake-venom"], "tradition": ["shakta"], "domain": "devi", "description": "The folk serpent-goddess of Bengal and the east, daughter of Śiva, who protects from snakebite and whose struggle for worship is told in the Manasā-maṅgala.", "sources": ["DBP:9"], "tags": ["folk", "regional", "serpent"], "verify": true },
-    { "id": "shitala", "type": "deity", "name": "Śītalā", "aliases": ["Shitala", "Mariyamman (north)"], "epithets": ["The cooling mother", "Goddess who heals the pox"], "tradition": ["shakta"], "domain": "devi", "description": "The village-goddess who both sends and cures fevers and poxes, cooled by worship; mother who guards children, riding a donkey with her pot and broom.", "sources": ["SkP:1.3"], "tags": ["folk", "grama-devata"], "verify": true },
-    { "id": "mariamman", "type": "deity", "name": "Māriyamman", "aliases": ["Mariamman", "Māri"], "epithets": ["The rain and pox mother of the south", "Village goddess"], "tradition": ["shakta"], "domain": "devi", "description": "The great village-goddess of the Tamil country, mistress of rain, fever and smallpox, guardian of the village and its fields; one of the most worshipped folk deities of the south.", "sources": ["PPur:1"], "tags": ["folk", "grama-devata", "regional"], "verify": true },
-    { "id": "renuka", "type": "deity", "name": "Reṇukā (Yellammā)", "aliases": ["Renuka", "Yellamma"], "epithets": ["Mother of Paraśurāma", "The restored head"], "tradition": ["shakta"], "domain": "devi", "description": "The mother of Paraśurāma, beheaded at her husband's command and restored, worshipped across the Deccan as the goddess Yellammā — a folk Śakti of great power.", "sources": ["BrP:213", "DBP:7"], "tags": ["folk", "regional"], "verify": true },
-
-    { "id": "rati", "type": "deity", "name": "Rati", "aliases": ["Rati"], "epithets": ["Goddess of desire and delight", "Consort of Kāma"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The goddess of love's pleasure, consort of Kāmadeva; when Śiva burns Kāma to ash, her grief wins the boon that he will live again, bodiless, in every heart.", "sources": ["SiP:Rudra.Parvati", "BhP:4.0"], "tags": ["love"], "verify": true },
-    { "id": "aruna", "type": "deity", "name": "Aruṇa", "aliases": ["Aruna"], "epithets": ["Charioteer of the Sun", "The red dawn", "Elder brother of Garuḍa"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The dawn personified, the legless charioteer of Sūrya born of Vinatā, elder brother of Garuḍa, whose red glow runs before the rising sun.", "sources": ["BhP:5.21", "MBh:Adi.24"], "tags": ["solar"], "verify": true },
-    { "id": "revanta", "type": "deity", "name": "Revanta", "aliases": ["Revanta"], "epithets": ["Son of the Sun", "Lord of the hunt and horses"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The son of Sūrya and Saṁjñā, chief of the Guhyakas, lord of the hunt and protector of travellers in the forest, ever shown on horseback.", "sources": ["MsP:11", "BhvP:1"], "tags": ["solar"], "verify": true }
+    {
+      "id": "dattatreya",
+      "type": "deity",
+      "name": "Dattātreya",
+      "aliases": [
+        "Datta",
+        "Avadhūta"
+      ],
+      "epithets": [
+        "The three gods in one",
+        "The primordial guru"
+      ],
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "domain": "cosmos",
+      "description": "The sage-god who holds Brahmā, Viṣṇu and Śiva in a single three-faced form, son of Atri and Anasūyā; the archetypal avadhūta and guru who learns from twenty-four teachers in nature.",
+      "sources": [
+        "BhP:11.7",
+        "MsP:1"
+      ],
+      "tags": [
+        "composite",
+        "guru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "harihara",
+      "type": "deity",
+      "name": "Harihara",
+      "aliases": [
+        "Shankaranarayana"
+      ],
+      "epithets": [
+        "Viṣṇu and Śiva as one",
+        "Half Hari, half Hara"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The composite deity, one body half Viṣṇu (Hari) and half Śiva (Hara), affirming that the two great gods are finally one — the icon of their reconcilers.",
+      "sources": [
+        "SkP:1.2",
+        "BhP:4.7"
+      ],
+      "tags": [
+        "composite"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ayyappa",
+      "type": "deity",
+      "name": "Ayyappa",
+      "aliases": [
+        "Hariharaputra",
+        "Manikandan",
+        "Śāstā"
+      ],
+      "epithets": [
+        "Son of Hari and Hara",
+        "Lord of Sabarimala"
+      ],
+      "tradition": [
+        "shaiva",
+        "vaishnava"
+      ],
+      "domain": "shiva",
+      "description": "The forest-god born of Śiva and Viṣṇu-as-Mohinī, raised a prince and enshrined at Sabarimala, drawing a great annual pilgrimage of black-clad devotees after forty days of vows.",
+      "sources": [
+        "SkP:1.3",
+        "BhP:8.12"
+      ],
+      "tags": [
+        "regional",
+        "composite"
+      ],
+      "verify": true
+    },
+    {
+      "id": "hayagriva",
+      "type": "deity",
+      "name": "Hayagrīva",
+      "aliases": [
+        "Hayagriva"
+      ],
+      "epithets": [
+        "The horse-necked lord",
+        "God of knowledge"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The horse-headed form of Viṣṇu who recovers the stolen Vedas from the asuras Madhu and Kaiṭabha; worshipped as the giver of learning and the restorer of sacred knowledge.",
+      "sources": [
+        "BhP:5.18",
+        "MsP:1"
+      ],
+      "tags": [
+        "vishnu-form",
+        "knowledge"
+      ],
+      "verify": true
+    },
+    {
+      "id": "virabhadra",
+      "type": "deity",
+      "name": "Vīrabhadra",
+      "aliases": [
+        "Virabhadra"
+      ],
+      "epithets": [
+        "The wrath of Śiva",
+        "Destroyer of Dakṣa's sacrifice"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "description": "The terrible warrior born of a lock of Śiva's hair in his grief and rage at Satī's death, who storms and wrecks Dakṣa's sacrifice and beheads Dakṣa himself.",
+      "sources": [
+        "SiP:Rudra.Sati",
+        "BhP:4.5"
+      ],
+      "tags": [
+        "shiva-form",
+        "fierce",
+        "daksha-yajna"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sudarshana",
+      "type": "deity",
+      "name": "Sudarśana Cakra",
+      "aliases": [
+        "Sudarshana",
+        "Chakrattalvar"
+      ],
+      "epithets": [
+        "The discus of Viṣṇu deified",
+        "The wheel of time and will"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The blazing discus of Viṣṇu, worshipped as a deity in its own right — the whirling weapon that beheads Rāhu and guards the devotee, the wheel of divine will and time.",
+      "sources": [
+        "BhP:9.5",
+        "ViP:5.19"
+      ],
+      "tags": [
+        "vishnu-form",
+        "weapon"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vishvaksena",
+      "type": "deity",
+      "name": "Viṣvaksena",
+      "aliases": [
+        "Vishvaksena",
+        "Senai Mudaliar"
+      ],
+      "epithets": [
+        "Commander of Viṣṇu's hosts",
+        "Remover of obstacles in Vaiṣṇava rite"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The commander-in-chief of Viṣṇu's forces, invoked at the start of Vaiṣṇava worship as the remover of obstacles — the Śrī Vaiṣṇava counterpart of Gaṇeśa.",
+      "sources": [
+        "Panc:1",
+        "DP:1"
+      ],
+      "tags": [
+        "vishnu-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ashtalakshmi",
+      "type": "deity",
+      "name": "Aṣṭalakṣmī",
+      "aliases": [
+        "Ashtalakshmi",
+        "The Eight Lakṣmīs"
+      ],
+      "epithets": [
+        "The eight forms of fortune"
+      ],
+      "tradition": [
+        "vaishnava",
+        "shakta"
+      ],
+      "domain": "vishnu",
+      "description": "The eight forms of Lakṣmī — of wealth, grain, courage, progeny, victory, knowledge, abundance and primordial being — the many faces of the goddess of fortune.",
+      "sources": [
+        "PP:1",
+        "BhP:8.8"
+      ],
+      "tags": [
+        "lakshmi-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pashupati",
+      "type": "deity",
+      "name": "Paśupati",
+      "aliases": [
+        "Pashupati"
+      ],
+      "epithets": [
+        "Lord of beings",
+        "Lord of Nepal"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "description": "Śiva as the lord of all living beings (paśu), the herdsman of souls bound in the net of the world; enshrined above all at Paśupatinātha in Kathmandu.",
+      "sources": [
+        "LP:1.70",
+        "SiP:Vayaviya.1"
+      ],
+      "tags": [
+        "shiva-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "khandoba",
+      "type": "deity",
+      "name": "Khaṇḍobā",
+      "aliases": [
+        "Khandoba",
+        "Mārtaṇḍa Bhairava",
+        "Malhari"
+      ],
+      "epithets": [
+        "The folk Śiva of the Deccan",
+        "Rider of the white horse"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "description": "The warrior folk-form of Śiva worshipped across Maharashtra and Karnataka, who slays the demons Maṇi and Malla; a Jejuri deity of farmers, shepherds and warriors.",
+      "sources": [
+        "SkP:1.3"
+      ],
+      "tags": [
+        "regional",
+        "folk"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chamunda",
+      "type": "deity",
+      "name": "Cāmuṇḍā",
+      "aliases": [
+        "Chamunda",
+        "Cāmuṇḍī"
+      ],
+      "epithets": [
+        "Slayer of Caṇḍa and Muṇḍa",
+        "The gaunt fierce mother"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The emaciated, fierce goddess who springs from Kālī to behead the demon-generals Caṇḍa and Muṇḍa, winning the name Cāmuṇḍā; chief of the Mātṛkās.",
+      "sources": [
+        "DM:7.25",
+        "MkP:DM.7"
+      ],
+      "tags": [
+        "devi-form",
+        "fierce"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhadrakali",
+      "type": "deity",
+      "name": "Bhadrakālī",
+      "aliases": [
+        "Bhadrakali"
+      ],
+      "epithets": [
+        "The auspicious fierce one",
+        "Born of Śiva's wrath"
+      ],
+      "tradition": [
+        "shakta",
+        "shaiva"
+      ],
+      "domain": "devi",
+      "description": "The fierce yet protective form of the Goddess, born with Vīrabhadra from Śiva's anger at Dakṣa's sacrifice; a guardian goddess widely worshipped in the south.",
+      "sources": [
+        "DBP:7",
+        "SiP:Rudra.Sati"
+      ],
+      "tags": [
+        "devi-form",
+        "fierce"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vindhyavasini",
+      "type": "deity",
+      "name": "Vindhyavāsinī",
+      "aliases": [
+        "Vindhyavasini"
+      ],
+      "epithets": [
+        "She who dwells in the Vindhyas",
+        "The goddess who slipped from Kaṁsa's hands"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The Goddess who, born as Yogamāyā and dashed by Kaṁsa, rose into the sky to warn him his slayer lived, and took her seat on the Vindhya mountains as a great Śakti Pīṭha.",
+      "sources": [
+        "DBP:7",
+        "BhP:10.4"
+      ],
+      "tags": [
+        "devi-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kamakshi",
+      "type": "deity",
+      "name": "Kāmākṣī",
+      "aliases": [
+        "Kamakshi"
+      ],
+      "epithets": [
+        "The goddess of Kāñcī",
+        "She of the loving eyes"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The benign form of the Great Goddess enshrined at Kāñcīpuram, a seat of Śrī Vidyā said to have been consecrated by Śaṅkara, who installed the Śrī Cakra before her.",
+      "sources": [
+        "LSN:1",
+        "BndP:3"
+      ],
+      "tags": [
+        "devi-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "meenakshi",
+      "type": "deity",
+      "name": "Mīnākṣī",
+      "aliases": [
+        "Meenakshi",
+        "Angayarkanni"
+      ],
+      "epithets": [
+        "The fish-eyed goddess",
+        "Warrior-queen of Madurai"
+      ],
+      "tradition": [
+        "shakta",
+        "shaiva"
+      ],
+      "domain": "devi",
+      "description": "The warrior-goddess born to the Pāṇḍya king, who conquers the three worlds until she meets Śiva as Sundareśvara and weds him; the ruling deity of Madurai.",
+      "sources": [
+        "SkP:1.3",
+        "LSN:1"
+      ],
+      "tags": [
+        "devi-form",
+        "regional"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shakambhari",
+      "type": "deity",
+      "name": "Śākambharī",
+      "aliases": [
+        "Shakambhari"
+      ],
+      "epithets": [
+        "She who bears the herbs",
+        "Goddess who ended the great famine"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The form of the Goddess who, in a world-famine, nourishes all beings from her own body with vegetables and herbs, bearing the green of the earth.",
+      "sources": [
+        "DM:11.47",
+        "DBP:7"
+      ],
+      "tags": [
+        "devi-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "manasa",
+      "type": "deity",
+      "name": "Manasā",
+      "aliases": [
+        "Manasa Devi"
+      ],
+      "epithets": [
+        "The serpent goddess of Bengal",
+        "Remover of snake-venom"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The folk serpent-goddess of Bengal and the east, daughter of Śiva, who protects from snakebite and whose struggle for worship is told in the Manasā-maṅgala.",
+      "sources": [
+        "DBP:9"
+      ],
+      "tags": [
+        "folk",
+        "regional",
+        "serpent"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shitala",
+      "type": "deity",
+      "name": "Śītalā",
+      "aliases": [
+        "Shitala",
+        "Mariyamman (north)"
+      ],
+      "epithets": [
+        "The cooling mother",
+        "Goddess who heals the pox"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The village-goddess who both sends and cures fevers and poxes, cooled by worship; mother who guards children, riding a donkey with her pot and broom.",
+      "sources": [
+        "SkP:1.3"
+      ],
+      "tags": [
+        "folk",
+        "grama-devata"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mariamman",
+      "type": "deity",
+      "name": "Māriyamman",
+      "aliases": [
+        "Mariamman",
+        "Māri"
+      ],
+      "epithets": [
+        "The rain and pox mother of the south",
+        "Village goddess"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The great village-goddess of the Tamil country, mistress of rain, fever and smallpox, guardian of the village and its fields; one of the most worshipped folk deities of the south.",
+      "sources": [
+        "PPur:1"
+      ],
+      "tags": [
+        "folk",
+        "grama-devata",
+        "regional"
+      ],
+      "verify": true
+    },
+    {
+      "id": "renuka",
+      "type": "deity",
+      "name": "Reṇukā (Yellammā)",
+      "aliases": [
+        "Renuka",
+        "Yellamma"
+      ],
+      "epithets": [
+        "Mother of Paraśurāma",
+        "The restored head"
+      ],
+      "tradition": [
+        "shakta"
+      ],
+      "domain": "devi",
+      "description": "The mother of Paraśurāma, beheaded at her husband's command and restored, worshipped across the Deccan as the goddess Yellammā — a folk Śakti of great power.",
+      "sources": [
+        "BrP:213",
+        "DBP:7"
+      ],
+      "tags": [
+        "folk",
+        "regional"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rati",
+      "type": "deity",
+      "name": "Rati",
+      "aliases": [
+        "Rati"
+      ],
+      "epithets": [
+        "Goddess of desire and delight",
+        "Consort of Kāma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The goddess of love's pleasure, consort of Kāmadeva; when Śiva burns Kāma to ash, her grief wins the boon that he will live again, bodiless, in every heart.",
+      "sources": [
+        "SiP:Rudra.Parvati",
+        "BhP:4.0"
+      ],
+      "tags": [
+        "love"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aruna",
+      "type": "deity",
+      "name": "Aruṇa",
+      "aliases": [
+        "Aruna"
+      ],
+      "epithets": [
+        "Charioteer of the Sun",
+        "The red dawn",
+        "Elder brother of Garuḍa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The dawn personified, the legless charioteer of Sūrya born of Vinatā, elder brother of Garuḍa, whose red glow runs before the rising sun.",
+      "sources": [
+        "BhP:5.21",
+        "MBh:Adi.24"
+      ],
+      "tags": [
+        "solar"
+      ],
+      "verify": true
+    },
+    {
+      "id": "revanta",
+      "type": "deity",
+      "name": "Revanta",
+      "aliases": [
+        "Revanta"
+      ],
+      "epithets": [
+        "Son of the Sun",
+        "Lord of the hunt and horses"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The son of Sūrya and Saṁjñā, chief of the Guhyakas, lord of the hunt and protector of travellers in the forest, ever shown on horseback.",
+      "sources": [
+        "MsP:11",
+        "BhvP:1"
+      ],
+      "tags": [
+        "solar"
+      ],
+      "verify": true
+    }
   ]
 }

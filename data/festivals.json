@@ -1,0 +1,1053 @@
+{
+  "_comment": "The Sacred Year. Festivals as most Hindu calendars keep them: amānta lunar months (a month runs new moon to new moon and is named for the sidereal sign the Sun holds at the new moon that opens it), the festival falling on the day whose chosen moment sees the tithi — sunrise unless `at` says midday, dusk (pradoṣa) or midnight. tithi = 1..30 (1–15 Śukla, 15 = Pūrṇimā; 16–30 Kṛṣṇa, 30 = Amāvasyā). `solar` festivals follow the Sun's entry into a sidereal sign instead. These are observances of living tradition, not cited events: the stories behind them are cited on the linked beings. Regional calendars (pūrṇimānta north India, solar Tamil/Bengali/Malayalam months) can place a festival a fortnight or a month apart — the `note` says so where it matters. Validated by tools/validate.mjs (ids must exist).",
+  "months": [
+    "Caitra",
+    "Vaiśākha",
+    "Jyeṣṭha",
+    "Āṣāḍha",
+    "Śrāvaṇa",
+    "Bhādrapada",
+    "Āśvina",
+    "Kārttika",
+    "Mārgaśīrṣa",
+    "Pauṣa",
+    "Māgha",
+    "Phālguna"
+  ],
+  "festivals": [
+    {
+      "id": "ugadi",
+      "name": "Ugādi · Guḍī Pāḍvā",
+      "month": 0,
+      "tithi": 1,
+      "nodes": [
+        "brahma"
+      ],
+      "aka": [
+        "Gudi Padwa",
+        "Ugadi",
+        "Hindu New Year",
+        "Cheti Chand"
+      ],
+      "why": "The lunar new year — the day, the Purāṇas say, on which Brahmā began the creation."
+    },
+    {
+      "id": "rama-navami",
+      "name": "Rāma Navamī",
+      "at": "midday",
+      "month": 0,
+      "tithi": 9,
+      "nodes": [
+        "rama",
+        "dasharatha"
+      ],
+      "places": [
+        "ayodhya"
+      ],
+      "aka": [
+        "Ram Navami"
+      ],
+      "why": "Rāma's birth: the Rāmāyaṇa sets it in Caitra, on the ninth lunar day, at noon."
+    },
+    {
+      "id": "hanuman-jayanti",
+      "name": "Hanumān Jayantī",
+      "month": 0,
+      "tithi": 15,
+      "nodes": [
+        "hanuman"
+      ],
+      "aka": [
+        "Hanuman Jayanti"
+      ],
+      "why": "Hanumān's birth, kept on the Caitra full moon across north India.",
+      "note": "Many south-Indian calendars keep it in Mārgaśīrṣa or Vaiśākha instead."
+    },
+    {
+      "id": "akshaya-tritiya",
+      "name": "Akṣaya Tṛtīyā · Paraśurāma Jayantī",
+      "month": 1,
+      "tithi": 3,
+      "nodes": [
+        "parashurama"
+      ],
+      "aka": [
+        "Akshaya Tritiya",
+        "Akha Teej",
+        "Parashurama Jayanti"
+      ],
+      "why": "The 'imperishable third', when what is begun never wanes — and the birth of Paraśurāma."
+    },
+    {
+      "id": "narasimha-jayanti",
+      "name": "Narasiṁha Jayantī",
+      "at": "dusk",
+      "month": 1,
+      "tithi": 14,
+      "nodes": [
+        "narasimha",
+        "prahlada",
+        "hiranyakashipu",
+        "prahlada-narasimha"
+      ],
+      "why": "At dusk on this fourteenth day the Man-Lion burst from the pillar to save Prahlāda."
+    },
+    {
+      "id": "buddha-purnima",
+      "name": "Buddha Pūrṇimā",
+      "month": 1,
+      "tithi": 15,
+      "nodes": [
+        "buddha"
+      ],
+      "aka": [
+        "Buddha Purnima",
+        "Vesak"
+      ],
+      "why": "The Vaiśākha full moon of the Buddha's birth, awakening and passing — honoured in the Purāṇas as an avatāra."
+    },
+    {
+      "id": "ganga-dussehra",
+      "name": "Gaṅgā Dussehrā",
+      "month": 2,
+      "tithi": 10,
+      "nodes": [
+        "ganga",
+        "bhagiratha",
+        "gangavatarana"
+      ],
+      "places": [
+        "haridwar",
+        "varanasi"
+      ],
+      "why": "The day Gaṅgā descended to earth through Śiva's hair at Bhagīratha's prayer."
+    },
+    {
+      "id": "vata-purnima",
+      "name": "Vaṭa Pūrṇimā",
+      "month": 2,
+      "tithi": 15,
+      "nodes": [
+        "savitri-satyavan"
+      ],
+      "why": "Wives circle the banyan for Sāvitrī, who followed Yama and won Satyavān back from death.",
+      "note": "North India keeps Vaṭa Sāvitrī on the Jyeṣṭha new moon instead."
+    },
+    {
+      "id": "ratha-yatra",
+      "name": "Ratha Yātrā",
+      "month": 3,
+      "tithi": 2,
+      "nodes": [
+        "jagannatha",
+        "puri"
+      ],
+      "places": [
+        "puri"
+      ],
+      "aka": [
+        "Rath Yatra"
+      ],
+      "why": "Jagannātha, Balabhadra and Subhadrā ride out of the Purī temple on their great chariots."
+    },
+    {
+      "id": "devashayani",
+      "name": "Devaśayanī Ekādaśī",
+      "month": 3,
+      "tithi": 11,
+      "nodes": [
+        "vishnu",
+        "ananta-shesha"
+      ],
+      "why": "Viṣṇu lies down on Śeṣa for his four months' sleep — the Cāturmāsya begins."
+    },
+    {
+      "id": "guru-purnima",
+      "name": "Guru Pūrṇimā · Vyāsa Pūrṇimā",
+      "month": 3,
+      "tithi": 15,
+      "nodes": [
+        "vyasa"
+      ],
+      "aka": [
+        "Guru Purnima",
+        "Vyasa Purnima"
+      ],
+      "why": "The teacher's full moon, kept as the birthday of Vyāsa, arranger of the Vedas."
+    },
+    {
+      "id": "naga-panchami",
+      "name": "Nāga Pañcamī",
+      "month": 4,
+      "tithi": 5,
+      "nodes": [
+        "nagas",
+        "vasuki",
+        "ananta-shesha",
+        "sarpa-satra"
+      ],
+      "aka": [
+        "Nag Panchami"
+      ],
+      "why": "Milk and flowers for the serpent-folk of the underworlds."
+    },
+    {
+      "id": "janmashtami",
+      "name": "Kṛṣṇa Janmāṣṭamī",
+      "at": "midnight",
+      "month": 4,
+      "tithi": 23,
+      "nodes": [
+        "krishna",
+        "devaki",
+        "vasudeva",
+        "mathura"
+      ],
+      "places": [
+        "mathura",
+        "vrindavan",
+        "dvaraka"
+      ],
+      "aka": [
+        "Janmashtami",
+        "Gokulashtami",
+        "Krishna Jayanti"
+      ],
+      "why": "Kṛṣṇa's birth at midnight in Kaṁsa's prison, on the dark eighth under Rohiṇī.",
+      "note": "Pūrṇimānta calendars call this month Bhādrapada — the same night."
+    },
+    {
+      "id": "hartalika",
+      "name": "Hartālikā Tīj",
+      "month": 5,
+      "tithi": 3,
+      "nodes": [
+        "parvati",
+        "shiva",
+        "shiva-parvati-vivaha"
+      ],
+      "why": "For Pārvatī's penance, by which she won Śiva."
+    },
+    {
+      "id": "ganesh-chaturthi",
+      "name": "Gaṇeśa Caturthī",
+      "at": "midday",
+      "month": 5,
+      "tithi": 4,
+      "nodes": [
+        "ganesha",
+        "ganesha-birth"
+      ],
+      "aka": [
+        "Ganesh Chaturthi",
+        "Vinayaka Chaturthi",
+        "Ganeshotsav"
+      ],
+      "why": "Gaṇeśa's birthday — ten days of the elephant-headed lord, ending in the waters."
+    },
+    {
+      "id": "vamana-dvadashi",
+      "name": "Vāmana Jayantī",
+      "month": 5,
+      "tithi": 12,
+      "nodes": [
+        "vamana",
+        "mahabali",
+        "vamana-bali"
+      ],
+      "why": "The dwarf who asked Bali for three steps and measured the worlds."
+    },
+    {
+      "id": "ananta-chaturdashi",
+      "name": "Ananta Caturdaśī",
+      "month": 5,
+      "tithi": 14,
+      "nodes": [
+        "ananta-shesha",
+        "vishnu"
+      ],
+      "why": "For Ananta, the endless one — and the day Gaṇeśa's images go to the water."
+    },
+    {
+      "id": "navaratri-1",
+      "name": "Navarātri · Śailaputrī",
+      "month": 6,
+      "tithi": 1,
+      "nodes": [
+        "shailaputri",
+        "durga"
+      ],
+      "aka": [
+        "Navratri",
+        "Navaratri",
+        "Durga Puja"
+      ],
+      "why": "Night one of nine: the daughter of the mountain."
+    },
+    {
+      "id": "navaratri-2",
+      "name": "Navarātri · Brahmacāriṇī",
+      "month": 6,
+      "tithi": 2,
+      "nodes": [
+        "brahmacharini",
+        "durga"
+      ],
+      "why": "Night two: the goddess in her penance."
+    },
+    {
+      "id": "navaratri-3",
+      "name": "Navarātri · Candraghaṇṭā",
+      "month": 6,
+      "tithi": 3,
+      "nodes": [
+        "chandraghanta",
+        "durga"
+      ],
+      "why": "Night three: the bell of the moon on her brow."
+    },
+    {
+      "id": "navaratri-4",
+      "name": "Navarātri · Kūṣmāṇḍā",
+      "month": 6,
+      "tithi": 4,
+      "nodes": [
+        "kushmanda",
+        "durga"
+      ],
+      "why": "Night four: she whose smile kindled the cosmic egg."
+    },
+    {
+      "id": "navaratri-5",
+      "name": "Navarātri · Skandamātā",
+      "month": 6,
+      "tithi": 5,
+      "nodes": [
+        "skandamata",
+        "kartikeya"
+      ],
+      "why": "Night five: the mother of Skanda, her son on her lap."
+    },
+    {
+      "id": "navaratri-6",
+      "name": "Navarātri · Kātyāyanī",
+      "month": 6,
+      "tithi": 6,
+      "nodes": [
+        "katyayani",
+        "mahishasura",
+        "mahishasura-mardini"
+      ],
+      "why": "Night six: the warrior born in Kātyāyana's hermitage to slay Mahiṣa."
+    },
+    {
+      "id": "navaratri-7",
+      "name": "Navarātri · Kālarātri",
+      "month": 6,
+      "tithi": 7,
+      "nodes": [
+        "kalaratri"
+      ],
+      "why": "Night seven: the dark night that devours fear."
+    },
+    {
+      "id": "navaratri-8",
+      "name": "Durgā Aṣṭamī · Mahāgaurī",
+      "month": 6,
+      "tithi": 8,
+      "nodes": [
+        "mahagauri",
+        "durga"
+      ],
+      "places": [
+        "kalighat",
+        "dakshineswar",
+        "vaishno-devi"
+      ],
+      "why": "Night eight: the radiant white goddess — the height of Durgā Pūjā in Bengal."
+    },
+    {
+      "id": "navaratri-9",
+      "name": "Mahā Navamī · Siddhidātrī",
+      "month": 6,
+      "tithi": 9,
+      "nodes": [
+        "siddhidatri",
+        "durga"
+      ],
+      "why": "Night nine: the giver of every perfection."
+    },
+    {
+      "id": "vijayadashami",
+      "name": "Vijayādaśamī · Dussehrā",
+      "at": "afternoon",
+      "month": 6,
+      "tithi": 10,
+      "nodes": [
+        "durga",
+        "mahishasura",
+        "rama",
+        "ravana",
+        "mahishasura-mardini",
+        "ramayana-war"
+      ],
+      "aka": [
+        "Dussehra",
+        "Dasara",
+        "Dashain"
+      ],
+      "why": "Victory: Durgā over Mahiṣa, and — in the north — Rāma over Rāvaṇa."
+    },
+    {
+      "id": "sharad-purnima",
+      "name": "Śarad Pūrṇimā",
+      "month": 6,
+      "tithi": 15,
+      "nodes": [
+        "rasa-lila",
+        "krishna",
+        "radha"
+      ],
+      "why": "The autumn full moon of the Rāsa dance in Vṛndāvana."
+    },
+    {
+      "id": "dhanteras",
+      "name": "Dhanteras · Dhanvantari Jayantī",
+      "at": "dusk",
+      "month": 6,
+      "tithi": 28,
+      "nodes": [
+        "dhanvantari",
+        "samudra-manthan"
+      ],
+      "aka": [
+        "Dhanteras",
+        "Dhanvantari Jayanti"
+      ],
+      "why": "Dhanvantari rose from the churned ocean bearing the pot of nectar."
+    },
+    {
+      "id": "naraka-chaturdashi",
+      "name": "Naraka Caturdaśī",
+      "month": 6,
+      "tithi": 29,
+      "nodes": [
+        "narakasura",
+        "krishna",
+        "satyabhama"
+      ],
+      "aka": [
+        "Choti Diwali",
+        "Narak Chaturdashi"
+      ],
+      "why": "Kṛṣṇa and Satyabhāmā slew Naraka and freed his sixteen thousand captives."
+    },
+    {
+      "id": "diwali",
+      "name": "Dīpāvalī · Lakṣmī Pūjā",
+      "at": "dusk",
+      "month": 6,
+      "tithi": 30,
+      "nodes": [
+        "lakshmi",
+        "rama",
+        "ayodhya",
+        "kali"
+      ],
+      "places": [
+        "ayodhya"
+      ],
+      "aka": [
+        "Diwali",
+        "Deepavali",
+        "Deepawali"
+      ],
+      "why": "The festival of lamps: Lakṣmī welcomed into every house; Rāma home in Ayodhyā; Kālī worshipped in Bengal."
+    },
+    {
+      "id": "govardhan-puja",
+      "name": "Govardhana Pūjā · Bali Pratipadā",
+      "month": 7,
+      "tithi": 1,
+      "nodes": [
+        "govardhana",
+        "govardhana-lila",
+        "mahabali"
+      ],
+      "places": [
+        "govardhana"
+      ],
+      "aka": [
+        "Govardhan Puja",
+        "Annakut",
+        "Padwa"
+      ],
+      "why": "For the hill Kṛṣṇa lifted against Indra's storm — and for Bali's yearly return."
+    },
+    {
+      "id": "bhai-dooj",
+      "name": "Yama Dvitīyā · Bhāī Dūj",
+      "month": 7,
+      "tithi": 2,
+      "nodes": [
+        "yama",
+        "yamuna"
+      ],
+      "places": [
+        "mathura"
+      ],
+      "aka": [
+        "Bhai Dooj",
+        "Bhau Beej",
+        "Bhai Phonta"
+      ],
+      "why": "The day Yama visited his sister Yamunā, and sisters bless their brothers."
+    },
+    {
+      "id": "skanda-shashthi",
+      "name": "Skanda Ṣaṣṭhī · Chhaṭh",
+      "month": 7,
+      "tithi": 6,
+      "nodes": [
+        "kartikeya",
+        "tarakasura-vadha",
+        "surya"
+      ],
+      "aka": [
+        "Chhath",
+        "Skanda Sashti",
+        "Soorasamharam"
+      ],
+      "why": "Murugan's victory over the asura — and, in Bihar, Chhaṭh to the setting and rising Sun.",
+      "note": "Tamil Nadu keeps Skanda Ṣaṣṭhī by its solar month Aippasi."
+    },
+    {
+      "id": "prabodhini",
+      "name": "Prabodhinī Ekādaśī",
+      "month": 7,
+      "tithi": 11,
+      "nodes": [
+        "vishnu"
+      ],
+      "why": "Viṣṇu wakes from his four months' sleep."
+    },
+    {
+      "id": "kartika-purnima",
+      "name": "Kārttika Pūrṇimā · Tripurārī",
+      "month": 7,
+      "tithi": 15,
+      "nodes": [
+        "tripura-dahana",
+        "shiva"
+      ],
+      "places": [
+        "varanasi",
+        "pushkar"
+      ],
+      "aka": [
+        "Dev Deepawali",
+        "Kartik Purnima"
+      ],
+      "why": "Śiva burned the three flying cities with a single arrow — the night of lamps on the ghāṭs."
+    },
+    {
+      "id": "gita-jayanti",
+      "name": "Gītā Jayantī · Vaikuṇṭha Ekādaśī",
+      "month": 8,
+      "tithi": 11,
+      "nodes": [
+        "bhagavad-gita",
+        "gita-upadesha",
+        "krishna",
+        "arjuna"
+      ],
+      "places": [
+        "kurukshetra",
+        "srirangam",
+        "tirupati"
+      ],
+      "aka": [
+        "Gita Jayanti",
+        "Vaikuntha Ekadashi",
+        "Mokshada Ekadashi"
+      ],
+      "why": "The day the Gītā was spoken on the field of Kurukṣetra; in the south, the gates of Vaikuṇṭha open."
+    },
+    {
+      "id": "datta-jayanti",
+      "name": "Datta Jayantī",
+      "month": 8,
+      "tithi": 15,
+      "nodes": [
+        "dattatreya",
+        "atri"
+      ],
+      "why": "Dattātreya's birth to Atri and Anasūyā."
+    },
+    {
+      "id": "makar-sankranti",
+      "name": "Makara Saṅkrānti",
+      "solar": 9,
+      "nodes": [
+        "surya",
+        "ayyappa"
+      ],
+      "places": [
+        "prayaga"
+      ],
+      "aka": [
+        "Pongal",
+        "Lohri",
+        "Uttarayan",
+        "Makar Sankranti",
+        "Makaravilakku"
+      ],
+      "why": "The Sun enters Makara and turns north — Uttarāyaṇa, the gods' daytime, begins.",
+      "note": "A solar festival: it follows the Sun, so it falls in mid-January every year."
+    },
+    {
+      "id": "vasant-panchami",
+      "name": "Vasanta Pañcamī",
+      "month": 10,
+      "tithi": 5,
+      "nodes": [
+        "saraswati"
+      ],
+      "aka": [
+        "Basant Panchami",
+        "Saraswati Puja"
+      ],
+      "why": "Spring's fifth day, for Sarasvatī — books and instruments laid at her feet."
+    },
+    {
+      "id": "ratha-saptami",
+      "name": "Ratha Saptamī",
+      "month": 10,
+      "tithi": 7,
+      "nodes": [
+        "surya"
+      ],
+      "why": "Sūrya turns his seven-horsed chariot north."
+    },
+    {
+      "id": "bhishma-ashtami",
+      "name": "Bhīṣma Aṣṭamī",
+      "month": 10,
+      "tithi": 8,
+      "nodes": [
+        "bhishma",
+        "kurukshetra-war"
+      ],
+      "why": "On his bed of arrows Bhīṣma waited for the Sun to turn north, and left his body on this day."
+    },
+    {
+      "id": "mahashivaratri",
+      "name": "Mahāśivarātri",
+      "at": "midnight",
+      "month": 10,
+      "tithi": 29,
+      "nodes": [
+        "shiva",
+        "lingodbhava",
+        "shiva-parvati-vivaha"
+      ],
+      "places": [
+        "varanasi",
+        "somnath"
+      ],
+      "aka": [
+        "Maha Shivaratri",
+        "Shivratri"
+      ],
+      "why": "The great night of Śiva — the pillar of fire without end, kept awake till dawn.",
+      "note": "Pūrṇimānta calendars call this month Phālguna — the same night."
+    },
+    {
+      "id": "holika-dahan",
+      "name": "Holikā Dahana",
+      "at": "dusk",
+      "month": 11,
+      "tithi": 15,
+      "nodes": [
+        "holika-dahana",
+        "prahlada",
+        "holika"
+      ],
+      "aka": [
+        "Holika Dahan",
+        "Choti Holi"
+      ],
+      "why": "The bonfire for Prahlāda, who sat unburnt in the fire that consumed Holikā."
+    },
+    {
+      "id": "holi",
+      "name": "Holī",
+      "month": 11,
+      "tithi": 16,
+      "nodes": [
+        "krishna",
+        "radha",
+        "vrindavan"
+      ],
+      "places": [
+        "vrindavan",
+        "mathura"
+      ],
+      "aka": [
+        "Holi",
+        "Phagwah",
+        "Dhulandi"
+      ],
+      "why": "Colour thrown as Kṛṣṇa threw it with Rādhā and the gopīs in Braj."
+    },
+    {
+      "id": "matsya-jayanti",
+      "name": "Matsya Jayantī",
+      "month": 0,
+      "tithi": 3,
+      "nodes": [
+        "matsya"
+      ],
+      "why": "Viṣṇu takes the form of the Fish to carry Manu, the seeds and the Vedas through the flood."
+    },
+    {
+      "id": "shankara-jayanti",
+      "name": "Śaṅkara Jayantī",
+      "month": 1,
+      "tithi": 5,
+      "nodes": [
+        "shankara"
+      ],
+      "places": [
+        "shringeri"
+      ],
+      "aka": [
+        "Shankaracharya Jayanti",
+        "Adi Shankara Jayanti"
+      ],
+      "why": "The day tradition keeps for Ādi Śaṅkara’s birth at Kālaṭi."
+    },
+    {
+      "id": "ganga-saptami",
+      "name": "Gaṅgā Saptamī",
+      "month": 1,
+      "tithi": 7,
+      "nodes": [
+        "ganga",
+        "gangavatarana"
+      ],
+      "places": [
+        "haridwar"
+      ],
+      "aka": [
+        "Ganga Jayanti"
+      ],
+      "why": "Gaṅgā’s second birth — released from the ear of the sage Jahnu, who had drunk her up."
+    },
+    {
+      "id": "sita-navami",
+      "name": "Sītā Navamī",
+      "month": 1,
+      "tithi": 9,
+      "nodes": [
+        "sita",
+        "janaka"
+      ],
+      "places": [
+        "mithila"
+      ],
+      "aka": [
+        "Janaki Jayanti",
+        "Sita Jayanti"
+      ],
+      "why": "Sītā is found in the furrow as King Janaka ploughs the sacrificial field."
+    },
+    {
+      "id": "kurma-jayanti",
+      "name": "Kūrma Jayantī",
+      "month": 1,
+      "tithi": 15,
+      "nodes": [
+        "kurma",
+        "samudra-manthan"
+      ],
+      "why": "Viṣṇu as the Tortoise bears Mount Mandara on his back for the churning of the ocean."
+    },
+    {
+      "id": "kalki-jayanti",
+      "name": "Kalki Jayantī",
+      "month": 4,
+      "tithi": 6,
+      "nodes": [
+        "kalki"
+      ],
+      "why": "Kept for Kalki, the avatāra still to come, who will close the Kali age."
+    },
+    {
+      "id": "balarama-jayanti",
+      "name": "Balarāma Jayantī · Hal Ṣaṣṭhī",
+      "month": 4,
+      "tithi": 21,
+      "nodes": [
+        "balarama"
+      ],
+      "aka": [
+        "Hal Shashthi",
+        "Balaram Jayanti",
+        "Lalahi Chhath"
+      ],
+      "why": "Balarāma, the plough-bearer, Kṛṣṇa’s elder brother.",
+      "note": "Bhādrapada Kṛṣṇa Ṣaṣṭhī in the north’s month-reckoning; some regions keep it on Śrāvaṇa Pūrṇimā instead."
+    },
+    {
+      "id": "varaha-jayanti",
+      "name": "Varāha Jayantī",
+      "month": 5,
+      "tithi": 3,
+      "nodes": [
+        "varaha",
+        "prithvi"
+      ],
+      "why": "Viṣṇu as the Boar lifts the Earth from the bottom of the cosmic waters."
+    },
+    {
+      "id": "radhashtami",
+      "name": "Rādhāṣṭamī",
+      "month": 5,
+      "tithi": 8,
+      "nodes": [
+        "radha",
+        "krishna"
+      ],
+      "places": [
+        "vrindavan"
+      ],
+      "aka": [
+        "Radha Ashtami",
+        "Radha Jayanti"
+      ],
+      "why": "Rādhā’s birth in Barsānā, a fortnight after Kṛṣṇa’s."
+    },
+    {
+      "id": "mahalaya",
+      "name": "Mahālayā",
+      "month": 5,
+      "tithi": 30,
+      "nodes": [
+        "durga",
+        "mahishasura-mardini"
+      ],
+      "aka": [
+        "Mahalaya",
+        "Sarva Pitru Amavasya"
+      ],
+      "why": "The ancestors’ fortnight ends; in Bengal the Goddess is called down for the Pūjā with the dawn recitation of her battle."
+    },
+    {
+      "id": "vaikuntha-chaturdashi",
+      "name": "Vaikuṇṭha Caturdaśī",
+      "month": 7,
+      "tithi": 14,
+      "nodes": [
+        "vishnu",
+        "shiva"
+      ],
+      "places": [
+        "varanasi"
+      ],
+      "why": "Hari and Hara worship each other: Viṣṇu offers Śiva a thousand lotuses at Kāśī, and Śiva gives him the Sudarśana."
+    },
+    {
+      "id": "kalabhairava-jayanti",
+      "name": "Kālabhairava Jayantī",
+      "month": 7,
+      "tithi": 23,
+      "nodes": [
+        "bhairava",
+        "shiva"
+      ],
+      "places": [
+        "varanasi"
+      ],
+      "aka": [
+        "Kalashtami",
+        "Kaal Bhairav Jayanti"
+      ],
+      "why": "Bhairava springs from Śiva to humble the pride of Brahmā — the guardian of Kāśī.",
+      "note": "Mārgaśīrṣa Kṛṣṇa Aṣṭamī in the north’s month-reckoning."
+    },
+    {
+      "id": "annapurna-jayanti",
+      "name": "Annapūrṇā Jayantī",
+      "month": 8,
+      "tithi": 15,
+      "nodes": [
+        "annapurna"
+      ],
+      "places": [
+        "varanasi"
+      ],
+      "why": "Pārvatī as the giver of food, who feeds even Śiva at Kāśī."
+    },
+    {
+      "id": "shitala-ashtami",
+      "name": "Śītalā Aṣṭamī · Basoḍā",
+      "month": 11,
+      "tithi": 23,
+      "nodes": [
+        "shitala"
+      ],
+      "aka": [
+        "Basoda",
+        "Sheetala Ashtami"
+      ],
+      "why": "Cooked food from the day before is offered to Śītalā, the cooling goddess who wards off fever and pox.",
+      "note": "Caitra Kṛṣṇa Aṣṭamī in the north’s month-reckoning."
+    },
+    {
+      "id": "mesha-sankranti",
+      "name": "Meṣa Saṅkrānti · Vaiśākhī",
+      "solar": 0,
+      "nodes": [
+        "surya"
+      ],
+      "aka": [
+        "Baisakhi",
+        "Vaisakhi",
+        "Vishu",
+        "Puthandu",
+        "Pohela Boishakh",
+        "Bohag Bihu",
+        "Mesha Sankranti",
+        "Solar New Year"
+      ],
+      "why": "The Sun enters Meṣa and the solar year begins — Vaiśākhī in Punjab, Viṣu in Kerala, Puthandu in Tamil Nadu, Pohelā Boiśākh in Bengal, Bohāg Bihu in Assam."
+    },
+    {
+      "id": "hariyali-teej",
+      "name": "Hariyālī Tīj",
+      "month": 4,
+      "tithi": 3,
+      "nodes": [
+        "parvati",
+        "shiva",
+        "shiva-parvati-vivaha"
+      ],
+      "aka": [
+        "Hariyali Teej",
+        "Shravani Teej"
+      ],
+      "why": "Pārvatī’s long austerity is rewarded and Śiva accepts her — kept with swings, green and songs of the monsoon."
+    },
+    {
+      "id": "raksha-bandhan",
+      "name": "Rakṣā Bandhan",
+      "month": 4,
+      "tithi": 15,
+      "nodes": [
+        "indra",
+        "indrani"
+      ],
+      "aka": [
+        "Raksha Bandhan",
+        "Rakhi",
+        "Rakhi Purnima",
+        "Shravan Purnima",
+        "Avani Avittam",
+        "Upakarma",
+        "Narali Purnima"
+      ],
+      "why": "Indrāṇī ties a protective thread on Indra’s wrist before his battle with the asuras — the rakṣā sisters now tie for their brothers.",
+      "note": "The same full moon is Upākarma, when the sacred thread is renewed, and Nāraḷī Pūrṇimā on the western coast."
+    },
+    {
+      "id": "rishi-panchami",
+      "name": "Ṛṣi Pañcamī",
+      "month": 5,
+      "tithi": 5,
+      "nodes": [
+        "vasishtha",
+        "atri",
+        "kashyapa"
+      ],
+      "aka": [
+        "Rishi Panchami"
+      ],
+      "why": "The day after Gaṇeśa Caturthī, the seven sages are honoured with Arundhatī."
+    },
+    {
+      "id": "karva-chauth",
+      "name": "Karvā Cauth",
+      "at": "dusk",
+      "month": 6,
+      "tithi": 19,
+      "nodes": [
+        "parvati",
+        "chandra"
+      ],
+      "aka": [
+        "Karwa Chauth",
+        "Karva Chauth"
+      ],
+      "why": "A day-long fast for a husband’s long life, broken at moonrise after water is offered to the Moon; Pārvatī is worshipped as Gaurī.",
+      "note": "Kārttika Kṛṣṇa Caturthī in the north’s month-reckoning."
+    },
+    {
+      "id": "shani-jayanti",
+      "name": "Śani Jayantī",
+      "month": 1,
+      "tithi": 30,
+      "nodes": [
+        "shani",
+        "surya"
+      ],
+      "aka": [
+        "Shani Jayanti"
+      ],
+      "why": "The birth of Śani, the slow one, son of Sūrya and Chāyā.",
+      "note": "Jyeṣṭha Amāvasyā in the north’s month-reckoning — the same day."
+    },
+    {
+      "id": "ganesh-jayanti",
+      "name": "Māghī Gaṇeśa Jayantī",
+      "month": 10,
+      "tithi": 4,
+      "nodes": [
+        "ganesha",
+        "ganesha-birth"
+      ],
+      "aka": [
+        "Maghi Ganesh Jayanti",
+        "Ganesh Jayanti",
+        "Tilkund Chaturthi"
+      ],
+      "why": "Gaṇeśa’s birthday by the Māgha reckoning, kept above all in Maharashtra with sesame offerings."
+    },
+    {
+      "id": "lalita-jayanti",
+      "name": "Lalitā Jayantī",
+      "month": 10,
+      "tithi": 15,
+      "nodes": [
+        "tripura-sundari"
+      ],
+      "aka": [
+        "Lalita Jayanti"
+      ],
+      "why": "Lalitā Tripurasundarī, queen of Śrī Vidyā, rises from the fire-altar of the gods to slay Bhaṇḍāsura."
+    },
+    {
+      "id": "vishwakarma-puja",
+      "name": "Viśvakarmā Pūjā",
+      "solar": 5,
+      "nodes": [
+        "vishwakarma"
+      ],
+      "aka": [
+        "Vishwakarma Puja",
+        "Vishwakarma Jayanti"
+      ],
+      "why": "The divine architect is honoured by every craft, its tools laid to rest for the day, as the Sun enters Kanyā."
+    }
+  ]
+}

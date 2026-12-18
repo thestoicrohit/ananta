@@ -1,38 +1,748 @@
 {
   "_comment": "Wave 2 — the saint-poets and ācāryas: the Āḻvārs, the Nāyanārs, the Marathi and Kannada and north-Indian sants, and later teachers. type=figure; yuga=kali-yuga places them in the Kali band of Deep Time; domain clusters them by their deity. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "poygai-alvar", "type": "figure", "name": "Poygai Āḻvār", "aliases": ["Poygai Alvar"], "epithets": ["First of the Āḻvārs", "Who lit the lamp of the self"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The first of the twelve Āḻvār poet-saints of the Tamil country, whose Tamil hymns to Viṣṇu open the Divya Prabandham — 'I made the earth a lamp, the sea its ghee, the sun its flame.'", "sources": ["DP:1"], "tags": ["alvar", "bhakti"], "verify": true },
-    { "id": "periyalvar", "type": "figure", "name": "Periyāḻvār", "aliases": ["Periyalvar", "Viṣṇucitta"], "epithets": ["Father of Āṇḍāḷ", "Who sang the lord as a child"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The Āḻvār who sang of Kṛṣṇa's childhood in a mother's voice and raised the foundling Āṇḍāḷ; his Tirupallāṇḍu blesses long life upon the lord himself.", "sources": ["DP:1"], "tags": ["alvar", "bhakti"], "verify": true },
-    { "id": "kulasekhara", "type": "figure", "name": "Kulaśekhara Āḻvār", "aliases": ["Kulasekhara"], "epithets": ["The king who longed for Raṅganātha", "Royal devotee"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The Cera king who left his throne for the love of Viṣṇu, whose Perumāḷ Tirumoḻi longs to be even a step or a fish in the tank of Raṅganātha's temple.", "sources": ["DP:1"], "tags": ["alvar", "bhakti"], "verify": true },
-    { "id": "tirumangai-alvar", "type": "figure", "name": "Tirumaṅgai Āḻvār", "aliases": ["Tirumangai Alvar"], "epithets": ["The warrior-poet", "Last of the Āḻvārs"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The brigand-chief turned Āḻvār whose vast outpouring of Tamil verse, nearly a third of the Divya Prabandham, sang the hundred and eight divya-deśams and rebuilt the shrine of Śrīraṅgam.", "sources": ["DP:1"], "tags": ["alvar", "bhakti"], "verify": true },
-    { "id": "vedanta-desika", "type": "figure", "name": "Vedānta Deśika", "aliases": ["Vedanta Desika", "Veṅkaṭanātha"], "epithets": ["The lion among poets and logicians", "Pillar of Śrī Vaiṣṇavism"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The great Śrī Vaiṣṇava ācārya and polymath after Rāmānuja, whose Pādukā Sahasra and Rahasya-traya-sāra systematise the theology of surrender (prapatti) to Viṣṇu with Śrī.", "sources": ["BrS:1.1", "DP:1"], "tags": ["acharya"], "verify": true },
-
-    { "id": "appar", "type": "figure", "name": "Appar", "aliases": ["Tirunāvukkaraśar"], "epithets": ["The Nāyanār who returned to Śiva", "Servant of servants"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The Nāyanār saint who left the Jain order and returned to Śiva, whose Tēvāram hymns and life of humble temple-service are told in the Periya Purāṇam.", "sources": ["Thev:4.1", "PPur:1"], "tags": ["nayanar", "bhakti"], "verify": true },
-    { "id": "sambandar", "type": "figure", "name": "Tirugñāna Sambandar", "aliases": ["Sambandar"], "epithets": ["The child fed on the Goddess's milk", "Boy-saint of Śiva"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The child Nāyanār fed by Pārvatī's own milk, who sang the Tēvāram from infancy and revived Tamil Śaivism; one of the three great hymnists of the Tēvāram.", "sources": ["Thev:1.1", "PPur:1"], "tags": ["nayanar", "bhakti"], "verify": true },
-    { "id": "sundarar", "type": "figure", "name": "Sundarar", "aliases": ["Cuntarar"], "epithets": ["The friend of Śiva", "The lord's own comrade"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The Nāyanār who addressed Śiva as a familiar friend, third of the Tēvāram hymnists, whose list of the sixty-three Nāyanārs opens the Periya Purāṇam.", "sources": ["Thev:7.1", "PPur:1"], "tags": ["nayanar", "bhakti"], "verify": true },
-    { "id": "manikkavacakar", "type": "figure", "name": "Māṇikkavācakar", "aliases": ["Manikkavacakar"], "epithets": ["He of ruby words", "Poet of the Tiruvācakam"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The minister turned saint whose Tiruvācakam — 'that which melts even a stone heart' — pours out the soul's longing and surrender to Śiva; counted beside the three Tēvāram hymnists.", "sources": ["TVch:1", "PPur:1"], "tags": ["nayanar", "bhakti"], "verify": true },
-    { "id": "karaikkal-ammaiyar", "type": "figure", "name": "Kāraikkāl Ammaiyār", "aliases": ["Karaikkal Ammaiyar"], "epithets": ["The ghoul-mother devotee", "First woman Nāyanār"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The woman saint who asked Śiva to strip her of beauty and make her a gaunt attendant at his dance, singing at his feet at Tiruvālaṅkāḍu; among the earliest of the Nāyanārs.", "sources": ["PPur:1"], "tags": ["nayanar", "bhakti", "woman-saint"], "verify": true },
-    { "id": "sekkizhar", "type": "figure", "name": "Sēkkiḻār", "aliases": ["Sekkizhar"], "epithets": ["Chronicler of the sixty-three", "Author of the Periya Purāṇam"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The minister-poet who composed the Periya Purāṇam, the great hagiography of the sixty-three Nāyanārs, counted the final book of the Tamil Śaiva canon.", "sources": ["PPur:1"], "tags": ["nayanar"], "verify": true },
-
-    { "id": "basava", "type": "figure", "name": "Basavaṇṇa", "aliases": ["Basava", "Basaveshwara"], "epithets": ["Founder of Vīraśaivism", "The body is the temple"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The twelfth-century Kannada reformer and poet whose vacanas reject caste and ritual for direct love of Śiva as the iṣṭaliṅga carried on the body; founder of the Lingāyat (Vīraśaiva) movement.", "sources": ["SiP:1"], "tags": ["virashaiva", "bhakti"], "verify": true },
-    { "id": "akka-mahadevi", "type": "figure", "name": "Akka Mahādevi", "aliases": ["Mahadevi Akka"], "epithets": ["The naked saint of Cennamallikārjuna", "Bride of Śiva"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The twelfth-century Kannada woman-saint who left all, clothing and convention, for her lord Cennamallikārjuna (Śiva), whose vacanas are among the fiercest love-poems of Indian devotion.", "sources": ["SiP:1"], "tags": ["virashaiva", "bhakti", "woman-saint"], "verify": true },
-    { "id": "allama-prabhu", "type": "figure", "name": "Allama Prabhu", "aliases": ["Allama"], "epithets": ["The enigmatic guru", "Head of the hall of experience"], "tradition": ["shaiva", "advaita"], "domain": "shiva", "yuga": "kali-yuga", "description": "The mystic head of the Anubhava Maṇṭapa, the Vīraśaiva 'hall of spiritual experience', whose riddling vacanas point beyond even devotion to the void of pure awareness.", "sources": ["SiP:1"], "tags": ["virashaiva"], "verify": true },
-    { "id": "lalleshwari", "type": "figure", "name": "Lalleśvarī (Lal Ded)", "aliases": ["Lalla", "Lal Ded"], "epithets": ["The wandering saint of Kashmir", "Whose words are breath"], "tradition": ["shaiva"], "domain": "shiva", "yuga": "kali-yuga", "description": "The fourteenth-century Kashmiri Śaiva mystic whose vākhs (sayings) distil the non-dual realisation of Kashmir Śaivism into plain, piercing Kashmiri verse loved across communities.", "sources": ["VBT:1", "SS:1"], "tags": ["kashmir-shaiva", "woman-saint"], "verify": true },
-    { "id": "abhinavagupta", "type": "figure", "name": "Abhinavagupta", "aliases": ["Abhinavagupta"], "epithets": ["Master of Kashmir Śaivism", "The polymath of recognition"], "tradition": ["shaiva", "advaita"], "domain": "shiva", "yuga": "kali-yuga", "description": "The towering tenth-century philosopher-mystic of Kashmir, whose Tantrāloka synthesises the non-dual Trika Śaivism of recognition (pratyabhijñā) and whose aesthetics shaped all later Indian theory of rasa.", "sources": ["TanL:1.1"], "tags": ["kashmir-shaiva", "acharya"], "verify": true },
-
-    { "id": "jnaneshwar", "type": "figure", "name": "Jñāneśvar", "aliases": ["Dnyaneshwar", "Jnanadeva"], "epithets": ["Who opened the Gītā to all", "Boy-saint of Maharashtra"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The thirteenth-century Marathi saint whose Jñāneśvarī rendered the Bhagavad Gītā in luminous Marathi verse for the common people, founding the Vārkarī tradition of Viṭṭhala.", "sources": ["Jni:1.1"], "tags": ["varkari", "bhakti"], "verify": true },
-    { "id": "namdev", "type": "figure", "name": "Nāmdev", "aliases": ["Namdev"], "epithets": ["The tailor-saint", "Companion of Jñāneśvar"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The Marathi sant whose abhangas to Viṭṭhala of Pandharpur spread the Vārkarī devotion north; some of his Hindi verses are gathered even in the Sikh scripture.", "sources": ["SkP:1.1"], "tags": ["varkari", "bhakti"], "verify": true },
-    { "id": "eknath", "type": "figure", "name": "Eknāth", "aliases": ["Eknath"], "epithets": ["Who saw God in the outcaste", "Reviver of the Vārkarī way"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The sixteenth-century Marathi sant whose Eknāthī Bhāgavata expounded the eleventh canto in Marathi and whose life broke the walls of caste in the service of Viṭṭhala.", "sources": ["BhP:11.1"], "tags": ["varkari", "bhakti"], "verify": true },
-    { "id": "tukaram", "type": "figure", "name": "Tukārām", "aliases": ["Tukaram", "Tuka"], "epithets": ["The grocer-saint of Dehu", "Crown of the Vārkarīs"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The seventeenth-century Marathi sant whose thousands of abhangas to Viṭṭhala — plain, raw, God-drunk — are the heart of the Vārkarī tradition and of Marathi devotion.", "sources": ["TukG:1"], "tags": ["varkari", "bhakti"], "verify": true },
-    { "id": "ramdas", "type": "figure", "name": "Samarth Rāmdās", "aliases": ["Ramdas", "Samarth"], "epithets": ["Devotee of Rāma and Hanumān", "Author of the Dāsbodh"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The seventeenth-century Marathi saint, devotee of Rāma and Hanumān, whose Dāsbodh joins fierce devotion with worldly wisdom; teacher who stirred a people to action.", "sources": ["Ram:Bala.1"], "tags": ["bhakti"], "verify": true },
-
-    { "id": "narsinh-mehta", "type": "figure", "name": "Narsinh Mehta", "aliases": ["Narsi Mehta"], "epithets": ["First poet of Gujarat", "Who sang 'Vaiṣṇava jana'"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The fifteenth-century Gujarati sant and devotee of Kṛṣṇa, whose bhajan 'Vaiṣṇava jana to' — the true devotee feels another's pain — became Gandhi's own prayer.", "sources": ["BhP:10.33"], "tags": ["bhakti"], "verify": true },
-    { "id": "ravidas", "type": "figure", "name": "Ravidās", "aliases": ["Raidas", "Ravidas"], "epithets": ["The cobbler-saint", "Singer of the kingless kingdom"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "kali-yuga", "description": "The fifteenth-century sant of the Sant tradition whose songs of a casteless 'Begampura', a city without sorrow, make devotion the only measure of a soul; some verses stand in the Sikh scripture.", "sources": ["BG:9.32"], "tags": ["sant", "bhakti"], "verify": true },
-
-    { "id": "gaudapada", "type": "figure", "name": "Gauḍapāda", "aliases": ["Gaudapada"], "epithets": ["Grand-preceptor of Śaṅkara", "First systematiser of Advaita"], "tradition": ["advaita"], "domain": "brahma", "yuga": "kali-yuga", "description": "The early Advaita master whose Māṇḍūkya Kārikā, commenting on the shortest Upaniṣad, sets out the doctrine of non-origination (ajāti) — the world as never truly arising; the param-guru of Śaṅkara.", "sources": ["MKar:1.1"], "tags": ["advaita", "acharya"], "verify": true },
-    { "id": "madhusudana-saraswati", "type": "figure", "name": "Madhusūdana Sarasvatī", "aliases": ["Madhusudana Saraswati"], "epithets": ["The Advaitin devotee", "Who joined knowledge and love"], "tradition": ["advaita"], "domain": "brahma", "yuga": "kali-yuga", "description": "The sixteenth-century Advaita master and Kṛṣṇa-devotee whose Gūḍhārtha Dīpikā reads the Gītā and whose Bhakti-rasāyana weds non-dual knowledge to the sweetness of devotion.", "sources": ["BG:18.66"], "tags": ["advaita", "acharya"], "verify": true },
-    { "id": "ramakrishna", "type": "figure", "name": "Rāmakṛṣṇa Paramahaṁsa", "aliases": ["Ramakrishna"], "epithets": ["Priest of Kālī at Dakṣiṇeśvar", "Who tasted every path"], "tradition": ["shakta", "advaita"], "domain": "devi", "yuga": "kali-yuga", "description": "The nineteenth-century mystic of Dakṣiṇeśvar, child-devotee of Kālī, who practised the ways of many faiths and found them all reaching the one; teacher of Vivekānanda.", "sources": ["DM:1.1"], "tags": ["modern", "bhakti"], "verify": true },
-    { "id": "vivekananda", "type": "figure", "name": "Svāmī Vivekānanda", "aliases": ["Vivekananda", "Narendra"], "epithets": ["Who carried Vedānta to the world", "Arise, awake"], "tradition": ["advaita"], "domain": "brahma", "yuga": "kali-yuga", "description": "The foremost disciple of Rāmakṛṣṇa, who brought Vedānta and Yoga to the modern world and taught the divinity of every soul and service to the living God in all beings.", "sources": ["KathU:1.3.14"], "tags": ["modern", "advaita"], "verify": true },
-    { "id": "ramana-maharshi", "type": "figure", "name": "Ramaṇa Maharṣi", "aliases": ["Ramana Maharshi"], "epithets": ["The sage of Aruṇācala", "Teacher of self-enquiry"], "tradition": ["advaita"], "domain": "brahma", "yuga": "kali-yuga", "description": "The twentieth-century sage of Tiruvaṇṇāmalai who, through the single question 'Who am I?', pointed to the Self as the ever-present 'I am' behind all thought — a living voice of Advaita.", "sources": ["VC:1"], "tags": ["modern", "advaita"], "verify": true }
+    {
+      "id": "poygai-alvar",
+      "type": "figure",
+      "name": "Poygai Āḻvār",
+      "aliases": [
+        "Poygai Alvar"
+      ],
+      "epithets": [
+        "First of the Āḻvārs",
+        "Who lit the lamp of the self"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The first of the twelve Āḻvār poet-saints of the Tamil country, whose Tamil hymns to Viṣṇu open the Divya Prabandham — 'I made the earth a lamp, the sea its ghee, the sun its flame.'",
+      "sources": [
+        "DP:1"
+      ],
+      "tags": [
+        "alvar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "periyalvar",
+      "type": "figure",
+      "name": "Periyāḻvār",
+      "aliases": [
+        "Periyalvar",
+        "Viṣṇucitta"
+      ],
+      "epithets": [
+        "Father of Āṇḍāḷ",
+        "Who sang the lord as a child"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The Āḻvār who sang of Kṛṣṇa's childhood in a mother's voice and raised the foundling Āṇḍāḷ; his Tirupallāṇḍu blesses long life upon the lord himself.",
+      "sources": [
+        "DP:1"
+      ],
+      "tags": [
+        "alvar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kulasekhara",
+      "type": "figure",
+      "name": "Kulaśekhara Āḻvār",
+      "aliases": [
+        "Kulasekhara"
+      ],
+      "epithets": [
+        "The king who longed for Raṅganātha",
+        "Royal devotee"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The Cera king who left his throne for the love of Viṣṇu, whose Perumāḷ Tirumoḻi longs to be even a step or a fish in the tank of Raṅganātha's temple.",
+      "sources": [
+        "DP:1"
+      ],
+      "tags": [
+        "alvar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tirumangai-alvar",
+      "type": "figure",
+      "name": "Tirumaṅgai Āḻvār",
+      "aliases": [
+        "Tirumangai Alvar"
+      ],
+      "epithets": [
+        "The warrior-poet",
+        "Last of the Āḻvārs"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The brigand-chief turned Āḻvār whose vast outpouring of Tamil verse, nearly a third of the Divya Prabandham, sang the hundred and eight divya-deśams and rebuilt the shrine of Śrīraṅgam.",
+      "sources": [
+        "DP:1"
+      ],
+      "tags": [
+        "alvar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vedanta-desika",
+      "type": "figure",
+      "name": "Vedānta Deśika",
+      "aliases": [
+        "Vedanta Desika",
+        "Veṅkaṭanātha"
+      ],
+      "epithets": [
+        "The lion among poets and logicians",
+        "Pillar of Śrī Vaiṣṇavism"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The great Śrī Vaiṣṇava ācārya and polymath after Rāmānuja, whose Pādukā Sahasra and Rahasya-traya-sāra systematise the theology of surrender (prapatti) to Viṣṇu with Śrī.",
+      "sources": [
+        "BrS:1.1",
+        "DP:1"
+      ],
+      "tags": [
+        "acharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "appar",
+      "type": "figure",
+      "name": "Appar",
+      "aliases": [
+        "Tirunāvukkaraśar"
+      ],
+      "epithets": [
+        "The Nāyanār who returned to Śiva",
+        "Servant of servants"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The Nāyanār saint who left the Jain order and returned to Śiva, whose Tēvāram hymns and life of humble temple-service are told in the Periya Purāṇam.",
+      "sources": [
+        "Thev:4.1",
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sambandar",
+      "type": "figure",
+      "name": "Tirugñāna Sambandar",
+      "aliases": [
+        "Sambandar"
+      ],
+      "epithets": [
+        "The child fed on the Goddess's milk",
+        "Boy-saint of Śiva"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The child Nāyanār fed by Pārvatī's own milk, who sang the Tēvāram from infancy and revived Tamil Śaivism; one of the three great hymnists of the Tēvāram.",
+      "sources": [
+        "Thev:1.1",
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sundarar",
+      "type": "figure",
+      "name": "Sundarar",
+      "aliases": [
+        "Cuntarar"
+      ],
+      "epithets": [
+        "The friend of Śiva",
+        "The lord's own comrade"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The Nāyanār who addressed Śiva as a familiar friend, third of the Tēvāram hymnists, whose list of the sixty-three Nāyanārs opens the Periya Purāṇam.",
+      "sources": [
+        "Thev:7.1",
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "manikkavacakar",
+      "type": "figure",
+      "name": "Māṇikkavācakar",
+      "aliases": [
+        "Manikkavacakar"
+      ],
+      "epithets": [
+        "He of ruby words",
+        "Poet of the Tiruvācakam"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The minister turned saint whose Tiruvācakam — 'that which melts even a stone heart' — pours out the soul's longing and surrender to Śiva; counted beside the three Tēvāram hymnists.",
+      "sources": [
+        "TVch:1",
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "karaikkal-ammaiyar",
+      "type": "figure",
+      "name": "Kāraikkāl Ammaiyār",
+      "aliases": [
+        "Karaikkal Ammaiyar"
+      ],
+      "epithets": [
+        "The ghoul-mother devotee",
+        "First woman Nāyanār"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The woman saint who asked Śiva to strip her of beauty and make her a gaunt attendant at his dance, singing at his feet at Tiruvālaṅkāḍu; among the earliest of the Nāyanārs.",
+      "sources": [
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar",
+        "bhakti",
+        "woman-saint"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sekkizhar",
+      "type": "figure",
+      "name": "Sēkkiḻār",
+      "aliases": [
+        "Sekkizhar"
+      ],
+      "epithets": [
+        "Chronicler of the sixty-three",
+        "Author of the Periya Purāṇam"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The minister-poet who composed the Periya Purāṇam, the great hagiography of the sixty-three Nāyanārs, counted the final book of the Tamil Śaiva canon.",
+      "sources": [
+        "PPur:1"
+      ],
+      "tags": [
+        "nayanar"
+      ],
+      "verify": true
+    },
+    {
+      "id": "basava",
+      "type": "figure",
+      "name": "Basavaṇṇa",
+      "aliases": [
+        "Basava",
+        "Basaveshwara"
+      ],
+      "epithets": [
+        "Founder of Vīraśaivism",
+        "The body is the temple"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The twelfth-century Kannada reformer and poet whose vacanas reject caste and ritual for direct love of Śiva as the iṣṭaliṅga carried on the body; founder of the Lingāyat (Vīraśaiva) movement.",
+      "sources": [
+        "SiP:1"
+      ],
+      "tags": [
+        "virashaiva",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "akka-mahadevi",
+      "type": "figure",
+      "name": "Akka Mahādevi",
+      "aliases": [
+        "Mahadevi Akka"
+      ],
+      "epithets": [
+        "The naked saint of Cennamallikārjuna",
+        "Bride of Śiva"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The twelfth-century Kannada woman-saint who left all, clothing and convention, for her lord Cennamallikārjuna (Śiva), whose vacanas are among the fiercest love-poems of Indian devotion.",
+      "sources": [
+        "SiP:1"
+      ],
+      "tags": [
+        "virashaiva",
+        "bhakti",
+        "woman-saint"
+      ],
+      "verify": true
+    },
+    {
+      "id": "allama-prabhu",
+      "type": "figure",
+      "name": "Allama Prabhu",
+      "aliases": [
+        "Allama"
+      ],
+      "epithets": [
+        "The enigmatic guru",
+        "Head of the hall of experience"
+      ],
+      "tradition": [
+        "shaiva",
+        "advaita"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The mystic head of the Anubhava Maṇṭapa, the Vīraśaiva 'hall of spiritual experience', whose riddling vacanas point beyond even devotion to the void of pure awareness.",
+      "sources": [
+        "SiP:1"
+      ],
+      "tags": [
+        "virashaiva"
+      ],
+      "verify": true
+    },
+    {
+      "id": "lalleshwari",
+      "type": "figure",
+      "name": "Lalleśvarī (Lal Ded)",
+      "aliases": [
+        "Lalla",
+        "Lal Ded"
+      ],
+      "epithets": [
+        "The wandering saint of Kashmir",
+        "Whose words are breath"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The fourteenth-century Kashmiri Śaiva mystic whose vākhs (sayings) distil the non-dual realisation of Kashmir Śaivism into plain, piercing Kashmiri verse loved across communities.",
+      "sources": [
+        "VBT:1",
+        "SS:1"
+      ],
+      "tags": [
+        "kashmir-shaiva",
+        "woman-saint"
+      ],
+      "verify": true
+    },
+    {
+      "id": "abhinavagupta",
+      "type": "figure",
+      "name": "Abhinavagupta",
+      "aliases": [
+        "Abhinavagupta"
+      ],
+      "epithets": [
+        "Master of Kashmir Śaivism",
+        "The polymath of recognition"
+      ],
+      "tradition": [
+        "shaiva",
+        "advaita"
+      ],
+      "domain": "shiva",
+      "yuga": "kali-yuga",
+      "description": "The towering tenth-century philosopher-mystic of Kashmir, whose Tantrāloka synthesises the non-dual Trika Śaivism of recognition (pratyabhijñā) and whose aesthetics shaped all later Indian theory of rasa.",
+      "sources": [
+        "TanL:1.1"
+      ],
+      "tags": [
+        "kashmir-shaiva",
+        "acharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "jnaneshwar",
+      "type": "figure",
+      "name": "Jñāneśvar",
+      "aliases": [
+        "Dnyaneshwar",
+        "Jnanadeva"
+      ],
+      "epithets": [
+        "Who opened the Gītā to all",
+        "Boy-saint of Maharashtra"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The thirteenth-century Marathi saint whose Jñāneśvarī rendered the Bhagavad Gītā in luminous Marathi verse for the common people, founding the Vārkarī tradition of Viṭṭhala.",
+      "sources": [
+        "Jni:1.1"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "namdev",
+      "type": "figure",
+      "name": "Nāmdev",
+      "aliases": [
+        "Namdev"
+      ],
+      "epithets": [
+        "The tailor-saint",
+        "Companion of Jñāneśvar"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The Marathi sant whose abhangas to Viṭṭhala of Pandharpur spread the Vārkarī devotion north; some of his Hindi verses are gathered even in the Sikh scripture.",
+      "sources": [
+        "SkP:1.1"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "eknath",
+      "type": "figure",
+      "name": "Eknāth",
+      "aliases": [
+        "Eknath"
+      ],
+      "epithets": [
+        "Who saw God in the outcaste",
+        "Reviver of the Vārkarī way"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The sixteenth-century Marathi sant whose Eknāthī Bhāgavata expounded the eleventh canto in Marathi and whose life broke the walls of caste in the service of Viṭṭhala.",
+      "sources": [
+        "BhP:11.1"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tukaram",
+      "type": "figure",
+      "name": "Tukārām",
+      "aliases": [
+        "Tukaram",
+        "Tuka"
+      ],
+      "epithets": [
+        "The grocer-saint of Dehu",
+        "Crown of the Vārkarīs"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The seventeenth-century Marathi sant whose thousands of abhangas to Viṭṭhala — plain, raw, God-drunk — are the heart of the Vārkarī tradition and of Marathi devotion.",
+      "sources": [
+        "TukG:1"
+      ],
+      "tags": [
+        "varkari",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ramdas",
+      "type": "figure",
+      "name": "Samarth Rāmdās",
+      "aliases": [
+        "Ramdas",
+        "Samarth"
+      ],
+      "epithets": [
+        "Devotee of Rāma and Hanumān",
+        "Author of the Dāsbodh"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The seventeenth-century Marathi saint, devotee of Rāma and Hanumān, whose Dāsbodh joins fierce devotion with worldly wisdom; teacher who stirred a people to action.",
+      "sources": [
+        "Ram:Bala.1"
+      ],
+      "tags": [
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "narsinh-mehta",
+      "type": "figure",
+      "name": "Narsinh Mehta",
+      "aliases": [
+        "Narsi Mehta"
+      ],
+      "epithets": [
+        "First poet of Gujarat",
+        "Who sang 'Vaiṣṇava jana'"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The fifteenth-century Gujarati sant and devotee of Kṛṣṇa, whose bhajan 'Vaiṣṇava jana to' — the true devotee feels another's pain — became Gandhi's own prayer.",
+      "sources": [
+        "BhP:10.33"
+      ],
+      "tags": [
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ravidas",
+      "type": "figure",
+      "name": "Ravidās",
+      "aliases": [
+        "Raidas",
+        "Ravidas"
+      ],
+      "epithets": [
+        "The cobbler-saint",
+        "Singer of the kingless kingdom"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "kali-yuga",
+      "description": "The fifteenth-century sant of the Sant tradition whose songs of a casteless 'Begampura', a city without sorrow, make devotion the only measure of a soul; some verses stand in the Sikh scripture.",
+      "sources": [
+        "BG:9.32"
+      ],
+      "tags": [
+        "sant",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gaudapada",
+      "type": "figure",
+      "name": "Gauḍapāda",
+      "aliases": [
+        "Gaudapada"
+      ],
+      "epithets": [
+        "Grand-preceptor of Śaṅkara",
+        "First systematiser of Advaita"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "domain": "brahma",
+      "yuga": "kali-yuga",
+      "description": "The early Advaita master whose Māṇḍūkya Kārikā, commenting on the shortest Upaniṣad, sets out the doctrine of non-origination (ajāti) — the world as never truly arising; the param-guru of Śaṅkara.",
+      "sources": [
+        "MKar:1.1"
+      ],
+      "tags": [
+        "advaita",
+        "acharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "madhusudana-saraswati",
+      "type": "figure",
+      "name": "Madhusūdana Sarasvatī",
+      "aliases": [
+        "Madhusudana Saraswati"
+      ],
+      "epithets": [
+        "The Advaitin devotee",
+        "Who joined knowledge and love"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "domain": "brahma",
+      "yuga": "kali-yuga",
+      "description": "The sixteenth-century Advaita master and Kṛṣṇa-devotee whose Gūḍhārtha Dīpikā reads the Gītā and whose Bhakti-rasāyana weds non-dual knowledge to the sweetness of devotion.",
+      "sources": [
+        "BG:18.66"
+      ],
+      "tags": [
+        "advaita",
+        "acharya"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ramakrishna",
+      "type": "figure",
+      "name": "Rāmakṛṣṇa Paramahaṁsa",
+      "aliases": [
+        "Ramakrishna"
+      ],
+      "epithets": [
+        "Priest of Kālī at Dakṣiṇeśvar",
+        "Who tasted every path"
+      ],
+      "tradition": [
+        "shakta",
+        "advaita"
+      ],
+      "domain": "devi",
+      "yuga": "kali-yuga",
+      "description": "The nineteenth-century mystic of Dakṣiṇeśvar, child-devotee of Kālī, who practised the ways of many faiths and found them all reaching the one; teacher of Vivekānanda.",
+      "sources": [
+        "DM:1.1"
+      ],
+      "tags": [
+        "modern",
+        "bhakti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vivekananda",
+      "type": "figure",
+      "name": "Svāmī Vivekānanda",
+      "aliases": [
+        "Vivekananda",
+        "Narendra"
+      ],
+      "epithets": [
+        "Who carried Vedānta to the world",
+        "Arise, awake"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "domain": "brahma",
+      "yuga": "kali-yuga",
+      "description": "The foremost disciple of Rāmakṛṣṇa, who brought Vedānta and Yoga to the modern world and taught the divinity of every soul and service to the living God in all beings.",
+      "sources": [
+        "KathU:1.3.14"
+      ],
+      "tags": [
+        "modern",
+        "advaita"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ramana-maharshi",
+      "type": "figure",
+      "name": "Ramaṇa Maharṣi",
+      "aliases": [
+        "Ramana Maharshi"
+      ],
+      "epithets": [
+        "The sage of Aruṇācala",
+        "Teacher of self-enquiry"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "domain": "brahma",
+      "yuga": "kali-yuga",
+      "description": "The twentieth-century sage of Tiruvaṇṇāmalai who, through the single question 'Who am I?', pointed to the Self as the ever-present 'I am' behind all thought — a living voice of Advaita.",
+      "sources": [
+        "VC:1"
+      ],
+      "tags": [
+        "modern",
+        "advaita"
+      ],
+      "verify": true
+    }
   ]
 }

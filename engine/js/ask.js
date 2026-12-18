@@ -7,6 +7,7 @@
 //   follow  — follow-up questions that are known to have an answer
 // Honest by design: it reasons only over the authored data, never invents facts.
 
+import { tithiName, RASHI } from "./year.js";
 import { FORWARD_LABEL, INVERSE_LABEL, foldText } from "./data.js";
 import { COLLECTIONS } from "./journey.js";
 
@@ -35,6 +36,7 @@ const ENEMY = ["enemy", "enemies", "foe", "foes", "rival", "rivals", "fought", "
 const APPEARS = ["appear", "appears", "featured", "found in", "which text", "which texts", "which story", "which stories", "which scripture", "told in", "narrated", "recounted", "mentioned"];
 const BOON = ["boon", "boons", "blessing", "blessings", "granted"];
 const CURSE = ["curse", "cursed", "curses", "cursing"];
+const PRESIDE = ["preside", "presides", "presided", "presiding", "ruled by", "rules", "rule", "ruler", "ruling deity", "nakshatra deity", "lord of the nakshatra", "devata", "devatā", "which nakshatra", "which nakshatras", "mansion", "mansions"];
 const REBIRTH = ["reborn", "rebirth", "previous life", "past life", "next life", "earlier birth"];
 const LIFE = ["life", "lifetime", "when", "timeline", "what happened", "what did", "biography", "journey", "deeds", "events", "story of", "tell me about", "history", "did"];
 const WHERE = ["where", "place", "places", "abode", "live", "lives", "lived", "dwell", "dwells", "go", "went", "travel"];
@@ -61,6 +63,8 @@ export class AskEngine {
       const m = /^The (\S+) of (.+)$/.exec(n.name);
       if (m) variants.add(`${m[2]} ${m[1]}`);          // "The War of Kurukṣetra" → "Kurukṣetra War"
       if (/^The /.test(n.name)) variants.add(n.name.slice(4));
+      const par = /^(.+?)\s*\((.+)\)$/.exec(n.name);       // "Kāśī (Vārāṇasī)" → "Kāśī", "Vārāṇasī"
+      if (par) { variants.add(par[1]); variants.add(par[2]); }
       for (const v of variants) {
         const nv = fold(v);
         if (nv.length >= 3) this.index.push({ phrase: nv, id: n.id, words: nv.split(" ").length, own: v === n.name ? 1 : 0 });
@@ -75,7 +79,7 @@ export class AskEngine {
     }).filter((g) => g.ids.length);
     const extra = { dashavatara: ["ten avatars", "ten avataras", "dasavatara", "avatars of visnu"], navadurga: ["nine durgas", "navadurgas", "nine forms of durga"],
       saptarishi: ["seven rishis", "seven sages", "saptarsis", "saptarishis"], jyotirlinga: ["jyotirlingas", "jyotirlingam"], vedas: ["four vedas", "vedas"],
-      matrikas: ["seven mothers", "saptamatrikas", "matrkas"], "char-dham": ["char dham", "four dhams", "four dhamas"], navagraha: ["nine planets", "navagrahas", "grahas"],
+      matrikas: ["seven mothers", "saptamatrika", "matrkas"], "char-dham": ["char dham", "four dhams", "four dhamas"], navagraha: ["nine planets", "navagrahas", "grahas"],
       nayanmars: ["nayanars", "nayanmars"], alvars: ["alvars", "azhvars", "alwars"], "rama-house": ["rama's family", "house of rama"], trimurti: ["trinity", "trimurti"] };
     for (const g of this.groups) for (const w of extra[g.key] || []) g.words.push(fold(w));
     this.index.sort((a, b) => b.words - a.words || b.phrase.length - a.phrase.length || b.own - a.own); // a being's own name beats another's alias
@@ -116,6 +120,9 @@ export class AskEngine {
     const clean = raw.replace(/['’]s\b/gi, ""); // Śiva's → Śiva
     const q = norm(clean);
     const fq = fold(clean);
+    // festivals: "when is Diwali", "next festival", "festivals this month"
+    const fest = this._festival(q, fq);
+    if (fest) { fest.question = raw; fest.follow = (fest.follow || []).slice(0, 4); fest.actions = fest.actions || []; if (fest.subject) this.last = fest.subject; return fest; }
     const { ids, covered, padded } = this.entities(fq);
     let ents = ids;
     let guessed = [];
@@ -180,6 +187,19 @@ export class AskEngine {
     if (has(q, PARENT)) return this._relations(a, [["child_of", "out"]], "parents", "has no parent recorded", count);
     if (has(q, CHILD)) return this._relations(a, [["child_of", "in"]], "children", "has no children recorded", count);
     if (has(q, DEVOTEE)) return this._relations(a, [["devotee_of", "in"]], "devotees", "has no devotees recorded", count);
+    if (/\b(born under|birth ?star|janma ?nakshatra|nakshatra of|star of)\b/.test(q)) {
+      const rel = (dir) => this.graph.neighbors(a).some((x) => x.edge.relation === "born_under" && x.dir === dir);
+      if (rel("out")) {
+        const r = this._relations(a, [["born_under", "out"]], "birth star", "has no birth star recorded", count);
+        const star = this.graph.neighbors(a).find((x) => x.edge.relation === "born_under" && x.dir === "out")?.node.id;
+        if (r && star && this.year?.openMansions) r.actions = [...(r.actions || []), { label: "☾ The 27 mansions", type: "year", id: "mansions/" + star }];
+        return r;
+      }
+      if (rel("in") || this.graph.neighbors(a).some((x) => x.edge.relation === "presided_by" && x.dir === "out")) {
+        const r = this._relations(a, [["born_under", "in"]], "born under it", "has no one recorded as born under it", count);
+        if (r) { r.actions = [...(r.actions || []), { label: "☾ The 27 mansions", type: "year", id: "mansions/" + a }]; return r; }
+      }
+    }
     if (has(q, BIRTH)) { const m = this._pinned(a, /\b(born|birth|shapes|fashions|fashioned|emerges|emerge|arises|rises|created|springs|hatch|hatches|drawn)\b/, "How %s came to be"); if (m) return m; }
     if (has(q, SLAINBY) && !(has(q, SLAYS) && !q.includes(" by") && !q.startsWith("who"))) {
       const hasSlayer = this.graph.neighbors(a).some((nb) => (nb.edge.relation === "slays" && nb.dir === "in") || (nb.edge.relation === "slain_by" && nb.dir === "out"));
@@ -189,6 +209,11 @@ export class AskEngine {
     }
     if (has(q, SLAYS)) return this._relations(a, [["slays", "out"], ["slain_by", "in"]], "slays", "has no recorded slayings", count);
     if (has(q, ENEMY)) return this._relations(a, [["enemy_of", "both"], ["slays", "both"], ["slain_by", "both"]], "foes", "has no recorded foes", count);
+    if (has(q, PRESIDE)) {
+      const rel = (dir) => this.graph.neighbors(a).some((x) => x.edge.relation === "presided_by" && x.dir === dir);
+      if (rel("out")) return this._relations(a, [["presided_by", "out"]], "presiding deity", "has no presiding deity recorded", count);
+      if (rel("in")) return this._relations(a, [["presided_by", "in"]], "presides over", "presides over no nakṣatra", count);
+    }
     if (has(q, BOON)) return this._relations(a, [["boon", "both"]], "boons", "has no recorded boons", count);
     if (has(q, CURSE)) return this._relations(a, [["curse_consequence", "both"]], "curses", "has no recorded curses", count);
     if (has(q, APPEARS)) return this._relations(a, [["appears_in", "out"], ["narrated_in", "out"]], "appears in", "does not appear in a recorded text or story", count);
@@ -458,17 +483,111 @@ export class AskEngine {
     const nk = this.graph.get(s.nakshatra);
     const lines = [];
     if (nk) lines.push({ nodeId: nk.id, text: `Moon in ${nk.name}`, note: nk.description ? nk.description.split(/(?<=[.!?])\s+/)[0] : null, cites: nk.sources || [] });
+    const lords = nk ? this.graph.neighbors(nk.id).filter((x) => x.edge.relation === "presided_by" && x.dir === "out") : [];
+    for (const x of lords) lines.push({ nodeId: x.node.id, text: `Presiding deity: ${x.node.name}`, note: x.edge.note || null, cites: x.edge.sources || [] });
+    const fest = this.year?.ready ? this.year.next() : null;
     return {
       kind: "sky", subject: nk ? nk.id : null, headline: `Today: ${s.paksha} ${s.tithi}`,
       lead: `Tithi ${s.tithiIndex} of 30 · the Moon is ${Math.round(s.illumination * 100)}% lit and ${s.waxing ? "waxing" : "waning"}${s.observance ? ` · ${s.observance}` : ""}. Computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours.`,
       lines, path: nk ? [nk.id] : [],
-      actions: nk ? [{ label: "◎ Find it in the sky", type: "open", id: nk.id }] : [],
-      follow: nk ? [`Who is ${nk.name}?`, "Who are the children of Candra?", "Surprise me"] : [],
+      actions: nk ? [{ label: "◎ Find it in the sky", type: "open", id: nk.id }, ...(this.year?.openMansions ? [{ label: "☾ The 27 mansions", type: "year", id: "mansions/" + nk.id }] : [])] : [],
+      follow: nk ? [`Who is ${nk.name}?`, ...lords.slice(0, 1).map((x) => `Who is ${x.node.name}?`), fest ? `When is ${fest.fest.name.split(" · ")[0]}?` : "Who are the children of Candra?", "Surprise me"] : [],
+    };
+  }
+
+  _festival(q, fq) {
+    const y = this.year; if (!y?.ready) return null;
+    // "what is my nakshatra / birth star" — the answer needs a birthday, which stays on this device
+    if (/\b(my|mine)\b.*\b(nakshatra|naksatra|birth ?star|janma|star|tithi|lunar birthday|rashi|moon sign)\b|\b(am i|was i|i was)\b.*\b(born|star)\b|^\s*(what is |whats )?(my |a )?(birth ?star|janma ?nakshatra)\s*\??\s*$/.test(fq)) {
+      return {
+        kind: "festival", headline: "Your birth star",
+        lead: "Your janma-nakṣatra is the mansion the Moon held when you were born; with it come the tithi and lunar month of your birth, and a lunar birthday that moves through the solar calendar each year. Give your date of birth in the Sacred Year — it is worked out in your browser and never sent anywhere.",
+        lines: [], path: [],
+        actions: [{ label: "✦ Find my birth star", type: "year", id: "me" }],
+        follow: ["What is today's tithi?", "What is the next festival?", "Who rules Rohiṇī?"],
+      };
+    }
+    const ask = /\b(when|date|festival|festivals|celebrat\w*|next|upcoming|kept|observed|falls?|days? (until|to|till)|how long|this (month|year)|utsava|parva)\b/.test(q);
+    const evs = y.obsEvents ? [...y.events(), ...y.obsEvents()].sort((p, r) => p.date - r.date) : y.events();
+    const words = (t) => fold(t).replace(/[^a-z0-9 ]+/g, " ").trim();
+    const fqw = " " + words(fq) + " ";
+    let hit = null;
+    for (const e of evs) {
+      const names = [...e.fest.name.split(/\s*·\s*/), ...(e.fest.aka || [])].map(words).filter((x) => x.length > 2);
+      const m = names.find((nm) => fqw.includes(" " + nm + " "));
+      if (m && (ask || fqw.trim() === m)) { hit = e; break; }
+    }
+    const fmt = (d) => d.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    const days = (d) => Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
+    const when = (n) => n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`;
+    const lineFor = (e) => {
+      const lead = this.graph.get(e.fest.nodes[0]);
+      return { nodeId: lead?.id, text: `${e.fest.name} — ${fmt(e.date)} (${when(days(e.date))})`, note: e.fest.why, cites: [] };
+    };
+    if (hit) {
+      const ids = hit.fest.nodes.filter((id) => this.graph.get(id));
+      const n = days(hit.date);
+      const lines = ids.map((id) => { const b = this.graph.get(id); return { nodeId: id, text: b.name, note: b.description ? b.description.split(/(?<=[.!?])\s+/)[0] : null, cites: b.sources || [] }; });
+      return {
+        kind: "festival", subject: ids[0], headline: `${hit.fest.name.split(" · ")[0]} is ${when(n)}`,
+        lead: `${fmt(hit.date)}${hit.month ? ` — ${hit.month.name} ${tithiName(hit.fest.tithi)}` : ` — the Sun enters ${RASHI[hit.fest.solar]}`}. ${hit.fest.why}${hit.fest.note ? " " + hit.fest.note : ""} Computed in your browser; regional calendars can differ by a day.`,
+        lines, path: ids.slice(0, 1),
+        actions: [{ label: "🪔 Open in the Sacred Year", type: "year", id: hit.fest.id }],
+        follow: ["What is the next festival?", ...ids.slice(0, 2).map((id) => `Who is ${this._name(id)}?`), "What is today's tithi?"],
+      };
+    }
+    // "when is the next ekadashi / full moon / new moon"
+    const qq = q + " " + fq; // "full moon" folds to "ful mun", so test the plain words too
+    const kindQ = /\b(ekadashi|ekadasi|ekadashis)\b/.test(qq) ? "ekadashi" : /\b(purnima|full moon|full moons)\b/.test(qq) ? "purnima" : /\b(amavasya|amavasi|new moon|new moons)\b/.test(qq) ? "amavasya" : null;
+    if (kindQ && /\b(when|next|upcoming|date|coming)\b/.test(q)) {
+      const T = { ekadashi: [11, 26], purnima: [15], amavasya: [30] }[kindQ];
+      const ahead = evs.filter((e) => e.fest.solar == null && T.includes(e.fest.tithi));
+      const first = ahead[0];
+      if (first) {
+        const n = days(first.date);
+        const label = { ekadashi: "Ekādaśī", purnima: "full moon", amavasya: "new moon" }[kindQ];
+        return {
+          kind: "festival", subject: first.fest.nodes[0], headline: `The next ${label}: ${first.fest.name.split(" · ")[0]} — ${when(n)}`,
+          lead: `${fmt(first.date)} — ${first.month ? `${first.month.name} ${tithiName(first.fest.tithi)}` : ""}. ${first.fest.why} Computed in your browser; regional calendars can differ by a day.`,
+          lines: ahead.slice(1, 5).map(lineFor), path: [],
+          actions: [{ label: "🪔 Open in the Sacred Year", type: "year", id: first.fest.id }],
+          follow: ["What is the next festival?", "What is today's tithi?", "What is my birth star?"],
+        };
+      }
+    }
+    if (!/\b(festival|festivals|utsava|parva)\b/.test(q)) return null;
+    // "festivals at Puri", "what festivals are kept in Kashi"
+    if (y.forPlace) {
+      const { ids } = this.entities(fq);
+      const pl = ids.map((id) => this.graph.get(id)).find((n) => n && y.forPlace(n.id).length);
+      if (pl) {
+        const list = y.forPlace(pl.id);
+        return {
+          kind: "festival", subject: pl.id, headline: `Festivals kept at ${pl.name}`,
+          lead: `Where these are kept above all — each on its true day, computed in your browser.`,
+          lines: list.map(lineFor), path: [pl.id],
+          actions: [{ label: "🪔 Open in the Sacred Year", type: "year", id: list[0].fest.id }, { label: "◎ Open on the map", type: "open", id: pl.id }],
+          follow: list.slice(0, 2).map((e) => `When is ${e.fest.name.split(" · ")[0]}?`).concat([`Who is worshipped at ${pl.name}?`]),
+        };
+      }
+    }
+    let list = evs.filter((e, i, a) => a.findIndex((o) => o.fest.id === e.fest.id) === i);
+    let head = "The festivals ahead";
+    if (/this month|month/.test(q)) { const cut = Date.now() + 31 * 864e5; list = list.filter((e) => e.date.getTime() < cut); head = "Festivals in the next month"; }
+    else if (/\bnext\b|upcoming|coming|soon/.test(q)) { list = list.slice(0, 4); head = `Next: ${list[0]?.fest.name.split(" · ")[0]} — ${when(days(list[0]?.date))}`; }
+    else list = list.slice(0, 8);
+    if (!list.length) return null;
+    return {
+      kind: "festival", subject: list[0].fest.nodes[0], headline: head,
+      lead: "Each on the day whose sunrise (or noon, dusk, midnight, as its custom asks) sees its tithi — computed in your browser.",
+      lines: list.map(lineFor), path: [],
+      actions: [{ label: "🪔 The whole Sacred Year", type: "year", id: list[0].fest.id }],
+      follow: list.slice(0, 3).map((e) => `When is ${e.fest.name.split(" · ")[0]}?`),
     };
   }
 
   _surprise() {
-    const pool = this.graph.all().filter((n) => n.media?.image && (PERSON.has(n.type) || n.type === "story") && n.description);
+    const pool = this.graph.all().filter((n) => n.media?.image && !n.media.related && (PERSON.has(n.type) || n.type === "story") && n.description);
     const n = pool[Math.floor(Math.random() * pool.length)];
     const a = this._summary(n.id);
     a.headline = "✦ " + a.headline;

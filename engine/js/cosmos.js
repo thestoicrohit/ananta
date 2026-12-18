@@ -51,6 +51,7 @@ const ORBIT_GAP = 150;             // target arc-spacing between siblings sharin
 const ORBIT_SPEED_K = 0.2;         // tuning constant for angular speed
 const ORBIT_SPEED_MAX = 0.00042;   // cap so the innermost bodies never spin dizzyingly
 // bubble-tree spacing — keeps the top levels (what you see first) clear of overlap
+const MAX_ORBIT_DEPTH = 3;          // a body may hang at most 4 levels below its galaxy's sun
 const DEPTH_MIN_R = [0, 300, 132, 74, 48, 34]; // floor radius of a parent's child-ring, by the children's depth
 const RING_GAP = 22;               // clear space kept between adjacent sibling sub-trees
 const GALAXY_GAP = 300;            // clear space kept between whole universes
@@ -84,7 +85,7 @@ const DEVI_DOMAIN = new Set(["devi", "durga", "kali", "devi-realm", "mahishasura
 const BRAHMA_DOMAIN = new Set(["brahma", "saraswati", "satyaloka", "creation-sequence", "prajapati-creation"]);
 const COSMOS_DOMAIN = new Set([
   "maha-vishnu", "multiverse", "one-universe", "causal-ocean", "ananta-shesha", "trimurti",
-  "navagraha", "mount-meru", "samudra-manthan",
+  "navagraha", "meru", "samudra-manthan",
   "indra", "agni", "vayu", "varuna", "yama", "kubera", "ashvins",
   "surya", "chandra", "mangala", "budha", "brihaspati", "shukra", "shani", "rahu", "ketu",
 ]);
@@ -132,6 +133,7 @@ export class ViewEngine {
     this.reducedMotion = rm.matches; rm.addEventListener?.("change", (e) => { this.reducedMotion = e.matches; });
     this.coarse = mq("(pointer: coarse)").matches;
     this.savedFn = null;   // (id) => bool — draws a small marker on bodies the viewer has saved
+    this.festFn = null;    // (id) => bool — a festival of this being is near: a soft lamp-glow
     this._labelBoxes = []; // screen-space label rects from the last frame (names are tappable too)
     this.dpr = Math.max(1, window.devicePixelRatio || 1);
 
@@ -153,7 +155,7 @@ export class ViewEngine {
     if (MAJOR_DEITIES.has(n.id) || DEITY_WORLDS.has(n.id) || STRUCTURE.has(n.id)) return 2;
     if (n.type === "yuga") return 2;
     if (n.type === "avatar") return 3;
-    if (n.type === "loka" || n.id === "mount-meru") return 3;
+    if (n.type === "loka" || n.id === "meru") return 3;
     if (n.type === "deity") return 3;   // the remaining Devas, Durgā, Kālī, planets
     if (n.type === "figure") return 3;   // rishis, prajāpatis, ācāryas
     if (n.type === "character") return 4;
@@ -214,18 +216,35 @@ export class ViewEngine {
       const parent = new Map(), depth = new Map(), assigned = new Set();
       const root = list[0];
       parent.set(root.id, null); depth.set(root.id, 0); assigned.add(root.id);
-      for (let i = 1; i < list.length; i++) {
-        const n = list[i];
+      // In rank order, each body joins its most important already-placed kin. A body whose kin are
+      // all still unplaced waits for a later sweep instead of falling straight onto the sun — so a
+      // family (the eight Vasus under "The Vasus", the nāga kings under "The Nāgas") stays together.
+      // Those late joiners hang no deeper than MAX_ORBIT_DEPTH, so sweeps never stack long chains.
+      const join = (n, cap) => {
         let best = null, bestRank = Infinity;
         for (const nb of this.graph.neighbors(n.id)) {
           const pid = nb.node.id;
           if (!assigned.has(pid) || !inDom.has(pid)) continue;
+          if (cap && (depth.get(pid) || 0) >= MAX_ORBIT_DEPTH) continue;
           const r = rank(nb.node);
           if (r < bestRank) { bestRank = r; best = pid; }
         }
-        if (!best) best = root.id;               // no kin in this galaxy → orbit the sun directly
+        if (!best) return false;
         parent.set(n.id, best); depth.set(n.id, (depth.get(best) || 0) + 1); assigned.add(n.id);
+        return true;
+      };
+      // First pass (rank order): join the best already-placed kin, else wait. A hub that outranks
+      // all its kin (the Mahābhārata) anchors straight on the sun, so its family can gather round it.
+      const orbitSun = (n) => { parent.set(n.id, root.id); depth.set(n.id, 1); assigned.add(n.id); };
+      const waiting = [];
+      for (const n of list.slice(1)) {
+        if (join(n, false)) continue;
+        const kinLater = this.graph.neighbors(n.id).some((nb) => inDom.has(nb.node.id) && !assigned.has(nb.node.id));
+        if (kinLater) waiting.push(n); else orbitSun(n);
       }
+      // Sweeps: a body that waited joins kin placed since (no deeper than MAX_ORBIT_DEPTH);
+      // any still unplaced anchors on the sun, its own kin can then gather round it.
+      for (const n of waiting) if (!assigned.has(n.id) && !join(n, true)) orbitSun(n);
 
       // one mandala entry per node; the bubble-tree pass below fills in localR / localAngle
       for (const n of list) {
@@ -623,8 +642,15 @@ export class ViewEngine {
       }
     }
     const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
-    const s = clamp(Math.min(w, h) / (2 * ext), 0.05, 1.5);
-    this.camTarget = { x: 0, y: 0, scale: s };
+    // fit inside the free sky (not under the top bar, the left rail or the dock), leaving a margin
+    // for the galaxy titles that float just beyond each galaxy
+    const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
+    const phone = w <= 760;
+    const L = phone ? 0 : Math.max(ins.left || 0, 175), R = ins.right || 0, T = ins.top || 0, B = ins.bottom || 0;
+    const fw = Math.max(240, w - L - R - (phone ? 40 : 200)), fh = Math.max(240, h - T - B - 110);
+    const s = clamp(Math.min(fw, fh) / (2 * ext), 0.05, 1.5);
+    // centre the cosmos on the middle of the free sky
+    this.camTarget = { x: -((L - R) / 2) / s, y: -((T - B) / 2) / s, scale: s };
   }
 
   // suns and great deities always shine; deeper bodies resolve as you zoom IN.
@@ -1158,20 +1184,41 @@ export class ViewEngine {
     if (!this.islandCenter) return;
     const la = clamp((0.92 - this.cam.scale) / 0.32, 0, 1); // fade out when zoomed into a galaxy
     if (la <= 0.02) return;
+    const k = 1 / this.cam.scale;
     ctx.save();
-    ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.font = `600 ${26 / this.cam.scale}px Georgia, serif`;
+    ctx.textBaseline = "middle";
+    ctx.font = `600 ${24 * k}px Georgia, serif`;
     ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 8;
+    // the free sky: the visible world box minus the HUD (top bar, left rail with the minimap, the dock)
+    const vb0 = this._vb;
+    const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
+    const hudL = innerWidth > 760 ? Math.max(ins.left || 0, 175) : 0, pad = 14 * k;
+    const vb = vb0 && { l: vb0.l + hudL * k + pad, r: vb0.r - (ins.right || 0) * k - pad,
+      t: vb0.t + (ins.top || 0) * k + pad, b: vb0.b - (ins.bottom || 0) * k - pad };
     for (const [dom, c] of this.islandCenter) {
+      const text = DOMAIN_LABEL[dom];
       const maxR = this.islandMaxR.get(dom) || 140;
-      let lx = c.x, ly = c.y - (maxR + 90); // centre galaxy: label above
+      // just beyond the galaxy's edge, and never closer than ~60px on screen to its sun
+      const off = Math.max(maxR + 90, 60 * k);
       const d = Math.hypot(c.x, c.y);
-      if (d > 1) { lx = c.x + (c.x / d) * (maxR + 90); ly = c.y + (c.y / d) * (maxR + 90); }
+      const ux = d > 1 ? c.x / d : 0, uy = d > 1 ? c.y / d : -1; // centre galaxy: title above
+      let ax = c.x + ux * off, ay = c.y + uy * off;
+      // the title grows AWAY from the centre (left-side galaxies right-aligned, right-side left-aligned)
+      const w = ctx.measureText(text).width, hh = 15 * k;
+      let x0 = ux < -0.35 ? ax - w : ux > 0.35 ? ax : ax - w / 2; // left edge of the text box
+      // only a galaxy that is itself in view has its title nudged on screen; the rest stay where
+      // they belong (off screen) rather than piling up along the edges
+      if (vb && c.x - maxR > vb.l && c.x + maxR < vb.r && c.y - maxR > vb.t && c.y + maxR < vb.b) {
+        x0 = clamp(x0, vb.l, Math.max(vb.l, vb.r - w));
+        ay = clamp(ay, vb.t + hh, Math.max(vb.t + hh, vb.b - hh));
+      }
+      ctx.textAlign = "left";
       ctx.fillStyle = hexA(DOMAIN_COLOR[dom] || "#e8c07d", 0.72 * la);
-      ctx.fillText(DOMAIN_LABEL[dom], lx, ly);
+      ctx.fillText(text, x0, ay);
     }
     ctx.restore();
   }
+
 
   _drawTimelineBands(ctx) {
     const m = this._timelineMeta; if (!m) return;
@@ -1386,6 +1433,15 @@ export class ViewEngine {
       for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + Math.cos(a) * r, p.y + Math.sin(a) * r); ctx.stroke(); }
     } else {
       ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, TAU); ctx.fill();
+    }
+    if (this.festFn && this.festFn(n.id)) { // its festival is near: a warm dīpa glow that breathes
+      const still = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const pulse = still ? 0.6 : 0.5 + 0.5 * Math.sin(performance.now() / 700);
+      const R = r + (9 + 5 * pulse) / this.cam.scale;
+      const g = ctx.createRadialGradient(p.x, p.y, r * 0.9, p.x, p.y, R);
+      g.addColorStop(0, "rgba(255,206,120,0.85)"); g.addColorStop(1, "rgba(255,160,60,0)");
+      ctx.save(); ctx.globalAlpha = alpha * (0.35 + 0.4 * pulse); ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(p.x, p.y, R, 0, TAU); ctx.fill(); ctx.restore();
     }
     if (this.savedFn && this.savedFn(n.id)) { // saved to "My constellation": a small gold star-ring
       ctx.save(); ctx.strokeStyle = "#f3d18c"; ctx.globalAlpha = alpha * 0.85;

@@ -38,7 +38,8 @@ const ease = (t) => 1 - Math.pow(1 - t, 3);
 const smoothPath = (pts) => pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
 
 export class Atlas {
-  constructor(graph, ui, { onOpenBeing, onClose, setHash, voice } = {}) {
+  constructor(graph, ui, { onOpenBeing, onClose, setHash, voice, visitedFn, onVisit, onCircuit } = {}) {
+    this.visitedFn = visitedFn || (() => false); this.onVisit = onVisit; this.onCircuit = onCircuit;
     this.graph = graph; this.ui = ui;
     this.onOpenBeing = onOpenBeing; this.onClose = onClose; this.setHash = setHash; this.voice = voice;
     this.view = { s: 1, tx: 0, ty: 0 };
@@ -148,6 +149,8 @@ export class Atlas {
     this.stopsG = s("g", { class: "at-stops" }, this.overlay);
     this.pinsG = s("g", { class: "at-pins" }, this.overlay);
     this.traveler = s("circle", { class: "at-traveler", r: 6 }, this.overlay);
+    this.meEl = s("g", { class: "at-me", style: "display:none" }, this.overlay);
+    s("circle", { r: 14, class: "at-me-halo" }, this.meEl); s("circle", { r: 5.5, class: "at-me-dot" }, this.meEl);
     for (const p of [...this.pins].sort((a, b) => a.imp - b.imp)) {
       const g = s("g", { class: `at-pin c-${p.cat}`, tabindex: "0", role: "button", "aria-label": p.n.name }, this.pinsG);
       g.style.setProperty("--c", CAT[p.cat].color);
@@ -318,6 +321,42 @@ export class Atlas {
       st.el.setAttribute("transform", `translate(${(x + st.dx).toFixed(1)} ${(y - 12).toFixed(1)})`);
     }
     if (this._trav) { const [x, y] = scr(this._trav[0], this._trav[1]); this.traveler.setAttribute("cx", x); this.traveler.setAttribute("cy", y); }
+    if (this.me?.on) { const [x, y] = scr(this.me.x, this.me.y); this.meEl.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)})`); this.meEl.style.display = ""; }
+    else this.meEl.style.display = "none";
+  }
+
+  // ---------- near me: the browser gives a position, which never leaves this page ----------
+  nearMe(btn, out) {
+    if (!navigator.geolocation) { out.textContent = "This browser cannot share a location."; return; }
+    btn.disabled = true; btn.textContent = "📍 Finding you…";
+    navigator.geolocation.getCurrentPosition((pos) => {
+      btn.disabled = false; btn.textContent = "📍 Near me";
+      const { latitude: la, longitude: lo } = pos.coords;
+      const R = 6371, rad = Math.PI / 180;
+      const km = (g) => { const dLa = (g.lat - la) * rad, dLo = (g.lon - lo) * rad;
+        const a = Math.sin(dLa / 2) ** 2 + Math.cos(la * rad) * Math.cos(g.lat * rad) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(a)); };
+      const near = this.pins.map((p) => ({ p, d: km(p.g) })).sort((a, b) => a.d - b.d).slice(0, 6);
+      const [x, y] = proj(la, lo);
+      const inLand = la > 4 && la < 40 && lo > 60 && lo < 100;
+      this.me = { x, y, on: inLand };
+      out.replaceChildren();
+      out.appendChild(h("div", "at-near-note", inLand ? "Your location stays on this device — it is never sent anywhere." : `You are far from Bhārata — the nearest is ${Math.round(near[0].d).toLocaleString()} km away. (Your location stays on this device.)`));
+      for (const { p, d } of near) {
+        const b = h("button", "at-row");
+        b.innerHTML = `<i class="at-row-dot" style="--c:${CAT[p.cat]?.color || "#e8c07d"}"></i><span class="at-row-name">${p.n.name}</span><span class="at-row-sub">${d < 10 ? d.toFixed(1) : Math.round(d).toLocaleString()} km</span>${this.visitedFn(p.id) ? '<span class="at-row-seen">✓</span>' : ""}`;
+        b.onclick = () => this.select(p.id);
+        out.appendChild(b);
+      }
+      if (inLand) {
+        const ps = near.slice(0, 3).map((n) => n.p);
+        let x0 = x, y0 = y, x1 = x, y1 = y;
+        for (const q of ps) { x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); }
+        this._fly(this._fitTo(x0 - 20, y0 - 20, x1 + 20, y1 + 20, 0.14, (this.home?.s || 2) * 7));
+      } else this.render();
+    }, (err) => {
+      btn.disabled = false; btn.textContent = "📍 Near me";
+      out.textContent = err.code === 1 ? "Location was not shared — that's fine; the map works the same without it." : "Your location could not be found just now.";
+    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 });
   }
 
   // ---------- open / close ----------
@@ -331,6 +370,7 @@ export class Atlas {
     const wasOpen = this.isOpen();
     if (!wasOpen) addEventListener("keydown", this._onKey, true);
     this.root.classList.add("open");
+    this._stamp();
     if (!wasOpen || !arg) { this._home(false, true); this.fit(true); }
     if (arg?.place) this.select(arg.place);
     else if (arg?.journey) this.startJourney(arg.journey);
@@ -371,6 +411,10 @@ export class Atlas {
 
   // ---------- the side panel ----------
   _clearRoute() { this.routeG.replaceChildren(); this.stopsG.replaceChildren(); this.stopEls = null; this._trav = null; this.traveler.style.display = "none"; }
+  // your yātrā: places you have opened are stamped on the map
+  _stamp() { for (const p of this.pins) p.el?.classList.toggle("seen", !!this.visitedFn(p.id)); }
+  _seenOf(ids) { return ids.filter((i) => this.visitedFn(i)).length; }
+
   _home(fly, noHash) {
     this.mode = "home"; this.sel = null; this.journey = null; this.circuit = null; this._focusSet = null; this._prevMode = null;
     this._clearRoute();
@@ -380,6 +424,15 @@ export class Atlas {
       h("h2", "at-title", "Bhārata, the land of the stories"),
       h("p", "at-lede", `${this.pins.length} sacred places of the cosmos at their place on the earth — the rivers, the ranges, the pilgrim circuits, and the journeys the cited texts tell across them.`),
     );
+    const seen = this._seenOf(this.pins.map((p) => p.id));
+    const y = h("div", "at-yatra");
+    y.innerHTML = `<div class="at-y-top"><b>Your yātrā</b><span>${seen} of ${this.pins.length} places</span></div><div class="at-y-bar"><i style="width:${(seen / this.pins.length) * 100}%"></i></div><div class="at-y-sub">${seen ? "Every place you open is stamped on your map with a white ring." : "Tap any pin to receive its darśana — it is stamped on your map."}</div>`;
+    side.appendChild(y);
+    const nm = h("div", "at-near");
+    const nb = h("button", "at-near-btn", "📍 Near me"); nb.title = "Find the sacred places closest to you — your location stays on this device";
+    const nout = h("div", "at-near-out");
+    nb.onclick = () => this.nearMe(nb, nout);
+    nm.append(nb, nout); side.appendChild(nm);
     side.appendChild(h("div", "at-h", "Follow a life"));
     const jw = h("div", "at-chips");
     for (const j of this.journeys.slice(0, 14)) {
@@ -394,7 +447,8 @@ export class Atlas {
     const cw = h("div", "at-list");
     for (const c of this.circuits) {
       const b = h("button", "at-row");
-      b.innerHTML = `<span class="at-row-name">${c.name}</span><span class="at-row-n">${c.ids.length}</span>`;
+      const k = this._seenOf(c.ids);
+      b.innerHTML = `<span class="at-row-name">${c.name}</span><span class="at-row-n${k === c.ids.length ? " full" : ""}">${k ? `${k}/` : ""}${c.ids.length}</span>`;
       b.onclick = () => this.showCircuit(c.key);
       cw.appendChild(b);
     }
@@ -409,6 +463,15 @@ export class Atlas {
     if (!noHash) this.setHash?.("atlas");
   }
 
+  _visit(id) {
+    if (!id) return;
+    const first = !this.visitedFn(id);
+    this.onVisit?.(id);
+    this._stamp();
+    if (!first) return;
+    for (const c of this.circuits) if (c.ids.includes(id) && c.ids.every((i) => this.visitedFn(i))) this.onCircuit?.(c);
+  }
+
   select(id, isRiver = false) {
     if (!isRiver && !this._pinOf(id)) isRiver = (this.graph.geo.rivers || []).some((r) => r.id === id);
     if (!isRiver && !this._pinOf(id)) return;
@@ -418,6 +481,7 @@ export class Atlas {
     if (this.mode !== "place") this._prevMode = this.mode;
     this.mode = "place"; this.sel = pid;
     const p = pid && this.pinById.get(pid);
+    this._visit(isRiver ? id : pid);
     const side = this.side; side.replaceChildren();
     const back = h("button", "at-back", this._prevMode === "journey" ? "‹ Back to the journey" : this._prevMode === "circuit" ? "‹ Back to the circuit" : "‹ The Atlas");
     back.onclick = () => this.back();
@@ -440,6 +504,19 @@ export class Atlas {
       const list = h("div", "at-evs");
       for (const ev of p.events) list.appendChild(this._evItem(ev));
       side.appendChild(list);
+    }
+    const fests = pid && this.yearFn?.ready ? this.yearFn.forPlace(pid) : [];
+    if (fests.length) {
+      side.appendChild(h("div", "at-h", "Festivals kept here"));
+      const fr = h("div", "at-chips at-fests");
+      for (const e of fests) {
+        const d = Math.round((new Date(e.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
+        const b = h("button", "at-chip", `🪔 ${e.fest.name.split(" · ")[0]} · ${d === 0 ? "today" : d === 1 ? "tomorrow" : e.date.toLocaleDateString(undefined, { day: "numeric", month: "short" })}`);
+        b.title = `${e.fest.name} — open the Sacred Year`;
+        b.onclick = () => { this.close(); this.yearFn.open(e.fest.id); };
+        fr.appendChild(b);
+      }
+      side.appendChild(fr);
     }
     const acts = h("div", "at-acts");
     const open = h("button", "at-cta", "Open the full card");
@@ -495,12 +572,13 @@ export class Atlas {
     }
     const side = this.side; side.replaceChildren();
     const back = h("button", "at-back", "‹ The Atlas"); back.onclick = () => this._home(true);
-    side.append(back, h("div", "at-kicker", `Circuit · ${c.ids.length} places`), h("h2", "at-title at-title-sm", c.name), h("p", "at-lede", c.blurb));
+    const ck = this._seenOf(c.ids);
+    side.append(back, h("div", "at-kicker", `Circuit · ${ck ? `${ck} of ${c.ids.length} visited` : `${c.ids.length} places`}`), h("h2", "at-title at-title-sm", c.name), h("p", "at-lede", c.blurb));
     const list = h("div", "at-list");
     c.ids.map((i) => this.pinById.get(i)).sort((a, b) => a.y - b.y).forEach((p) => {
       const b = h("button", "at-row");
       b.style.setProperty("--c", CAT[p.cat].color);
-      b.innerHTML = `<i class="at-row-dot"></i><span class="at-row-name">${p.n.name}</span><span class="at-row-sub">${(p.n.epithets || [])[0] || ""}</span>`;
+      b.innerHTML = `<i class="at-row-dot"></i><span class="at-row-name">${p.n.name}</span><span class="at-row-sub">${(p.n.epithets || [])[0] || ""}</span>${this.visitedFn(p.id) ? '<span class="at-row-seen">✓</span>' : ""}`;
       b.onclick = () => this.select(p.id);
       b.onmouseenter = () => p.el.classList.add("hover"); b.onmouseleave = () => p.el.classList.remove("hover");
       list.appendChild(b);

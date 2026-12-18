@@ -17,10 +17,7 @@
       "lon": 80.86,
       "kind": "trad",
       "note": "Citrakūṭa hills on the Uttar Pradesh–Madhya Pradesh border"
-    },
-    "chitrakoot": {
-      "same": "chitrakuta"
-    },
+    },
     "dandaka": {
       "lat": 19.4,
       "lon": 81.6,
@@ -91,18 +88,12 @@
       "lat": 27.5,
       "lon": 77.46,
       "kind": "mountain"
-    },
-    "govardhan": {
-      "same": "govardhana"
-    },
+    },
     "dvaraka": {
       "lat": 22.24,
       "lon": 68.97,
       "kind": "site"
-    },
-    "dwarka": {
-      "same": "dvaraka"
-    },
+    },
     "naimisharanya": {
       "lat": 27.35,
       "lon": 80.49,
@@ -112,10 +103,7 @@
       "lat": 25.43,
       "lon": 81.88,
       "kind": "site"
-    },
-    "prayag": {
-      "same": "prayaga"
-    },
+    },
     "varanasi": {
       "lat": 25.31,
       "lon": 83.01,

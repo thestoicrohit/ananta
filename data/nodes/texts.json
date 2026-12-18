@@ -5,197 +5,1674 @@
       "id": "bhagavata-purana",
       "type": "text",
       "name": "Bhāgavata Purāṇa",
-      "aliases": ["Śrīmad Bhāgavatam", "Bhāgavatam"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Śrīmad Bhāgavatam",
+        "Bhāgavatam"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "tier": null,
       "description": "The foremost Vaiṣṇava Mahā Purāṇa, in twelve cantos (skandhas). Centres on Viṣṇu/Kṛṣṇa, narrates the creation, the avatāras, Prahlāda and Narasiṁha, the Samudra Manthan, and the life of Kṛṣṇa. The primary source for the default Vaishnava framing of this project.",
-      "sources": ["BhP:1.1-1.3"],
-      "tags": ["mahapurana", "sattvika", "library"],
-      "meta": { "category": "smriti-purana", "divisions": "12 cantos (skandhas)" }
+      "sources": [
+        "BhP:1.1-1.3"
+      ],
+      "tags": [
+        "mahapurana",
+        "sattvika",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana",
+        "divisions": "12 cantos (skandhas)"
+      }
     },
     {
       "id": "vishnu-purana",
       "type": "text",
       "name": "Viṣṇu Purāṇa",
-      "aliases": ["Vishnu Purana"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Vishnu Purana"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "tier": null,
       "description": "A Mahā Purāṇa in six books (aṁśas), often called the model Purāṇa for its systematic treatment of creation, cosmic geography, dynasties and the avatāras of Viṣṇu.",
-      "sources": ["ViP:1.1"],
-      "tags": ["mahapurana", "sattvika", "library"],
-      "meta": { "category": "smriti-purana", "divisions": "6 books (aṁśas)" }
+      "sources": [
+        "ViP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "sattvika",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana",
+        "divisions": "6 books (aṁśas)"
+      }
     },
     {
       "id": "shiva-purana",
       "type": "text",
       "name": "Śiva Purāṇa",
-      "aliases": ["Shiva Purana"],
-      "tradition": ["shaiva"],
+      "aliases": [
+        "Shiva Purana"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
       "tier": null,
       "description": "A Mahā Purāṇa centred on Śiva, arranged in saṁhitās (Vidyeśvara, Rudra, Śatarudra, Koṭirudra, Umā, Kailāsa, Vāyavīya). Gives the Śaiva tellings of creation in which Śiva is supreme and Brahmā is produced by his will.",
-      "sources": ["SiP:Vidyeshvara.1"],
-      "tags": ["mahapurana", "tamasika", "library"],
-      "meta": { "category": "smriti-purana", "divisions": "saṁhitās" }
+      "sources": [
+        "SiP:Vidyeshvara.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "tamasika",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana",
+        "divisions": "saṁhitās"
+      }
     },
     {
       "id": "vayu-purana",
       "type": "text",
       "name": "Vāyu Purāṇa",
-      "aliases": ["Vayu Purana"],
-      "tradition": ["shaiva", "pan-hindu"],
+      "aliases": [
+        "Vayu Purana"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
       "tier": null,
       "description": "One of the oldest Mahā Purāṇas, narrated by Vāyu. Preserves archaic cosmology, the manvantaras and genealogies; parallels the Brahmāṇḍa Purāṇa.",
-      "sources": ["VaP:1"],
-      "tags": ["mahapurana", "library"],
-      "meta": { "category": "smriti-purana" }
+      "sources": [
+        "VaP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
     },
     {
       "id": "markandeya-purana",
       "type": "text",
       "name": "Mārkaṇḍeya Purāṇa",
-      "aliases": ["Markandeya Purana"],
-      "tradition": ["shakta", "pan-hindu"],
+      "aliases": [
+        "Markandeya Purana"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
       "tier": null,
       "description": "A Mahā Purāṇa that contains the Devī Māhātmya (Durgā Saptaśatī), the foundational Śākta text in which the Goddess is the supreme power who slays Mahiṣāsura and other asuras.",
-      "sources": ["MkP:DM.1"],
-      "tags": ["mahapurana", "library", "shakta-core"],
-      "meta": { "category": "smriti-purana", "contains": "Devī Māhātmya" }
+      "sources": [
+        "MkP:DM.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library",
+        "shakta-core"
+      ],
+      "meta": {
+        "category": "smriti-purana",
+        "contains": "Devī Māhātmya"
+      }
     },
     {
       "id": "ramayana",
       "type": "text",
       "name": "Vālmīki Rāmāyaṇa",
-      "aliases": ["Ramayana", "Rāmāyaṇa"],
-      "tradition": ["vaishnava", "pan-hindu"],
+      "aliases": [
+        "Ramayana",
+        "Rāmāyaṇa"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
       "tier": null,
       "description": "The first epic (ādi-kāvya), attributed to Vālmīki, in seven kāṇḍas. Tells the life of Rāma, the seventh avatāra of Viṣṇu, including the slaying of Vāli at Kiṣkindhā.",
-      "sources": ["Ram:Bala.1"],
-      "tags": ["itihasa", "library"],
-      "meta": { "category": "smriti-itihasa", "divisions": "7 kāṇḍas" }
+      "sources": [
+        "Ram:Bala.1"
+      ],
+      "tags": [
+        "itihasa",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-itihasa",
+        "divisions": "7 kāṇḍas"
+      }
     },
     {
       "id": "mahabharata",
       "type": "text",
       "name": "Mahābhārata",
-      "aliases": ["Mahabharata"],
-      "tradition": ["vaishnava", "pan-hindu"],
+      "aliases": [
+        "Mahabharata"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
       "tier": null,
       "description": "The great epic in eighteen parvas, attributed to Vyāsa. Contains the Bhagavad Gītā, the Viṣṇu Sahasranāma, and the Mausala Parva in which Kṛṣṇa's earthly life ends.",
-      "sources": ["MBh:Adi.1"],
-      "tags": ["itihasa", "library"],
-      "meta": { "category": "smriti-itihasa", "divisions": "18 parvas", "contains": "Bhagavad Gītā, Viṣṇu Sahasranāma" }
+      "sources": [
+        "MBh:Adi.1"
+      ],
+      "tags": [
+        "itihasa",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-itihasa",
+        "divisions": "18 parvas",
+        "contains": "Bhagavad Gītā, Viṣṇu Sahasranāma"
+      }
     },
     {
       "id": "bhagavad-gita",
       "type": "text",
       "name": "Bhagavad Gītā",
-      "aliases": ["Gita", "Bhagavad Gita"],
-      "tradition": ["vaishnava", "pan-hindu"],
+      "aliases": [
+        "Gita",
+        "Bhagavad Gita"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
       "tier": null,
       "description": "The dialogue of Kṛṣṇa and Arjuna on the field of Kurukṣetra, 18 chapters within the Bhīṣma Parva of the Mahābhārata. Kṛṣṇa declares his repeated descent to restore dharma (4.7-8).",
-      "sources": ["BG:4.7-8"],
-      "tags": ["itihasa", "gita", "library"],
-      "meta": { "category": "smriti-itihasa", "parent": "mahabharata", "divisions": "18 chapters" }
+      "sources": [
+        "BG:4.7-8"
+      ],
+      "tags": [
+        "itihasa",
+        "gita",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-itihasa",
+        "parent": "mahabharata",
+        "divisions": "18 chapters"
+      }
     },
     {
       "id": "harivamsa",
       "type": "text",
       "name": "Harivaṁśa",
-      "aliases": ["Harivamsa"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Harivamsa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "tier": null,
       "description": "A khila (appendix) to the Mahābhārata devoted to the lineage and deeds of Hari (Viṣṇu/Kṛṣṇa); an important early source for the Kṛṣṇa narrative.",
-      "sources": ["HV:1"],
-      "tags": ["itihasa", "library"],
-      "meta": { "category": "smriti-itihasa", "parent": "mahabharata" }
+      "sources": [
+        "HV:1"
+      ],
+      "tags": [
+        "itihasa",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-itihasa",
+        "parent": "mahabharata"
+      }
     },
     {
       "id": "devi-bhagavata-purana",
       "type": "text",
       "name": "Devī Bhāgavata Purāṇa",
-      "aliases": ["Devi Bhagavata", "Śrīmad Devī Bhāgavatam"],
-      "tradition": ["shakta"],
+      "aliases": [
+        "Devi Bhagavata",
+        "Śrīmad Devī Bhāgavatam"
+      ],
+      "tradition": [
+        "shakta"
+      ],
       "tier": null,
       "description": "The great Śākta Purāṇa in twelve books, parallel to the (Vaiṣṇava) Bhāgavata but centred on the Goddess as supreme. Describes her transcendent abode Maṇidvīpa and expounds Śākta theology and worship.",
-      "sources": ["DBP:1.1"],
-      "tags": ["mahapurana", "library", "shakta-core"],
-      "meta": { "category": "smriti-purana", "divisions": "12 books (skandhas)" }
+      "sources": [
+        "DBP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library",
+        "shakta-core"
+      ],
+      "meta": {
+        "category": "smriti-purana",
+        "divisions": "12 books (skandhas)"
+      }
     },
-
-    { "id": "rig-veda", "type": "text", "name": "Ṛgveda", "aliases": ["Rig Veda", "Ṛk Saṁhitā"], "tradition": ["pan-hindu"], "tier": null, "description": "The oldest Veda and the oldest layer of Sanskrit scripture: 1,028 hymns (sūktas) in ten maṇḍalas, praising Agni, Indra, Soma, Varuṇa, Uṣas and the other devas. The fountainhead of the śruti tradition.", "sources": ["RV:1.1", "RV:3.62.10"], "tags": ["shruti", "veda", "library"], "meta": { "category": "shruti-veda" } },
-    { "id": "yajur-veda", "type": "text", "name": "Yajurveda", "aliases": ["Yajur Veda"], "tradition": ["pan-hindu"], "tier": null, "description": "The Veda of sacrificial formulae (yajus), prose and verse for the performance of ritual; divided into the Śukla (White) and Kṛṣṇa (Black) recensions.", "sources": ["YV:1.1"], "tags": ["shruti", "veda", "library"], "meta": { "category": "shruti-veda" } },
-    { "id": "sama-veda", "type": "text", "name": "Sāmaveda", "aliases": ["Sama Veda"], "tradition": ["pan-hindu"], "tier": null, "description": "The Veda of melodies (sāman): Ṛgvedic verses set to chant for the soma ritual. The root of Indian music.", "sources": ["SV:1.1"], "tags": ["shruti", "veda", "library"], "meta": { "category": "shruti-veda" } },
-    { "id": "atharva-veda", "type": "text", "name": "Atharvaveda", "aliases": ["Atharva Veda"], "tradition": ["pan-hindu"], "tier": null, "description": "The fourth Veda: hymns, charms, healing spells and speculative cosmological poetry attributed to the sages Atharvan and Aṅgiras.", "sources": ["AV:1.1"], "tags": ["shruti", "veda", "library"], "meta": { "category": "shruti-veda" } },
-
-    { "id": "isha-upanishad", "type": "text", "name": "Īśa Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "One of the shortest and most revered Upaniṣads (part of the Śukla Yajurveda): teaches that all is pervaded by the Lord (Īśa) and reconciles action with renunciation.", "sources": ["IsU:1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "kena-upanishad", "type": "text", "name": "Kena Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "Asks 'by whom (kena)?' the mind and senses are impelled, pointing to Brahman as that which the senses cannot grasp but by which they function.", "sources": ["KenU:1.1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "katha-upanishad", "type": "text", "name": "Kaṭha Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "The dialogue of the boy Naciketas with Yama, lord of death, on the Self that is beyond death — source of the chariot-of-the-body image.", "sources": ["KathU:1.1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "mundaka-upanishad", "type": "text", "name": "Muṇḍaka Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "Distinguishes higher (parā) from lower (aparā) knowledge; source of the motto 'satyam eva jayate' (truth alone triumphs).", "sources": ["MunU:1.1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "mandukya-upanishad", "type": "text", "name": "Māṇḍūkya Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "In twelve verses, expounds Oṁ and the four states of consciousness (waking, dream, deep sleep, turīya). Central to Advaita via Gauḍapāda's Kārikā.", "sources": ["ManU:1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "chandogya-upanishad", "type": "text", "name": "Chāndogya Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "A major Upaniṣad of the Sāmaveda; source of the mahāvākya 'tat tvam asi' (that thou art) in the teaching of Uddālaka to Śvetaketu.", "sources": ["ChU:6.8"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "brihadaranyaka-upanishad", "type": "text", "name": "Bṛhadāraṇyaka Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "The longest and among the oldest Upaniṣads; source of 'ahaṁ brahmāsmi' (I am Brahman) and the dialogues of Yājñavalkya.", "sources": ["BrU:1.4"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "taittiriya-upanishad", "type": "text", "name": "Taittirīya Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "Lays out the five sheaths (kośas) and the ānandamaya (bliss) analysis of the Self; famous for 'raso vai saḥ' and its teacher's parting instruction.", "sources": ["TaiU:2.1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "shvetashvatara-upanishad", "type": "text", "name": "Śvetāśvatara Upaniṣad", "tradition": ["shaiva", "pan-hindu"], "tier": null, "description": "A theistic Upaniṣad centred on Rudra-Śiva as the supreme Lord (Īśvara); a bridge between the Upaniṣads and later devotional theism.", "sources": ["SvU:3.1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "aitareya-upanishad", "type": "text", "name": "Aitareya Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "Of the Ṛgveda; narrates creation from the Ātman and declares 'prajñānaṁ brahma' (consciousness is Brahman).", "sources": ["AitU:3.3"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "prashna-upanishad", "type": "text", "name": "Praśna Upaniṣad", "tradition": ["pan-hindu", "advaita"], "tier": null, "description": "Six questions (praśna) put to the sage Pippalāda on the origin of creatures, prāṇa, and the syllable Oṁ.", "sources": ["PraU:1"], "tags": ["shruti", "upanishad", "principal", "library"], "meta": { "category": "shruti-upanishad" } },
-
-    { "id": "manusmriti", "type": "text", "name": "Manusmṛti", "aliases": ["Laws of Manu", "Mānava Dharmaśāstra"], "tradition": ["pan-hindu"], "tier": null, "description": "The foremost dharmaśāstra, attributed to Manu, on duty, law, the stages of life and cosmic time; also gives an account of creation and the yugas.", "sources": ["Manu:1.1"], "tags": ["smriti", "dharmashastra", "library"], "meta": { "category": "smriti-dharmashastra" } },
-
-    { "id": "brahma-purana", "type": "text", "name": "Brahma Purāṇa", "tradition": ["pan-hindu"], "tier": null, "description": "Traditionally listed first among the eighteen Mahā Purāṇas; cosmology, sacred geography and the glories of the sun and of holy sites.", "sources": ["BrP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "padma-purana", "type": "text", "name": "Padma Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A large Vaiṣṇava Mahā Purāṇa in several khaṇḍas; cosmology, pilgrimage, and the glorification of Viṣṇu and of devotion.", "sources": ["PP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "brahmavaivarta-purana", "type": "text", "name": "Brahmavaivarta Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Mahā Purāṇa centred on Kṛṣṇa and Rādhā as the supreme reality, with sections on Brahmā, Prakṛti, Gaṇeśa and Kṛṣṇa.", "sources": ["BvP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "linga-purana", "type": "text", "name": "Liṅga Purāṇa", "tradition": ["shaiva"], "tier": null, "description": "A Śaiva Mahā Purāṇa expounding the worship of the liṅga, the cosmology of Śiva, and the manifestation of the flaming pillar of light.", "sources": ["LP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "varaha-purana", "type": "text", "name": "Varāha Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Vaiṣṇava Mahā Purāṇa framed as Viṣṇu's teaching in his boar (Varāha) form to the earth-goddess Bhūmi.", "sources": ["VarP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "vamana-purana", "type": "text", "name": "Vāmana Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Mahā Purāṇa centred on the dwarf avatāra Vāmana and the subduing of Bali, with much Śaiva and Śākta material.", "sources": ["VamP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "kurma-purana", "type": "text", "name": "Kūrma Purāṇa", "tradition": ["shaiva", "vaishnava"], "tier": null, "description": "A Mahā Purāṇa narrated by Viṣṇu as the tortoise (Kūrma) during the churning; blends Vaiṣṇava and Śaiva cosmology.", "sources": ["KuP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "matsya-purana", "type": "text", "name": "Matsya Purāṇa", "tradition": ["pan-hindu"], "tier": null, "description": "Among the oldest Mahā Purāṇas, framed as Viṣṇu's teaching to Manu in his fish (Matsya) form; cosmology, dynasties and temple-building.", "sources": ["MsP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "garuda-purana", "type": "text", "name": "Garuḍa Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Vaiṣṇava Mahā Purāṇa, dialogue of Viṣṇu and his mount Garuḍa; famed for its teaching on death, the afterlife and funerary rites.", "sources": ["GP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "skanda-purana", "type": "text", "name": "Skanda Purāṇa", "tradition": ["shaiva"], "tier": null, "description": "The largest Mahā Purāṇa, centred on Skanda (Kārttikeya); a vast collection of Sthala Purāṇas (temple and pilgrimage legends).", "sources": ["SkP:1.1"], "tags": ["mahapurana", "library", "sthala"], "meta": { "category": "smriti-purana" } },
-    { "id": "agni-purana", "type": "text", "name": "Agni Purāṇa", "tradition": ["pan-hindu"], "tier": null, "description": "An encyclopedic Mahā Purāṇa narrated by Agni: ritual, iconography, cosmology, statecraft, grammar and medicine.", "sources": ["AgP:1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "narada-purana", "type": "text", "name": "Nārada Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Vaiṣṇava Mahā Purāṇa of the sage Nārada; devotion, ritual, and a notable catalogue of the contents of the other Purāṇas.", "sources": ["NarP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "bhavishya-purana", "type": "text", "name": "Bhaviṣya Purāṇa", "tradition": ["pan-hindu"], "tier": null, "description": "A Mahā Purāṇa whose name means 'of the future'; sun-worship, ritual law and prophetic sections.", "sources": ["BhvP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-    { "id": "brahmanda-purana", "type": "text", "name": "Brahmāṇḍa Purāṇa", "tradition": ["pan-hindu"], "tier": null, "description": "One of the oldest Mahā Purāṇas, named for the 'cosmic egg'; preserves the archaic cosmology and the Lalitā Sahasranāma. Closely parallels the Vāyu Purāṇa.", "sources": ["BndP:1.1"], "tags": ["mahapurana", "library"], "meta": { "category": "smriti-purana" } },
-
-    { "id": "brahma-sutra", "type": "text", "name": "Brahma Sūtra", "aliases": ["Vedānta Sūtra", "Śārīraka Sūtra"], "tradition": ["advaita", "pan-hindu"], "tier": null, "description": "Bādarāyaṇa's aphoristic systematization of the Upaniṣads — the foundational text of Vedānta, on which Śaṅkara, Rāmānuja and Madhva each wrote defining commentaries.", "sources": ["BrS:1.1.1"], "tags": ["darshana", "vedanta", "library"], "meta": { "category": "darshana" } },
-    { "id": "yoga-sutra", "type": "text", "name": "Yoga Sūtras", "tradition": ["pan-hindu"], "tier": null, "description": "Patañjali's aphorisms defining yoga as 'citta-vṛtti-nirodhaḥ' and laying out the eight limbs (aṣṭāṅga) — the root text of the Yoga darśana.", "sources": ["YS:1.2"], "tags": ["darshana", "yoga", "library"], "meta": { "category": "darshana" } },
-    { "id": "samkhya-karika", "type": "text", "name": "Sāṁkhya Kārikā", "tradition": ["pan-hindu"], "tier": null, "description": "Īśvarakṛṣṇa's concise statement of the Sāṁkhya darśana: the dualism of puruṣa (consciousness) and prakṛti (matter) and the three guṇas.", "sources": ["SK:1"], "tags": ["darshana", "samkhya", "library"], "meta": { "category": "darshana" } },
-    { "id": "nyaya-sutra", "type": "text", "name": "Nyāya Sūtras", "tradition": ["pan-hindu"], "tier": null, "description": "Gautama (Akṣapāda)'s foundational text of the Nyāya darśana — logic, epistemology and the means of valid knowledge (pramāṇa).", "sources": ["NyS:1.1.1"], "tags": ["darshana", "nyaya", "library"], "meta": { "category": "darshana" } },
-    { "id": "vaisheshika-sutra", "type": "text", "name": "Vaiśeṣika Sūtras", "tradition": ["pan-hindu"], "tier": null, "description": "Kaṇāda's root text of the Vaiśeṣika darśana — the atomistic analysis of reality into categories (padārtha).", "sources": ["VsS:1.1.1"], "tags": ["darshana", "vaisheshika", "library"], "meta": { "category": "darshana" } },
-    { "id": "mimamsa-sutra", "type": "text", "name": "Pūrva Mīmāṁsā Sūtras", "tradition": ["pan-hindu"], "tier": null, "description": "Jaimini's root text of the Pūrva Mīmāṁsā darśana — the exegesis of Vedic ritual and the authority of dharma.", "sources": ["PMS:1.1.1"], "tags": ["darshana", "mimamsa", "library"], "meta": { "category": "darshana" } },
-
-    { "id": "ramcharitmanas", "type": "text", "name": "Rāmcaritmānas", "aliases": ["Tulsidas Ramayana"], "tradition": ["vaishnava"], "tier": null, "description": "Tulsīdās's Awadhi retelling of the Rāma story — the most beloved devotional Rāmāyaṇa of North India.", "sources": ["RCM:1.1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } },
-    { "id": "divya-prabandham", "type": "text", "name": "Divya Prabandham", "aliases": ["Nalayira Divya Prabandham"], "tradition": ["vaishnava"], "tier": null, "description": "The 4,000 Tamil verses of the Āḻvār poet-saints, the devotional heart of Śrī Vaiṣṇavism — the 'Tamil Veda'.", "sources": ["DP:1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } },
-
-    { "id": "upanishads-108", "type": "text", "name": "The 108 Upaniṣads", "aliases": ["Muktikā canon"], "tradition": ["pan-hindu"], "tier": null, "description": "The canonical list of 108 Upaniṣads given in the Muktikā Upaniṣad, grouped by affiliation and theme: the Mukhya (principal) Upaniṣads, and the Sāmānya-Vedānta, Yoga, Sannyāsa, Śākta, Vaiṣṇava and Śaiva Upaniṣads. The principal ones carry the authority of śruti; the rest are sectarian and later.", "sources": ["Muk:1"], "tags": ["shruti", "upanishad", "collection", "library"], "meta": { "category": "shruti-upanishad", "divisions": "Mukhya · Sāmānya Vedānta · Yoga · Sannyāsa · Śākta · Vaiṣṇava · Śaiva" } },
-    { "id": "kaivalya-upanishad", "type": "text", "name": "Kaivalya Upaniṣad", "tradition": ["shaiva", "advaita"], "tier": null, "description": "A short, revered Upaniṣad on kaivalya (liberation through isolation of the Self), teaching meditation on Śiva–Maheśvara as one's own Ātman. Grouped among both the Śaiva and the Sāmānya-Vedānta Upaniṣads.", "sources": ["Kaiv:1"], "tags": ["shruti", "upanishad", "library"], "meta": { "category": "shruti-upanishad" } },
-    { "id": "maitri-upanishad", "type": "text", "name": "Maitrāyaṇīya Upaniṣad", "aliases": ["Maitri Upaniṣad"], "tradition": ["pan-hindu"], "tier": null, "description": "A late principal Upaniṣad of the Kṛṣṇa Yajurveda; expounds the Self, the syllable Oṁ, and an early sixfold yoga, bridging the Upaniṣads and the later yoga tradition.", "sources": ["Maitri:1"], "tags": ["shruti", "upanishad", "library"], "meta": { "category": "shruti-upanishad" } },
-
-    { "id": "ashtadhyayi", "type": "text", "name": "Aṣṭādhyāyī", "aliases": ["Pāṇini's grammar"], "tradition": ["pan-hindu"], "tier": null, "description": "Pāṇini's grammar of Sanskrit in eight chapters (~4,000 sūtras) — the Vyākaraṇa among the six Vedāṅgas, the limbs of the Veda (Śikṣā, Kalpa, Vyākaraṇa, Nirukta, Chandas, Jyotiṣa). One of the most rigorous grammars ever composed.", "sources": ["Ash:1.1.1"], "tags": ["vedanga", "library"], "meta": { "category": "vedanga", "vedangas": "Śikṣā · Kalpa · Vyākaraṇa · Nirukta · Chandas · Jyotiṣa" } },
-
-    { "id": "upapuranas-18", "type": "text", "name": "The Eighteen Upa Purāṇas", "tradition": ["pan-hindu"], "tier": null, "description": "The secondary (upa) Purāṇas, eighteen in the standard count that complements the eighteen Mahā Purāṇas — including the Devī Bhāgavata, Kālikā, Nṛsiṁha, Sāmba and Viṣṇudharmottara. Catalogued in the Nārada and other Purāṇas.", "sources": ["NarP:1.1"], "tags": ["upapurana", "collection", "library"], "meta": { "category": "smriti-upapurana" } },
-    { "id": "kalika-purana", "type": "text", "name": "Kālikā Purāṇa", "tradition": ["shakta"], "tier": null, "description": "A Śākta Upa Purāṇa centred on the Goddess as Kālī and Kāmākhyā; a major source for Tantric worship, the goddess of Kāmarūpa (Assam), and rites of sacrifice.", "sources": ["KalP:1"], "tags": ["upapurana", "library", "shakta-core"], "meta": { "category": "smriti-upapurana" } },
-    { "id": "vishnudharmottara", "type": "text", "name": "Viṣṇudharmottara Purāṇa", "tradition": ["vaishnava"], "tier": null, "description": "A Vaiṣṇava Upa Purāṇa, supplement to the Viṣṇu Purāṇa; an encyclopedia of dharma, cosmology and the arts — famed for the Citrasūtra, the oldest Indian treatise on painting and image-making.", "sources": ["VdU:1.1"], "tags": ["upapurana", "library"], "meta": { "category": "smriti-upapurana" } },
-
-    { "id": "pancharatra", "type": "text", "name": "Pāñcarātra Āgama", "tradition": ["vaishnava"], "tier": null, "description": "The principal Vaiṣṇava Āgama system — the scriptural basis of temple worship and the vyūha doctrine, in which Viṣṇu emanates as Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha. A corpus of many saṁhitās.", "sources": ["Panc:1"], "tags": ["agama", "collection", "library"], "meta": { "category": "agama" } },
-    { "id": "vaikhanasa", "type": "text", "name": "Vaikhānasa Āgama", "tradition": ["vaishnava"], "tier": null, "description": "The older of the two Vaiṣṇava temple-ritual traditions (with Pāñcarātra); traces its icon-worship to the sage Vaikhānasa and preserves an ancient Vedic-aligned liturgy.", "sources": ["Vaikh:1"], "tags": ["agama", "library"], "meta": { "category": "agama" } },
-    { "id": "shiva-sutras", "type": "text", "name": "Śiva Sūtras", "tradition": ["shaiva"], "tier": null, "description": "The aphorisms revealed to Vasugupta — the foundational text of Kashmir Śaivism (Trika), the nondual Śaivism in which consciousness (Śiva) is the sole reality. The ritual counterpart is the canon of twenty-eight Śaiva Āgamas.", "sources": ["SS:1.1"], "tags": ["agama", "shaiva", "library"], "meta": { "category": "agama" } },
-    { "id": "vijnana-bhairava", "type": "text", "name": "Vijñāna Bhairava Tantra", "tradition": ["shaiva"], "tier": null, "description": "A Tantra of Kashmir Śaivism, a dialogue of Bhairava and the Goddess presenting 112 dhāraṇās — meditation techniques for recognising one's identity with universal consciousness.", "sources": ["VBT:1"], "tags": ["tantra", "shaiva", "library"], "meta": { "category": "tantra" } },
-    { "id": "mahanirvana-tantra", "type": "text", "name": "Mahānirvāṇa Tantra", "tradition": ["shakta"], "tier": null, "description": "A major Śākta Tantra on the worship of the Goddess as Ādyā Kālī in the Kali Yuga, expounding mantra, ritual, and a Tantric dharma. A principal text of the Kaula tradition.", "sources": ["MNT:1.1"], "tags": ["tantra", "shakta", "library"], "meta": { "category": "tantra" } },
-
-    { "id": "vivekachudamani", "type": "text", "name": "Vivekacūḍāmaṇi", "aliases": ["Crest-Jewel of Discrimination"], "tradition": ["advaita"], "tier": null, "description": "The 'Crest-Jewel of Discrimination', the most celebrated prakaraṇa (independent treatise) of Advaita Vedānta, traditionally attributed to Śaṅkara — on viveka, the discrimination of the eternal Self from the transient, and the path to mokṣa.", "sources": ["VC:1"], "tags": ["vedanta", "advaita", "prakarana", "library"], "meta": { "category": "vedanta" } },
-    { "id": "atma-bodha", "type": "text", "name": "Ātma Bodha", "tradition": ["advaita"], "tier": null, "description": "'Self-Knowledge', a concise 68-verse Advaita primer attributed to Śaṅkara, on the nature of the Ātman and its identity with Brahman.", "sources": ["AtmaB:1"], "tags": ["vedanta", "advaita", "prakarana", "library"], "meta": { "category": "vedanta" } },
-    { "id": "tattva-bodha", "type": "text", "name": "Tattva Bodha", "tradition": ["advaita"], "tier": null, "description": "'Knowledge of the Truth', the standard introductory manual of Advaita Vedānta, defining its basic categories (the fourfold qualification, the three bodies, five sheaths, three states). Traditionally ascribed to Śaṅkara.", "sources": ["TattvaB:1"], "tags": ["vedanta", "advaita", "prakarana", "library"], "verify": true, "meta": { "category": "vedanta" } },
-    { "id": "ashtavakra-gita", "type": "text", "name": "Aṣṭāvakra Gītā", "aliases": ["Aṣṭāvakra Saṁhitā"], "tradition": ["advaita"], "tier": null, "description": "A radical nondual dialogue between the sage Aṣṭāvakra and King Janaka, teaching the immediate, effortless realisation of the Self, free of practice or stages.", "sources": ["AshtG:1.1"], "tags": ["vedanta", "advaita", "library"], "meta": { "category": "vedanta" } },
-    { "id": "avadhuta-gita", "type": "text", "name": "Avadhūta Gītā", "tradition": ["advaita"], "tier": null, "description": "The 'song of the avadhūta', attributed to Dattātreya — an ecstatic nondual poem on the liberated sage who has transcended all distinctions.", "sources": ["AvadG:1.1"], "tags": ["vedanta", "advaita", "library"], "meta": { "category": "vedanta" } },
-    { "id": "yoga-vasishtha", "type": "text", "name": "Yoga Vāsiṣṭha", "aliases": ["Jñāna Vāsiṣṭha"], "tradition": ["advaita"], "tier": null, "description": "The vast teaching of the sage Vasiṣṭha to the young Rāma on the nature of mind and the dreamlike unreality of the world — a monumental text of nondual philosophy woven through with illustrative stories.", "sources": ["YVas:1.1"], "tags": ["vedanta", "advaita", "library"], "meta": { "category": "vedanta" } },
-    { "id": "panchadashi", "type": "text", "name": "Pañcadaśī", "tradition": ["advaita"], "tier": null, "description": "Vidyāraṇya's fifteen-chapter manual of Advaita Vedānta, one of the most systematic expositions of the discrimination of the Self (sat-cit-ānanda) from the not-Self.", "sources": ["Panch:1.1"], "tags": ["vedanta", "advaita", "library"], "meta": { "category": "vedanta" } },
-    { "id": "caitanya-caritamrita", "type": "text", "name": "Caitanya Caritāmṛta", "tradition": ["vaishnava"], "tier": null, "description": "Kṛṣṇadāsa Kavirāja's Bengali biography of Caitanya Mahāprabhu and the definitive theological statement of Gauḍīya Vaiṣṇavism — acintya-bheda-abheda and the supremacy of devotion to Rādhā-Kṛṣṇa.", "sources": ["CC:Adi.1"], "tags": ["bhakti", "library"], "meta": { "category": "bhakti" } },
-    { "id": "narada-bhakti-sutra", "type": "text", "name": "Nārada Bhakti Sūtra", "tradition": ["vaishnava", "pan-hindu"], "tier": null, "description": "The aphorisms of Nārada defining bhakti as the supreme love of God (parama-prema-rūpā), its nature, signs and stages — a foundational text of the devotional path.", "sources": ["NBS:1"], "tags": ["bhakti", "library"], "meta": { "category": "bhakti" } },
-
-    { "id": "tirumurai", "type": "text", "name": "Tirumuṟai", "tradition": ["shaiva"], "tier": null, "description": "The twelve-volume canon of Tamil Śaiva devotional hymns of the Nāyanār saints (including the Tevāram and the Tiruvācakam) — the devotional scripture of Tamil Śaiva Siddhānta, the Śaiva counterpart to the Āḻvārs' Divya Prabandham.", "sources": ["TM:1.1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } },
-    { "id": "gita-govinda", "type": "text", "name": "Gītagovinda", "aliases": ["Gita Govinda", "Geet Govind"], "tradition": ["vaishnava"], "tier": null, "description": "Jayadeva's twelfth-century Sanskrit lyric poem on the love of Rādhā and Kṛṣṇa — a founding work of Rādhā devotion and of Indian song and dance.", "sources": ["GG:1.1"], "tags": ["bhakti", "library"], "meta": { "category": "bhakti" } },
-    { "id": "sursagar", "type": "text", "name": "Sūrsāgar", "tradition": ["vaishnava"], "tier": null, "description": "The 'ocean of Sūr', the Braj-bhāṣā poems of the blind saint Sūrdās on the childhood līlā of Kṛṣṇa and the longing of the gopīs.", "sources": ["Sur:1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } },
-    { "id": "kabir-bijak", "type": "text", "name": "Bījak of Kabīr", "tradition": ["pan-hindu"], "tier": null, "description": "The collected sayings and songs of the nirguṇa sant Kabīr — pointing beyond sectarian form to the formless divine, revered across Hindu and Sant traditions.", "sources": ["Kab:1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } },
-    { "id": "mirabai-padavali", "type": "text", "name": "Padāvalī of Mīrābāī", "tradition": ["vaishnava"], "tier": null, "description": "The devotional songs (pada) of the princess-saint Mīrābāī, poems of total love-surrender to Kṛṣṇa as her divine husband.", "sources": ["Mira:1"], "tags": ["bhakti", "regional", "library"], "meta": { "category": "bhakti" } }
+    {
+      "id": "rig-veda",
+      "type": "text",
+      "name": "Ṛgveda",
+      "aliases": [
+        "Rig Veda",
+        "Ṛk Saṁhitā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The oldest Veda and the oldest layer of Sanskrit scripture: 1,028 hymns (sūktas) in ten maṇḍalas, praising Agni, Indra, Soma, Varuṇa, Uṣas and the other devas. The fountainhead of the śruti tradition.",
+      "sources": [
+        "RV:1.1",
+        "RV:3.62.10"
+      ],
+      "tags": [
+        "shruti",
+        "veda",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-veda"
+      }
+    },
+    {
+      "id": "yajur-veda",
+      "type": "text",
+      "name": "Yajurveda",
+      "aliases": [
+        "Yajur Veda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The Veda of sacrificial formulae (yajus), prose and verse for the performance of ritual; divided into the Śukla (White) and Kṛṣṇa (Black) recensions.",
+      "sources": [
+        "YV:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "veda",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-veda"
+      }
+    },
+    {
+      "id": "sama-veda",
+      "type": "text",
+      "name": "Sāmaveda",
+      "aliases": [
+        "Sama Veda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The Veda of melodies (sāman): Ṛgvedic verses set to chant for the soma ritual. The root of Indian music.",
+      "sources": [
+        "SV:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "veda",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-veda"
+      }
+    },
+    {
+      "id": "atharva-veda",
+      "type": "text",
+      "name": "Atharvaveda",
+      "aliases": [
+        "Atharva Veda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The fourth Veda: hymns, charms, healing spells and speculative cosmological poetry attributed to the sages Atharvan and Aṅgiras.",
+      "sources": [
+        "AV:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "veda",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-veda"
+      }
+    },
+    {
+      "id": "isha-upanishad",
+      "type": "text",
+      "name": "Īśa Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "One of the shortest and most revered Upaniṣads (part of the Śukla Yajurveda): teaches that all is pervaded by the Lord (Īśa) and reconciles action with renunciation.",
+      "sources": [
+        "IsU:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "kena-upanishad",
+      "type": "text",
+      "name": "Kena Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Asks 'by whom (kena)?' the mind and senses are impelled, pointing to Brahman as that which the senses cannot grasp but by which they function.",
+      "sources": [
+        "KenU:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "katha-upanishad",
+      "type": "text",
+      "name": "Kaṭha Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "The dialogue of the boy Naciketas with Yama, lord of death, on the Self that is beyond death — source of the chariot-of-the-body image.",
+      "sources": [
+        "KathU:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "mundaka-upanishad",
+      "type": "text",
+      "name": "Muṇḍaka Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Distinguishes higher (parā) from lower (aparā) knowledge; source of the motto 'satyam eva jayate' (truth alone triumphs).",
+      "sources": [
+        "MunU:1.1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "mandukya-upanishad",
+      "type": "text",
+      "name": "Māṇḍūkya Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "In twelve verses, expounds Oṁ and the four states of consciousness (waking, dream, deep sleep, turīya). Central to Advaita via Gauḍapāda's Kārikā.",
+      "sources": [
+        "ManU:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "chandogya-upanishad",
+      "type": "text",
+      "name": "Chāndogya Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "A major Upaniṣad of the Sāmaveda; source of the mahāvākya 'tat tvam asi' (that thou art) in the teaching of Uddālaka to Śvetaketu.",
+      "sources": [
+        "ChU:6.8"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "brihadaranyaka-upanishad",
+      "type": "text",
+      "name": "Bṛhadāraṇyaka Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "The longest and among the oldest Upaniṣads; source of 'ahaṁ brahmāsmi' (I am Brahman) and the dialogues of Yājñavalkya.",
+      "sources": [
+        "BrU:1.4"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "taittiriya-upanishad",
+      "type": "text",
+      "name": "Taittirīya Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Lays out the five sheaths (kośas) and the ānandamaya (bliss) analysis of the Self; famous for 'raso vai saḥ' and its teacher's parting instruction.",
+      "sources": [
+        "TaiU:2.1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "shvetashvatara-upanishad",
+      "type": "text",
+      "name": "Śvetāśvatara Upaniṣad",
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "A theistic Upaniṣad centred on Rudra-Śiva as the supreme Lord (Īśvara); a bridge between the Upaniṣads and later devotional theism.",
+      "sources": [
+        "SvU:3.1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "aitareya-upanishad",
+      "type": "text",
+      "name": "Aitareya Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Of the Ṛgveda; narrates creation from the Ātman and declares 'prajñānaṁ brahma' (consciousness is Brahman).",
+      "sources": [
+        "AitU:3.3"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "prashna-upanishad",
+      "type": "text",
+      "name": "Praśna Upaniṣad",
+      "tradition": [
+        "pan-hindu",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Six questions (praśna) put to the sage Pippalāda on the origin of creatures, prāṇa, and the syllable Oṁ.",
+      "sources": [
+        "PraU:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "principal",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "manusmriti",
+      "type": "text",
+      "name": "Manusmṛti",
+      "aliases": [
+        "Laws of Manu",
+        "Mānava Dharmaśāstra",
+        "Manu-smṛti"
+      ],
+      "tradition": [
+        "smarta"
+      ],
+      "tier": null,
+      "description": "The most influential of the dharmaśāstras, ascribed to Manu, laying out duty, law, caste, the stages of life and cosmic order — a foundational and much-debated text of classical Hindu society.",
+      "sources": [
+        "Manu:1.1"
+      ],
+      "tags": [
+        "smriti",
+        "dharmashastra",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-dharmashastra"
+      },
+      "epithets": [
+        "The archetypal code of dharma",
+        "Ascribed to the first Manu"
+      ],
+      "formerIds": [
+        "manu-smriti"
+      ],
+      "verify": true
+    },
+    {
+      "id": "brahma-purana",
+      "type": "text",
+      "name": "Brahma Purāṇa",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Traditionally listed first among the eighteen Mahā Purāṇas; cosmology, sacred geography and the glories of the sun and of holy sites.",
+      "sources": [
+        "BrP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "padma-purana",
+      "type": "text",
+      "name": "Padma Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A large Vaiṣṇava Mahā Purāṇa in several khaṇḍas; cosmology, pilgrimage, and the glorification of Viṣṇu and of devotion.",
+      "sources": [
+        "PP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "brahmavaivarta-purana",
+      "type": "text",
+      "name": "Brahmavaivarta Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Mahā Purāṇa centred on Kṛṣṇa and Rādhā as the supreme reality, with sections on Brahmā, Prakṛti, Gaṇeśa and Kṛṣṇa.",
+      "sources": [
+        "BvP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "linga-purana",
+      "type": "text",
+      "name": "Liṅga Purāṇa",
+      "tradition": [
+        "shaiva"
+      ],
+      "tier": null,
+      "description": "A Śaiva Mahā Purāṇa expounding the worship of the liṅga, the cosmology of Śiva, and the manifestation of the flaming pillar of light.",
+      "sources": [
+        "LP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "varaha-purana",
+      "type": "text",
+      "name": "Varāha Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Vaiṣṇava Mahā Purāṇa framed as Viṣṇu's teaching in his boar (Varāha) form to the earth-goddess Bhūmi.",
+      "sources": [
+        "VarP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "vamana-purana",
+      "type": "text",
+      "name": "Vāmana Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Mahā Purāṇa centred on the dwarf avatāra Vāmana and the subduing of Bali, with much Śaiva and Śākta material.",
+      "sources": [
+        "VamP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "kurma-purana",
+      "type": "text",
+      "name": "Kūrma Purāṇa",
+      "tradition": [
+        "shaiva",
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Mahā Purāṇa narrated by Viṣṇu as the tortoise (Kūrma) during the churning; blends Vaiṣṇava and Śaiva cosmology.",
+      "sources": [
+        "KuP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "matsya-purana",
+      "type": "text",
+      "name": "Matsya Purāṇa",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Among the oldest Mahā Purāṇas, framed as Viṣṇu's teaching to Manu in his fish (Matsya) form; cosmology, dynasties and temple-building.",
+      "sources": [
+        "MsP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "garuda-purana",
+      "type": "text",
+      "name": "Garuḍa Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Vaiṣṇava Mahā Purāṇa, dialogue of Viṣṇu and his mount Garuḍa; famed for its teaching on death, the afterlife and funerary rites.",
+      "sources": [
+        "GP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "skanda-purana",
+      "type": "text",
+      "name": "Skanda Purāṇa",
+      "tradition": [
+        "shaiva"
+      ],
+      "tier": null,
+      "description": "The largest Mahā Purāṇa, centred on Skanda (Kārttikeya); a vast collection of Sthala Purāṇas (temple and pilgrimage legends).",
+      "sources": [
+        "SkP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library",
+        "sthala"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "agni-purana",
+      "type": "text",
+      "name": "Agni Purāṇa",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "An encyclopedic Mahā Purāṇa narrated by Agni: ritual, iconography, cosmology, statecraft, grammar and medicine.",
+      "sources": [
+        "AgP:1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "narada-purana",
+      "type": "text",
+      "name": "Nārada Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Vaiṣṇava Mahā Purāṇa of the sage Nārada; devotion, ritual, and a notable catalogue of the contents of the other Purāṇas.",
+      "sources": [
+        "NarP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "bhavishya-purana",
+      "type": "text",
+      "name": "Bhaviṣya Purāṇa",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "A Mahā Purāṇa whose name means 'of the future'; sun-worship, ritual law and prophetic sections.",
+      "sources": [
+        "BhvP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "brahmanda-purana",
+      "type": "text",
+      "name": "Brahmāṇḍa Purāṇa",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "One of the oldest Mahā Purāṇas, named for the 'cosmic egg'; preserves the archaic cosmology and the Lalitā Sahasranāma. Closely parallels the Vāyu Purāṇa.",
+      "sources": [
+        "BndP:1.1"
+      ],
+      "tags": [
+        "mahapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-purana"
+      }
+    },
+    {
+      "id": "brahma-sutra",
+      "type": "text",
+      "name": "Brahma Sūtra",
+      "aliases": [
+        "Vedānta Sūtra",
+        "Śārīraka Sūtra"
+      ],
+      "tradition": [
+        "advaita",
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Bādarāyaṇa's aphoristic systematization of the Upaniṣads — the foundational text of Vedānta, on which Śaṅkara, Rāmānuja and Madhva each wrote defining commentaries.",
+      "sources": [
+        "BrS:1.1.1"
+      ],
+      "tags": [
+        "darshana",
+        "vedanta",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "yoga-sutra",
+      "type": "text",
+      "name": "Yoga Sūtras",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Patañjali's aphorisms defining yoga as 'citta-vṛtti-nirodhaḥ' and laying out the eight limbs (aṣṭāṅga) — the root text of the Yoga darśana.",
+      "sources": [
+        "YS:1.2"
+      ],
+      "tags": [
+        "darshana",
+        "yoga",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "samkhya-karika",
+      "type": "text",
+      "name": "Sāṁkhya Kārikā",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Īśvarakṛṣṇa's concise statement of the Sāṁkhya darśana: the dualism of puruṣa (consciousness) and prakṛti (matter) and the three guṇas.",
+      "sources": [
+        "SK:1"
+      ],
+      "tags": [
+        "darshana",
+        "samkhya",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "nyaya-sutra",
+      "type": "text",
+      "name": "Nyāya Sūtras",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Gautama (Akṣapāda)'s foundational text of the Nyāya darśana — logic, epistemology and the means of valid knowledge (pramāṇa).",
+      "sources": [
+        "NyS:1.1.1"
+      ],
+      "tags": [
+        "darshana",
+        "nyaya",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "vaisheshika-sutra",
+      "type": "text",
+      "name": "Vaiśeṣika Sūtras",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Kaṇāda's root text of the Vaiśeṣika darśana — the atomistic analysis of reality into categories (padārtha).",
+      "sources": [
+        "VsS:1.1.1"
+      ],
+      "tags": [
+        "darshana",
+        "vaisheshika",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "mimamsa-sutra",
+      "type": "text",
+      "name": "Pūrva Mīmāṁsā Sūtras",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Jaimini's root text of the Pūrva Mīmāṁsā darśana — the exegesis of Vedic ritual and the authority of dharma.",
+      "sources": [
+        "PMS:1.1.1"
+      ],
+      "tags": [
+        "darshana",
+        "mimamsa",
+        "library"
+      ],
+      "meta": {
+        "category": "darshana"
+      }
+    },
+    {
+      "id": "ramcharitmanas",
+      "type": "text",
+      "name": "Rāmcaritmānas",
+      "aliases": [
+        "Tulsidas Ramayana"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "Tulsīdās's Awadhi retelling of the Rāma story — the most beloved devotional Rāmāyaṇa of North India.",
+      "sources": [
+        "RCM:1.1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "divya-prabandham",
+      "type": "text",
+      "name": "Divya Prabandham",
+      "aliases": [
+        "Nalayira Divya Prabandham"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "The 4,000 Tamil verses of the Āḻvār poet-saints, the devotional heart of Śrī Vaiṣṇavism — the 'Tamil Veda'.",
+      "sources": [
+        "DP:1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "upanishads-108",
+      "type": "text",
+      "name": "The 108 Upaniṣads",
+      "aliases": [
+        "Muktikā canon"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The canonical list of 108 Upaniṣads given in the Muktikā Upaniṣad, grouped by affiliation and theme: the Mukhya (principal) Upaniṣads, and the Sāmānya-Vedānta, Yoga, Sannyāsa, Śākta, Vaiṣṇava and Śaiva Upaniṣads. The principal ones carry the authority of śruti; the rest are sectarian and later.",
+      "sources": [
+        "Muk:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "collection",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad",
+        "divisions": "Mukhya · Sāmānya Vedānta · Yoga · Sannyāsa · Śākta · Vaiṣṇava · Śaiva"
+      }
+    },
+    {
+      "id": "kaivalya-upanishad",
+      "type": "text",
+      "name": "Kaivalya Upaniṣad",
+      "tradition": [
+        "shaiva",
+        "advaita"
+      ],
+      "tier": null,
+      "description": "A short, revered Upaniṣad on kaivalya (liberation through isolation of the Self), teaching meditation on Śiva–Maheśvara as one's own Ātman. Grouped among both the Śaiva and the Sāmānya-Vedānta Upaniṣads.",
+      "sources": [
+        "Kaiv:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "maitri-upanishad",
+      "type": "text",
+      "name": "Maitrāyaṇīya Upaniṣad",
+      "aliases": [
+        "Maitri Upaniṣad"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "A late principal Upaniṣad of the Kṛṣṇa Yajurveda; expounds the Self, the syllable Oṁ, and an early sixfold yoga, bridging the Upaniṣads and the later yoga tradition.",
+      "sources": [
+        "Maitri:1"
+      ],
+      "tags": [
+        "shruti",
+        "upanishad",
+        "library"
+      ],
+      "meta": {
+        "category": "shruti-upanishad"
+      }
+    },
+    {
+      "id": "ashtadhyayi",
+      "type": "text",
+      "name": "Aṣṭādhyāyī",
+      "aliases": [
+        "Pāṇini's grammar"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "Pāṇini's grammar of Sanskrit in eight chapters (~4,000 sūtras) — the Vyākaraṇa among the six Vedāṅgas, the limbs of the Veda (Śikṣā, Kalpa, Vyākaraṇa, Nirukta, Chandas, Jyotiṣa). One of the most rigorous grammars ever composed.",
+      "sources": [
+        "Ash:1.1.1"
+      ],
+      "tags": [
+        "vedanga",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanga",
+        "vedangas": "Śikṣā · Kalpa · Vyākaraṇa · Nirukta · Chandas · Jyotiṣa"
+      }
+    },
+    {
+      "id": "upapuranas-18",
+      "type": "text",
+      "name": "The Eighteen Upa Purāṇas",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The secondary (upa) Purāṇas, eighteen in the standard count that complements the eighteen Mahā Purāṇas — including the Devī Bhāgavata, Kālikā, Nṛsiṁha, Sāmba and Viṣṇudharmottara. Catalogued in the Nārada and other Purāṇas.",
+      "sources": [
+        "NarP:1.1"
+      ],
+      "tags": [
+        "upapurana",
+        "collection",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-upapurana"
+      }
+    },
+    {
+      "id": "kalika-purana",
+      "type": "text",
+      "name": "Kālikā Purāṇa",
+      "tradition": [
+        "shakta"
+      ],
+      "tier": null,
+      "description": "A Śākta Upa Purāṇa centred on the Goddess as Kālī and Kāmākhyā; a major source for Tantric worship, the goddess of Kāmarūpa (Assam), and rites of sacrifice.",
+      "sources": [
+        "KalP:1"
+      ],
+      "tags": [
+        "upapurana",
+        "library",
+        "shakta-core"
+      ],
+      "meta": {
+        "category": "smriti-upapurana"
+      }
+    },
+    {
+      "id": "vishnudharmottara",
+      "type": "text",
+      "name": "Viṣṇudharmottara Purāṇa",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "A Vaiṣṇava Upa Purāṇa, supplement to the Viṣṇu Purāṇa; an encyclopedia of dharma, cosmology and the arts — famed for the Citrasūtra, the oldest Indian treatise on painting and image-making.",
+      "sources": [
+        "VdU:1.1"
+      ],
+      "tags": [
+        "upapurana",
+        "library"
+      ],
+      "meta": {
+        "category": "smriti-upapurana"
+      }
+    },
+    {
+      "id": "pancharatra",
+      "type": "text",
+      "name": "Pāñcarātra Āgama",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "The principal Vaiṣṇava Āgama system — the scriptural basis of temple worship and the vyūha doctrine, in which Viṣṇu emanates as Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha. A corpus of many saṁhitās.",
+      "sources": [
+        "Panc:1"
+      ],
+      "tags": [
+        "agama",
+        "collection",
+        "library"
+      ],
+      "meta": {
+        "category": "agama"
+      }
+    },
+    {
+      "id": "vaikhanasa",
+      "type": "text",
+      "name": "Vaikhānasa Āgama",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "The older of the two Vaiṣṇava temple-ritual traditions (with Pāñcarātra); traces its icon-worship to the sage Vaikhānasa and preserves an ancient Vedic-aligned liturgy.",
+      "sources": [
+        "Vaikh:1"
+      ],
+      "tags": [
+        "agama",
+        "library"
+      ],
+      "meta": {
+        "category": "agama"
+      }
+    },
+    {
+      "id": "shiva-sutras",
+      "type": "text",
+      "name": "Śiva Sūtras",
+      "tradition": [
+        "shaiva"
+      ],
+      "tier": null,
+      "description": "The aphorisms revealed to Vasugupta — the foundational text of Kashmir Śaivism (Trika), the nondual Śaivism in which consciousness (Śiva) is the sole reality. The ritual counterpart is the canon of twenty-eight Śaiva Āgamas.",
+      "sources": [
+        "SS:1.1"
+      ],
+      "tags": [
+        "agama",
+        "shaiva",
+        "library"
+      ],
+      "meta": {
+        "category": "agama"
+      }
+    },
+    {
+      "id": "vijnana-bhairava",
+      "type": "text",
+      "name": "Vijñāna Bhairava Tantra",
+      "tradition": [
+        "shaiva"
+      ],
+      "tier": null,
+      "description": "A Tantra of Kashmir Śaivism, a dialogue of Bhairava and the Goddess presenting 112 dhāraṇās — meditation techniques for recognising one's identity with universal consciousness.",
+      "sources": [
+        "VBT:1"
+      ],
+      "tags": [
+        "tantra",
+        "shaiva",
+        "library"
+      ],
+      "meta": {
+        "category": "tantra"
+      }
+    },
+    {
+      "id": "mahanirvana-tantra",
+      "type": "text",
+      "name": "Mahānirvāṇa Tantra",
+      "tradition": [
+        "shakta"
+      ],
+      "tier": null,
+      "description": "A major Śākta Tantra on the worship of the Goddess as Ādyā Kālī in the Kali Yuga, expounding mantra, ritual, and a Tantric dharma. A principal text of the Kaula tradition.",
+      "sources": [
+        "MNT:1.1"
+      ],
+      "tags": [
+        "tantra",
+        "shakta",
+        "library"
+      ],
+      "meta": {
+        "category": "tantra"
+      }
+    },
+    {
+      "id": "vivekachudamani",
+      "type": "text",
+      "name": "Vivekacūḍāmaṇi",
+      "aliases": [
+        "Crest-Jewel of Discrimination"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "The 'Crest-Jewel of Discrimination', the most celebrated prakaraṇa (independent treatise) of Advaita Vedānta, traditionally attributed to Śaṅkara — on viveka, the discrimination of the eternal Self from the transient, and the path to mokṣa.",
+      "sources": [
+        "VC:1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "prakarana",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "atma-bodha",
+      "type": "text",
+      "name": "Ātma Bodha",
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "'Self-Knowledge', a concise 68-verse Advaita primer attributed to Śaṅkara, on the nature of the Ātman and its identity with Brahman.",
+      "sources": [
+        "AtmaB:1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "prakarana",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "tattva-bodha",
+      "type": "text",
+      "name": "Tattva Bodha",
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "'Knowledge of the Truth', the standard introductory manual of Advaita Vedānta, defining its basic categories (the fourfold qualification, the three bodies, five sheaths, three states). Traditionally ascribed to Śaṅkara.",
+      "sources": [
+        "TattvaB:1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "prakarana",
+        "library"
+      ],
+      "verify": true,
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "ashtavakra-gita",
+      "type": "text",
+      "name": "Aṣṭāvakra Gītā",
+      "aliases": [
+        "Aṣṭāvakra Saṁhitā"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "A radical nondual dialogue between the sage Aṣṭāvakra and King Janaka, teaching the immediate, effortless realisation of the Self, free of practice or stages.",
+      "sources": [
+        "AshtG:1.1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "avadhuta-gita",
+      "type": "text",
+      "name": "Avadhūta Gītā",
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "The 'song of the avadhūta', attributed to Dattātreya — an ecstatic nondual poem on the liberated sage who has transcended all distinctions.",
+      "sources": [
+        "AvadG:1.1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "yoga-vasishtha",
+      "type": "text",
+      "name": "Yoga Vāsiṣṭha",
+      "aliases": [
+        "Jñāna Vāsiṣṭha"
+      ],
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "The vast teaching of the sage Vasiṣṭha to the young Rāma on the nature of mind and the dreamlike unreality of the world — a monumental text of nondual philosophy woven through with illustrative stories.",
+      "sources": [
+        "YVas:1.1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "panchadashi",
+      "type": "text",
+      "name": "Pañcadaśī",
+      "tradition": [
+        "advaita"
+      ],
+      "tier": null,
+      "description": "Vidyāraṇya's fifteen-chapter manual of Advaita Vedānta, one of the most systematic expositions of the discrimination of the Self (sat-cit-ānanda) from the not-Self.",
+      "sources": [
+        "Panch:1.1"
+      ],
+      "tags": [
+        "vedanta",
+        "advaita",
+        "library"
+      ],
+      "meta": {
+        "category": "vedanta"
+      }
+    },
+    {
+      "id": "caitanya-caritamrita",
+      "type": "text",
+      "name": "Caitanya Caritāmṛta",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "Kṛṣṇadāsa Kavirāja's Bengali biography of Caitanya Mahāprabhu and the definitive theological statement of Gauḍīya Vaiṣṇavism — acintya-bheda-abheda and the supremacy of devotion to Rādhā-Kṛṣṇa.",
+      "sources": [
+        "CC:Adi.1"
+      ],
+      "tags": [
+        "bhakti",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "narada-bhakti-sutra",
+      "type": "text",
+      "name": "Nārada Bhakti Sūtra",
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The aphorisms of Nārada defining bhakti as the supreme love of God (parama-prema-rūpā), its nature, signs and stages — a foundational text of the devotional path.",
+      "sources": [
+        "NBS:1"
+      ],
+      "tags": [
+        "bhakti",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "tirumurai",
+      "type": "text",
+      "name": "Tirumuṟai",
+      "tradition": [
+        "shaiva"
+      ],
+      "tier": null,
+      "description": "The twelve-volume canon of Tamil Śaiva devotional hymns of the Nāyanār saints (including the Tevāram and the Tiruvācakam) — the devotional scripture of Tamil Śaiva Siddhānta, the Śaiva counterpart to the Āḻvārs' Divya Prabandham.",
+      "sources": [
+        "TM:1.1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "gita-govinda",
+      "type": "text",
+      "name": "Gītagovinda",
+      "aliases": [
+        "Gita Govinda",
+        "Geet Govind"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "Jayadeva's twelfth-century Sanskrit lyric poem on the love of Rādhā and Kṛṣṇa — a founding work of Rādhā devotion and of Indian song and dance.",
+      "sources": [
+        "GG:1.1"
+      ],
+      "tags": [
+        "bhakti",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "sursagar",
+      "type": "text",
+      "name": "Sūrsāgar",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "The 'ocean of Sūr', the Braj-bhāṣā poems of the blind saint Sūrdās on the childhood līlā of Kṛṣṇa and the longing of the gopīs.",
+      "sources": [
+        "Sur:1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "kabir-bijak",
+      "type": "text",
+      "name": "Bījak of Kabīr",
+      "tradition": [
+        "pan-hindu"
+      ],
+      "tier": null,
+      "description": "The collected sayings and songs of the nirguṇa sant Kabīr — pointing beyond sectarian form to the formless divine, revered across Hindu and Sant traditions.",
+      "sources": [
+        "Kab:1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    },
+    {
+      "id": "mirabai-padavali",
+      "type": "text",
+      "name": "Padāvalī of Mīrābāī",
+      "tradition": [
+        "vaishnava"
+      ],
+      "tier": null,
+      "description": "The devotional songs (pada) of the princess-saint Mīrābāī, poems of total love-surrender to Kṛṣṇa as her divine husband.",
+      "sources": [
+        "Mira:1"
+      ],
+      "tags": [
+        "bhakti",
+        "regional",
+        "library"
+      ],
+      "meta": {
+        "category": "bhakti"
+      }
+    }
   ]
 }

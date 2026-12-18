@@ -1,0 +1,188 @@
+# from | relation | to | sources | tag | note      (append with: node tools/add-edges.mjs tools/edges-src/wave_connect.txt)
+# — the Rāmāyaṇa's Ahalyā
+gautama | consort_of | ahalya | Ram:Bala.48 | puranic | Ahalyā is the wife of the sage Gautama.
+ahalya | appears_in | ramayana | Ram:Bala.48 Ram:Bala.49 | puranic |
+ahalya-redemption | narrated_in | ramayana | Ram:Bala.48 Ram:Bala.49 | puranic |
+rama | appears_in | ahalya-redemption | Ram:Bala.49 | puranic | Rāma's coming frees Ahalyā from the curse.
+gautama | boon | godavari | BrP:74 | puranic+verify | Gautama's penance wins the Gaṅgā down to the Deccan as the Godāvarī (Gautamī).
+# — schools and their root texts
+jaimini | disciple_of | vyasa | BhP:12.6.53 VaP:60 | puranic | Vyāsa entrusts the Sāmaveda to his disciple Jaimini.
+mimamsa-sutra | appears_in | vishnu-purana | ViP:3.6.28 | puranic | Mīmāṁsā is counted among the fourteen branches of sacred learning.
+nyaya-sutra | appears_in | vishnu-purana | ViP:3.6.28 | puranic | Nyāya is counted among the fourteen branches of sacred learning.
+brahma-sutra | critiques | vaisheshika-sutra | BrS:2.2.11 | puranic | The Brahma Sūtra argues against the Vaiśeṣika theory of atoms.
+brahma-sutra | critiques | samkhya-karika | BrS:2.2.1 | puranic | The Brahma Sūtra argues against the Sāṁkhya doctrine of an unconscious prakṛti as first cause.
+kapila | appears_in | samkhya-karika | SK:70 | puranic | The Kārikā names the sage (Kapila) as the first teacher of Sāṁkhya, who gave it to Āsuri.
+mandukya-karika | comments_on | mandukya-upanishad | MKar:1.1 | puranic | Gauḍapāda's verses explain the Māṇḍūkya Upaniṣad.
+nirukta | comments_on | rig-veda | Nir:1.1 | puranic | Yāska explains the obscure words of the Ṛgveda.
+nirukta | appears_in | mundaka-upanishad | MunU:1.1.5 | puranic | Nirukta is named among the six limbs of learning.
+chandas | appears_in | mundaka-upanishad | MunU:1.1.5 | puranic | Chandas is named among the six limbs of learning.
+brihaspati | appears_in | arthashastra | AS:1.1.1 | puranic | The Arthaśāstra opens in homage to Śukra and Bṛhaspati, the first teachers of statecraft.
+shukracharya | appears_in | arthashastra | AS:1.1.1 | puranic | The Arthaśāstra opens in homage to Śukra and Bṛhaspati.
+varanasi | abode_of | kabir | BhM:Kabir | regional+verify | Kabīr lived and wove in Banaras.
+# — the godhead and the planets
+causal-ocean | abode_of | maha-vishnu | BhP:2.10.10 | puranic+verify | Mahā-Viṣṇu reclines on the causal waters.
+brahma | part_of | trimurti | BhP:1.2.23 | puranic | Brahmā — rajas, creation.
+vishnu | part_of | trimurti | BhP:1.2.23 | puranic | Viṣṇu — sattva, preservation.
+shiva | part_of | trimurti | BhP:1.2.23 | puranic | Śiva — tamas, dissolution.
+surya | part_of | navagraha | BhP:5.22 | puranic |
+chandra | part_of | navagraha | BhP:5.22 | puranic |
+mangala | part_of | navagraha | BhP:5.22 | puranic |
+budha | part_of | navagraha | BhP:5.22 | puranic |
+brihaspati | part_of | navagraha | BhP:5.22 | puranic |
+shukra | part_of | navagraha | BhP:5.22 | puranic |
+shani | part_of | navagraha | BhP:5.22 | puranic |
+rahu | part_of | navagraha | BhP:5.24 | puranic |
+ketu | part_of | navagraha | BhP:5.24 | puranic |
+# — hosts of the gods
+adityas | child_of | aditi | BhP:6.6.39 RV:2.27 | puranic | The twelve sons of Aditi.
+vivasvat | part_of | adityas | BhP:6.6.39 | puranic |
+aryaman | part_of | adityas | BhP:6.6.39 | puranic |
+pushan | part_of | adityas | BhP:6.6.39 | puranic |
+tvashtr | part_of | adityas | BhP:6.6.39 | puranic |
+savitr | part_of | adityas | BhP:6.6.39 | puranic |
+bhaga | part_of | adityas | BhP:6.6.39 | puranic |
+dhatri | part_of | adityas | BhP:6.6.39 | puranic |
+varuna | part_of | adityas | BhP:6.6.39 | puranic |
+mitra | part_of | adityas | BhP:6.6.39 | puranic |
+indra | part_of | adityas | BhP:6.6.39 | puranic | Indra (Śakra) is counted among the Ādityas.
+vamana | part_of | adityas | BhP:6.6.39 | puranic | Urukrama — Vāmana, the youngest Āditya.
+amsha | part_of | adityas | ViP:1.15.130 | puranic |
+maruts | child_of | diti | BhP:6.18 | puranic | Diti's unborn son, cut into many by Indra, becomes the Maruts.
+maruts | appears_in | rig-veda | RV:1.85 | puranic |
+nagas | child_of | kadru | MBh:Adi.14 | puranic | The serpents are the thousand sons of Kadrū.
+ananta-shesha | part_of | nagas | MBh:Adi.35 | puranic | Śeṣa, first of the serpents.
+vasuki | part_of | nagas | MBh:Adi.35 | puranic |
+takshaka | part_of | nagas | MBh:Adi.35 | puranic |
+karkotaka | part_of | nagas | MBh:Adi.35 | puranic |
+kaliya | part_of | nagas | MBh:Adi.35 | puranic |
+nirriti | appears_in | rig-veda | RV:10.59 | puranic | A hymn asks Nirṛti, decay, to depart.
+ishana | identified_with | shiva | LP:1.70 | puranic+verify | Īśāna is Śiva's fifth, upward face and lord of the north-east.
+dharma-thakur | identified_with | surya | SthP:regional | regional+verify | Many village shrines honour Dharma as a solar lord; others see in him a survival of older traditions.
+# — the fourteen worlds
+bhu-loka | followed_by | bhuvar-loka | BhP:2.5.38 BhP:2.5.39 | puranic |
+bhuvar-loka | followed_by | svarga | BhP:2.5.38 BhP:2.5.39 | puranic |
+svarga | followed_by | mahar-loka | BhP:2.5.38 BhP:2.5.39 | puranic |
+mahar-loka | followed_by | jana-loka | BhP:2.5.39 | puranic |
+jana-loka | followed_by | tapa-loka | BhP:2.5.39 | puranic |
+tapa-loka | followed_by | satyaloka | BhP:2.5.39 | puranic |
+atala | followed_by | vitala | BhP:5.24.7 | puranic |
+vitala | followed_by | sutala | BhP:5.24.7 | puranic |
+sutala | followed_by | talatala | BhP:5.24.7 | puranic |
+talatala | followed_by | mahatala | BhP:5.24.7 | puranic |
+mahatala | followed_by | rasatala | BhP:5.24.7 | puranic |
+rasatala | followed_by | patala | BhP:5.24.7 | puranic |
+satyaloka | abode_of | brahma | BhP:2.5.39 BhP:3.11 | puranic |
+svarga | abode_of | indra | BhP:5.24 | puranic |
+sutala | abode_of | mahabali | BhP:8.22 BhP:5.24.18 | puranic | Vāmana gives Sutala to Bali and guards his gate.
+talatala | abode_of | mayasura | BhP:5.24.27 | puranic |
+mahatala | abode_of | nagas | BhP:5.24.29 | puranic |
+vitala | abode_of | shiva | BhP:5.24.17 | puranic | Śiva dwells there as Hāṭakeśvara.
+jana-loka | abode_of | kumaras | BhP:3.11 | puranic+verify |
+mahar-loka | abode_of | bhrigu | BhP:3.11.30 | puranic+verify | Bhṛgu and the great sages outlast the lower worlds' dissolution here.
+bhuvar-loka | abode_of | siddhas | BhP:5.24.4 | puranic+verify |
+# — divine abodes and epic places
+vaikuntha | abode_of | vishnu | BhP:3.15 | puranic |
+vaikuntha | abode_of | lakshmi | BhP:3.15 | puranic |
+kailasa | abode_of | shiva | SiP:Kailasa.1 | puranic |
+kailasa | abode_of | parvati | SiP:Kailasa.1 | puranic |
+devi-realm | abode_of | devi | DBP:12.10 | puranic |
+lanka | abode_of | ravana | Ram:Sundara.1 | puranic |
+ramayana-war | set_in | lanka | Ram:Yuddha.1 | puranic |
+kishkindha | abode_of | vali | Ram:Kish.1 | puranic |
+kishkindha | abode_of | sugriva | Ram:Kish.1 | puranic |
+ayodhya | abode_of | rama | Ram:Bala.5 | puranic |
+ayodhya | abode_of | dasharatha | Ram:Bala.6 | puranic |
+kurukshetra-war | set_in | kurukshetra | MBh:Bhishma.1 | puranic |
+gita-upadesha | set_in | kurukshetra | BG:1.1 | puranic |
+panchavati | abode_of | rama | Ram:Aranya.15 | puranic | Rāma's forest hermitage on the Godāvarī.
+panchavati | abode_of | sita | Ram:Aranya.15 | puranic |
+mathura | abode_of | krishna | BhP:10.1.28 | puranic | "Mathurā, where Hari is ever present."
+rasa-lila | set_in | vrindavan | BhP:10.29 | puranic |
+naimisharanya | abode_of | shaunaka | BhP:1.1.4 | puranic | Śaunaka's sages hold their long sacrifice in the Naimiṣa forest.
+prayaga | abode_of | bharadvaja | Ram:Ayodhya.54 | puranic+verify | Rāma visits Bharadvāja's hermitage at the confluence.
+# — sages
+dadhichi | boon | indra | BhP:6.10 | puranic | Dadhīci gives his bones for Indra's vajra.
+chyavana | boon | ashvins | MBh:Vana.122 | puranic | Restored to youth by the Aśvins, Cyavana wins them a share of soma.
+chyavana | child_of | bhrigu | MBh:Adi.6 | puranic |
+lopamudra | consort_of | agastya | RV:1.179 | puranic |
+drona | child_of | bharadvaja | MBh:Adi.121 | puranic+verify |
+kripa | appears_in | mahabharata | MBh:Adi.120 | puranic+verify |
+kripa | appears_in | kurukshetra-war | MBh:Sauptika.5 | puranic |
+# — the Purāṇas and who speaks them
+harivamsa | part_of | mahabharata | HV:1 | puranic | The Harivaṁśa is the khila (appendix) of the Mahābhārata.
+krishna | appears_in | harivamsa | HV:1 | puranic |
+brahma | appears_in | brahma-purana | BrP:1 | puranic |
+vishnu | appears_in | padma-purana | PP:1.1 | puranic |
+radha | appears_in | brahmavaivarta-purana | BvP:1.1 | puranic |
+krishna | appears_in | brahmavaivarta-purana | BvP:1.1 | puranic |
+lingodbhava | appears_in | linga-purana | LP:1.17 | puranic+verify | The pillar of light, told at length in the Liṅga Purāṇa.
+varaha | appears_in | varaha-purana | VarP:1 | puranic | Varāha teaches Bhūmi.
+vamana | appears_in | vamana-purana | VamP:1 | puranic |
+kurma | appears_in | kurma-purana | KuP:1.1 | puranic | Kūrma speaks this Purāṇa during the churning.
+matsya | appears_in | matsya-purana | MsP:1 | puranic | Matsya teaches Manu.
+garuda | appears_in | garuda-purana | GP:1.1 | puranic | Viṣṇu teaches Garuḍa.
+vishnu | appears_in | garuda-purana | GP:1.1 | puranic |
+agni | appears_in | agni-purana | AgP:1 | puranic | Agni narrates it to Vasiṣṭha.
+narada | appears_in | narada-purana | NarP:1.1 | puranic |
+surya | appears_in | bhavishya-purana | BhvP:1.1 | puranic+verify | Its first part is devoted to the worship of the Sun.
+lalita-sahasranama | part_of | brahmanda-purana | BndP:3.4 | puranic | The thousand names come from the Lalitopākhyāna of the Brahmāṇḍa.
+# — the twelve Jyotirliṅgas and great shrines
+varanasi | abode_of | shiva | SkP:Kashi.1 | puranic | Viśvanātha.
+somnath | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+mallikarjuna | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+mahakaleshwar | abode_of | shiva | SiP:Kotirudra.1 | puranic | Mahākāla.
+omkareshwar | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+kedarnath | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+bhimashankar | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+trimbakeshwar | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+vaidyanath | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+nageshwar | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+rameshwaram | abode_of | shiva | SiP:Kotirudra.1 Ram:Yuddha.22 | puranic | The liṅga Rāma is said to have set up.
+grishneshwar | abode_of | shiva | SiP:Kotirudra.1 | puranic |
+mallikarjuna | abode_of | parvati | SkP:1.3 | puranic+verify | Pārvatī as Bhramarāmbā.
+chidambaram | abode_of | nataraja | TM:4.1 | regional |
+amarnath | abode_of | shiva | SiP:1 | regional+verify |
+badrinath | abode_of | nara-narayana | BhP:10.87 SkP:1.2 | puranic+verify | Nara–Nārāyaṇa's penance at Badarikāśrama.
+puri | abode_of | jagannatha | SkP:Utkala.1 | puranic |
+tirupati | abode_of | venkateshwara | VarP:1 BhvP:1 | regional+verify |
+srirangam | abode_of | ranganatha | DP:1 | regional |
+pandharpur | abode_of | vithoba | SkP:1.1 | regional+verify |
+kamakhya | abode_of | sati | KalP:1 | puranic+verify | The Śakti Pīṭha where Satī's yoni fell.
+vaishno-devi | abode_of | devi | DBP:7 | regional+verify |
+jwalamukhi | abode_of | sati | DBP:7 | puranic+verify | A Śakti Pīṭha of Satī, worshipped as flame.
+kanchipuram | abode_of | kamakshi | BndP:3 | puranic+verify |
+madurai | abode_of | meenakshi | TVP:1 | regional |
+kanyakumari | abode_of | parvati | SkP:1.3 | regional+verify | The virgin goddess waiting for Śiva.
+haridwar | abode_of | ganga | MBh:Vana.82 | puranic+verify | Gaṅgādvāra — where the Gaṅgā leaves the hills.
+narmada | emanates_from | shiva | SkP:Reva.1 | puranic | The Narmadā springs from Śiva's body.
+kaveri | emanates_from | agastya | SthP:Kaveri | regional+verify | Kāverī flows from Agastya's water-pot, overturned by Gaṇeśa as a crow.
+# — the four ages
+satya-yuga | followed_by | treta-yuga | BhP:3.11.18 BhP:3.11.19 | puranic |
+treta-yuga | followed_by | dvapara-yuga | BhP:3.11.19 | puranic |
+dvapara-yuga | followed_by | kali-yuga | BhP:3.11.19 | puranic |
+rama | set_in | treta-yuga | BhP:9.10 Ram:Bala.1 | puranic+verify |
+krishna | set_in | dvapara-yuga | BhP:11.5.27 | puranic |
+kalki | set_in | kali-yuga | BhP:12.2.18 | puranic |
+# — second pass: kin for the last few without any picture nearby
+markandeya | appears_in | vishnudharmottara | VdU:1 | puranic | The Viṣṇudharmottara is framed as Mārkaṇḍeya's teaching to King Vajra.
+dattatreya | appears_in | avadhuta-gita | AvadG:1 | puranic | The Avadhūta Gītā is ascribed to Dattātreya.
+meru | part_of | bhu-loka | BhP:5.16 | puranic | Meru stands at the centre of Bhū-maṇḍala.
+padmanaga | part_of | nagas | MBh:Adi.35 | puranic+verify |
+mahapadma | part_of | nagas | MBh:Adi.35 | puranic+verify |
+shankhapala | part_of | nagas | MBh:Adi.35 | puranic+verify |
+kulika | part_of | nagas | MBh:Adi.35 | puranic+verify |
+vrishaparvan | appears_in | kacha-devayani | MBh:Adi.71 | puranic | Kaca's story unfolds at the court of the Dānava king Vṛṣaparvan, whose priest is Śukra.
+# — third pass: members join their hosts, so each family orbits together
+dhara | part_of | vasus | MBh:Adi.66 | puranic | Dhara, Dhruva, Soma, Ahaḥ, Anila, Anala, Pratyūṣa and Prabhāsa — the eight Vasus.
+dhruva-vasu | part_of | vasus | MBh:Adi.66 | puranic |
+anila | part_of | vasus | MBh:Adi.66 | puranic |
+anala | part_of | vasus | MBh:Adi.66 | puranic |
+pratyusha | part_of | vasus | MBh:Adi.66 | puranic |
+prabhasa | part_of | vasus | MBh:Adi.66 | puranic |
+apas | part_of | vasus | ViP:1.15.110 | puranic | The Viṣṇu Purāṇa's list names Āpa among the Vasus.
+urvashi | part_of | apsaras | MBh:Adi.65 | puranic+verify |
+menaka | part_of | apsaras | MBh:Adi.65 | puranic+verify |
+rambha | part_of | apsaras | MBh:Adi.65 | puranic+verify |
+tilottama | part_of | apsaras | MBh:Adi.203 | puranic+verify |
+chitraratha | part_of | gandharvas | MBh:Adi.158 | puranic+verify | Citraratha, king of the Gandharvas, meets the Pāṇḍavas on the Gaṅgā.
+tumburu | part_of | gandharvas | MBh:Adi.65 | puranic+verify |

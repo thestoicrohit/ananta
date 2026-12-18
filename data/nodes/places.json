@@ -5,30 +5,59 @@
       "id": "vaikuntha",
       "type": "place",
       "name": "Vaikuṇṭha",
-      "aliases": ["Vaikuntha", "Paramapada"],
-      "epithets": ["The abode of Viṣṇu", "The unobstructed realm"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Vaikuntha",
+        "Paramapada"
+      ],
+      "epithets": [
+        "The abode of Viṣṇu",
+        "The unobstructed realm"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
       "description": "The eternal, transcendent abode of Viṣṇu and Lakṣmī, beyond the material lokas — a realm of unobstructed bliss (vai-kuṇṭha, 'without anxiety'). Guarded by the gatekeepers Jaya and Vijaya. The setting of the opening Creation scene in this project.",
-      "sources": ["BhP:3.15", "BhP:2.9.9-17"],
-      "media": { "image": "assets/hero-creation.png", "thumb": null },
-      "tags": ["deity-world", "vaikuntha"]
+      "sources": [
+        "BhP:3.15",
+        "BhP:2.9.9-17"
+      ],
+      "media": {
+        "image": "assets/hero-creation.png",
+        "thumb": null
+      },
+      "tags": [
+        "deity-world",
+        "vaikuntha"
+      ]
     },
     {
       "id": "kailasa",
       "type": "place",
       "name": "Kailāsa",
-      "aliases": ["Kailasa", "Mount Kailāsa"],
-      "epithets": ["The abode of Śiva"],
-      "tradition": ["shaiva"],
+      "aliases": [
+        "Kailasa",
+        "Mount Kailāsa"
+      ],
+      "epithets": [
+        "The abode of Śiva"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
       "description": "The mountain abode of Śiva and Pārvatī, with their sons Gaṇeśa and Kārttikeya; the seat of the Śaiva world. Linked on earth to Mount Kailāsa and Lake Mānasarovar.",
-      "sources": ["SiP:Kailasa.1"],
-      "tags": ["deity-world", "kailasa"],
+      "sources": [
+        "SiP:Kailasa.1"
+      ],
+      "tags": [
+        "deity-world",
+        "kailasa"
+      ],
       "verify": true,
       "_verifyNote": "Kailāsa Saṁhitā locus to confirm."
     },
@@ -36,15 +65,28 @@
       "id": "satyaloka",
       "type": "place",
       "name": "Satyaloka",
-      "aliases": ["Brahmaloka"],
-      "epithets": ["The abode of Brahmā", "The highest of the seven upper worlds"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Brahmaloka"
+      ],
+      "epithets": [
+        "The abode of Brahmā",
+        "The highest of the seven upper worlds"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
       "description": "The highest of the seven upper lokas, abode of Brahmā the creator, the sages and the Prajāpatis. From here creation is set in motion within the universe.",
-      "sources": ["BhP:2.5.39", "BhP:3.11"],
-      "tags": ["deity-world", "loka"],
+      "sources": [
+        "BhP:2.5.39",
+        "BhP:3.11"
+      ],
+      "tags": [
+        "deity-world",
+        "loka"
+      ],
       "verify": true,
       "_verifyNote": "Confirm the loka-enumeration locus (BhP 2.5 / Canto 5)."
     },
@@ -52,15 +94,28 @@
       "id": "devi-realm",
       "type": "place",
       "name": "Maṇidvīpa",
-      "aliases": ["Devi's realm", "Manidvipa", "The Isle of Gems"],
-      "epithets": ["The supreme abode of the Goddess"],
-      "tradition": ["shakta"],
+      "aliases": [
+        "Devi's realm",
+        "Manidvipa",
+        "The Isle of Gems"
+      ],
+      "epithets": [
+        "The supreme abode of the Goddess"
+      ],
+      "tradition": [
+        "shakta"
+      ],
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
       "description": "The transcendent abode of the Great Goddess in Śākta cosmology, described in the Devī Bhāgavata as beyond all other worlds — the Śākta counterpart to Vaikuṇṭha and Kailāsa. Included as the Śākta perspective.",
-      "sources": ["DBP:12.10-12.12"],
-      "tags": ["deity-world", "shakta"],
+      "sources": [
+        "DBP:12.10-12.12"
+      ],
+      "tags": [
+        "deity-world",
+        "shakta"
+      ],
       "verify": true,
       "_verifyNote": "Maṇidvīpa is described in the Devī Bhāgavata Purāṇa (DBP), not yet in sources.json. Register DBP or re-cite before publish; locus is Book 12."
     },
@@ -68,14 +123,27 @@
       "id": "lanka",
       "type": "place",
       "name": "Laṅkā",
-      "aliases": ["Lanka"],
-      "epithets": ["The golden city", "Kingdom of Rāvaṇa"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Lanka"
+      ],
+      "epithets": [
+        "The golden city",
+        "Kingdom of Rāvaṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": "treta-yuga",
       "tier": null,
       "description": "The island fortress-kingdom of Rāvaṇa, where Sītā is held captive and where the climactic war of the Rāmāyaṇa is fought. Linked on earth to Rāmeśvaram and the setubandha.",
-      "sources": ["Ram:Sundara.1", "Ram:Yuddha.1"],
-      "tags": ["ramayana", "place"],
+      "sources": [
+        "Ram:Sundara.1",
+        "Ram:Yuddha.1"
+      ],
+      "tags": [
+        "ramayana",
+        "place"
+      ],
       "verify": true,
       "_verifyNote": "Confirm sargas."
     },
@@ -83,27 +151,51 @@
       "id": "kishkindha",
       "type": "place",
       "name": "Kiṣkindhā",
-      "aliases": ["Kishkindha"],
-      "epithets": ["The vānara kingdom"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Kishkindha"
+      ],
+      "epithets": [
+        "The vānara kingdom"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": "treta-yuga",
       "tier": null,
       "description": "The forest kingdom of the vānaras, ruled by Vāli and then Sugrīva. The place where Rāma slays Vāli from concealment — the origin of the Vāli→Jara karmic thread.",
-      "sources": ["Ram:Kish.1"],
-      "tags": ["ramayana", "place", "vali-jara"]
+      "sources": [
+        "Ram:Kish.1"
+      ],
+      "tags": [
+        "ramayana",
+        "place",
+        "vali-jara"
+      ]
     },
     {
       "id": "ayodhya",
       "type": "place",
       "name": "Ayodhyā",
-      "aliases": ["Ayodhya"],
-      "epithets": ["City of Rāma", "The unconquerable city"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Ayodhya"
+      ],
+      "epithets": [
+        "City of Rāma",
+        "The unconquerable city"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": "treta-yuga",
       "tier": null,
       "description": "The capital of the Ikṣvāku/Raghu dynasty on the Sarayū, birthplace and kingdom of Rāma. One of the seven sacred cities (sapta-purī).",
-      "sources": ["Ram:Bala.5"],
-      "tags": ["ramayana", "place"],
+      "sources": [
+        "Ram:Bala.5"
+      ],
+      "tags": [
+        "ramayana",
+        "place"
+      ],
       "verify": true,
       "_verifyNote": "Confirm Bāla Kāṇḍa sarga for the description of Ayodhyā."
     },
@@ -111,29 +203,63 @@
       "id": "dvaraka",
       "type": "place",
       "name": "Dvārakā",
-      "aliases": ["Dwarka", "Dvaravati"],
-      "epithets": ["Kṛṣṇa's island city", "The gateway"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Dwarka",
+        "Dvaravati"
+      ],
+      "epithets": [
+        "Kṛṣṇa's island city",
+        "The gateway",
+        "Kṛṣṇa's golden city in the sea",
+        "The city of gates"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "yuga": "dvapara-yuga",
       "tier": null,
       "description": "The island city built by Kṛṣṇa off the western coast, capital of the Yādavas. Tradition holds it was submerged by the sea after Kṛṣṇa's departure and the Yādava destruction (the Mausala episode).",
-      "sources": ["BhP:10.50", "MBh:Mausala.5-7"],
-      "tags": ["krishna", "place"],
+      "sources": [
+        "BhP:10.50",
+        "MBh:Mausala.5-7",
+        "BhP:11.31"
+      ],
+      "tags": [
+        "krishna",
+        "place"
+      ],
       "verify": true,
-      "_verifyNote": "Confirm BhP 10.50 (building of Dvārakā) and Mausala Parva chapters for the submergence."
+      "_verifyNote": "Confirm BhP 10.50 (building of Dvārakā) and Mausala Parva chapters for the submergence.",
+      "formerIds": [
+        "dwarka"
+      ]
     },
     {
       "id": "kurukshetra",
       "type": "place",
       "name": "Kurukṣetra",
-      "aliases": ["Kurukshetra"],
-      "epithets": ["The field of dharma", "Where the Gītā was spoken"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Kurukshetra"
+      ],
+      "epithets": [
+        "The field of dharma",
+        "Where the Gītā was spoken"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": "dvapara-yuga",
       "tier": null,
       "description": "The sacred plain where the eighteen-day Mahābhārata war is fought and where Kṛṣṇa speaks the Bhagavad Gītā to Arjuna. Called dharmakṣetra, the field of dharma.",
-      "sources": ["BG:1.1", "MBh:Bhishma.1"],
-      "tags": ["mahabharata", "gita", "place"]
+      "sources": [
+        "BG:1.1",
+        "MBh:Bhishma.1"
+      ],
+      "tags": [
+        "mahabharata",
+        "gita",
+        "place"
+      ]
     }
   ]
 }

@@ -87,6 +87,19 @@ export class Story {
   }
 
   _buildPlayer() {
+    // Esc ends the story, ← → step through it, space pauses — while the player is open and nothing is being typed
+    if (!this._keys) {
+      this._keys = (e) => {
+        const p = document.getElementById("story-player");
+        if (!p?.classList.contains("open") || e.target?.closest?.("input, textarea, [contenteditable]")) return;
+        if (document.querySelector(".yr.open, .pal.open, .wn, .coach")) return;
+        if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); this.cancel(); }
+        else if (e.key === "ArrowRight") { e.preventDefault(); e.stopImmediatePropagation(); this._step(1); }
+        else if (e.key === "ArrowLeft") { e.preventDefault(); e.stopImmediatePropagation(); this._step(-1); }
+        else if (e.key === " ") { e.preventDefault(); e.stopImmediatePropagation(); this._togglePlay(); }
+      };
+      window.addEventListener("keydown", this._keys, true);
+    }
     let p = document.getElementById("story-player");
     if (!p) { p = document.createElement("div"); p.id = "story-player"; p.className = "story-player"; document.body.appendChild(p); }
     p.innerHTML = `

@@ -1,15 +1,269 @@
 {
   "_comment": "Wave 16 — The Host of Kiṣkindhā. The vānara and bear allies of Rāma: the royal kin of Kiṣkindhā, Hanuman's mother, the bridge-builder, the physician, the twin chiefs born of the Aśvins, and the generals of the war-host. type=character; domain epic. Note: jambavan, angada, nila, kesari, tara-kishkindha already exist and are threaded, not recreated. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "rksharaja", "type": "character", "name": "Ṛkṣarāja", "aliases": ["Rksharaja", "Riksharaja"], "epithets": ["The first of the vānaras", "Father of Vālī and Sugrīva"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The primal vānara king of Kiṣkindhā, born (some say) from the tear of Brahmā; by the grace of Indra and Sūrya he fathers the brothers Vālī and Sugrīva, from whom the whole monkey-kingdom descends.", "sources": ["Ram:Uttara.36", "Ram:Kish.46"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "anjana", "type": "character", "name": "Añjanā", "aliases": ["Anjana", "Añjanā Devī"], "epithets": ["Mother of Hanuman", "The apsarā under a curse"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The vānara queen, wife of Kesari, an apsarā born on earth under a curse; through the grace of the wind-god Vāyu she bears Hanuman, mightiest of the monkeys, and is freed from her curse by his birth.", "sources": ["Ram:Kish.66", "SkP:Maheshvara"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "nala-vanara", "type": "character", "name": "Nala (the bridge-builder)", "aliases": ["Nala Setukara"], "epithets": ["Architect of the bridge to Laṅkā", "Son of Viśvakarman"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The vānara engineer, son of the divine craftsman Viśvakarman, who raises the great causeway of floating stones across the ocean to Laṅkā — the Rāma Setu — over which the whole host crosses to war.", "sources": ["Ram:Yuddha.22"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "sushena", "type": "character", "name": "Suṣeṇa", "aliases": ["Sushena"], "epithets": ["The vānara physician", "Knower of the healing herbs"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The aged vānara healer, father-in-law of Sugrīva, who on the battlefield of Laṅkā names the four life-giving herbs of the mountain Mahodaya and so sends Hanuman to fetch the Saṁjīvanī that revives Lakṣmaṇa and the fallen host.", "sources": ["Ram:Yuddha.74", "Ram:Yuddha.101"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "ruma", "type": "character", "name": "Rumā", "aliases": ["Ruma"], "epithets": ["Queen of Sugrīva"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The beloved wife of Sugrīva, seized by Vālī when he drove his brother into exile; her recovery is part of the justice Rāma restores when he slays Vālī and sets Sugrīva on the throne.", "sources": ["Ram:Kish.4"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "svayamprabha", "type": "character", "name": "Svayamprabhā", "aliases": ["Svayamprabha"], "epithets": ["The ascetic of the enchanted cave", "Guide of the lost search-party"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The solitary tapasvinī who shelters Hanuman and Aṅgada's starving search-party in her magical golden cave and, by her power, sets them back upon the shore of the sea in time to learn where Sītā is held.", "sources": ["Ram:Kish.50", "Ram:Kish.52"], "tags": ["ramayana"], "verify": true },
-    { "id": "dvivida", "type": "character", "name": "Dvivida", "aliases": ["Dwivida"], "epithets": ["The vānara who outlived the age", "Friend turned foe of Balarāma"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A mighty vānara chief, son of the Aśvins, who fought in Rāma's war; surviving into the Dvāpara age in grief for the slain Naraka, he ravages the land until Balarāma crushes him with a blow of his fist — a thread binding the two great epics.", "sources": ["Ram:Yuddha", "BhP:10.67"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "mainda", "type": "character", "name": "Mainda", "aliases": ["Mainda"], "epithets": ["Son of the Aśvins", "Twin chief of the host"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A great vānara warrior, son of the Aśvins and companion of Dvivida, counted among the mightiest in the siege of Laṅkā.", "sources": ["Ram:Yuddha.30", "BhP:8.21"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "gavaksha", "type": "character", "name": "Gavākṣa", "aliases": ["Gavaksha"], "epithets": ["A general of the vānara host"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "One of the vānara commanders who leads a division of the monkey army in the war against Rāvaṇa.", "sources": ["Ram:Yuddha.30"], "tags": ["ramayana", "vanara"], "verify": true },
-    { "id": "shatabali", "type": "character", "name": "Śatabali", "aliases": ["Shatabali"], "epithets": ["Leader of the northern search", "A general of the vānara host"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A vānara general entrusted by Sugrīva to lead the search for Sītā into the north with a host of ten million monkeys, and a captain in the siege of Laṅkā.", "sources": ["Ram:Kish.43"], "tags": ["ramayana", "vanara"], "verify": true }
+    {
+      "id": "rksharaja",
+      "type": "character",
+      "name": "Ṛkṣarāja",
+      "aliases": [
+        "Rksharaja",
+        "Riksharaja"
+      ],
+      "epithets": [
+        "The first of the vānaras",
+        "Father of Vālī and Sugrīva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The primal vānara king of Kiṣkindhā, born (some say) from the tear of Brahmā; by the grace of Indra and Sūrya he fathers the brothers Vālī and Sugrīva, from whom the whole monkey-kingdom descends.",
+      "sources": [
+        "Ram:Uttara.36",
+        "Ram:Kish.46"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "anjana",
+      "type": "character",
+      "name": "Añjanā",
+      "aliases": [
+        "Anjana",
+        "Añjanā Devī"
+      ],
+      "epithets": [
+        "Mother of Hanuman",
+        "The apsarā under a curse"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The vānara queen, wife of Kesari, an apsarā born on earth under a curse; through the grace of the wind-god Vāyu she bears Hanuman, mightiest of the monkeys, and is freed from her curse by his birth.",
+      "sources": [
+        "Ram:Kish.66",
+        "SkP:Maheshvara"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nala-vanara",
+      "type": "character",
+      "name": "Nala (the bridge-builder)",
+      "aliases": [
+        "Nala Setukara"
+      ],
+      "epithets": [
+        "Architect of the bridge to Laṅkā",
+        "Son of Viśvakarman"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The vānara engineer, son of the divine craftsman Viśvakarman, who raises the great causeway of floating stones across the ocean to Laṅkā — the Rāma Setu — over which the whole host crosses to war.",
+      "sources": [
+        "Ram:Yuddha.22"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sushena",
+      "type": "character",
+      "name": "Suṣeṇa",
+      "aliases": [
+        "Sushena"
+      ],
+      "epithets": [
+        "The vānara physician",
+        "Knower of the healing herbs"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The aged vānara healer, father-in-law of Sugrīva, who on the battlefield of Laṅkā names the four life-giving herbs of the mountain Mahodaya and so sends Hanuman to fetch the Saṁjīvanī that revives Lakṣmaṇa and the fallen host.",
+      "sources": [
+        "Ram:Yuddha.74",
+        "Ram:Yuddha.101"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ruma",
+      "type": "character",
+      "name": "Rumā",
+      "aliases": [
+        "Ruma"
+      ],
+      "epithets": [
+        "Queen of Sugrīva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The beloved wife of Sugrīva, seized by Vālī when he drove his brother into exile; her recovery is part of the justice Rāma restores when he slays Vālī and sets Sugrīva on the throne.",
+      "sources": [
+        "Ram:Kish.4"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "svayamprabha",
+      "type": "character",
+      "name": "Svayamprabhā",
+      "aliases": [
+        "Svayamprabha"
+      ],
+      "epithets": [
+        "The ascetic of the enchanted cave",
+        "Guide of the lost search-party"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The solitary tapasvinī who shelters Hanuman and Aṅgada's starving search-party in her magical golden cave and, by her power, sets them back upon the shore of the sea in time to learn where Sītā is held.",
+      "sources": [
+        "Ram:Kish.50",
+        "Ram:Kish.52"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dvivida",
+      "type": "character",
+      "name": "Dvivida",
+      "aliases": [
+        "Dwivida"
+      ],
+      "epithets": [
+        "The vānara who outlived the age",
+        "Friend turned foe of Balarāma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A mighty vānara chief, son of the Aśvins, who fought in Rāma's war; surviving into the Dvāpara age in grief for the slain Naraka, he ravages the land until Balarāma crushes him with a blow of his fist — a thread binding the two great epics.",
+      "sources": [
+        "Ram:Yuddha",
+        "BhP:10.67"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mainda",
+      "type": "character",
+      "name": "Mainda",
+      "aliases": [
+        "Mainda"
+      ],
+      "epithets": [
+        "Son of the Aśvins",
+        "Twin chief of the host"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A great vānara warrior, son of the Aśvins and companion of Dvivida, counted among the mightiest in the siege of Laṅkā.",
+      "sources": [
+        "Ram:Yuddha.30",
+        "BhP:8.21"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "gavaksha",
+      "type": "character",
+      "name": "Gavākṣa",
+      "aliases": [
+        "Gavaksha"
+      ],
+      "epithets": [
+        "A general of the vānara host"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "One of the vānara commanders who leads a division of the monkey army in the war against Rāvaṇa.",
+      "sources": [
+        "Ram:Yuddha.30"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shatabali",
+      "type": "character",
+      "name": "Śatabali",
+      "aliases": [
+        "Shatabali"
+      ],
+      "epithets": [
+        "Leader of the northern search",
+        "A general of the vānara host"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A vānara general entrusted by Sugrīva to lead the search for Sītā into the north with a host of ten million monkeys, and a captain in the siege of Laṅkā.",
+      "sources": [
+        "Ram:Kish.43"
+      ],
+      "tags": [
+        "ramayana",
+        "vanara"
+      ],
+      "verify": true
+    }
   ]
 }

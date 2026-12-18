@@ -41,7 +41,87 @@ export function skyAt(date = new Date()) {
     k === 13 && t >= 15 ? "Māsa Śivarātri — Śiva's night" :
     k === 12 ? "Pradoṣa — Śiva at twilight" : null;
   return { tithiIndex: t + 1, tithi, paksha, nakshatra: NAKSHATRA_IDS[nx], nakshatraIndex: nx, into,
-    illumination: (1 - Math.cos(elong * RAD)) / 2, waxing: t < 15, observance, elong, sun, moon };
+    illumination: (1 - Math.cos(elong * RAD)) / 2, waxing: t < 15, observance, elong, sun, moon,
+    sunSid: norm(sun - ayanamsha) };
+}
+
+// ---------------------------------------------------------------------------------------------
+// The lunar month (amānta: new moon to new moon). A month is named for the sidereal sign the Sun
+// holds at the new moon that opens it (Sun in Mīna → Caitra, Meṣa → Vaiśākha …). When two new
+// moons fall with the Sun in the same sign, the first month is adhika — an extra, intercalary month.
+export const MONTHS = ["Caitra", "Vaiśākha", "Jyeṣṭha", "Āṣāḍha", "Śrāvaṇa", "Bhādrapada", "Āśvina", "Kārttika",
+  "Mārgaśīrṣa", "Pauṣa", "Māgha", "Phālguna"];
+const DAY = 864e5;
+const elongMs = (ms) => skyAt(new Date(ms)).elong;
+// the new moon at or before `ms`
+export function newMoonBefore(ms) {
+  let b = ms, eb = elongMs(b);
+  for (let i = 0; i < 33; i++) {
+    const a = b - DAY, ea = elongMs(a);
+    if (ea > eb + 180 || (ea > 300 && eb < 60)) { // the elongation wrapped through 0 between a and b
+      let lo = a, hi = b;
+      for (let k = 0; k < 36; k++) { const m = (lo + hi) / 2; if (elongMs(m) > 180) lo = m; else hi = m; }
+      return hi;
+    }
+    b = a; eb = ea;
+  }
+  return ms - 29.53 * DAY; // unreachable in practice
+}
+const signAt = (ms) => Math.floor(skyAt(new Date(ms)).sunSid / 30); // 0 = Meṣa … 11 = Mīna
+const _monthCache = new Map();
+// the lunar month in force at `date`: { index 0–11, name, adhika, start, end }
+export function lunarMonth(date = new Date()) {
+  const start = newMoonBefore(date.getTime());
+  const key = Math.round(start / 36e5);
+  if (_monthCache.has(key)) return _monthCache.get(key);
+  const next = newMoonBefore(start + 32 * DAY);
+  const r0 = signAt(start), r1 = signAt(next);
+  const index = (r0 + 1) % 12;
+  const m = { index, name: MONTHS[index], adhika: r0 === r1, start, end: next };
+  _monthCache.set(key, m);
+  return m;
+}
+
+// The festivals of the coming year. Each is kept on the day whose chosen moment sees its tithi:
+// sunrise by default; `at: "midday"` (Gaṇeśa, Rāma — born at noon), `"afternoon"` (aparāhṇa: Vijayādaśamī), `"dusk"` (pradoṣa: Lakṣmī Pūjā,
+// Holikā, Narasiṁha), `"midnight"` (Śivarātri, Janmāṣṭamī — the night after that day). A tithi that
+// slips between two such moments (kṣaya) is kept on the day it passes; one that spans two (vṛddhi)
+// on the first. Local time, so near a boundary the true day may differ by one.
+const AT = { sunrise: 6, midday: 12, afternoon: 14.5, dusk: 18.5, midnight: 24 };
+export function sacredYear(festivals, from = new Date(), days = 380) {
+  const out = [];
+  const d0 = new Date(from); d0.setHours(0, 0, 0, 0);
+  const memo = new Map();
+  const at = (dayIdx, hour) => {
+    const k = dayIdx * 100 + hour; if (memo.has(k)) return memo.get(k);
+    const t = new Date(d0.getTime() + dayIdx * DAY + hour * 36e5);
+    const s = skyAt(t), m = lunarMonth(t);
+    const v = { tithi: s.tithiIndex, sign: Math.floor(s.sunSid / 30), month: m.index, adhika: m.adhika, mon: m };
+    memo.set(k, v); return v;
+  };
+  const last = new Map();
+  for (let i = 0; i < days; i++) {
+    const date = new Date(d0.getTime() + i * DAY + 12 * 36e5);
+    for (const f of festivals) {
+      if (f.solar != null) {
+        const a = at(i, 6).sign, b = at(i + 1, 6).sign;
+        if (a !== b && b === f.solar) out.push({ fest: f, date, month: null });
+        continue;
+      }
+      const hr = AT[f.at || "sunrise"];
+      const x = at(i, hr), y = at(i + 1, hr);
+      if (x.adhika) continue; // festivals are not kept in an intercalary month
+      const owned = [x.tithi];
+      if ((((y.tithi - x.tithi) + 30) % 30) === 2) owned.push((x.tithi % 30) + 1);
+      if (!owned.includes(f.tithi)) continue;
+      const month = f.tithi === x.tithi ? x.month : y.month;
+      if (month !== f.month) continue;
+      if (last.has(f.id) && i - last.get(f.id) < 5) continue; // vṛddhi: keep the first day
+      last.set(f.id, i);
+      out.push({ fest: f, date, month: f.tithi === x.tithi ? x.mon : y.mon });
+    }
+  }
+  return out.sort((p, q) => p.date - q.date);
 }
 
 // a little moon glyph drawn for the phase

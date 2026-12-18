@@ -1,14 +1,248 @@
 {
   "_comment": "Wave 9 — the Navadurga, the nine forms of the Goddess worshipped over the nine nights of Navarātri, named in the Devī Kavaca. Domain 'devi'. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "shailaputri", "type": "deity", "name": "Śailaputrī", "aliases": ["Shailaputri"], "epithets": ["Daughter of the mountain", "First of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The first form, worshipped on the first night — the Goddess reborn as the daughter of Himavān after Satī gave up her body at Dakṣa's sacrifice; she rides the bull Nandi, trident and lotus in hand, the mountain's own daughter come again to Śiva.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "brahmacharini", "type": "deity", "name": "Brahmacāriṇī", "aliases": ["Brahmacharini"], "epithets": ["The ascetic Goddess", "Second of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The second form — the Goddess as the unwedded ascetic, who undertook ages of fierce penance, living on leaves and then on nothing, to win Śiva as her lord; she bears the rosary and the water-pot, the very image of devotion and self-command.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "chandraghanta", "type": "deity", "name": "Candraghaṇṭā", "aliases": ["Chandraghanta"], "epithets": ["She who bears the crescent bell", "Third of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The third form — ten-armed and riding a tiger, a half-moon shaped like a bell upon her brow whose ringing scatters demons; golden and serene, yet armed for war, she is courage worn as grace.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "kushmanda", "type": "deity", "name": "Kūṣmāṇḍā", "aliases": ["Kushmanda"], "epithets": ["The cosmic womb", "She who made the universe with a smile"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The fourth form — she who, when there was only darkness, brought the whole universe into being with the laughter of her smile, and dwells in the heart of the sun whose light she alone can bear; the little cosmic egg (aṇḍa) is hers.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "skandamata", "type": "deity", "name": "Skandamātā", "aliases": ["Skandamata"], "epithets": ["Mother of Skanda", "Fifth of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The fifth form — the Goddess as the mother of the war-god Skanda (Kārttikeya), the infant commander held in her lap as she rides the lion; the tenderness of motherhood armed with the fierceness that guards it.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "katyayani", "type": "deity", "name": "Kātyāyanī", "aliases": ["Katyayani"], "epithets": ["Born of the sage's fire", "Slayer of Mahiṣa"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The sixth form — born of the gathered wrath of the gods in the hermitage of the sage Kātyāyana, the warrior-goddess who rode out upon her lion and struck down the buffalo-demon Mahiṣāsura; the gopīs of Vraja worshipped her to win Kṛṣṇa.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "kalaratri", "type": "deity", "name": "Kālarātri", "aliases": ["Kalaratri"], "epithets": ["The dark night of time", "Seventh of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The seventh and most fearsome form — black as the night of dissolution, wild-haired, flame-breathed, riding a donkey, the destroyer of the demons' generals Caṇḍa and Muṇḍa; terrible to the wicked, she is called Śubhaṅkarī, the doer of good, to those who love her.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "mahagauri", "type": "deity", "name": "Mahāgaurī", "aliases": ["Mahagauri"], "epithets": ["The radiant white", "Eighth of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The eighth form — the Goddess made dazzling white as the conch and the moon after her long penance, every stain of toil washed away; four-armed upon her bull, she is purity, peace and the fulfilment of the ascetic's vow.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true },
-    { "id": "siddhidatri", "type": "deity", "name": "Siddhidātrī", "aliases": ["Siddhidatri"], "epithets": ["Giver of perfections", "Ninth of the Navadurga"], "tradition": ["shakta", "pan-hindu"], "domain": "devi", "revealLevel": 3, "description": "The ninth form, worshipped on the last night — the bestower of the eight siddhis and all attainment, seated on a lotus; it is said that from worshipping her Śiva gained half her being and became Ardhanārīśvara, the Lord who is half the Goddess.", "sources": ["DM:Kavaca", "DBP:7.28"], "tags": ["navadurga"], "verify": true }
+    {
+      "id": "shailaputri",
+      "type": "deity",
+      "name": "Śailaputrī",
+      "aliases": [
+        "Shailaputri"
+      ],
+      "epithets": [
+        "Daughter of the mountain",
+        "First of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The first form, worshipped on the first night — the Goddess reborn as the daughter of Himavān after Satī gave up her body at Dakṣa's sacrifice; she rides the bull Nandi, trident and lotus in hand, the mountain's own daughter come again to Śiva.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "brahmacharini",
+      "type": "deity",
+      "name": "Brahmacāriṇī",
+      "aliases": [
+        "Brahmacharini"
+      ],
+      "epithets": [
+        "The ascetic Goddess",
+        "Second of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The second form — the Goddess as the unwedded ascetic, who undertook ages of fierce penance, living on leaves and then on nothing, to win Śiva as her lord; she bears the rosary and the water-pot, the very image of devotion and self-command.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chandraghanta",
+      "type": "deity",
+      "name": "Candraghaṇṭā",
+      "aliases": [
+        "Chandraghanta"
+      ],
+      "epithets": [
+        "She who bears the crescent bell",
+        "Third of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The third form — ten-armed and riding a tiger, a half-moon shaped like a bell upon her brow whose ringing scatters demons; golden and serene, yet armed for war, she is courage worn as grace.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kushmanda",
+      "type": "deity",
+      "name": "Kūṣmāṇḍā",
+      "aliases": [
+        "Kushmanda"
+      ],
+      "epithets": [
+        "The cosmic womb",
+        "She who made the universe with a smile"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The fourth form — she who, when there was only darkness, brought the whole universe into being with the laughter of her smile, and dwells in the heart of the sun whose light she alone can bear; the little cosmic egg (aṇḍa) is hers.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "skandamata",
+      "type": "deity",
+      "name": "Skandamātā",
+      "aliases": [
+        "Skandamata"
+      ],
+      "epithets": [
+        "Mother of Skanda",
+        "Fifth of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The fifth form — the Goddess as the mother of the war-god Skanda (Kārttikeya), the infant commander held in her lap as she rides the lion; the tenderness of motherhood armed with the fierceness that guards it.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "katyayani",
+      "type": "deity",
+      "name": "Kātyāyanī",
+      "aliases": [
+        "Katyayani"
+      ],
+      "epithets": [
+        "Born of the sage's fire",
+        "Slayer of Mahiṣa"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The sixth form — born of the gathered wrath of the gods in the hermitage of the sage Kātyāyana, the warrior-goddess who rode out upon her lion and struck down the buffalo-demon Mahiṣāsura; the gopīs of Vraja worshipped her to win Kṛṣṇa.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kalaratri",
+      "type": "deity",
+      "name": "Kālarātri",
+      "aliases": [
+        "Kalaratri"
+      ],
+      "epithets": [
+        "The dark night of time",
+        "Seventh of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The seventh and most fearsome form — black as the night of dissolution, wild-haired, flame-breathed, riding a donkey, the destroyer of the demons' generals Caṇḍa and Muṇḍa; terrible to the wicked, she is called Śubhaṅkarī, the doer of good, to those who love her.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mahagauri",
+      "type": "deity",
+      "name": "Mahāgaurī",
+      "aliases": [
+        "Mahagauri"
+      ],
+      "epithets": [
+        "The radiant white",
+        "Eighth of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The eighth form — the Goddess made dazzling white as the conch and the moon after her long penance, every stain of toil washed away; four-armed upon her bull, she is purity, peace and the fulfilment of the ascetic's vow.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    },
+    {
+      "id": "siddhidatri",
+      "type": "deity",
+      "name": "Siddhidātrī",
+      "aliases": [
+        "Siddhidatri"
+      ],
+      "epithets": [
+        "Giver of perfections",
+        "Ninth of the Navadurga"
+      ],
+      "tradition": [
+        "shakta",
+        "pan-hindu"
+      ],
+      "domain": "devi",
+      "revealLevel": 3,
+      "description": "The ninth form, worshipped on the last night — the bestower of the eight siddhis and all attainment, seated on a lotus; it is said that from worshipping her Śiva gained half her being and became Ardhanārīśvara, the Lord who is half the Goddess.",
+      "sources": [
+        "DM:Kavaca",
+        "DBP:7.28"
+      ],
+      "tags": [
+        "navadurga"
+      ],
+      "verify": true
+    }
   ]
 }

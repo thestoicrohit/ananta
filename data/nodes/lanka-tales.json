@@ -1,6 +1,40 @@
 {
   "_comment": "Wave 17 — the deed that raised the dynasty. type=story; telling.tradition is an ARRAY.",
   "nodes": [
-    { "id": "ravana-boon", "type": "story", "name": "The Boon of Rāvaṇa", "aliases": ["Ravana's Tapas", "The ten-thousand-year penance"], "epithets": ["Invincible to all but a man", "The pride that doomed Laṅkā"], "tradition": ["pan-hindu"], "domain": "epic", "description": "How Rāvaṇa won from Brahmā the boon of near-invincibility by a terrible penance — and how the single omission in his pride left the door through which Rāma could come.", "sources": ["Ram:Uttara.10"], "tags": ["ramayana"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "For ten thousand years Rāvaṇa stood in fierce austerity, and at each thousand years he cut off one of his heads and offered it into the fire. As he reached to sever the tenth, Brahmā appeared and granted his wish: that he could not be slain by gods, dānavas, yakṣas, rākṣasas, nāgas or any celestial being — and his lost heads were restored. In his contempt Rāvaṇa did not trouble to name men or beasts among those he feared, holding them beneath him. By that one proud omission the gods are undone and saved at once: Viṣṇu takes birth as Rāma, a man, and the vānaras as his allies, so that the boon itself leaves open the only road by which Laṅkā could fall.", "sources": ["Ram:Uttara.10"] } ] }
+    {
+      "id": "ravana-boon",
+      "type": "story",
+      "name": "The Boon of Rāvaṇa",
+      "aliases": [
+        "Ravana's Tapas",
+        "The ten-thousand-year penance"
+      ],
+      "epithets": [
+        "Invincible to all but a man",
+        "The pride that doomed Laṅkā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "How Rāvaṇa won from Brahmā the boon of near-invincibility by a terrible penance — and how the single omission in his pride left the door through which Rāma could come.",
+      "sources": [
+        "Ram:Uttara.10"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "For ten thousand years Rāvaṇa stood in fierce austerity, and at each thousand years he cut off one of his heads and offered it into the fire. As he reached to sever the tenth, Brahmā appeared and granted his wish: that he could not be slain by gods, dānavas, yakṣas, rākṣasas, nāgas or any celestial being — and his lost heads were restored. In his contempt Rāvaṇa did not trouble to name men or beasts among those he feared, holding them beneath him. By that one proud omission the gods are undone and saved at once: Viṣṇu takes birth as Rāma, a man, and the vānaras as his allies, so that the boon itself leaves open the only road by which Laṅkā could fall.",
+          "sources": [
+            "Ram:Uttara.10"
+          ]
+        }
+      ]
+    }
   ]
 }

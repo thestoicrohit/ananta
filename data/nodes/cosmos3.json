@@ -1,20 +1,330 @@
 {
   "_comment": "Wave 3 — the twelve Ādityas named one by one, and the cosmic geography. The group node 'adityas' already exists; these are its members. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "mitra", "type": "deity", "name": "Mitra", "aliases": ["Mitra"], "epithets": ["The Āditya of friendship and contracts", "Lord of the day"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who presides over friendship, pacts and the light of day, ever paired with Varuṇa — the bond that holds beings and gods to their word.", "sources": ["RV:3.59", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "aryaman", "type": "deity", "name": "Aryaman", "aliases": ["Aryaman"], "epithets": ["The Āditya of custom and marriage", "Lord of the ancestors' path"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who guards hospitality, nobility and the marriage-bond, and whose road is the Milky Way along which the ancestors travel.", "sources": ["RV:1.136", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "bhaga", "type": "deity", "name": "Bhaga", "aliases": ["Bhaga"], "epithets": ["The Āditya of fortune and share", "Dispenser of wealth"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who apportions fortune and the rightful share, giver of prosperity and the luck that falls to each at birth.", "sources": ["RV:7.41", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "pushan", "type": "deity", "name": "Pūṣan", "aliases": ["Pushan"], "epithets": ["The Āditya of paths and herds", "Guide of travellers and the dead"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who protects roads, cattle and travellers, and leads the departed safely along the path to the fathers; the nourisher, toothless, fed on gruel.", "sources": ["RV:6.54", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "tvashtri", "type": "deity", "name": "Tvaṣṭṛ", "aliases": ["Tvashta", "Tvashtri"], "epithets": ["The Āditya artificer", "Shaper of forms and the thunderbolt"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who fashions all forms in the womb and forges the gods' weapons, father of Viśvarūpa and of Vṛtra; the divine craftsman of the Veda.", "sources": ["RV:1.188", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "savitr", "type": "deity", "name": "Savitṛ", "aliases": ["Savitri (god)"], "epithets": ["The Āditya of impulsion", "The quickener of the Gāyatrī"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya of the sun's rousing power, who sets all beings in motion at dawn and dusk; the very god invoked in the Gāyatrī mantra.", "sources": ["RV:3.62.10", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "parjanya", "type": "deity", "name": "Parjanya", "aliases": ["Parjanya"], "epithets": ["The Āditya of rain", "The thundering cloud"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya of the rain-cloud who fills the rivers and quickens the seed in the earth, the thunder that renews the living world.", "sources": ["RV:5.83", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "vivasvan", "type": "deity", "name": "Vivasvān", "aliases": ["Vivasvat"], "epithets": ["The radiant Āditya", "Father of Manu and Yama"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The shining Āditya, the solar ancestor to whom Kṛṣṇa first taught the yoga of the Gītā; father of Vaivasvata Manu, of Yama, and of the Aśvins.", "sources": ["RV:10.17", "BG:4.1"], "tags": ["aditya", "vedic", "solar"], "verify": true },
-    { "id": "dhatri", "type": "deity", "name": "Dhātṛ", "aliases": ["Dhata"], "epithets": ["The Āditya of ordinance", "Establisher of the worlds"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who sustains and orders creation, arranger of sun and moon and the seasons, the sustaining decree behind the cosmos.", "sources": ["RV:10.190", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-    { "id": "amsha", "type": "deity", "name": "Aṁśa", "aliases": ["Amsha"], "epithets": ["The Āditya of the allotted portion"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who grants each being its portion of the sacrifice and of fortune, companion of Bhaga in the sharing-out of the world's goods.", "sources": ["RV:2.27", "ViP:1.15"], "tags": ["aditya", "vedic"], "verify": true },
-
-    { "id": "meru", "type": "place", "name": "Mount Meru", "aliases": ["Sumeru", "Mahāmeru"], "epithets": ["The axis of the worlds", "Golden mountain at the centre"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The golden world-mountain at the centre of Jambudvīpa, around which sun, moon and stars revolve; its summit bears the city of Brahmā and the seats of the gods, its roots the netherworlds.", "sources": ["BhP:5.16", "ViP:2.2"], "tags": ["cosmography"], "verify": true },
-    { "id": "jambudvipa", "type": "place", "name": "Jambudvīpa", "aliases": ["Jambudvipa"], "epithets": ["The central continent", "Isle of the rose-apple"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The central island-continent of the earth, named for the giant jambū (rose-apple) tree on Meru, ringed by six further continents and seven seas; the land where dharma is enacted.", "sources": ["BhP:5.16", "ViP:2.2"], "tags": ["cosmography"], "verify": true },
-    { "id": "kshira-sagara", "type": "place", "name": "Kṣīra-sāgara", "aliases": ["Ocean of Milk", "Kshira Sagara"], "epithets": ["The milk-ocean of Viṣṇu's rest", "Churned by gods and asuras"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The cosmic ocean of milk upon which Viṣṇu reclines on Ananta-Śeṣa; from its churning rose the nectar of immortality, Lakṣmī, and the treasures of the worlds.", "sources": ["BhP:8.6", "ViP:1.9"], "tags": ["cosmography"], "verify": true },
-    { "id": "goloka", "type": "loka", "name": "Goloka", "aliases": ["Goloka Vṛndāvana"], "epithets": ["The supreme abode of Kṛṣṇa", "The world of cows and love"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 3, "description": "The highest heaven in the Vaiṣṇava cosmos, beyond even Vaikuṇṭha, the eternal pastoral realm of Kṛṣṇa with the cows, the gopas and Rādhā — the world of pure sweet love.", "sources": ["BrS:5.29", "BhP:10.28"], "tags": ["loka"], "verify": true }
+    {
+      "id": "mitra",
+      "type": "deity",
+      "name": "Mitra",
+      "aliases": [
+        "Mitra"
+      ],
+      "epithets": [
+        "The Āditya of friendship and contracts",
+        "Lord of the day"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who presides over friendship, pacts and the light of day, ever paired with Varuṇa — the bond that holds beings and gods to their word.",
+      "sources": [
+        "RV:3.59",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aryaman",
+      "type": "deity",
+      "name": "Aryaman",
+      "aliases": [
+        "Aryaman"
+      ],
+      "epithets": [
+        "The Āditya of custom and marriage",
+        "Lord of the ancestors' path"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who guards hospitality, nobility and the marriage-bond, and whose road is the Milky Way along which the ancestors travel.",
+      "sources": [
+        "RV:1.136",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhaga",
+      "type": "deity",
+      "name": "Bhaga",
+      "aliases": [
+        "Bhaga"
+      ],
+      "epithets": [
+        "The Āditya of fortune and share",
+        "Dispenser of wealth"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who apportions fortune and the rightful share, giver of prosperity and the luck that falls to each at birth.",
+      "sources": [
+        "RV:7.41",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pushan",
+      "type": "deity",
+      "name": "Pūṣan",
+      "aliases": [
+        "Pushan"
+      ],
+      "epithets": [
+        "The Āditya of paths and herds",
+        "Guide of travellers and the dead"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who protects roads, cattle and travellers, and leads the departed safely along the path to the fathers; the nourisher, toothless, fed on gruel.",
+      "sources": [
+        "RV:6.54",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "savitr",
+      "type": "deity",
+      "name": "Savitṛ",
+      "aliases": [
+        "Savitri (god)"
+      ],
+      "epithets": [
+        "The Āditya of impulsion",
+        "The quickener of the Gāyatrī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya of the sun's rousing power, who sets all beings in motion at dawn and dusk; the very god invoked in the Gāyatrī mantra.",
+      "sources": [
+        "RV:3.62.10",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "parjanya",
+      "type": "deity",
+      "name": "Parjanya",
+      "aliases": [
+        "Parjanya"
+      ],
+      "epithets": [
+        "The Āditya of rain",
+        "The thundering cloud"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya of the rain-cloud who fills the rivers and quickens the seed in the earth, the thunder that renews the living world.",
+      "sources": [
+        "RV:5.83",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dhatri",
+      "type": "deity",
+      "name": "Dhātṛ",
+      "aliases": [
+        "Dhata"
+      ],
+      "epithets": [
+        "The Āditya of ordinance",
+        "Establisher of the worlds"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who sustains and orders creation, arranger of sun and moon and the seasons, the sustaining decree behind the cosmos.",
+      "sources": [
+        "RV:10.190",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "amsha",
+      "type": "deity",
+      "name": "Aṁśa",
+      "aliases": [
+        "Amsha"
+      ],
+      "epithets": [
+        "The Āditya of the allotted portion"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who grants each being its portion of the sacrifice and of fortune, companion of Bhaga in the sharing-out of the world's goods.",
+      "sources": [
+        "RV:2.27",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "aditya",
+        "vedic"
+      ],
+      "verify": true
+    },
+    {
+      "id": "meru",
+      "type": "place",
+      "name": "Mount Meru",
+      "aliases": [
+        "Sumeru",
+        "Mahāmeru",
+        "Meru"
+      ],
+      "epithets": [
+        "The axis of the worlds",
+        "Golden mountain at the centre",
+        "The axis of the world",
+        "The golden mountain"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The golden world-mountain at the centre of Jambudvīpa, around which sun, moon and stars revolve; its summit bears the city of Brahmā and the seats of the gods, its roots the netherworlds.",
+      "sources": [
+        "BhP:5.16",
+        "ViP:2.2"
+      ],
+      "tags": [
+        "cosmography"
+      ],
+      "verify": true,
+      "formerIds": [
+        "mount-meru"
+      ],
+      "parent": "one-universe"
+    },
+    {
+      "id": "jambudvipa",
+      "type": "place",
+      "name": "Jambudvīpa",
+      "aliases": [
+        "Jambudvipa"
+      ],
+      "epithets": [
+        "The central continent",
+        "Isle of the rose-apple"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The central island-continent of the earth, named for the giant jambū (rose-apple) tree on Meru, ringed by six further continents and seven seas; the land where dharma is enacted.",
+      "sources": [
+        "BhP:5.16",
+        "ViP:2.2"
+      ],
+      "tags": [
+        "cosmography"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kshira-sagara",
+      "type": "place",
+      "name": "Kṣīra-sāgara",
+      "aliases": [
+        "Ocean of Milk",
+        "Kshira Sagara"
+      ],
+      "epithets": [
+        "The milk-ocean of Viṣṇu's rest",
+        "Churned by gods and asuras"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The cosmic ocean of milk upon which Viṣṇu reclines on Ananta-Śeṣa; from its churning rose the nectar of immortality, Lakṣmī, and the treasures of the worlds.",
+      "sources": [
+        "BhP:8.6",
+        "ViP:1.9"
+      ],
+      "tags": [
+        "cosmography"
+      ],
+      "verify": true
+    },
+    {
+      "id": "goloka",
+      "type": "loka",
+      "name": "Goloka",
+      "aliases": [
+        "Goloka Vṛndāvana"
+      ],
+      "epithets": [
+        "The supreme abode of Kṛṣṇa",
+        "The world of cows and love"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 3,
+      "description": "The highest heaven in the Vaiṣṇava cosmos, beyond even Vaikuṇṭha, the eternal pastoral realm of Kṛṣṇa with the cows, the gopas and Rādhā — the world of pure sweet love.",
+      "sources": [
+        "BrS:5.29",
+        "BhP:10.28"
+      ],
+      "tags": [
+        "loka"
+      ],
+      "verify": true
+    }
   ]
 }

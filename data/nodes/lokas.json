@@ -1,21 +1,396 @@
 {
   "_comment": "The 14 lokas (spec §4) — the seven upper worlds (bhū → satya) and seven lower (atala → pātāla), plus Mount Meru, the axis. All nest within one-universe (tier 3). Satyaloka already exists in places.json (Brahmā's world = the 7th upper loka) and is not duplicated here. Loci: BhP Canto 5 (Bhū-maṇḍala & bila-svarga), ViP Book 2, Manu 1 — cited to chapter and flagged for verse-level verification.",
   "nodes": [
-    { "id": "bhu-loka", "type": "loka", "name": "Bhūloka", "aliases": ["Bhu", "The Earth plane"], "epithets": ["The earthly realm"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The first of the seven upper worlds — the earth and the realm of human beings, where karma is enacted and the avatāras descend.", "sources": ["BhP:5.20", "Manu:1.13"], "tags": ["loka", "upper"], "meta": { "band": "upper", "order": 1 }, "verify": true, "_verifyNote": "Confirm BhP 5.20 / Manu 1 loci for the loka enumeration." },
-    { "id": "bhuvar-loka", "type": "loka", "name": "Bhuvarloka", "aliases": ["Bhuvar", "The atmospheric realm"], "epithets": ["The space between earth and sun"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The second upper world — the atmospheric region between earth and the sun, home of perfected beings, siddhas and the spirits of the departed.", "sources": ["BhP:5.24.1", "VaP:1"], "tags": ["loka", "upper"], "meta": { "band": "upper", "order": 2 }, "verify": true },
-    { "id": "svarga", "type": "loka", "name": "Svarga (Svarloka)", "aliases": ["Svargaloka", "Svar", "Indraloka", "Heaven"], "epithets": ["The heaven of Indra", "The world of the Devas"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The third upper world — the celestial heaven ruled by Indra, home of the Devas, the Apsarās and the Gandharvas, won by merit (puṇya) and enjoyed until it is spent. Mount Meru rises to it.", "sources": ["BhP:5.24", "Manu:1.13"], "tags": ["loka", "upper", "deva-world"], "meta": { "band": "upper", "order": 3 }, "verify": true },
-    { "id": "mahar-loka", "type": "loka", "name": "Maharloka", "aliases": ["Mahar"], "epithets": ["The abode of the great sages"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The fourth upper world — abode of great sages such as Bhṛgu who survive the dissolution of the three lower worlds at the end of a kalpa.", "sources": ["BhP:5.24", "VaP:1"], "tags": ["loka", "upper"], "meta": { "band": "upper", "order": 4 }, "verify": true },
-    { "id": "jana-loka", "type": "loka", "name": "Janaloka", "aliases": ["Jana"], "epithets": ["The world of Brahmā's sons"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The fifth upper world — home of the mind-born sons of Brahmā, including the Kumāras, who dwell in purity beyond the reach of dissolution.", "sources": ["BhP:5.24", "BhP:3.11"], "tags": ["loka", "upper"], "meta": { "band": "upper", "order": 5 }, "verify": true },
-    { "id": "tapa-loka", "type": "loka", "name": "Tapoloka", "aliases": ["Tapa", "Taparloka"], "epithets": ["The world of austerity"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The sixth upper world — realm of the deities of tapas (austerity) and of ascetics of the highest order, just below Satyaloka.", "sources": ["BhP:5.24"], "tags": ["loka", "upper"], "meta": { "band": "upper", "order": 6 }, "verify": true },
-
-    { "id": "mount-meru", "type": "place", "name": "Mount Meru", "aliases": ["Sumeru", "Meru"], "epithets": ["The axis of the world", "The golden mountain"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The vast golden mountain at the centre of Bhū-maṇḍala, the axis around which the sun, moon and stars revolve; its summit holds Brahmapurī and the cities of the Dikpālas. The cosmic pivot of the universe.", "sources": ["BhP:5.16", "ViP:2.2"], "tags": ["axis", "cosmology"], "verify": true, "_verifyNote": "Bhū-maṇḍala & Meru geography: BhP 5.16, ViP Book 2 Ch 2. Confirm verses." },
-
-    { "id": "atala", "type": "loka", "name": "Atala", "epithets": ["The first netherworld"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The first of the seven lower worlds (the bila-svarga, 'subterranean heavens'), realms of asuras, nāgas and dānavas, described as more opulent than the heavens above.", "sources": ["BhP:5.24.7"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 1 }, "verify": true },
-    { "id": "vitala", "type": "loka", "name": "Vitala", "epithets": ["The second netherworld"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The second lower world, associated with Śiva as Haṭakeśvara and his hosts.", "sources": ["BhP:5.24.9"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 2 }, "verify": true },
-    { "id": "sutala", "type": "loka", "name": "Sutala", "epithets": ["The realm of Bali"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The third lower world, granted to the generous asura-king Bali by Vāmana, who himself stands guard at its gate — the most blessed of the netherworlds.", "sources": ["BhP:5.24.18", "BhP:8.22"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 3 }, "verify": true },
-    { "id": "talatala", "type": "loka", "name": "Talātala", "epithets": ["The realm of Maya"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The fourth lower world, kingdom of the dānava Maya, the great architect and sorcerer.", "sources": ["BhP:5.24.27"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 4 }, "verify": true },
-    { "id": "mahatala", "type": "loka", "name": "Mahātala", "epithets": ["The abode of the great serpents"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The fifth lower world, home of the many-hooded nāgas descended from Kadrū.", "sources": ["BhP:5.24.29"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 5 }, "verify": true },
-    { "id": "rasatala", "type": "loka", "name": "Rasātala", "epithets": ["The sixth netherworld"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The sixth lower world, dwelling of the Daityas and Dānavas, the enduring enemies of the Devas.", "sources": ["BhP:5.24.30"], "tags": ["loka", "lower"], "meta": { "band": "lower", "order": 6 }, "verify": true },
-    { "id": "patala", "type": "loka", "name": "Pātāla", "aliases": ["Patala", "Nagaloka"], "epithets": ["The deepest netherworld", "Realm of the Nāgas"], "tradition": ["pan-hindu"], "yuga": null, "tier": 3, "parent": "one-universe", "description": "The seventh and lowest world, the resplendent realm of the Nāgas ruled by Vāsuki, Takṣaka and Śaṅkha; beneath it rests Ananta-Śeṣa, bearing the worlds on his hoods.", "sources": ["BhP:5.24.31", "BhP:5.25"], "tags": ["loka", "lower", "naga"], "meta": { "band": "lower", "order": 7 }, "verify": true }
+    {
+      "id": "bhu-loka",
+      "type": "loka",
+      "name": "Bhūloka",
+      "aliases": [
+        "Bhu",
+        "The Earth plane"
+      ],
+      "epithets": [
+        "The earthly realm"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The first of the seven upper worlds — the earth and the realm of human beings, where karma is enacted and the avatāras descend.",
+      "sources": [
+        "BhP:5.20",
+        "Manu:1.13"
+      ],
+      "tags": [
+        "loka",
+        "upper"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 1
+      },
+      "verify": true,
+      "_verifyNote": "Confirm BhP 5.20 / Manu 1 loci for the loka enumeration."
+    },
+    {
+      "id": "bhuvar-loka",
+      "type": "loka",
+      "name": "Bhuvarloka",
+      "aliases": [
+        "Bhuvar",
+        "The atmospheric realm"
+      ],
+      "epithets": [
+        "The space between earth and sun"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The second upper world — the atmospheric region between earth and the sun, home of perfected beings, siddhas and the spirits of the departed.",
+      "sources": [
+        "BhP:5.24.1",
+        "VaP:1"
+      ],
+      "tags": [
+        "loka",
+        "upper"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 2
+      },
+      "verify": true
+    },
+    {
+      "id": "svarga",
+      "type": "loka",
+      "name": "Svarga (Svarloka)",
+      "aliases": [
+        "Svargaloka",
+        "Svar",
+        "Indraloka",
+        "Heaven"
+      ],
+      "epithets": [
+        "The heaven of Indra",
+        "The world of the Devas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The third upper world — the celestial heaven ruled by Indra, home of the Devas, the Apsarās and the Gandharvas, won by merit (puṇya) and enjoyed until it is spent. Mount Meru rises to it.",
+      "sources": [
+        "BhP:5.24",
+        "Manu:1.13"
+      ],
+      "tags": [
+        "loka",
+        "upper",
+        "deva-world"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 3
+      },
+      "verify": true
+    },
+    {
+      "id": "mahar-loka",
+      "type": "loka",
+      "name": "Maharloka",
+      "aliases": [
+        "Mahar"
+      ],
+      "epithets": [
+        "The abode of the great sages"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The fourth upper world — abode of great sages such as Bhṛgu who survive the dissolution of the three lower worlds at the end of a kalpa.",
+      "sources": [
+        "BhP:5.24",
+        "VaP:1"
+      ],
+      "tags": [
+        "loka",
+        "upper"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 4
+      },
+      "verify": true
+    },
+    {
+      "id": "jana-loka",
+      "type": "loka",
+      "name": "Janaloka",
+      "aliases": [
+        "Jana"
+      ],
+      "epithets": [
+        "The world of Brahmā's sons"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The fifth upper world — home of the mind-born sons of Brahmā, including the Kumāras, who dwell in purity beyond the reach of dissolution.",
+      "sources": [
+        "BhP:5.24",
+        "BhP:3.11"
+      ],
+      "tags": [
+        "loka",
+        "upper"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 5
+      },
+      "verify": true
+    },
+    {
+      "id": "tapa-loka",
+      "type": "loka",
+      "name": "Tapoloka",
+      "aliases": [
+        "Tapa",
+        "Taparloka"
+      ],
+      "epithets": [
+        "The world of austerity"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The sixth upper world — realm of the deities of tapas (austerity) and of ascetics of the highest order, just below Satyaloka.",
+      "sources": [
+        "BhP:5.24"
+      ],
+      "tags": [
+        "loka",
+        "upper"
+      ],
+      "meta": {
+        "band": "upper",
+        "order": 6
+      },
+      "verify": true
+    },
+    {
+      "id": "atala",
+      "type": "loka",
+      "name": "Atala",
+      "epithets": [
+        "The first netherworld"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The first of the seven lower worlds (the bila-svarga, 'subterranean heavens'), realms of asuras, nāgas and dānavas, described as more opulent than the heavens above.",
+      "sources": [
+        "BhP:5.24.7"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 1
+      },
+      "verify": true
+    },
+    {
+      "id": "vitala",
+      "type": "loka",
+      "name": "Vitala",
+      "epithets": [
+        "The second netherworld"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The second lower world, associated with Śiva as Haṭakeśvara and his hosts.",
+      "sources": [
+        "BhP:5.24.9"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 2
+      },
+      "verify": true
+    },
+    {
+      "id": "sutala",
+      "type": "loka",
+      "name": "Sutala",
+      "epithets": [
+        "The realm of Bali"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The third lower world, granted to the generous asura-king Bali by Vāmana, who himself stands guard at its gate — the most blessed of the netherworlds.",
+      "sources": [
+        "BhP:5.24.18",
+        "BhP:8.22"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 3
+      },
+      "verify": true
+    },
+    {
+      "id": "talatala",
+      "type": "loka",
+      "name": "Talātala",
+      "epithets": [
+        "The realm of Maya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The fourth lower world, kingdom of the dānava Maya, the great architect and sorcerer.",
+      "sources": [
+        "BhP:5.24.27"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 4
+      },
+      "verify": true
+    },
+    {
+      "id": "mahatala",
+      "type": "loka",
+      "name": "Mahātala",
+      "epithets": [
+        "The abode of the great serpents"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The fifth lower world, home of the many-hooded nāgas descended from Kadrū.",
+      "sources": [
+        "BhP:5.24.29"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 5
+      },
+      "verify": true
+    },
+    {
+      "id": "rasatala",
+      "type": "loka",
+      "name": "Rasātala",
+      "epithets": [
+        "The sixth netherworld"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The sixth lower world, dwelling of the Daityas and Dānavas, the enduring enemies of the Devas.",
+      "sources": [
+        "BhP:5.24.30"
+      ],
+      "tags": [
+        "loka",
+        "lower"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 6
+      },
+      "verify": true
+    },
+    {
+      "id": "patala",
+      "type": "loka",
+      "name": "Pātāla",
+      "aliases": [
+        "Patala",
+        "Nagaloka"
+      ],
+      "epithets": [
+        "The deepest netherworld",
+        "Realm of the Nāgas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The seventh and lowest world, the resplendent realm of the Nāgas ruled by Vāsuki, Takṣaka and Śaṅkha; beneath it rests Ananta-Śeṣa, bearing the worlds on his hoods.",
+      "sources": [
+        "BhP:5.24.31",
+        "BhP:5.25"
+      ],
+      "tags": [
+        "loka",
+        "lower",
+        "naga"
+      ],
+      "meta": {
+        "band": "lower",
+        "order": 7
+      },
+      "verify": true
+    }
   ]
 }

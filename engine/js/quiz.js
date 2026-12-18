@@ -69,7 +69,7 @@ export class Quiz {
     card.appendChild(qel("div", "quiz-q", "Who is this?"));
 
     const fig = qel("div", "quiz-fig");
-    if (answer.media && answer.media.image) {
+    if (answer.media && answer.media.image && !answer.media.related) {
       const img = document.createElement("img");
       img.src = "../" + answer.media.image; img.alt = "mystery being";
       img.onerror = () => { fig.innerHTML = ""; fig.appendChild(this._emblemFor(answer)); };
@@ -98,7 +98,7 @@ export class Quiz {
       b.disabled = true;
       if (b.textContent === answer.name) b.classList.add("right");
     }
-    if (correct) { btn.classList.add("right"); this.score++; this.streak++; this.best = Math.max(this.best, this.streak); this._dayStreak(); }
+    if (correct) { btn.classList.add("right"); this.score++; this.streak++; this.best = Math.max(this.best, this.streak); this._dayStreak();  this.onCorrect?.(); }
     else { btn.classList.add("wrong"); this.streak = 0; }
 
     const foot = btn.closest(".quiz-card").querySelector(".quiz-foot");

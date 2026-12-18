@@ -1,11 +1,158 @@
 {
   "_comment": "Wave 9 — the deeper roster of the Rāmāyaṇa: vānaras and rākṣasas not yet in the graph. Domain 'epic'. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "ahiravana", "type": "character", "name": "Ahirāvaṇa", "aliases": ["Mahiravana", "Ahiravan"], "epithets": ["Sorcerer-king of Pātāla", "Devotee of the netherworld Kālī"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "The sorcerer brother of Rāvaṇa, king of the netherworld, who by illusion carried the sleeping Rāma and Lakṣmaṇa to Pātāla to sacrifice them to his goddess; Hanumān followed, found that the demon's life lay in five lamps burning in five directions, and in his five-faced form snuffed them all at once and slew him.", "sources": ["Ram:Yuddha"], "tags": ["ramayana", "folk"], "verify": true },
-    { "id": "atikaya", "type": "character", "name": "Atikāya", "aliases": ["Atikaya"], "epithets": ["The giant son of Rāvaṇa", "Master of the astras"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "A towering son of Rāvaṇa by Dhānyamālinī, a warrior learned in the celestial weapons and armoured by a boon of Brahmā; he withstood Lakṣmaṇa until, counselled by the wind-god, Lakṣmaṇa loosed the Brāhma weapon and brought him down.", "sources": ["Ram:Yuddha"], "tags": ["ramayana"], "verify": true },
-    { "id": "tara-kishkindha", "type": "character", "name": "Tārā (of Kiṣkindhā)", "aliases": ["Tara", "Tara Vanara"], "epithets": ["The wise queen of Kiṣkindhā", "Counsellor of the vānaras"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "The queen of the vānara king Vālī, famed for her wisdom and her warnings; when Vālī fell to Rāma's arrow she grieved as few in the epic grieve, and her counsel steadied the kingdom under Sugrīva — reckoned among the five ideal women (pañcakanyā).", "sources": ["Ram:Kish"], "tags": ["ramayana"], "verify": true },
-    { "id": "nila", "type": "character", "name": "Nīla", "aliases": ["Nila"], "epithets": ["Commander of the vānara army", "Son of Agni"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "The vānara general, son of Agni, who marshalled Rāma's host and oversaw the building of the great bridge to Laṅkā; in the war he struck down Rāvaṇa's commander-in-chief Prahasta.", "sources": ["Ram:Yuddha"], "tags": ["ramayana"], "verify": true },
-    { "id": "kesari", "type": "character", "name": "Kesarī", "aliases": ["Kesari"], "epithets": ["The vānara lord of Sumeru", "Father of Hanumān"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "The mighty vānara chief, husband of Añjanā and earthly father of Hanumān; a slayer of demons who harried the sages, he gave his name to Hanumān, called Kesarī-nandana, the son of Kesarī.", "sources": ["Ram:Kish"], "tags": ["ramayana"], "verify": true },
-    { "id": "prahasta", "type": "character", "name": "Prahasta", "aliases": ["Prahasta"], "epithets": ["Commander-in-chief of Laṅkā", "Rāvaṇa's foremost general"], "tradition": ["pan-hindu"], "domain": "epic", "revealLevel": 4, "description": "The chief general and counsellor of Rāvaṇa, a veteran of the wars against the gods, who led the rākṣasa army out of Laṅkā's gates and was felled by the vānara general Nīla in the first great clash of the siege.", "sources": ["Ram:Yuddha"], "tags": ["ramayana"], "verify": true }
+    {
+      "id": "ahiravana",
+      "type": "character",
+      "name": "Ahirāvaṇa",
+      "aliases": [
+        "Mahiravana",
+        "Ahiravan"
+      ],
+      "epithets": [
+        "Sorcerer-king of Pātāla",
+        "Devotee of the netherworld Kālī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "The sorcerer brother of Rāvaṇa, king of the netherworld, who by illusion carried the sleeping Rāma and Lakṣmaṇa to Pātāla to sacrifice them to his goddess; Hanumān followed, found that the demon's life lay in five lamps burning in five directions, and in his five-faced form snuffed them all at once and slew him.",
+      "sources": [
+        "Ram:Yuddha"
+      ],
+      "tags": [
+        "ramayana",
+        "folk"
+      ],
+      "verify": true
+    },
+    {
+      "id": "atikaya",
+      "type": "character",
+      "name": "Atikāya",
+      "aliases": [
+        "Atikaya"
+      ],
+      "epithets": [
+        "The giant son of Rāvaṇa",
+        "Master of the astras"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "A towering son of Rāvaṇa by Dhānyamālinī, a warrior learned in the celestial weapons and armoured by a boon of Brahmā; he withstood Lakṣmaṇa until, counselled by the wind-god, Lakṣmaṇa loosed the Brāhma weapon and brought him down.",
+      "sources": [
+        "Ram:Yuddha"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tara-kishkindha",
+      "type": "character",
+      "name": "Tārā (of Kiṣkindhā)",
+      "aliases": [
+        "Tara",
+        "Tara Vanara"
+      ],
+      "epithets": [
+        "The wise queen of Kiṣkindhā",
+        "Counsellor of the vānaras"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "The queen of the vānara king Vālī, famed for her wisdom and her warnings; when Vālī fell to Rāma's arrow she grieved as few in the epic grieve, and her counsel steadied the kingdom under Sugrīva — reckoned among the five ideal women (pañcakanyā).",
+      "sources": [
+        "Ram:Kish"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nila",
+      "type": "character",
+      "name": "Nīla",
+      "aliases": [
+        "Nila"
+      ],
+      "epithets": [
+        "Commander of the vānara army",
+        "Son of Agni"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "The vānara general, son of Agni, who marshalled Rāma's host and oversaw the building of the great bridge to Laṅkā; in the war he struck down Rāvaṇa's commander-in-chief Prahasta.",
+      "sources": [
+        "Ram:Yuddha"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kesari",
+      "type": "character",
+      "name": "Kesarī",
+      "aliases": [
+        "Kesari"
+      ],
+      "epithets": [
+        "The vānara lord of Sumeru",
+        "Father of Hanumān"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "The mighty vānara chief, husband of Añjanā and earthly father of Hanumān; a slayer of demons who harried the sages, he gave his name to Hanumān, called Kesarī-nandana, the son of Kesarī.",
+      "sources": [
+        "Ram:Kish"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "prahasta",
+      "type": "character",
+      "name": "Prahasta",
+      "aliases": [
+        "Prahasta"
+      ],
+      "epithets": [
+        "Commander-in-chief of Laṅkā",
+        "Rāvaṇa's foremost general"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "revealLevel": 4,
+      "description": "The chief general and counsellor of Rāvaṇa, a veteran of the wars against the gods, who led the rākṣasa army out of Laṅkā's gates and was felled by the vānara general Nīla in the first great clash of the siege.",
+      "sources": [
+        "Ram:Yuddha"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "verify": true
+    }
   ]
 }

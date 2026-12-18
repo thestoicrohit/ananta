@@ -1,14 +1,229 @@
 {
   "_comment": "Wave 18 — The Lunar Dynasty (Candravaṁśa). The line of the moon: from Ilā and Budha through Purūravas, Āyus, Nahuṣa (exists) and Yayāti (exists) to his five sons, from whom the Yādavas (Kṛṣṇa) and the Pauravas (the Kurus → Mahābhārata) descend. Anchors present: chandra, budha, atri, urvashi, nahusha, yayati, puru, devayani, shukracharya, kuru, shantanu. type=character; domain epic. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "ila", "type": "character", "name": "Ilā", "aliases": ["Ila", "Sudyumna"], "epithets": ["She who was both woman and man", "Mother of the lunar line"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The child of Vaivasvata Manu who, by the play of Śiva's forest and a sage's grace, lived alternately as the woman Ilā and the man Sudyumna; as Ilā she unites with Budha, the son of the Moon, and bears Purūravas — so the lunar dynasty springs from one who was both mother and king.", "sources": ["BhP:9.1"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "pururavas", "type": "character", "name": "Purūravas", "aliases": ["Pururavas", "Aila"], "epithets": ["First king of the lunar line", "Lover of Urvaśī"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The first great sovereign of the Candravaṁśa, son of Budha and Ilā, radiant and righteous; his love for the apsarā Urvaśī — won, lost by a broken vow, and sought again — is among the oldest love-stories of the tradition, sung already in the Ṛgveda.", "sources": ["RV:10.95", "BhP:9.14"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "ayus", "type": "character", "name": "Āyus", "aliases": ["Ayus", "Ayu"], "epithets": ["Son of Purūravas", "Father of Nahuṣa"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The eldest son of Purūravas and Urvaśī, a link in the lunar chain, whose son Nahuṣa would rise so high as to sit for a time on the very throne of Indra.", "sources": ["BhP:9.17"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "vrishaparvan", "type": "character", "name": "Vṛṣaparvan", "aliases": ["Vrishaparvan"], "epithets": ["King of the dānavas", "Patron of Śukra"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A mighty dānava king whose preceptor was Śukra, the guru of the asuras; his proud daughter Śarmiṣṭhā, after a quarrel with Śukra's daughter Devayānī, is made her servant — the knot from which the tangle of Yayāti's marriages is tied.", "sources": ["MBh:Adi.78"], "tags": ["lunar-dynasty", "asura"], "verify": true },
-    { "id": "sharmishtha", "type": "character", "name": "Śarmiṣṭhā", "aliases": ["Sharmishtha"], "epithets": ["Daughter of Vṛṣaparvan", "Mother of Pūru"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The dānava princess, daughter of Vṛṣaparvan, who became the servant of Devayānī and then the secret second wife of King Yayāti; her youngest son Pūru inherits the throne and carries the royal line toward the Kurus.", "sources": ["MBh:Adi.78", "MBh:Adi.83"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "yadu", "type": "character", "name": "Yadu", "aliases": ["Yadu"], "epithets": ["Eldest son of Yayāti", "Founder of the Yādavas"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The eldest son of Yayāti by Devayānī, who refuses to take upon himself his father's premature old age and is cursed to forfeit the throne; yet from him springs the great Yādava house into which Kṛṣṇa himself is born.", "sources": ["MBh:Adi.84", "BhP:9.23"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "turvasu", "type": "character", "name": "Turvasu", "aliases": ["Turvasu"], "epithets": ["Son of Yayāti by Devayānī"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A son of Yayāti and Devayānī who, like his brother Yadu, declines to bear his father's decrepitude and is set aside from the central line, becoming the ancestor of peoples to the south-east.", "sources": ["MBh:Adi.84"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "druhyu", "type": "character", "name": "Druhyu", "aliases": ["Druhyu"], "epithets": ["Son of Yayāti by Śarmiṣṭhā"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A son of Yayāti by Śarmiṣṭhā who refuses the exchange of youth for his father's age and is passed over, becoming the forebear of the western and northern peoples.", "sources": ["MBh:Adi.84"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "anu", "type": "character", "name": "Anu", "aliases": ["Anu"], "epithets": ["Son of Yayāti by Śarmiṣṭhā"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A son of Yayāti by Śarmiṣṭhā who, declining to take on his father's old age, forfeits his claim to the throne and founds a line of his own among the northern tribes.", "sources": ["MBh:Adi.84"], "tags": ["lunar-dynasty"], "verify": true }
+    {
+      "id": "ila",
+      "type": "character",
+      "name": "Ilā",
+      "aliases": [
+        "Ila",
+        "Sudyumna"
+      ],
+      "epithets": [
+        "She who was both woman and man",
+        "Mother of the lunar line"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The child of Vaivasvata Manu who, by the play of Śiva's forest and a sage's grace, lived alternately as the woman Ilā and the man Sudyumna; as Ilā she unites with Budha, the son of the Moon, and bears Purūravas — so the lunar dynasty springs from one who was both mother and king.",
+      "sources": [
+        "BhP:9.1"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pururavas",
+      "type": "character",
+      "name": "Purūravas",
+      "aliases": [
+        "Aila",
+        "Pururava"
+      ],
+      "epithets": [
+        "First king of the lunar line",
+        "Lover of Urvaśī",
+        "Founder of the lunar dynasty"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The first great sovereign of the Candravaṁśa, son of Budha and Ilā, radiant and righteous; his love for the apsarā Urvaśī — won, lost by a broken vow, and sought again — is among the oldest love-stories of the tradition, sung already in the Ṛgveda.",
+      "sources": [
+        "RV:10.95",
+        "BhP:9.14"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true,
+      "formerIds": [
+        "pururava"
+      ]
+    },
+    {
+      "id": "ayus",
+      "type": "character",
+      "name": "Āyus",
+      "aliases": [
+        "Ayus",
+        "Ayu"
+      ],
+      "epithets": [
+        "Son of Purūravas",
+        "Father of Nahuṣa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The eldest son of Purūravas and Urvaśī, a link in the lunar chain, whose son Nahuṣa would rise so high as to sit for a time on the very throne of Indra.",
+      "sources": [
+        "BhP:9.17"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vrishaparvan",
+      "type": "character",
+      "name": "Vṛṣaparvan",
+      "aliases": [
+        "Vrishaparvan"
+      ],
+      "epithets": [
+        "King of the dānavas",
+        "Patron of Śukra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A mighty dānava king whose preceptor was Śukra, the guru of the asuras; his proud daughter Śarmiṣṭhā, after a quarrel with Śukra's daughter Devayānī, is made her servant — the knot from which the tangle of Yayāti's marriages is tied.",
+      "sources": [
+        "MBh:Adi.78"
+      ],
+      "tags": [
+        "lunar-dynasty",
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sharmishtha",
+      "type": "character",
+      "name": "Śarmiṣṭhā",
+      "aliases": [
+        "Sharmishtha"
+      ],
+      "epithets": [
+        "Daughter of Vṛṣaparvan",
+        "Mother of Pūru"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The dānava princess, daughter of Vṛṣaparvan, who became the servant of Devayānī and then the secret second wife of King Yayāti; her youngest son Pūru inherits the throne and carries the royal line toward the Kurus.",
+      "sources": [
+        "MBh:Adi.78",
+        "MBh:Adi.83"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yadu",
+      "type": "character",
+      "name": "Yadu",
+      "aliases": [
+        "Yadu"
+      ],
+      "epithets": [
+        "Eldest son of Yayāti",
+        "Founder of the Yādavas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The eldest son of Yayāti by Devayānī, who refuses to take upon himself his father's premature old age and is cursed to forfeit the throne; yet from him springs the great Yādava house into which Kṛṣṇa himself is born.",
+      "sources": [
+        "MBh:Adi.84",
+        "BhP:9.23"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "turvasu",
+      "type": "character",
+      "name": "Turvasu",
+      "aliases": [
+        "Turvasu"
+      ],
+      "epithets": [
+        "Son of Yayāti by Devayānī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A son of Yayāti and Devayānī who, like his brother Yadu, declines to bear his father's decrepitude and is set aside from the central line, becoming the ancestor of peoples to the south-east.",
+      "sources": [
+        "MBh:Adi.84"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "druhyu",
+      "type": "character",
+      "name": "Druhyu",
+      "aliases": [
+        "Druhyu"
+      ],
+      "epithets": [
+        "Son of Yayāti by Śarmiṣṭhā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A son of Yayāti by Śarmiṣṭhā who refuses the exchange of youth for his father's age and is passed over, becoming the forebear of the western and northern peoples.",
+      "sources": [
+        "MBh:Adi.84"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "anu",
+      "type": "character",
+      "name": "Anu",
+      "aliases": [
+        "Anu"
+      ],
+      "epithets": [
+        "Son of Yayāti by Śarmiṣṭhā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A son of Yayāti by Śarmiṣṭhā who, declining to take on his father's old age, forfeits his claim to the throne and founds a line of his own among the northern tribes.",
+      "sources": [
+        "MBh:Adi.84"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    }
   ]
 }

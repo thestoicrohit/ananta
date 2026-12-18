@@ -16,6 +16,11 @@ import { Lifeline, shareLink } from "./lifeline.js";
 import { Compare } from "./compare.js";
 import { Chronicle } from "./chronicle.js";
 import { Atlas } from "./atlas.js";
+import { Pilgrim } from "./pilgrim.js";
+import { startPicFit } from "./picfit.js";
+import { Gallery } from "./gallery.js";
+import { SacredYear, daysUntil, whenWords } from "./year.js";
+import { initPalette } from "./palette.js";
 import { skyAt, moonSVG } from "./sky.js";
 import { Script } from "./script.js";
 import { devaName } from "./translit.js";
@@ -49,6 +54,10 @@ async function boot() {
   const ui = new UI(graph, { onNavigate: (id) => navigate(id), onHome: () => goHome(), onLocate: (id) => engine.locate(id), onUniverse: (dom) => engine.travelTo(dom) });
   let lifeline = null;
   let atlas = null; // the Sacred Atlas
+  let gallery = null; // the Gallery — every cited artwork on one wall
+  let year = null;    // the Sacred Year — festivals on their true days
+  let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
+  startPicFit(); // every framed picture shown whole
   let chronicle = null; // the scroll-told Chronicle of the cosmos
   let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
   let preview = null; // glance card (hover / long-press) — created once the engine exists
@@ -65,7 +74,7 @@ async function boot() {
   lifeline = new Lifeline(graph, engine, ui, { onOpen: (id) => engine.locate(id) });
   const compare = new Compare(graph, engine, ui, {
     onOpen: (id) => engine.locate(id),
-    onMoment: (id, evId) => { if (lifeline.ready) { lifeline.setPerson(id, evId); lifeline.open(); } },
+    onMoment: (id, evId) => openLife(id, evId),
     closeModal: closeShareModal,
   });
   ui.handlers.onCompare = (id) => compare.open(id);
@@ -90,19 +99,23 @@ async function boot() {
     ui.lifeFn = (id) => graph.lives.of(id);
     ui.eraNameFn = (eid) => graph.lives.eras.find((e) => e.id === eid)?.name || "";
     ui.handlers.onMoment = (ev, person) => {
-      const who = person && ev.who.includes(person) ? person : ev.who[0];
-      if (person && matchMedia("(max-width: 760px)").matches) ui.handlers.onDismiss();
-      lifeline.setPerson(who, ev.id);
-      lifeline.open();
-      engine.frame(ev.who);
+      const who = person && ev.who.includes(person) ? person : (ev.who.find((w) => graph.lives.of(w).length > 1) || ev.who[0]);
+      openLife(who, ev.id);
     };
-    ui.handlers.onLifeline = (id) => {
-      lifeline.setPerson(id);
-      if (matchMedia("(max-width: 760px)").matches) ui.handlers.onDismiss();
-      lifeline.open();
-    };
+    ui.handlers.onLifeline = (id) => openLife(id);
+    // the dock beneath the map stays as a slim launcher; opening it now opens the Chronicle view
+    lifeline.open = () => openLife(lifeline.person);
+    lifeline.play = () => { openLife(lifeline.person); chronicle?.play(); };
   }
   ui.handlers.onDismiss = () => { engine.selected = null; engine.hover = null; ui.hide(); setHash(""); };
+  // every timeline — a being's life, a moment, the whole history — opens in the Chronicle's chapter view
+  function openLife(person, evId) {
+    if (!chronicle?.ready) return;
+    if (person) pilgrim?.track("timeline", person);
+    engine.cancelTour?.();
+    ui.close();
+    chronicle.open(evId || null, person && graph.lives.of(person).length ? { kind: "person", id: person } : { kind: "cosmos" });
+  }
   // glass costs GPU: if this machine can't hold ~30fps with it (twice running, tab visible), keep the look but drop the blur
   (() => {
     let low = 0;
@@ -131,7 +144,8 @@ async function boot() {
     if (!h) return null;
     const slash = h.indexOf("/");
     const kind = slash >= 0 ? h.slice(0, slash) : "n";
-    const val = (slash >= 0 ? h.slice(slash + 1) : h).split("/").map(decodeURIComponent).join("/");
+    // each id segment that names a merged duplicate is redirected to the node it became
+    const val = (slash >= 0 ? h.slice(slash + 1) : h).split("/").map(decodeURIComponent).map((seg) => graph.get(seg)?.id || seg).join("/");
     return val ? { kind, val } : null;
   }
   function setHash(frag) {
@@ -142,8 +156,14 @@ async function boot() {
   }
   function applyHashString(h) {
     const p = parseHash(h);
-    const chronHash = p && (p.kind === "chronicle" || (p.kind === "n" && p.val === "chronicle"));
+    const chronHash = p && (p.kind === "chronicle" || p.kind === "life" || p.kind === "age" || (p.kind === "n" && p.val === "chronicle"));
     if (chronicle?.isOpen() && !chronHash) chronicle.close();
+    const galHash = p && (p.kind === "gallery" || (p.kind === "n" && p.val === "gallery"));
+    if (gallery?.isOpen() && !galHash) gallery.close();
+    if (galHash && gallery?.ready) { ui.close(); gallery.open(p.kind === "gallery" ? p.val : null); return; }
+    const yearHash = p && (p.kind === "year" || (p.kind === "n" && p.val === "year"));
+    if (year?.isOpen() && !yearHash) year.close();
+    if (yearHash && year?.ready) { ui.close(); if (p.kind === "year" && p.val === "me") year.openBirth(); else if (p.kind === "year" && p.val.startsWith("mansions")) year.openMansions(p.val.split("/")[1]); else year.open(p.kind === "year" ? p.val : null); return; }
     const atlasHash = p && (p.kind === "atlas" || (p.kind === "n" && p.val === "atlas"));
     if (atlas?.isOpen() && !atlasHash) atlas.close();
     if (atlasHash && atlas?.ready) {
@@ -154,7 +174,12 @@ async function boot() {
       else atlas.open(v ? { place: v } : null);
       return;
     }
-    if (chronHash && chronicle?.ready) { ui.close(); chronicle.open(p.kind === "chronicle" ? p.val : null); return; }
+    if (chronHash && chronicle?.ready) {
+      ui.close();
+      if (p.kind === "life" || p.kind === "age") { const [id, ev] = p.val.split("/"); chronicle.open(ev || null, { kind: p.kind === "life" ? "person" : "era", id }); }
+      else chronicle.open(p.kind === "chronicle" ? p.val : null, { kind: "cosmos" });
+      return;
+    }
     if (!p) { engine.home(); ui.close(); return; }
     if (p.kind === "c") { engine.home(); ui.close(); savedView.open(p.val.split(",")); return; }
     if (p.kind === "m" && lifeline?.ready) { // a shared timeline moment: #/m/<event>[/<person>]
@@ -175,13 +200,13 @@ async function boot() {
   // the living journey — the cosmos remembers you and lights up as you explore
   const journey = new Journey(graph, {
     onNavigate: (id) => navigate(id),
-    onDiscover: (id) => engine.bloom(id),
+    onDiscover: (id) => { engine.bloom(id); pilgrim?.track("discover", id); },
   });
   engine.discoveredFn = (id) => journey.isDiscovered(id);
   ui.accentFn = (id) => engine.domainColor(id); // tint the panel by the node's universe
   ui.universeFn = (id) => engine.universeOf(id); // the trail's "Cosmos › <Universe> › …" step
-  ui.handlers.onReveal = (id) => { journey.markNode(id); journey.recordVisit(id); };
-  ui.handlers.onVerse = (cite) => journey.markVerse(cite);
+  ui.handlers.onReveal = (id) => { journey.markNode(id); journey.recordVisit(id); pilgrim?.track("open", id); };
+  ui.handlers.onVerse = (cite) => { journey.markVerse(cite); pilgrim?.track("verse", cite); };
   ui.discoveredFn = (id) => journey.isDiscovered(id);
   ui.handlers.onUniverse = (dom) => { ui.hide(); engine.travelTo(dom); };
 
@@ -224,22 +249,33 @@ async function boot() {
   };
   organizeToolbar(utility, { saved, onSaved: () => savedView.open(), onGuide: () => onboarding.start(null, true), onSurprise: surprise });
 
+  // ---------- The Pilgrim's Path ----------
+  pilgrim = new Pilgrim(graph, journey, { onNavigate: (id) => engine.locate(id), soundOn: () => ambient.on });
+  pilgrim.mount(utility);
+  ui.starFn = (id) => pilgrim.starOf(id);
+  quiz.onCorrect = () => pilgrim.track("quiz");
+
   // ---------- The Chronicle: the whole cosmos told as one scroll ----------
   chronicle = new Chronicle(graph, engine, ui, {
     voice,
     onOpenBeing: (id) => engine.locate(id),
     onMoment: (ev) => ui.handlers.onMoment?.(ev),
-    onClose: () => { if (/^#\/chronicle/.test(location.hash)) setHash(""); },
+    onClose: () => { if (/^#\/(chronicle|life|age)/.test(location.hash)) setHash(""); },
     setHash: (f) => setHash(f),
   });
   atlas = new Atlas(graph, ui, {
     voice,
     onOpenBeing: (id) => engine.locate(id),
     onClose: () => { if (/^#\/atlas/.test(location.hash)) setHash(""); },
+    visitedFn: (id) => journey.isDiscovered(id),
+    onVisit: (id) => { ui.handlers.onReveal?.(id); pilgrim?.track("place", id); },
+    onCircuit: (c) => pilgrim?.circuitDone(c),
     setHash: (f) => setHash(f),
   });
   // a full-screen story (atlas / chronicle) stops any map tour still playing underneath
-  for (const o of [atlas, chronicle]) { const op = o.open.bind(o); o.open = (arg) => { engine.cancelTour(); return op(arg); }; }
+  for (const o of [atlas, chronicle]) { const op = o.open.bind(o); o.open = (...a) => { engine.cancelTour(); return op(...a); }; }
+  { const sj = atlas.startJourney.bind(atlas); atlas.startJourney = (id) => { const r = sj(id); if (atlas.mode === "journey") pilgrim.track("atlas", id); return r; }; }
+  { const sy = chronicle._sync.bind(chronicle); chronicle._sync = (sec) => { sy(sec); pilgrim.track("chronicle", { key: sec.ev?.id || sec.era?.id || sec.kind, era: sec.ev?.era || sec.era?.id || null }); }; }
   if (atlas.ready) {
     ui.atlasFn = atlas;
     chronicle.atlas = atlas;
@@ -250,6 +286,54 @@ async function boot() {
       if ((e.key === "m" || e.key === "M") && !atlas.isOpen() && !chronicle?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) atlas.open();
     });
   } else document.querySelector('[data-view="atlas"]')?.remove();
+  // ---------- The Gallery ----------
+  gallery = new Gallery(graph, ui, {
+    onOpenBeing: (id) => engine.locate(id),
+    setHash: (f) => setHash(f),
+    onClose: () => { if (/^#\/gallery/.test(location.hash)) setHash(""); },
+  });
+  { const gop = gallery.open.bind(gallery); gallery.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); return gop(...a); }; }
+  if (gallery.ready) {
+    const gb = document.createElement("button");
+    gb.className = "tool tool-gallery";
+    gb.innerHTML = `<span class="tool-ico">🖼</span><span class="tool-label">Gallery</span>`;
+    gb.dataset.tip = `The Gallery — all ${gallery.items.length} cited artworks on one wall (A)`;
+    gb.setAttribute("aria-label", "Open the Gallery of cited artworks");
+    gb.onclick = () => gallery.open();
+    utility.querySelector(".tg-play")?.appendChild(gb);
+    ui.galleryFn = gallery;
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "a" || e.key === "A") && !gallery.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) gallery.open();
+    });
+  }
+  // ---------- The Sacred Year ----------
+  year = new SacredYear(graph, {
+    onOpenBeing: (id) => engine.locate(id),
+    onStory: (id) => ui.handlers.onStory?.(id),
+    onPlace: (id) => atlas?.ready && atlas.open({ place: id }),
+    setHash: (f) => setHash(f),
+    onClose: () => { if (/^#\/year/.test(location.hash)) setHash(""); },
+    colorOf: (id) => engine.domainColor(id),
+  });
+  { const yop = year.open.bind(year); year.open = (...a) => { engine.cancelTour(); chronicle?.close(); atlas?.close(); gallery?.close(); return yop(...a); }; }
+  if (atlas) atlas.yearFn = year;
+  if (year.ready) {
+    const yb = document.createElement("button");
+    yb.className = "tool tool-year";
+    yb.innerHTML = `<span class="tool-ico">🪔</span><span class="tool-label">Sacred Year</span>`;
+    yb.dataset.tip = "The Sacred Year — the festivals of the coming year on their true days (Y)";
+    yb.setAttribute("aria-label", "Open the Sacred Year — festivals on their true days");
+    yb.onclick = () => year.open();
+    utility.querySelector(".tg-play")?.appendChild(yb);
+    ui.yearFn = year;
+    window.addEventListener("keydown", (e) => {
+      const tag = e.target?.tagName || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || e.ctrlKey || e.metaKey || e.altKey) return;
+      if ((e.key === "y" || e.key === "Y") && !year.isOpen() && !gallery?.isOpen() && !chronicle?.isOpen() && !atlas?.isOpen() && !document.querySelector(".coach, .share-modal.open, .codex.open")) year.open();
+    });
+  }
   if (chronicle.ready) {
     const cb = document.createElement("button");
     cb.className = "tool tool-chronicle";
@@ -314,6 +398,39 @@ async function boot() {
       else goHome();
     }
   });
+
+  // Go anywhere — Ctrl/⌘ + K reaches every view, tool, being and festival
+  const palette = initPalette({ graph, navigate, year, recent: () => (journey.state.history || []).filter((id) => id !== engine.selected), extras: [
+    ...(year?.ready ? [{ ico: "☾", label: "The 27 Mansions", sub: "The Moon's road through the nakṣatras — their deities, who was born under each, and where the Moon is now", run: () => year.openMansions() }] : []),
+    ...(year?.ready ? [{ ico: "✦", label: "Your birth star", sub: "The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday", run: () => year.openBirth() }] : []),
+    ...(atlas?.ready ? [{ ico: "📍", label: "Sacred places near me", sub: "The Atlas finds the holy places closest to you — your location stays on this device", run: () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); } }] : []),
+    { ico: "⌂", label: "Home — the whole cosmos", sub: "Back out to every galaxy (Esc)", run: () => goHome() },
+    { ico: "⌕", label: "Search", sub: "Find a being by name (/)", key: "/", run: () => ui.$search.focus() },
+    { ico: "⌨", label: "Keyboard shortcuts", sub: "Every key at a glance (?)", key: "?", run: () => window.dispatchEvent(new KeyboardEvent("keydown", { key: "?" })) },
+    { ico: "अ", label: "Devanāgarī ⇄ Roman", sub: "Names in Devanāgarī, menus in Hindi (D)", key: "D", run: () => document.querySelector(".tool-script")?.click() },
+    { ico: "◐", label: "Zen", sub: "Hide every control — just the sky (Z)", key: "Z", run: () => window.dispatchEvent(new KeyboardEvent("keydown", { key: "z" })) },
+  ] });
+  window.__palette = palette;
+  { // a quiet "Ctrl K" hint inside the search box (desktop): click it, or press it, to go anywhere
+    const sb = document.querySelector(".searchbox");
+    if (sb && !window.matchMedia("(pointer: coarse)").matches) {
+      const k = document.createElement("button"); k.className = "search-k"; k.type = "button";
+      k.innerHTML = `<kbd>${/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd>`;
+      k.title = "Go anywhere — any view, being or festival"; k.setAttribute("aria-label", "Go anywhere (Ctrl K)");
+      k.onclick = () => palette.open();
+      sb.appendChild(k);
+      ui.$search.addEventListener("input", () => k.classList.toggle("hide", !!ui.$search.value));
+    }
+  }
+  { // phones: the toolbar keeps the essentials; everything else is one tap away under "More"
+    const mb = document.createElement("button");
+    mb.className = "tool tool-more";
+    mb.innerHTML = `<span class="tool-ico">⋯</span><span class="tool-label">More</span>`;
+    mb.dataset.tip = "Everything — every view, tool and festival (Ctrl K)";
+    mb.setAttribute("aria-label", "More — every view and tool");
+    mb.onclick = () => palette.open({ focus: !window.matchMedia("(max-width: 760px)").matches });
+    utility.appendChild(mb);
+  }
 
   // deep-time ribbon (opens with the Timeline view)
   const deeptime = new DeepTime(graph, {
@@ -406,7 +523,33 @@ async function boot() {
     t2.title = "Tonight's lunar mansion — open it on the map";
     t2.onclick = () => engine.locate(s.nakshatra);
     txt.append(t1, t2); top.appendChild(txt); box.appendChild(top);
+    // the mansion's presiding deity (Taittirīya Brāhmaṇa 3.1) — tonight's god, one tap away
+    const lords = graph.neighbors(s.nakshatra).filter((x) => x.edge.relation === "presided_by" && x.dir === "out").map((x) => x.node);
+    if (lords.length) {
+      const ld = document.createElement("div"); ld.className = "sky-lord";
+      ld.append(document.createTextNode("ruled by "));
+      lords.forEach((n, i) => {
+        if (i) ld.append(document.createTextNode(" & "));
+        const b = document.createElement("button"); b.textContent = n.name.replace(/^The /, "the "); b.title = `${n.name} presides over ${nk ? nk.name : "tonight's mansion"} — open on the map`;
+        b.onclick = () => engine.locate(n.id); ld.appendChild(b);
+      });
+      box.appendChild(ld);
+    }
     if (s.observance) { const o = document.createElement("div"); o.className = "sky-obs"; o.textContent = s.observance; box.appendChild(o); }
+    // beings whose festival falls within three days glow softly on the map
+    const near = new Set();
+    if (year?.ready) for (const e of year.events()) { if (daysUntil(e.date) > 3) break; e.fest.nodes.forEach((id) => near.add(id)); }
+    engine.festFn = near.size ? (id) => near.has(id) : null;
+    // the next great festival, one tap from the Sacred Year
+    const nf = year?.ready ? year.next() : null;
+    if (nf) {
+      const dd = daysUntil(nf.date);
+      const fb = document.createElement("button"); fb.className = "sky-fest" + (dd === 0 ? " now" : "");
+      fb.innerHTML = `<span>🪔 ${dd === 0 ? "Today" : "Next"}: ${nf.fest.name.split(" · ")[0]}</span><i>${dd === 0 ? "" : whenWords(dd)}</i>`;
+      fb.title = `${nf.fest.name} — ${nf.date.toDateString()}. Open the Sacred Year (Y)`;
+      fb.onclick = () => year.open(nf.fest.id);
+      box.appendChild(fb);
+    }
     box.title = `Tithi ${s.tithiIndex} of 30 · computed in your browser (Lahiri ayanāṃśa) — near a boundary it may be off by a few hours`;
     // phones: the side bar is hidden, so the moon rides in the timeline bar
     const bar = document.querySelector(".ll-bar");
@@ -414,7 +557,7 @@ async function boot() {
       let mb = bar.querySelector(".ll-moon");
       if (!mb) { mb = document.createElement("button"); mb.className = "ll-moon"; bar.insertBefore(mb, bar.querySelector(".ll-ctrl")); }
       mb.innerHTML = moonSVG(s, 22);
-      const label = `${s.paksha} ${s.tithi} · Moon in ${nk ? nk.name : s.nakshatra}${s.observance ? " · " + s.observance : ""}`;
+      const label = `${s.paksha} ${s.tithi} · Moon in ${nk ? nk.name : s.nakshatra}${lords.length ? ", ruled by " + lords.map((n) => n.name.replace(/^The /, "the ")).join(" & ") : ""}${s.observance ? " · " + s.observance : ""}`;
       mb.title = label; mb.setAttribute("aria-label", label);
       mb.onclick = () => { toast("☾ " + label); engine.locate(s.nakshatra); };
     }
@@ -464,6 +607,7 @@ async function boot() {
   // Ask the cosmos
   const ask = new AskEngine(graph, { sky: () => skyAt(new Date()) });
   if (atlas?.ready) ask.atlas = atlas;
+  if (year?.ready) ask.year = year;
   buildAsk();
 
   function buildAsk() {
@@ -474,7 +618,7 @@ async function boot() {
       "Who are Śiva's children?", "When did Arjuna win Draupadī?", "Where did Rāma and Hanumān meet?",
       "How is Hanumān connected to Bhīma?", "Family of Kṛṣṇa", "Who slew Rāvaṇa?", "The dice game",
       "How was Gaṇeśa born?", "Where did Rāma go?", "Avatāras of Viṣṇu", "What is today's tithi?",
-      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me",
+      "Compare Karṇa and Arjuna", "Life of Sītā", "Who worships Śiva?", "Surprise me", "When is Diwali?", "What is the next festival?", "What is my birth star?", "When is the next Ekādaśī?",
       "Who is the goddess of wealth?", "Who taught Arjuna?", "List the twelve jyotirliṅgas", "Who came first, Rāma or Kṛṣṇa?", "Who are the Pāṇḍavas?",
     ];
     const recent = () => { try { return JSON.parse(localStorage.getItem("ananta.askHistory") || "[]"); } catch (e) { return []; } };
@@ -497,7 +641,7 @@ async function boot() {
       else if (ans.path.length === 1) navigate(ans.path[0]);
       if (voice.enabled) voice.speak([ans.headline, ans.lead].filter(Boolean).join(". ").slice(0, 400));
     };
-    form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); });
+    form.addEventListener("submit", (e) => { e.preventDefault(); run(input.value); if (input.value.trim()) pilgrim?.track("ask"); });
     askRun = run;
 
     // an empty box shows things to try, and what you asked before
@@ -532,13 +676,14 @@ async function boot() {
     }
 
     function doAction(a) {
-      if (a.type === "lifeline" && lifeline?.ready) { lifeline.setPerson(a.id); lifeline.open(); engine.locate(a.id); }
-      else if (a.type === "moment" && lifeline?.ready) { lifeline.setPerson(a.id, a.ev); lifeline.open(); const ev = graph.lives.events.find((e) => e.id === a.ev); if (ev) engine.frame(ev.who); }
+      if (a.type === "lifeline") openLife(a.id);
+      else if (a.type === "moment") openLife(a.id, a.ev);
       else if (a.type === "compare") compare.open(a.a, a.b);
       else if (a.type === "frame") engine.frame(a.ids);
       else if (a.type === "atlas" && atlas?.ready) atlas.open({ place: a.id });
       else if (a.type === "atlas-journey" && atlas?.ready) atlas.open({ journey: a.id });
       else if (a.type === "open") navigate(a.id);
+      else if (a.type === "year" && year?.ready) { if (a.id === "me") year.openBirth(); else if (String(a.id).startsWith("mansions")) year.openMansions(a.id.split("/")[1]); else year.open(a.id); }
     }
 
     function thumb(id) {
@@ -646,11 +791,69 @@ async function boot() {
     else {
       // (held back while the Chronicle is being told — it starts once that closes)
       const firstRun = () => (chronicle?.isOpen() || window.__wantChron) ? setTimeout(firstRun, 1500)
+        : (onboarding.done && whatsNewDue()) ? showWhatsNew()
         : onboarding.start(() => setTimeout(() => journey.showDarsana(false), 600));
       setTimeout(firstRun, 900);
     }
   });
   if (deepLink) document.getElementById("enter")?.click();
+
+  // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
+  const WN_VER = "2026-12-18";
+  function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
+  function showWhatsNew() {
+    try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
+    const items = [
+      year?.ready && ["🪔", "The Sacred Year", "Every festival on its true lunar day, with Ekādaśīs and moons if you want them — and a calendar file to keep.", () => year.open()],
+      year?.ready && ["☾", "The 27 Mansions", "Where the Moon is tonight, who rules each nakṣatra, and who was born under it.", () => year.openMansions()],
+      year?.ready && ["✦", "Your birth star", "Your janma-nakṣatra, tithi and next lunar birthday — worked out on your device.", () => year.openBirth()],
+      atlas?.ready && ["📍", "Sacred places near me", "The Atlas finds the holy places closest to you. Your location never leaves the device.", () => { atlas.open(); setTimeout(() => document.querySelector(".at-near-btn")?.click(), 700); }],
+      ["⌘", "Go anywhere", `${/Mac|iPhone|iPad/.test(navigator.platform) ? "⌘" : "Ctrl"} K opens any view, being or festival in a keystroke.`, () => palette.open()],
+    ].filter(Boolean);
+    const root = ael("div", "wn"); root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "New in Ānanta");
+    const card = ael("div", "wn-card");
+    card.append(ael("div", "wn-k", "New in Ānanta"), ael("h2", "wn-t", "The sky has come closer"));
+    const grid = ael("div", "wn-grid");
+    const close = () => { root.classList.remove("open"); window.removeEventListener("keydown", onKey, true); setTimeout(() => root.remove(), 400); };
+    for (const [ico, title, sub, run] of items) {
+      const b = ael("button", "wn-item");
+      b.append(ael("span", "wn-ico", ico), (() => { const t = ael("span", "wn-txt"); t.append(ael("b", null, title), ael("i", null, sub)); return t; })());
+      b.onclick = () => { close(); setTimeout(run, 250); };
+      grid.appendChild(b);
+    }
+    const ok = ael("button", "wn-ok", "Explore the cosmos"); ok.onclick = close;
+    card.append(grid, ok); root.appendChild(card);
+    root.addEventListener("click", (e) => { if (e.target === root) close(); });
+    const onKey = (e) => { if (e.key === "Escape") { e.stopImmediatePropagation(); close(); } };
+    window.addEventListener("keydown", onKey, true);
+    document.body.appendChild(root);
+    requestAnimationFrame(() => root.classList.add("open"));
+    setTimeout(() => ok.focus(), 80);
+  }
+  window.__whatsNew = showWhatsNew; // debug handle
+
+  // a festival today or tomorrow: one quiet note a day, once nothing else is asking for attention
+  const festGreet = (tries = 0) => {
+    if (!year?.ready || tries > 20) return;
+    const e = year.next(); if (!e) return;
+    const d = daysUntil(e.date); if (d > 1) return;
+    const tag = `${e.fest.id}:${new Date().toDateString()}`;
+    try { if (localStorage.getItem("ananta.festGreet") === tag) return; } catch {}
+    const busy = document.querySelector(".coach, .wn, .share-modal.open, .yr.open, .gal.open, .chron.open, .atlas.open, #darsana.open, #darsana.show, .story-chooser.open, .pal.open")
+      || document.body.classList.contains("intro-active") || document.body.classList.contains("story-on");
+    if (busy) { setTimeout(() => festGreet(tries + 1), 5000); return; }
+    try { localStorage.setItem("ananta.festGreet", tag); } catch {}
+    const box = ael("div", "fest-note"); box.setAttribute("role", "status");
+    const txt = ael("div", "fest-note-t");
+    txt.append(ael("b", null, `🪔 ${d === 0 ? "Today" : "Tomorrow"}: ${e.fest.name.split(" · ")[0]}`), ael("span", null, e.fest.why));
+    const go = ael("button", "fest-note-go", "Open"); go.onclick = () => { box.remove(); year.open(e.fest.id); };
+    const x = ael("button", "fest-note-x", "✕"); x.setAttribute("aria-label", "Dismiss"); x.onclick = () => box.remove();
+    box.append(txt, go, x); document.body.appendChild(box);
+    requestAnimationFrame(() => box.classList.add("on"));
+    setTimeout(() => { box.classList.remove("on"); setTimeout(() => box.remove(), 600); }, 14000);
+  };
+  setTimeout(() => festGreet(), 6000);
+  window.__year = year; window.__festGreet = festGreet; // debug handles (console inspection only)
 }
 
 function ael(tag, cls, text) {

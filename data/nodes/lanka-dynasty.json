@@ -1,17 +1,322 @@
 {
   "_comment": "Wave 17 — The Rākṣasa Dynasty of Laṅkā. The ancestry that binds Rāvaṇa's brood to the sage Pulastya and to Kubera: the sage Viśravā, the mother Kaikasī, the elder rākṣasa lords of the first Laṅkā, and the cousins of Janasthāna slain before Rāma. type=character/figure; domain epic. Anchors already present: ravana, kumbhakarna, vibhishana, surpanakha, indrajit, mandodari, kubera, pulastya, lanka, khara-adjacent prahasta/atikaya. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "vishravas", "type": "figure", "name": "Viśravā", "aliases": ["Vishrava", "Vishravas", "Paulastya"], "epithets": ["Son of Pulastya", "Father of Kubera and of Rāvaṇa"], "tradition": ["pan-hindu"], "domain": "epic", "parent": "pulastya", "description": "The sage son of Pulastya, a master of the Vedas; by Ilavilā he fathers Kubera the lord of wealth, and by the rākṣasī Kaikasī he fathers Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa and Śūrpaṇakhā — so the demon-kings and the god of riches share one father.", "sources": ["Ram:Uttara.2", "Ram:Uttara.9"], "tags": ["ramayana", "rakshasa", "sage"], "verify": true },
-    { "id": "kaikasi", "type": "character", "name": "Kaikasī", "aliases": ["Kaikasi", "Nikaṣā"], "epithets": ["Mother of Rāvaṇa", "Daughter of Sumālī"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The rākṣasī daughter of Sumālī who, sent by her father to win the sage Viśravā, becomes the mother of Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa and Śūrpaṇakhā — the demoness through whom the old rākṣasa line is reborn to greatness and ruin.", "sources": ["Ram:Uttara.9"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "sumali", "type": "character", "name": "Sumālī", "aliases": ["Sumali"], "epithets": ["Rākṣasa lord of the first Laṅkā", "Father of Kaikasī"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A mighty lord of the primeval rākṣasas, son of Sukeśa and brother of Mālyavān and Māli; driven from Laṅkā by Viṣṇu, he schemes to restore his race and sends his daughter Kaikasī to the sage Viśravā, planting the seed of Rāvaṇa's empire.", "sources": ["Ram:Uttara.5", "Ram:Uttara.9"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "malyavan", "type": "character", "name": "Mālyavān", "aliases": ["Malyavan"], "epithets": ["The elder statesman of Laṅkā", "Eldest of the rākṣasa brothers"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The eldest and wisest of the three rākṣasa brothers of old, grandsire-counsellor in Rāvaṇa's court, who alone dares to warn the king that war with Rāma — in whom dharma itself stands — can only end in Laṅkā's destruction.", "sources": ["Ram:Uttara.5", "Ram:Yuddha.35"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "mali", "type": "character", "name": "Māli", "aliases": ["Mali"], "epithets": ["The third rākṣasa brother", "Slain by Viṣṇu"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The third brother of Sumālī and Mālyavān, boldest of the old rākṣasa lords, who falls to the discus of Viṣṇu when the gods break the power of the first Laṅkā — the defeat that sends the rākṣasas into exile beneath the earth.", "sources": ["Ram:Uttara.6", "Ram:Uttara.7"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "khara", "type": "character", "name": "Khara", "aliases": ["Khara"], "epithets": ["Lord of Janasthāna", "Cousin of Rāvaṇa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A ferocious rākṣasa cousin of Rāvaṇa set to rule the forest of Janasthāna with fourteen thousand demons; roused by the mutilation of Śūrpaṇakhā, he hurls his whole host against Rāma and is slain by him alone — the blow that first turns Rāvaṇa toward Sītā.", "sources": ["Ram:Aranya.19", "Ram:Aranya.30"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "dushana", "type": "character", "name": "Dūṣaṇa", "aliases": ["Dushana"], "epithets": ["Commander of Janasthāna", "General of Khara"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "The great general of Khara's army in Janasthāna, who leads the rākṣasa charge against Rāma and falls with his master in the forest battle before Pañcavaṭī.", "sources": ["Ram:Aranya.26", "Ram:Aranya.29"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "trishira", "type": "character", "name": "Triśiras", "aliases": ["Trishira", "Trisiras"], "epithets": ["The three-headed rākṣasa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A three-headed rākṣasa captain of Janasthāna who begs Khara for the honour of facing Rāma and is cut down by him, his three crowned heads falling together in the dust.", "sources": ["Ram:Aranya.27"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "akampana", "type": "character", "name": "Akampana", "aliases": ["Akampana"], "epithets": ["The unshaken", "Bearer of ill news to Laṅkā"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A rākṣasa who escapes the ruin of Janasthāna and carries word to Rāvaṇa of Khara's fall, counselling the king that Rāma cannot be met in open war but only undone by the carrying-off of Sītā.", "sources": ["Ram:Aranya.31"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "vidyujjihva", "type": "character", "name": "Vidyujjihva", "aliases": ["Vidyujjihva", "Lightning-tongue"], "epithets": ["The sorcerer of Laṅkā", "Conjurer of the false head"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A rākṣasa sorcerer of Rāvaṇa's court who conjures an illusory severed head and bow of Rāma to break Sītā's will in the Aśoka grove — a cruelty that fails against her faith.", "sources": ["Ram:Sundara.22"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "kumbha", "type": "character", "name": "Kumbha", "aliases": ["Kumbha"], "epithets": ["Son of Kumbhakarṇa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A valiant son of Kumbhakarṇa who, after his father's fall, leads the rākṣasas against the vānara host and is slain by Sugrīva in the siege of Laṅkā.", "sources": ["Ram:Yuddha.76"], "tags": ["ramayana", "rakshasa"], "verify": true },
-    { "id": "nikumbha", "type": "character", "name": "Nikumbha", "aliases": ["Nikumbha"], "epithets": ["Son of Kumbhakarṇa"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "A son of Kumbhakarṇa and brother of Kumbha, a mace-wielding champion of Laṅkā who falls to Hanuman in the last battles before Rāvaṇa himself takes the field.", "sources": ["Ram:Yuddha.76"], "tags": ["ramayana", "rakshasa"], "verify": true }
+    {
+      "id": "vishravas",
+      "type": "figure",
+      "name": "Viśravā",
+      "aliases": [
+        "Vishrava",
+        "Vishravas",
+        "Paulastya"
+      ],
+      "epithets": [
+        "Son of Pulastya",
+        "Father of Kubera and of Rāvaṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "parent": "pulastya",
+      "description": "The sage son of Pulastya, a master of the Vedas; by Ilavilā he fathers Kubera the lord of wealth, and by the rākṣasī Kaikasī he fathers Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa and Śūrpaṇakhā — so the demon-kings and the god of riches share one father.",
+      "sources": [
+        "Ram:Uttara.2",
+        "Ram:Uttara.9"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa",
+        "sage"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kaikasi",
+      "type": "character",
+      "name": "Kaikasī",
+      "aliases": [
+        "Kaikasi",
+        "Nikaṣā"
+      ],
+      "epithets": [
+        "Mother of Rāvaṇa",
+        "Daughter of Sumālī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The rākṣasī daughter of Sumālī who, sent by her father to win the sage Viśravā, becomes the mother of Rāvaṇa, Kumbhakarṇa, Vibhīṣaṇa and Śūrpaṇakhā — the demoness through whom the old rākṣasa line is reborn to greatness and ruin.",
+      "sources": [
+        "Ram:Uttara.9"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sumali",
+      "type": "character",
+      "name": "Sumālī",
+      "aliases": [
+        "Sumali"
+      ],
+      "epithets": [
+        "Rākṣasa lord of the first Laṅkā",
+        "Father of Kaikasī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A mighty lord of the primeval rākṣasas, son of Sukeśa and brother of Mālyavān and Māli; driven from Laṅkā by Viṣṇu, he schemes to restore his race and sends his daughter Kaikasī to the sage Viśravā, planting the seed of Rāvaṇa's empire.",
+      "sources": [
+        "Ram:Uttara.5",
+        "Ram:Uttara.9"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "malyavan",
+      "type": "character",
+      "name": "Mālyavān",
+      "aliases": [
+        "Malyavan"
+      ],
+      "epithets": [
+        "The elder statesman of Laṅkā",
+        "Eldest of the rākṣasa brothers"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The eldest and wisest of the three rākṣasa brothers of old, grandsire-counsellor in Rāvaṇa's court, who alone dares to warn the king that war with Rāma — in whom dharma itself stands — can only end in Laṅkā's destruction.",
+      "sources": [
+        "Ram:Uttara.5",
+        "Ram:Yuddha.35"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mali",
+      "type": "character",
+      "name": "Māli",
+      "aliases": [
+        "Mali"
+      ],
+      "epithets": [
+        "The third rākṣasa brother",
+        "Slain by Viṣṇu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The third brother of Sumālī and Mālyavān, boldest of the old rākṣasa lords, who falls to the discus of Viṣṇu when the gods break the power of the first Laṅkā — the defeat that sends the rākṣasas into exile beneath the earth.",
+      "sources": [
+        "Ram:Uttara.6",
+        "Ram:Uttara.7"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "khara",
+      "type": "character",
+      "name": "Khara",
+      "aliases": [
+        "Khara"
+      ],
+      "epithets": [
+        "Lord of Janasthāna",
+        "Cousin of Rāvaṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A ferocious rākṣasa cousin of Rāvaṇa set to rule the forest of Janasthāna with fourteen thousand demons; roused by the mutilation of Śūrpaṇakhā, he hurls his whole host against Rāma and is slain by him alone — the blow that first turns Rāvaṇa toward Sītā.",
+      "sources": [
+        "Ram:Aranya.19",
+        "Ram:Aranya.30"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dushana",
+      "type": "character",
+      "name": "Dūṣaṇa",
+      "aliases": [
+        "Dushana"
+      ],
+      "epithets": [
+        "Commander of Janasthāna",
+        "General of Khara"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "The great general of Khara's army in Janasthāna, who leads the rākṣasa charge against Rāma and falls with his master in the forest battle before Pañcavaṭī.",
+      "sources": [
+        "Ram:Aranya.26",
+        "Ram:Aranya.29"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "trishira",
+      "type": "character",
+      "name": "Triśiras",
+      "aliases": [
+        "Trishira",
+        "Trisiras"
+      ],
+      "epithets": [
+        "The three-headed rākṣasa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A three-headed rākṣasa captain of Janasthāna who begs Khara for the honour of facing Rāma and is cut down by him, his three crowned heads falling together in the dust.",
+      "sources": [
+        "Ram:Aranya.27"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "akampana",
+      "type": "character",
+      "name": "Akampana",
+      "aliases": [
+        "Akampana"
+      ],
+      "epithets": [
+        "The unshaken",
+        "Bearer of ill news to Laṅkā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A rākṣasa who escapes the ruin of Janasthāna and carries word to Rāvaṇa of Khara's fall, counselling the king that Rāma cannot be met in open war but only undone by the carrying-off of Sītā.",
+      "sources": [
+        "Ram:Aranya.31"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vidyujjihva",
+      "type": "character",
+      "name": "Vidyujjihva",
+      "aliases": [
+        "Vidyujjihva",
+        "Lightning-tongue"
+      ],
+      "epithets": [
+        "The sorcerer of Laṅkā",
+        "Conjurer of the false head"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A rākṣasa sorcerer of Rāvaṇa's court who conjures an illusory severed head and bow of Rāma to break Sītā's will in the Aśoka grove — a cruelty that fails against her faith.",
+      "sources": [
+        "Ram:Sundara.22"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kumbha",
+      "type": "character",
+      "name": "Kumbha",
+      "aliases": [
+        "Kumbha"
+      ],
+      "epithets": [
+        "Son of Kumbhakarṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A valiant son of Kumbhakarṇa who, after his father's fall, leads the rākṣasas against the vānara host and is slain by Sugrīva in the siege of Laṅkā.",
+      "sources": [
+        "Ram:Yuddha.76"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nikumbha",
+      "type": "character",
+      "name": "Nikumbha",
+      "aliases": [
+        "Nikumbha"
+      ],
+      "epithets": [
+        "Son of Kumbhakarṇa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "A son of Kumbhakarṇa and brother of Kumbha, a mace-wielding champion of Laṅkā who falls to Hanuman in the last battles before Rāvaṇa himself takes the field.",
+      "sources": [
+        "Ram:Yuddha.76"
+      ],
+      "tags": [
+        "ramayana",
+        "rakshasa"
+      ],
+      "verify": true
+    }
   ]
 }

@@ -1,17 +1,314 @@
 {
   "_comment": "Wave 10 — the famous apsaras and gandharvas, and the semi-divine races of the heavens. Domain 'cosmos' (vetālas, bound to Śiva, in the śaiva domain). Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "urvashi", "type": "character", "name": "Urvaśī", "aliases": ["Urvashi"], "epithets": ["Fairest of the apsaras", "The love of Purūravas"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The most beautiful of the celestial nymphs, born from the thigh of the sage Nārāyaṇa; her love for the mortal king Purūravas, bound by a fragile condition and broken, is sung already in the Ṛgveda — the oldest of India's tales of a love between heaven and earth.", "sources": ["RV:10.95", "BhP:9.14"], "tags": ["apsara"], "verify": true },
-    { "id": "menaka", "type": "character", "name": "Menakā", "aliases": ["Menaka"], "epithets": ["The apsara who broke a sage's penance", "Mother of Śakuntalā"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The apsara sent by Indra to break the terrible penance of Viśvāmitra, lest it overturn the gods; she succeeded, bore him a daughter — Śakuntalā — and left the child by the Mālinī, returning to heaven as the sage returned, shaken, to his austerities.", "sources": ["MBh:Adi", "Ram:Bala"], "tags": ["apsara"], "verify": true },
-    { "id": "rambha", "type": "character", "name": "Rambhā", "aliases": ["Rambha"], "epithets": ["Jewel of Indra's court", "The apsara of a thousand curses"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "A foremost apsara of Indra's heaven, risen from the churning of the ocean; cursed by Viśvāmitra to stone for a thousand years when sent to tempt him, and later wronged by Rāvaṇa — upon which his nephew Nalakūbara cursed the demon never to force an unwilling woman.", "sources": ["Ram:Uttara"], "tags": ["apsara"], "verify": true },
-    { "id": "tilottama", "type": "character", "name": "Tilottamā", "aliases": ["Tilottama"], "epithets": ["Fashioned from the finest of everything", "Undoing of Sunda and Upasunda"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The apsara shaped by Viśvakarman from a sesame-grain's measure of every beautiful thing, to destroy the invincible brother-asuras Sunda and Upasunda — who, each wanting her, fought and killed one another, so that beauty undid what no weapon could.", "sources": ["MBh:Adi"], "tags": ["apsara"], "verify": true },
-    { "id": "chitraratha", "type": "character", "name": "Citraratha", "aliases": ["Chitraratha", "Angaraparna"], "epithets": ["King of the gandharvas", "Lord of celestial music"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The king of the gandharvas, master of illusion and song; he challenged the Pāṇḍavas at the Gaṅgā and was bested by Arjuna, then befriended him and taught the princes of the celestial lore — the courtly musician of Indra's heaven.", "sources": ["MBh:Adi"], "tags": ["gandharva"], "verify": true },
-    { "id": "tumburu", "type": "character", "name": "Tumburu", "aliases": ["Tumburu"], "epithets": ["The gandharva singer", "Companion of Nārada's vīṇā"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The foremost singer among the gandharvas, often paired and gently rivalled with the sage Nārada in the music of the heavens; a devotee whose song is counted among the perfect offerings in the court of the gods.", "sources": ["BhP:1.1"], "tags": ["gandharva"], "verify": true },
-    { "id": "yakshas", "type": "deity", "name": "Yakṣas", "aliases": ["Yaksha", "Yakshas"], "epithets": ["Nature-spirits of wealth", "Guardians of the hidden treasure"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The nature-spirits of forest, hill and hidden hoard, subjects of Kubera the lord of wealth; ambivalent beings, benevolent guardians or fearsome haunters by turn — one of whom posed to Yudhiṣṭhira the riddles of the lake.", "sources": ["BhP:3.10", "ViP:1.5"], "tags": ["race"], "verify": true },
-    { "id": "kinnaras", "type": "deity", "name": "Kinnaras", "aliases": ["Kinnara", "Kimpurusha"], "epithets": ["Horse-headed celestial musicians", "Half-human singers of the mountains"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The celestial musicians of part-human, part-animal form — horse-headed or bird-bodied — who dwell in Kubera's mountain realm and sing in pairs, emblems of inseparable love, among the semi-divine races of the heavens.", "sources": ["BhP:3.10", "ViP:1.5"], "tags": ["race"], "verify": true },
-    { "id": "guhyakas", "type": "deity", "name": "Guhyakas", "aliases": ["Guhyaka"], "epithets": ["Keepers of Kubera's hoard", "Spirits of the hidden"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The secretive guardian-spirits who keep the hidden treasures of Kubera in the northern mountains, close kin to the yakṣas — the warders of what lies concealed beneath the earth and within the hills.", "sources": ["ViP:1.5"], "tags": ["race"], "verify": true },
-    { "id": "vidyadharas", "type": "deity", "name": "Vidyādharas", "aliases": ["Vidyadhara"], "epithets": ["Sky-wandering bearers of knowledge", "Sorcerer-spirits of the air"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The 'holders of wisdom', a race of aerial beings who roam the skies and the slopes of the great mountains, masters of spells and flight and shape-shifting; devotees of Śiva, they fill the heavens of the Kathā story-cycles.", "sources": ["BhP:3.10"], "tags": ["race"], "verify": true },
-    { "id": "siddhas", "type": "deity", "name": "Siddhas", "aliases": ["Siddha"], "epithets": ["The perfected beings", "Dwellers of the middle air"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 4, "description": "The perfected ones who dwell in the region between earth and heaven, pure beings possessed of the siddhis from birth, floating above the world in contemplation — the attained adepts whom yogins aspire to join.", "sources": ["BhP:3.10"], "tags": ["race"], "verify": true },
-    { "id": "vetala", "type": "deity", "name": "Vetālas", "aliases": ["Vetala", "Betaal"], "epithets": ["Spirits of the charnel ground", "Attendants of Śiva and the Goddess"], "tradition": ["shaiva", "shakta"], "domain": "shiva", "revealLevel": 4, "description": "The ghostly spirits who animate corpses and haunt the cremation grounds, attendants in the retinue of Śiva and the fierce Goddess; one such vetāla, hung in a tree, posed the riddle-tales to King Vikramāditya in the famous story-cycle.", "sources": ["SiP:1.1"], "tags": ["race"], "verify": true }
+    {
+      "id": "urvashi",
+      "type": "character",
+      "name": "Urvaśī",
+      "aliases": [
+        "Urvashi"
+      ],
+      "epithets": [
+        "Fairest of the apsaras",
+        "The love of Purūravas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The most beautiful of the celestial nymphs, born from the thigh of the sage Nārāyaṇa; her love for the mortal king Purūravas, bound by a fragile condition and broken, is sung already in the Ṛgveda — the oldest of India's tales of a love between heaven and earth.",
+      "sources": [
+        "RV:10.95",
+        "BhP:9.14"
+      ],
+      "tags": [
+        "apsara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "menaka",
+      "type": "character",
+      "name": "Menakā",
+      "aliases": [
+        "Menaka"
+      ],
+      "epithets": [
+        "The apsara who broke a sage's penance",
+        "Mother of Śakuntalā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The apsara sent by Indra to break the terrible penance of Viśvāmitra, lest it overturn the gods; she succeeded, bore him a daughter — Śakuntalā — and left the child by the Mālinī, returning to heaven as the sage returned, shaken, to his austerities.",
+      "sources": [
+        "MBh:Adi",
+        "Ram:Bala"
+      ],
+      "tags": [
+        "apsara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rambha",
+      "type": "character",
+      "name": "Rambhā",
+      "aliases": [
+        "Rambha"
+      ],
+      "epithets": [
+        "Jewel of Indra's court",
+        "The apsara of a thousand curses"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "A foremost apsara of Indra's heaven, risen from the churning of the ocean; cursed by Viśvāmitra to stone for a thousand years when sent to tempt him, and later wronged by Rāvaṇa — upon which his nephew Nalakūbara cursed the demon never to force an unwilling woman.",
+      "sources": [
+        "Ram:Uttara"
+      ],
+      "tags": [
+        "apsara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tilottama",
+      "type": "character",
+      "name": "Tilottamā",
+      "aliases": [
+        "Tilottama"
+      ],
+      "epithets": [
+        "Fashioned from the finest of everything",
+        "Undoing of Sunda and Upasunda"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The apsara shaped by Viśvakarman from a sesame-grain's measure of every beautiful thing, to destroy the invincible brother-asuras Sunda and Upasunda — who, each wanting her, fought and killed one another, so that beauty undid what no weapon could.",
+      "sources": [
+        "MBh:Adi"
+      ],
+      "tags": [
+        "apsara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chitraratha",
+      "type": "character",
+      "name": "Citraratha",
+      "aliases": [
+        "Chitraratha",
+        "Angaraparna"
+      ],
+      "epithets": [
+        "King of the gandharvas",
+        "Lord of celestial music"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The king of the gandharvas, master of illusion and song; he challenged the Pāṇḍavas at the Gaṅgā and was bested by Arjuna, then befriended him and taught the princes of the celestial lore — the courtly musician of Indra's heaven.",
+      "sources": [
+        "MBh:Adi"
+      ],
+      "tags": [
+        "gandharva"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tumburu",
+      "type": "character",
+      "name": "Tumburu",
+      "aliases": [
+        "Tumburu"
+      ],
+      "epithets": [
+        "The gandharva singer",
+        "Companion of Nārada's vīṇā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The foremost singer among the gandharvas, often paired and gently rivalled with the sage Nārada in the music of the heavens; a devotee whose song is counted among the perfect offerings in the court of the gods.",
+      "sources": [
+        "BhP:1.1"
+      ],
+      "tags": [
+        "gandharva"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yakshas",
+      "type": "deity",
+      "name": "Yakṣas",
+      "aliases": [
+        "Yaksha",
+        "Yakshas"
+      ],
+      "epithets": [
+        "Nature-spirits of wealth",
+        "Guardians of the hidden treasure"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The nature-spirits of forest, hill and hidden hoard, subjects of Kubera the lord of wealth; ambivalent beings, benevolent guardians or fearsome haunters by turn — one of whom posed to Yudhiṣṭhira the riddles of the lake.",
+      "sources": [
+        "BhP:3.10",
+        "ViP:1.5"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kinnaras",
+      "type": "deity",
+      "name": "Kinnaras",
+      "aliases": [
+        "Kinnara",
+        "Kimpurusha"
+      ],
+      "epithets": [
+        "Horse-headed celestial musicians",
+        "Half-human singers of the mountains"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The celestial musicians of part-human, part-animal form — horse-headed or bird-bodied — who dwell in Kubera's mountain realm and sing in pairs, emblems of inseparable love, among the semi-divine races of the heavens.",
+      "sources": [
+        "BhP:3.10",
+        "ViP:1.5"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    },
+    {
+      "id": "guhyakas",
+      "type": "deity",
+      "name": "Guhyakas",
+      "aliases": [
+        "Guhyaka"
+      ],
+      "epithets": [
+        "Keepers of Kubera's hoard",
+        "Spirits of the hidden"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The secretive guardian-spirits who keep the hidden treasures of Kubera in the northern mountains, close kin to the yakṣas — the warders of what lies concealed beneath the earth and within the hills.",
+      "sources": [
+        "ViP:1.5"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vidyadharas",
+      "type": "deity",
+      "name": "Vidyādharas",
+      "aliases": [
+        "Vidyadhara"
+      ],
+      "epithets": [
+        "Sky-wandering bearers of knowledge",
+        "Sorcerer-spirits of the air"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The 'holders of wisdom', a race of aerial beings who roam the skies and the slopes of the great mountains, masters of spells and flight and shape-shifting; devotees of Śiva, they fill the heavens of the Kathā story-cycles.",
+      "sources": [
+        "BhP:3.10"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    },
+    {
+      "id": "siddhas",
+      "type": "deity",
+      "name": "Siddhas",
+      "aliases": [
+        "Siddha"
+      ],
+      "epithets": [
+        "The perfected beings",
+        "Dwellers of the middle air"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 4,
+      "description": "The perfected ones who dwell in the region between earth and heaven, pure beings possessed of the siddhis from birth, floating above the world in contemplation — the attained adepts whom yogins aspire to join.",
+      "sources": [
+        "BhP:3.10"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vetala",
+      "type": "deity",
+      "name": "Vetālas",
+      "aliases": [
+        "Vetala",
+        "Betaal"
+      ],
+      "epithets": [
+        "Spirits of the charnel ground",
+        "Attendants of Śiva and the Goddess"
+      ],
+      "tradition": [
+        "shaiva",
+        "shakta"
+      ],
+      "domain": "shiva",
+      "revealLevel": 4,
+      "description": "The ghostly spirits who animate corpses and haunt the cremation grounds, attendants in the retinue of Śiva and the fierce Goddess; one such vetāla, hung in a tree, posed the riddle-tales to King Vikramāditya in the famous story-cycle.",
+      "sources": [
+        "SiP:1.1"
+      ],
+      "tags": [
+        "race"
+      ],
+      "verify": true
+    }
   ]
 }

@@ -1,7 +1,117 @@
 {
   "_comment": "Wave 19 — two tales of the solar line. type=story; telling.tradition is an ARRAY.",
   "nodes": [
-    { "id": "gangavatarana", "type": "story", "name": "The Descent of the Gaṅgā", "aliases": ["Gangavatarana", "Bhagiratha's penance"], "epithets": ["Heaven's river brought to earth", "The freeing of Sagara's sons"], "tradition": ["pan-hindu"], "domain": "epic", "description": "How the sixty thousand sons of Sagara were burnt to ash by the glance of the sage Kapila, and how their descendant Bhagīratha brought the celestial Gaṅgā down from heaven — caught in Śiva's hair — to give them rest.", "sources": ["Ram:Bala.42", "Ram:Bala.44"], "tags": ["ramayana"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "King Sagara's sixty thousand sons, digging the earth to the netherworld in search of his sacrificial horse, find it beside the meditating sage Kapila and accuse him of theft; the fire of his opened eyes burns them to ashes on the spot. Generations later their rest is still unwon, for only the waters of the heavenly Gaṅgā can redeem them. Bhagīratha, their descendant, undertakes a penance so austere that Gaṅgā consents to fall — but her torrent would shatter the earth, so Śiva receives her upon his matted hair and lets her flow gently forth. Bhagīratha leads her winding stream to the sea and down to the ashes of his forefathers, who rise purified to heaven — and the river, called Bhāgīrathī for his sake, remains to purify all who come after.", "sources": ["Ram:Bala.43", "Ram:Bala.44"] } ] },
-    { "id": "harishchandra-trial", "type": "story", "name": "The Trial of Hariścandra", "aliases": ["Harishchandra", "The king who would not lie"], "epithets": ["Truth tested to the end", "The price of a promise"], "tradition": ["pan-hindu"], "domain": "epic", "description": "How the truthful King Hariścandra, to honour a vow made to the sage Viśvāmitra, gave up his kingdom, his wife and son, and his very freedom — and never once spoke an untruth.", "sources": ["BhP:9.7"], "tags": ["puranic"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "To keep a promise made in a dream to Viśvāmitra, Hariścandra surrenders his whole kingdom, then sells his wife and son and finally himself — becoming the servant of an outcaste keeper of a cremation ground. There he is brought to the last extremity: his own wife comes bearing their dead son to be burnt, and his duty demands he take the fee even from her. At the moment he holds fast to truth though his heart breaks, the gods reveal that it was all a trial devised by Viśvāmitra; his son is restored to life, his kingdom and queen returned, and his name becomes the tradition's byword for unbending truth. (The Purāṇas and the older Aitareya tradition differ in the turns of the tale, but all make his truthfulness the heart of it.)", "sources": ["BhP:9.7"] } ] }
+    {
+      "id": "gangavatarana",
+      "type": "story",
+      "name": "The Descent of the Gaṅgā",
+      "aliases": [
+        "Gangavatarana",
+        "Bhagiratha's penance",
+        "The Descent of Gaṅgā",
+        "Gaṅgāvataraṇa",
+        "Bhagīratha's penance"
+      ],
+      "epithets": [
+        "Heaven's river brought to earth",
+        "The freeing of Sagara's sons",
+        "Heaven's river caught in Śiva's hair"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "epic",
+      "description": "How the sixty thousand sons of Sagara were burnt to ash by the glance of the sage Kapila, and how their descendant Bhagīratha brought the celestial Gaṅgā down from heaven — caught in Śiva's hair — to give them rest.",
+      "sources": [
+        "Ram:Bala.42",
+        "Ram:Bala.44",
+        "Ram:Bala.43",
+        "BhP:9.9"
+      ],
+      "tags": [
+        "ramayana"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "King Sagara's sixty thousand sons, digging the earth to the netherworld in search of his sacrificial horse, find it beside the meditating sage Kapila and accuse him of theft; the fire of his opened eyes burns them to ashes on the spot. Generations later their rest is still unwon, for only the waters of the heavenly Gaṅgā can redeem them. Bhagīratha, their descendant, undertakes a penance so austere that Gaṅgā consents to fall — but her torrent would shatter the earth, so Śiva receives her upon his matted hair and lets her flow gently forth. Bhagīratha leads her winding stream to the sea and down to the ashes of his forefathers, who rise purified to heaven — and the river, called Bhāgīrathī for his sake, remains to purify all who come after.",
+          "sources": [
+            "Ram:Bala.43",
+            "Ram:Bala.44"
+          ]
+        },
+        {
+          "label": "Vālmīki Rāmāyaṇa",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "tag": "puranic",
+          "summary": "Bhagīratha's unbroken tapas moves Brahmā to release Gaṅgā and Śiva to break her fall; she follows his chariot to the sea and the netherworld, redeeming the sons of Sagara.",
+          "sources": [
+            "Ram:Bala.43",
+            "Ram:Bala.44"
+          ],
+          "verify": true
+        }
+      ],
+      "formerIds": [
+        "ganga-avatarana"
+      ]
+    },
+    {
+      "id": "harishchandra-trial",
+      "type": "story",
+      "name": "The Trial of Hariścandra",
+      "aliases": [
+        "Harishchandra",
+        "The king who would not lie",
+        "The Ordeal of Hariścandra",
+        "Harishchandra and Truth"
+      ],
+      "epithets": [
+        "Truth tested to the end",
+        "The price of a promise",
+        "The price of never lying"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "How the truthful King Hariścandra, to honour a vow made to the sage Viśvāmitra, gave up his kingdom, his wife and son, and his very freedom — and never once spoke an untruth.",
+      "sources": [
+        "BhP:9.7",
+        "MkP:7"
+      ],
+      "tags": [
+        "puranic"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "To keep a promise made in a dream to Viśvāmitra, Hariścandra surrenders his whole kingdom, then sells his wife and son and finally himself — becoming the servant of an outcaste keeper of a cremation ground. There he is brought to the last extremity: his own wife comes bearing their dead son to be burnt, and his duty demands he take the fee even from her. At the moment he holds fast to truth though his heart breaks, the gods reveal that it was all a trial devised by Viśvāmitra; his son is restored to life, his kingdom and queen returned, and his name becomes the tradition's byword for unbending truth. (The Purāṇas and the older Aitareya tradition differ in the turns of the tale, but all make his truthfulness the heart of it.)",
+          "sources": [
+            "BhP:9.7"
+          ]
+        },
+        {
+          "summary": "Viśvāmitra claims Hariścandra's whole kingdom and then a fee besides. To pay without lying, the king sells his wife and son into service and himself to a keeper of the burning-ground. When his own wife brings their dead son for cremation, he demands the fee even of her, rather than break his duty. At this last proof the gods relent, the boy revives, and all is restored — truth having cost him everything and lost him nothing.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MkP:7",
+            "AiB:7.3"
+          ]
+        }
+      ],
+      "formerIds": [
+        "harishchandra-satya"
+      ],
+      "verify": true
+    }
   ]
 }

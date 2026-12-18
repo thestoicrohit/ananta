@@ -5,17 +5,39 @@
       "id": "maha-vishnu",
       "type": "deity",
       "name": "Mahā-Viṣṇu",
-      "aliases": ["Mahavishnu", "Kāraṇodakaśāyī Viṣṇu", "Kāraṇārṇavaśāyī", "Nārāyaṇa"],
-      "epithets": ["The Transcendent", "Cause of all causes", "He who reclines on the causal ocean"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Mahavishnu",
+        "Kāraṇodakaśāyī Viṣṇu",
+        "Kāraṇārṇavaśāyī",
+        "Nārāyaṇa"
+      ],
+      "epithets": [
+        "The Transcendent",
+        "Cause of all causes",
+        "He who reclines on the causal ocean"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "yuga": null,
       "place": "causal-ocean",
       "tier": 0,
       "parent": null,
       "description": "The supreme, transcendent form of Viṣṇu in the Vaishnava framing adopted by this project: he lies on the serpent Ananta-Śeṣa upon the causal waters (kāraṇa-ārṇava), and from him the infinite universes emanate — each exhaled as a Brahmāṇḍa and reabsorbed at the end of its cycle. He is beyond any single universe's Trimūrti.",
-      "sources": ["BhP:2.6.42", "BhP:3.6", "BG:9.7-8"],
-      "media": { "image": "assets/hero-creation.png", "thumb": null },
-      "tags": ["supreme", "creation", "vaikuntha"],
+      "sources": [
+        "BhP:2.6.42",
+        "BhP:3.6",
+        "BG:9.7-8"
+      ],
+      "media": {
+        "image": "assets/hero-creation.png",
+        "thumb": null
+      },
+      "tags": [
+        "supreme",
+        "creation",
+        "vaikuntha"
+      ],
       "verify": true,
       "_verifyNote": "Confirm exact verses for the Kāraṇodakaśāyī (Mahā-Viṣṇu) description; 2.6.42 and the Puruṣa-sūkta framing are cited to canto/chapter."
     },
@@ -23,16 +45,29 @@
       "id": "causal-ocean",
       "type": "place",
       "name": "Kāraṇa Ocean",
-      "aliases": ["Causal Ocean", "Kāraṇārṇava", "Garbhodaka (inner)"],
-      "epithets": ["The waters of cause"],
-      "tradition": ["vaishnava"],
+      "aliases": [
+        "Causal Ocean",
+        "Kāraṇārṇava",
+        "Garbhodaka (inner)"
+      ],
+      "epithets": [
+        "The waters of cause"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
       "yuga": null,
       "place": null,
       "tier": 0,
       "parent": "maha-vishnu",
       "description": "The boundless causal waters on which Mahā-Viṣṇu reclines before and between creations. The universes float upon it like foam. Vaiṣṇava cosmology distinguishes the outer Causal (Kāraṇa) ocean from the Garbhodaka ocean within each universe.",
-      "sources": ["BhP:3.6", "BhP:2.10.10"],
-      "tags": ["creation"],
+      "sources": [
+        "BhP:3.6",
+        "BhP:2.10.10"
+      ],
+      "tags": [
+        "creation"
+      ],
       "verify": true,
       "_verifyNote": "Distinction of Kāraṇa vs Garbhodaka oceans is standard in Gauḍīya exegesis; confirm primary-text loci."
     },
@@ -40,16 +75,29 @@
       "id": "multiverse",
       "type": "loka",
       "name": "The Multiverse",
-      "aliases": ["Infinite Brahmāṇḍas", "Cosmic eggs"],
-      "epithets": ["Countless universes"],
-      "tradition": ["vaishnava", "pan-hindu"],
+      "aliases": [
+        "Infinite Brahmāṇḍas",
+        "Cosmic eggs"
+      ],
+      "epithets": [
+        "Countless universes"
+      ],
+      "tradition": [
+        "vaishnava",
+        "pan-hindu"
+      ],
       "yuga": null,
       "place": null,
       "tier": 1,
       "parent": "maha-vishnu",
       "description": "The infinite universes (Brahmāṇḍas, 'cosmic eggs') emanating from Mahā-Viṣṇu. Each is a sealed shell containing its own Brahmā, its own Trimūrti, and its own complete cycle of time — 'each universe with its own story'.",
-      "sources": ["BhP:6.16.37", "BhP:3.11"],
-      "tags": ["cosmology"],
+      "sources": [
+        "BhP:6.16.37",
+        "BhP:3.11"
+      ],
+      "tags": [
+        "cosmology"
+      ],
       "verify": true,
       "_verifyNote": "The 'innumerable universes' statement appears in BhP and in Caitanya-tradition commentary; confirm canonical locus."
     },
@@ -57,16 +105,29 @@
       "id": "one-universe",
       "type": "loka",
       "name": "One Universe (Brahmāṇḍa)",
-      "aliases": ["The Egg of Brahmā", "Brahmanda"],
-      "epithets": ["A single cosmic egg"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "The Egg of Brahmā",
+        "Brahmanda"
+      ],
+      "epithets": [
+        "A single cosmic egg"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": null,
       "place": null,
       "tier": 2,
       "parent": "multiverse",
       "description": "A single universe: governed by the Trimūrti (Brahmā creates, Viṣṇu preserves, Śiva destroys), structured as the 14 lokas around Mount Meru, lit by the Navagraha, and turned by the wheel of the four yugas. This is the stage on which the avatāras descend.",
-      "sources": ["BhP:3.11", "ViP:2.1-2.7"],
-      "tags": ["cosmology", "trimurti"],
+      "sources": [
+        "BhP:3.11",
+        "ViP:2.1-2.7"
+      ],
+      "tags": [
+        "cosmology",
+        "trimurti"
+      ],
       "verify": true,
       "_verifyNote": "14-loka and Bhū-maṇḍala geography detailed in BhP Canto 5 and ViP Book 2; expand when lokas.json is authored (Phase 5)."
     },
@@ -74,16 +135,29 @@
       "id": "trimurti",
       "type": "deity",
       "name": "The Trimūrti",
-      "aliases": ["Trimurti", "The three forms"],
-      "epithets": ["Creator, Preserver, Destroyer"],
-      "tradition": ["pan-hindu"],
+      "aliases": [
+        "Trimurti",
+        "The three forms"
+      ],
+      "epithets": [
+        "Creator, Preserver, Destroyer"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
       "yuga": null,
       "place": null,
       "tier": 2,
       "parent": "one-universe",
       "description": "The threefold godhead governing a universe: Brahmā (creation, rajas), Viṣṇu (preservation, sattva) and Śiva (dissolution, tamas). Each tradition elevates one of the three as supreme; this project defaults to the Vaishnava view in which the Trimūrti themselves arise within Viṣṇu's creation.",
-      "sources": ["BhP:1.2.23", "ViP:1.2"],
-      "tags": ["trimurti", "cosmology"]
+      "sources": [
+        "BhP:1.2.23",
+        "ViP:1.2"
+      ],
+      "tags": [
+        "trimurti",
+        "cosmology"
+      ]
     }
   ]
 }

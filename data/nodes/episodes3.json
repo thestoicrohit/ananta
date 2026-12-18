@@ -1,16 +1,371 @@
 {
   "_comment": "Wave 3 — great Purāṇic and epic episodes. type=story; each carries at least one telling. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "vamana-bali", "type": "story", "name": "The Three Steps of Vāmana", "aliases": ["Vāmana and Bali", "Trivikrama"], "epithets": ["The dwarf who measured the worlds"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "treta-yuga", "description": "Viṣṇu as the dwarf Vāmana begs three paces of land from the generous asura emperor Bali and, growing to cover earth and heaven in two strides, sends Bali to rule the netherworld — honoured at Onam.", "tellings": [{ "summary": "At Bali's sacrifice the dwarf Vāmana asks only as much land as three of his small steps may cover. Bali, warned yet unwilling to break his word, grants it. Vāmana swells into Trivikrama: one step spans the earth, the second the heavens, and for the third Bali bows his own head. Moved by his truth and devotion, Viṣṇu makes him king of the netherworld and its guardian until the next age.", "tradition": ["vaishnava"], "sources": ["BhP:8.19", "BhP:8.22"] }], "sources": ["BhP:8.19"], "tags": ["avatara-lila"], "verify": true },
-    { "id": "prahlada-narasimha", "type": "story", "name": "Prahlāda and the Man-Lion", "aliases": ["Narasiṁha and Hiraṇyakaśipu"], "epithets": ["God in the pillar", "Neither man nor beast, neither day nor night"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "satya-yuga", "description": "The boy-devotee Prahlāda, tormented by his asura father Hiraṇyakaśipu for loving Viṣṇu, is saved when the Lord bursts from a pillar as the man-lion Narasiṁha and tears the tyrant apart on the threshold at dusk — slipping every clause of his boon.", "tellings": [{ "summary": "Hiraṇyakaśipu, unkillable by man or beast, indoors or out, by day or night, on earth or in air, cannot break his son Prahlāda's love of Viṣṇu. Asked if God is in a pillar, Prahlāda says yes; his father strikes it, and Narasiṁha — neither man nor lion — seizes him at twilight on the threshold, sets him on his lap, and rends him with his claws, fulfilling every word of the boon while voiding it.", "tradition": ["vaishnava"], "sources": ["BhP:7.8"] }], "sources": ["BhP:7.8"], "tags": ["avatara-lila"], "verify": true },
-    { "id": "dhruva-tapasya", "type": "story", "name": "Dhruva and the Pole-Star", "aliases": ["Dhruva's tapas"], "epithets": ["The boy who would not move", "Fixed as the north star"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "satya-yuga", "description": "Slighted by his father, the child Dhruva goes to the forest and stands in such fierce tapas that Viṣṇu appears and raises him to the unmoving pole-star, highest and most constant of the lights.", "tellings": [{ "summary": "Denied his father's lap by a jealous queen, the five-year-old Dhruva seeks a seat no one can take. In the forest, taught by Nārada, he meditates on Viṣṇu with such resolve that the worlds tremble. The Lord appears and grants him the pole-star, Dhruva-loka, around which all the heavens wheel for the length of a kalpa.", "tradition": ["vaishnava"], "sources": ["BhP:4.8", "BhP:4.9"] }], "sources": ["BhP:4.8"], "tags": ["bhakti-lila"], "verify": true },
-    { "id": "ajamila-moksha", "type": "story", "name": "The Redemption of Ajāmila", "aliases": ["Ajāmila"], "epithets": ["Saved by a holy name", "Nārāyaṇa on the dying breath"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "kali-yuga", "description": "The fallen brahmin Ajāmila, calling his son's name 'Nārāyaṇa' in his last moment, unknowingly utters the name of God and is snatched from the servants of Death — the power of the Name itself.", "tellings": [{ "summary": "Ajāmila, sunk in sin, lies dying and cries out for his little son Nārāyaṇa. The messengers of Yama come to drag his soul away, but the messengers of Viṣṇu arrive, for in that cry the Name of the Lord was spoken. Freed and awakened, Ajāmila turns to true devotion and is saved — proof, say the devotees, that even the unwitting Name redeems.", "tradition": ["vaishnava"], "sources": ["BhP:6.1", "BhP:6.2"] }], "sources": ["BhP:6.1"], "tags": ["bhakti-lila"], "verify": true },
-    { "id": "sudama-krishna", "type": "story", "name": "Sudāmā's Handful of Rice", "aliases": ["Kuchela", "Krishna and Sudama"], "epithets": ["The friend who came with nothing", "Repaid a thousandfold"], "tradition": ["vaishnava"], "domain": "vishnu", "yuga": "dvapara-yuga", "description": "Kṛṣṇa's poor childhood friend Sudāmā, too ashamed to ask, brings only a handful of beaten rice to Dvārakā; Kṛṣṇa's love returns him home to find a palace — devotion repaid beyond measure.", "tellings": [{ "summary": "The destitute brahmin Sudāmā is pressed by his wife to visit his old schoolmate, now king of Dvārakā. He arrives with a twist of flattened rice as his only gift. Kṛṣṇa embraces him, washes his feet, and eats the humble rice with joy. Sudāmā asks for nothing — yet returns to find his hut transformed into a mansion, his poverty gone, friendship's love answering unspoken need.", "tradition": ["vaishnava"], "sources": ["BhP:10.80", "BhP:10.81"] }], "sources": ["BhP:10.80"], "tags": ["krishna-lila"], "verify": true },
-    { "id": "nala-damayanti", "type": "story", "name": "Nala and Damayantī", "aliases": ["Nalopākhyāna"], "epithets": ["Love tested by dice and exile"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Told to console Yudhiṣṭhira, the tale of King Nala — possessed by Kali, losing all at dice and abandoning Damayantī in the forest — and of the faith that at last reunites them.", "tellings": [{ "summary": "Damayantī chooses the mortal Nala over the gods themselves at her svayaṁvara. The spirit Kali, spurned, enters Nala; he gambles away his kingdom and, deranged, deserts his wife in the wilderness. Through trials, disguise and her unbroken love, Damayantī finds him again, Kali is driven out, and the lost kingdom is won back — a mirror held up to Yudhiṣṭhira's own exile.", "tradition": ["pan-hindu"], "sources": ["MBh:Vana.53"] }], "sources": ["MBh:Vana.53"], "tags": ["epic-tale"], "verify": true },
-    { "id": "harishchandra-satya", "type": "story", "name": "The Ordeal of Hariścandra", "aliases": ["Harishchandra and Truth"], "epithets": ["The price of never lying"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "To keep his word to the sage Viśvāmitra, King Hariścandra gives up throne, wife and son and sinks to keeping a cremation-ground — tested to the last before the gods restore him, truth unbroken.", "tellings": [{ "summary": "Viśvāmitra claims Hariścandra's whole kingdom and then a fee besides. To pay without lying, the king sells his wife and son into service and himself to a keeper of the burning-ground. When his own wife brings their dead son for cremation, he demands the fee even of her, rather than break his duty. At this last proof the gods relent, the boy revives, and all is restored — truth having cost him everything and lost him nothing.", "tradition": ["pan-hindu"], "sources": ["MkP:7", "AiB:7.3"] }], "sources": ["MkP:7"], "tags": ["epic-tale"], "verify": true },
-    { "id": "shakuntala-ring", "type": "story", "name": "Śakuntalā and the Lost Ring", "aliases": ["Abhijñānaśākuntala"], "epithets": ["Love forgotten and remembered"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "King Duṣyanta weds Śakuntalā in the forest and, by a sage's curse, forgets her until a lost-and-found ring restores his memory; their son is the emperor Bharata.", "tellings": [{ "summary": "Duṣyanta, hunting, loves and secretly weds the hermitage-raised Śakuntalā, leaving her his ring. A slighted sage curses that he will forget her until he sees a token; the ring is lost in a river. Rejected at court, Śakuntalā is taken to heaven to bear her son. When the ring is found in a fish, memory floods back; reunited in the gods' realm, they behold their son Bharata, tamer of lions, who will name the land.", "tradition": ["pan-hindu"], "sources": ["MBh:Adi.68", "MBh:Adi.69"] }], "sources": ["MBh:Adi.68"], "tags": ["epic-tale"], "verify": true },
-    { "id": "yayati-youth", "type": "story", "name": "The Youth of Yayāti", "aliases": ["Yayāti's exchange"], "epithets": ["Desire is never stilled by indulgence"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "treta-yuga", "description": "Cursed to premature age, King Yayāti borrows the youth of his son Puru to pursue a thousand years of pleasure, only to learn at last that desire grows, never fades, with the feeding.", "tellings": [{ "summary": "Cursed by Śukra to sudden old age, Yayāti asks his sons for their youth; only Puru consents. For a thousand years the king drinks every pleasure, yet his craving only deepens. At last he understands: 'desire is never quenched by enjoyment; it flares higher, like fire fed with butter.' He returns Puru his youth, crowns him, and turns to the forest and renunciation.", "tradition": ["pan-hindu"], "sources": ["MBh:Adi.81", "MBh:Adi.85"] }], "sources": ["MBh:Adi.81"], "tags": ["epic-tale"], "verify": true },
-    { "id": "amba-shikhandi", "type": "story", "name": "Ambā's Vengeance", "aliases": ["Ambā and Bhīṣma", "The making of Śikhaṇḍī"], "epithets": ["A vow answered across a lifetime"], "tradition": ["pan-hindu"], "domain": "epic", "yuga": "dvapara-yuga", "description": "Seized by Bhīṣma for his brother and then refused, the princess Ambā, finding no champion, wins from Śiva the boon to be Bhīṣma's death, and is reborn as Śikhaṇḍī, behind whom he falls.", "tellings": [{ "summary": "Bhīṣma carries off the three princesses of Kāśī for his half-brother; Ambā, loving another, is set free but then spurned by all. Finding no warrior to kill the invincible Bhīṣma, she immolates herself after Śiva's boon that she will cause his death in her next life. Born as Drupada's child Śikhaṇḍī, she stands before Bhīṣma at Kurukṣetra; knowing her, he will not raise his bow, and Arjuna's arrows lay him on his bed of shafts.", "tradition": ["pan-hindu"], "sources": ["MBh:Udyoga.170", "MBh:Bhishma.108"] }], "sources": ["MBh:Udyoga.170"], "tags": ["epic-tale"], "verify": true },
-    { "id": "vishvamitra-menaka", "type": "story", "name": "Viśvāmitra and Menakā", "aliases": ["The sage and the apsarā"], "epithets": ["Tapas undone by beauty", "The birth of Śakuntalā"], "tradition": ["pan-hindu"], "domain": "brahma", "yuga": "treta-yuga", "description": "The warrior-sage Viśvāmitra, climbing toward brahmanhood through terrible tapas, is sent the apsarā Menakā by a fearful Indra; their union breaks his austerity and gives the world Śakuntalā.", "tellings": [{ "summary": "Viśvāmitra's austerities grow so fierce that Indra fears for his throne and sends the apsarā Menakā to break them. The sage, mastered by desire, lives with her and fathers a daughter, then wakes to his fall and abandons both in anger and shame. The child, left among birds (śakunta), is found and raised by Kaṇva as Śakuntalā — and Viśvāmitra returns, humbled, to begin his tapas anew.", "tradition": ["pan-hindu"], "sources": ["MBh:Adi.71", "Ram:Bala.63"] }], "sources": ["MBh:Adi.71"], "tags": ["sage-tale"], "verify": true }
+    {
+      "id": "vamana-bali",
+      "type": "story",
+      "name": "The Three Steps of Vāmana",
+      "aliases": [
+        "Vāmana and Bali",
+        "Trivikrama"
+      ],
+      "epithets": [
+        "The dwarf who measured the worlds"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "treta-yuga",
+      "description": "Viṣṇu as the dwarf Vāmana begs three paces of land from the generous asura emperor Bali and, growing to cover earth and heaven in two strides, sends Bali to rule the netherworld — honoured at Onam.",
+      "tellings": [
+        {
+          "summary": "At Bali's sacrifice the dwarf Vāmana asks only as much land as three of his small steps may cover. Bali, warned yet unwilling to break his word, grants it. Vāmana swells into Trivikrama: one step spans the earth, the second the heavens, and for the third Bali bows his own head. Moved by his truth and devotion, Viṣṇu makes him king of the netherworld and its guardian until the next age.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:8.19",
+            "BhP:8.22"
+          ]
+        }
+      ],
+      "sources": [
+        "BhP:8.19"
+      ],
+      "tags": [
+        "avatara-lila"
+      ],
+      "verify": true
+    },
+    {
+      "id": "prahlada-narasimha",
+      "type": "story",
+      "name": "Prahlāda and the Man-Lion",
+      "aliases": [
+        "Narasiṁha and Hiraṇyakaśipu"
+      ],
+      "epithets": [
+        "God in the pillar",
+        "Neither man nor beast, neither day nor night"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya-yuga",
+      "description": "The boy-devotee Prahlāda, tormented by his asura father Hiraṇyakaśipu for loving Viṣṇu, is saved when the Lord bursts from a pillar as the man-lion Narasiṁha and tears the tyrant apart on the threshold at dusk — slipping every clause of his boon.",
+      "tellings": [
+        {
+          "summary": "Hiraṇyakaśipu, unkillable by man or beast, indoors or out, by day or night, on earth or in air, cannot break his son Prahlāda's love of Viṣṇu. Asked if God is in a pillar, Prahlāda says yes; his father strikes it, and Narasiṁha — neither man nor lion — seizes him at twilight on the threshold, sets him on his lap, and rends him with his claws, fulfilling every word of the boon while voiding it.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:7.8"
+          ]
+        }
+      ],
+      "sources": [
+        "BhP:7.8"
+      ],
+      "tags": [
+        "avatara-lila"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dhruva-tapasya",
+      "type": "story",
+      "name": "Dhruva and the Pole-Star",
+      "aliases": [
+        "Dhruva's tapas"
+      ],
+      "epithets": [
+        "The boy who would not move",
+        "Fixed as the north star"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "satya-yuga",
+      "description": "Slighted by his father, the child Dhruva goes to the forest and stands in such fierce tapas that Viṣṇu appears and raises him to the unmoving pole-star, highest and most constant of the lights.",
+      "tellings": [
+        {
+          "summary": "Denied his father's lap by a jealous queen, the five-year-old Dhruva seeks a seat no one can take. In the forest, taught by Nārada, he meditates on Viṣṇu with such resolve that the worlds tremble. The Lord appears and grants him the pole-star, Dhruva-loka, around which all the heavens wheel for the length of a kalpa.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:4.8",
+            "BhP:4.9"
+          ]
+        }
+      ],
+      "sources": [
+        "BhP:4.8"
+      ],
+      "tags": [
+        "bhakti-lila"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ajamila-moksha",
+      "type": "story",
+      "name": "The Redemption of Ajāmila",
+      "aliases": [
+        "Ajāmila"
+      ],
+      "epithets": [
+        "Saved by a holy name",
+        "Nārāyaṇa on the dying breath"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "kali-yuga",
+      "description": "The fallen brahmin Ajāmila, calling his son's name 'Nārāyaṇa' in his last moment, unknowingly utters the name of God and is snatched from the servants of Death — the power of the Name itself.",
+      "tellings": [
+        {
+          "summary": "Ajāmila, sunk in sin, lies dying and cries out for his little son Nārāyaṇa. The messengers of Yama come to drag his soul away, but the messengers of Viṣṇu arrive, for in that cry the Name of the Lord was spoken. Freed and awakened, Ajāmila turns to true devotion and is saved — proof, say the devotees, that even the unwitting Name redeems.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:6.1",
+            "BhP:6.2"
+          ]
+        }
+      ],
+      "sources": [
+        "BhP:6.1"
+      ],
+      "tags": [
+        "bhakti-lila"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sudama-krishna",
+      "type": "story",
+      "name": "Sudāmā's Handful of Rice",
+      "aliases": [
+        "Kuchela",
+        "Krishna and Sudama"
+      ],
+      "epithets": [
+        "The friend who came with nothing",
+        "Repaid a thousandfold"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "yuga": "dvapara-yuga",
+      "description": "Kṛṣṇa's poor childhood friend Sudāmā, too ashamed to ask, brings only a handful of beaten rice to Dvārakā; Kṛṣṇa's love returns him home to find a palace — devotion repaid beyond measure.",
+      "tellings": [
+        {
+          "summary": "The destitute brahmin Sudāmā is pressed by his wife to visit his old schoolmate, now king of Dvārakā. He arrives with a twist of flattened rice as his only gift. Kṛṣṇa embraces him, washes his feet, and eats the humble rice with joy. Sudāmā asks for nothing — yet returns to find his hut transformed into a mansion, his poverty gone, friendship's love answering unspoken need.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:10.80",
+            "BhP:10.81"
+          ]
+        }
+      ],
+      "sources": [
+        "BhP:10.80"
+      ],
+      "tags": [
+        "krishna-lila"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nala-damayanti",
+      "type": "story",
+      "name": "Nala and Damayantī",
+      "aliases": [
+        "Nalopākhyāna"
+      ],
+      "epithets": [
+        "Love tested by dice and exile"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Told to console Yudhiṣṭhira, the tale of King Nala — possessed by Kali, losing all at dice and abandoning Damayantī in the forest — and of the faith that at last reunites them.",
+      "tellings": [
+        {
+          "summary": "Damayantī chooses the mortal Nala over the gods themselves at her svayaṁvara. The spirit Kali, spurned, enters Nala; he gambles away his kingdom and, deranged, deserts his wife in the wilderness. Through trials, disguise and her unbroken love, Damayantī finds him again, Kali is driven out, and the lost kingdom is won back — a mirror held up to Yudhiṣṭhira's own exile.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MBh:Vana.53"
+          ]
+        }
+      ],
+      "sources": [
+        "MBh:Vana.53"
+      ],
+      "tags": [
+        "epic-tale"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shakuntala-ring",
+      "type": "story",
+      "name": "Śakuntalā and the Lost Ring",
+      "aliases": [
+        "Abhijñānaśākuntala"
+      ],
+      "epithets": [
+        "Love forgotten and remembered"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "King Duṣyanta weds Śakuntalā in the forest and, by a sage's curse, forgets her until a lost-and-found ring restores his memory; their son is the emperor Bharata.",
+      "tellings": [
+        {
+          "summary": "Duṣyanta, hunting, loves and secretly weds the hermitage-raised Śakuntalā, leaving her his ring. A slighted sage curses that he will forget her until he sees a token; the ring is lost in a river. Rejected at court, Śakuntalā is taken to heaven to bear her son. When the ring is found in a fish, memory floods back; reunited in the gods' realm, they behold their son Bharata, tamer of lions, who will name the land.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MBh:Adi.68",
+            "MBh:Adi.69"
+          ]
+        }
+      ],
+      "sources": [
+        "MBh:Adi.68"
+      ],
+      "tags": [
+        "epic-tale"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yayati-youth",
+      "type": "story",
+      "name": "The Youth of Yayāti",
+      "aliases": [
+        "Yayāti's exchange"
+      ],
+      "epithets": [
+        "Desire is never stilled by indulgence"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "treta-yuga",
+      "description": "Cursed to premature age, King Yayāti borrows the youth of his son Puru to pursue a thousand years of pleasure, only to learn at last that desire grows, never fades, with the feeding.",
+      "tellings": [
+        {
+          "summary": "Cursed by Śukra to sudden old age, Yayāti asks his sons for their youth; only Puru consents. For a thousand years the king drinks every pleasure, yet his craving only deepens. At last he understands: 'desire is never quenched by enjoyment; it flares higher, like fire fed with butter.' He returns Puru his youth, crowns him, and turns to the forest and renunciation.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MBh:Adi.81",
+            "MBh:Adi.85"
+          ]
+        }
+      ],
+      "sources": [
+        "MBh:Adi.81"
+      ],
+      "tags": [
+        "epic-tale"
+      ],
+      "verify": true
+    },
+    {
+      "id": "amba-shikhandi",
+      "type": "story",
+      "name": "Ambā's Vengeance",
+      "aliases": [
+        "Ambā and Bhīṣma",
+        "The making of Śikhaṇḍī"
+      ],
+      "epithets": [
+        "A vow answered across a lifetime"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "yuga": "dvapara-yuga",
+      "description": "Seized by Bhīṣma for his brother and then refused, the princess Ambā, finding no champion, wins from Śiva the boon to be Bhīṣma's death, and is reborn as Śikhaṇḍī, behind whom he falls.",
+      "tellings": [
+        {
+          "summary": "Bhīṣma carries off the three princesses of Kāśī for his half-brother; Ambā, loving another, is set free but then spurned by all. Finding no warrior to kill the invincible Bhīṣma, she immolates herself after Śiva's boon that she will cause his death in her next life. Born as Drupada's child Śikhaṇḍī, she stands before Bhīṣma at Kurukṣetra; knowing her, he will not raise his bow, and Arjuna's arrows lay him on his bed of shafts.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MBh:Udyoga.170",
+            "MBh:Bhishma.108"
+          ]
+        }
+      ],
+      "sources": [
+        "MBh:Udyoga.170"
+      ],
+      "tags": [
+        "epic-tale"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vishvamitra-menaka",
+      "type": "story",
+      "name": "Viśvāmitra and Menakā",
+      "aliases": [
+        "The sage and the apsarā"
+      ],
+      "epithets": [
+        "Tapas undone by beauty",
+        "The birth of Śakuntalā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "yuga": "treta-yuga",
+      "description": "The warrior-sage Viśvāmitra, climbing toward brahmanhood through terrible tapas, is sent the apsarā Menakā by a fearful Indra; their union breaks his austerity and gives the world Śakuntalā.",
+      "tellings": [
+        {
+          "summary": "Viśvāmitra's austerities grow so fierce that Indra fears for his throne and sends the apsarā Menakā to break them. The sage, mastered by desire, lives with her and fathers a daughter, then wakes to his fall and abandons both in anger and shame. The child, left among birds (śakunta), is found and raised by Kaṇva as Śakuntalā — and Viśvāmitra returns, humbled, to begin his tapas anew.",
+          "tradition": [
+            "pan-hindu"
+          ],
+          "sources": [
+            "MBh:Adi.71",
+            "Ram:Bala.63"
+          ]
+        }
+      ],
+      "sources": [
+        "MBh:Adi.71"
+      ],
+      "tags": [
+        "sage-tale"
+      ],
+      "verify": true
+    }
   ]
 }

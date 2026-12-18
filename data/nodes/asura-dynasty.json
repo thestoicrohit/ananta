@@ -1,16 +1,287 @@
 {
   "_comment": "Wave 13 — The Dynasty of the Asuras. The daitya/dānava lineage that knits the scattered demon-kings into one house, their primordial mothers, and the guru who kept their dead alive. type=character except the guru (figure). domain by the deity who overcomes or teaches them. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "diti", "type": "character", "name": "Diti", "aliases": ["Diti"], "epithets": ["Mother of the daityas", "Wife of Kaśyapa"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "A daughter of Dakṣa and wife of Kaśyapa, mother of the daityas — Hiraṇyakaśipu and Hiraṇyākṣa; her grief and her boon-seeking set in motion the cycle of asura births that the avatāras descend to answer.", "sources": ["BhP:6.6", "MBh:Adi.65"], "tags": ["asura", "progenitor"], "verify": true },
-    { "id": "danu", "type": "character", "name": "Danu", "aliases": ["Danu"], "epithets": ["Mother of the dānavas", "Wife of Kaśyapa"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "A daughter of Dakṣa and wife of Kaśyapa, mother of the dānavas — the great engineers and sorcerers among the asuras, Maya the architect and Vipracitti their king among them.", "sources": ["BhP:6.6", "MBh:Adi.65"], "tags": ["asura", "progenitor"], "verify": true },
-    { "id": "kayadhu", "type": "character", "name": "Kayādhu", "aliases": ["Kayadhu"], "epithets": ["Mother of Prahlāda", "Guarded by Nārada"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The queen of Hiraṇyakaśipu who, carried to Nārada's hermitage while with child, hears the sage's teaching on devotion — and so the unborn Prahlāda drinks in love of Viṣṇu before he is even born.", "sources": ["BhP:7.7"], "tags": ["asura"], "verify": true },
-    { "id": "holika", "type": "character", "name": "Holikā", "aliases": ["Holika"], "epithets": ["Sister of Hiraṇyakaśipu", "Undone by the fire she lit"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The demoness sister of Hiraṇyakaśipu, boon-proof against fire, who takes the child Prahlāda into the flames to burn him — but the fire spares the devotee and consumes her, a victory of faith kept each spring as Holi.", "sources": ["BhP:7.5"], "tags": ["asura", "festival"], "verify": true },
-    { "id": "virochana", "type": "character", "name": "Virocana", "aliases": ["Virochana"], "epithets": ["Son of Prahlāda", "Who gave his life for a boon of truth"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The daitya king, son of the devout Prahlāda and father of the generous Bali; in the Upaniṣadic tale he and Indra both seek the Self from Prajāpati, and Virocana carries away the shallower teaching that the body is the Self.", "sources": ["BhP:8.15", "ChU:8.8"], "tags": ["asura"], "verify": true },
-    { "id": "kalanemi", "type": "character", "name": "Kālanemi", "aliases": ["Kalanemi"], "epithets": ["The primordial asura", "Reborn as Kaṁsa"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "A mighty asura of the elder age slain by Viṣṇu, reborn in the Dvāpara as the tyrant Kaṁsa to be slain again by Kṛṣṇa — the enemy who returns life after life to the same undoing.", "sources": ["BhP:10.1", "HV:47"], "tags": ["asura"], "verify": true },
-    { "id": "viprachitti", "type": "character", "name": "Vipracitti", "aliases": ["Viprachitti"], "epithets": ["King of the dānavas", "Husband of Siṁhikā"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The foremost of the dānavas, son of Danu and king of the asuras in the elder age; by Siṁhikā he fathers Rāhu and the hundred Saiṁhikeyas, the eclipse-demons.", "sources": ["BhP:6.6", "MBh:Adi.65"], "tags": ["asura"], "verify": true },
-    { "id": "simhika", "type": "character", "name": "Siṁhikā", "aliases": ["Simhika"], "epithets": ["Mother of Rāhu", "The devourer's dam"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "A daughter of Diti and wife of the dānava Vipracitti, mother of Rāhu who swallows the sun and moon; from her spring the Saiṁhikeya demons of the eclipse.", "sources": ["BhP:6.6", "MBh:Adi.65"], "tags": ["asura"], "verify": true },
-    { "id": "shukracharya", "type": "figure", "name": "Śukrācārya", "aliases": ["Shukracharya", "Śukra", "Uśanas", "Kāvya Uśanas"], "epithets": ["Guru of the asuras", "Keeper of the Mṛtasañjīvanī", "Lord of the planet Venus"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The brilliant son of Bhṛgu, preceptor of the asuras, who alone holds the Mṛtasañjīvanī — the spell that raises the dead — and so can renew the demon hosts after every defeat; identified with the planet Venus and ever the rival of Bṛhaspati.", "sources": ["MBh:Adi.71", "BhP:9.18"], "tags": ["guru", "sage", "graha"], "verify": true },
-    { "id": "devayani", "type": "character", "name": "Devayānī", "aliases": ["Devayani"], "epithets": ["Daughter of Śukra", "Queen of Yayāti"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The proud daughter of Śukrācārya who loves the pupil Kaca in vain, then weds king Yayāti; her quarrel with the daitya princess Śarmiṣṭhā turns the wheel of the lunar dynasty.", "sources": ["MBh:Adi.76", "MBh:Adi.81"], "tags": ["lunar-dynasty"], "verify": true },
-    { "id": "kacha", "type": "character", "name": "Kaca", "aliases": ["Kacha"], "epithets": ["Son of Bṛhaspati", "Who learned the secret of raising the dead"], "tradition": ["pan-hindu"], "domain": "brahma", "description": "The son of the gods' guru Bṛhaspati, sent to Śukrācārya to learn the Mṛtasañjīvanī; the asuras kill him again and again, but Devayānī's love and his master's own spell bring him back until he wins the secret for the gods.", "sources": ["MBh:Adi.71", "MBh:Adi.72"], "tags": ["sage"], "verify": true }
+    {
+      "id": "diti",
+      "type": "character",
+      "name": "Diti",
+      "aliases": [
+        "Diti"
+      ],
+      "epithets": [
+        "Mother of the daityas",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "A daughter of Dakṣa and wife of Kaśyapa, mother of the daityas — Hiraṇyakaśipu and Hiraṇyākṣa; her grief and her boon-seeking set in motion the cycle of asura births that the avatāras descend to answer.",
+      "sources": [
+        "BhP:6.6",
+        "MBh:Adi.65"
+      ],
+      "tags": [
+        "asura",
+        "progenitor"
+      ],
+      "verify": true
+    },
+    {
+      "id": "danu",
+      "type": "character",
+      "name": "Danu",
+      "aliases": [
+        "Danu"
+      ],
+      "epithets": [
+        "Mother of the dānavas",
+        "Wife of Kaśyapa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "A daughter of Dakṣa and wife of Kaśyapa, mother of the dānavas — the great engineers and sorcerers among the asuras, Maya the architect and Vipracitti their king among them.",
+      "sources": [
+        "BhP:6.6",
+        "MBh:Adi.65"
+      ],
+      "tags": [
+        "asura",
+        "progenitor"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kayadhu",
+      "type": "character",
+      "name": "Kayādhu",
+      "aliases": [
+        "Kayadhu"
+      ],
+      "epithets": [
+        "Mother of Prahlāda",
+        "Guarded by Nārada"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The queen of Hiraṇyakaśipu who, carried to Nārada's hermitage while with child, hears the sage's teaching on devotion — and so the unborn Prahlāda drinks in love of Viṣṇu before he is even born.",
+      "sources": [
+        "BhP:7.7"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "holika",
+      "type": "character",
+      "name": "Holikā",
+      "aliases": [
+        "Holika"
+      ],
+      "epithets": [
+        "Sister of Hiraṇyakaśipu",
+        "Undone by the fire she lit"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The demoness sister of Hiraṇyakaśipu, boon-proof against fire, who takes the child Prahlāda into the flames to burn him — but the fire spares the devotee and consumes her, a victory of faith kept each spring as Holi.",
+      "sources": [
+        "BhP:7.5"
+      ],
+      "tags": [
+        "asura",
+        "festival"
+      ],
+      "verify": true
+    },
+    {
+      "id": "virochana",
+      "type": "character",
+      "name": "Virocana",
+      "aliases": [
+        "Virochana"
+      ],
+      "epithets": [
+        "Son of Prahlāda",
+        "Who gave his life for a boon of truth"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The daitya king, son of the devout Prahlāda and father of the generous Bali; in the Upaniṣadic tale he and Indra both seek the Self from Prajāpati, and Virocana carries away the shallower teaching that the body is the Self.",
+      "sources": [
+        "BhP:8.15",
+        "ChU:8.8"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kalanemi",
+      "type": "character",
+      "name": "Kālanemi",
+      "aliases": [
+        "Kalanemi"
+      ],
+      "epithets": [
+        "The primordial asura",
+        "Reborn as Kaṁsa"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "A mighty asura of the elder age slain by Viṣṇu, reborn in the Dvāpara as the tyrant Kaṁsa to be slain again by Kṛṣṇa — the enemy who returns life after life to the same undoing.",
+      "sources": [
+        "BhP:10.1",
+        "HV:47"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "viprachitti",
+      "type": "character",
+      "name": "Vipracitti",
+      "aliases": [
+        "Viprachitti"
+      ],
+      "epithets": [
+        "King of the dānavas",
+        "Husband of Siṁhikā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The foremost of the dānavas, son of Danu and king of the asuras in the elder age; by Siṁhikā he fathers Rāhu and the hundred Saiṁhikeyas, the eclipse-demons.",
+      "sources": [
+        "BhP:6.6",
+        "MBh:Adi.65"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "simhika",
+      "type": "character",
+      "name": "Siṁhikā",
+      "aliases": [
+        "Simhika"
+      ],
+      "epithets": [
+        "Mother of Rāhu",
+        "The devourer's dam"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "A daughter of Diti and wife of the dānava Vipracitti, mother of Rāhu who swallows the sun and moon; from her spring the Saiṁhikeya demons of the eclipse.",
+      "sources": [
+        "BhP:6.6",
+        "MBh:Adi.65"
+      ],
+      "tags": [
+        "asura"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shukracharya",
+      "type": "figure",
+      "name": "Śukrācārya",
+      "aliases": [
+        "Shukracharya",
+        "Śukra",
+        "Uśanas",
+        "Kāvya Uśanas"
+      ],
+      "epithets": [
+        "Guru of the asuras",
+        "Keeper of the Mṛtasañjīvanī",
+        "Lord of the planet Venus"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The brilliant son of Bhṛgu, preceptor of the asuras, who alone holds the Mṛtasañjīvanī — the spell that raises the dead — and so can renew the demon hosts after every defeat; identified with the planet Venus and ever the rival of Bṛhaspati.",
+      "sources": [
+        "MBh:Adi.71",
+        "BhP:9.18"
+      ],
+      "tags": [
+        "guru",
+        "sage",
+        "graha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "devayani",
+      "type": "character",
+      "name": "Devayānī",
+      "aliases": [
+        "Devayani"
+      ],
+      "epithets": [
+        "Daughter of Śukra",
+        "Queen of Yayāti"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The proud daughter of Śukrācārya who loves the pupil Kaca in vain, then weds king Yayāti; her quarrel with the daitya princess Śarmiṣṭhā turns the wheel of the lunar dynasty.",
+      "sources": [
+        "MBh:Adi.76",
+        "MBh:Adi.81"
+      ],
+      "tags": [
+        "lunar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kacha",
+      "type": "character",
+      "name": "Kaca",
+      "aliases": [
+        "Kacha"
+      ],
+      "epithets": [
+        "Son of Bṛhaspati",
+        "Who learned the secret of raising the dead"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "brahma",
+      "description": "The son of the gods' guru Bṛhaspati, sent to Śukrācārya to learn the Mṛtasañjīvanī; the asuras kill him again and again, but Devayānī's love and his master's own spell bring him back until he wins the secret for the gods.",
+      "sources": [
+        "MBh:Adi.71",
+        "MBh:Adi.72"
+      ],
+      "tags": [
+        "sage"
+      ],
+      "verify": true
+    }
   ]
 }

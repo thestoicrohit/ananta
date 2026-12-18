@@ -1,14 +1,229 @@
 {
   "_comment": "Wave 19 — The Solar Dynasty (Sūryavaṁśa / Ikṣvāku). The connective kings that bind the already-present spine (ikshvaku, sagara, bhagiratha, dilipa, raghu, harishchandra, dasharatha → rama) into a single chain of the sun. Anchors present: surya, vaivasvata-manu, ikshvaku, sagara, bhagiratha, dilipa, raghu, harishchandra, trishanku, dasharatha, kaikeyi, janaka, kapila, vishvamitra, ganga, rama, lakshmana, shatrughna, bharata. type=character; domain epic. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "kakutstha", "type": "character", "name": "Kakutstha", "aliases": ["Kakutstha", "Puranjaya"], "epithets": ["He who stood on the hump", "Giver of the name Kākutstha"], "tradition": ["pan-hindu"], "domain": "epic", "description": "An early king of the solar line who, to aid the gods against the asuras, rode into battle upon Indra, who took the form of a great bull — mounting its hump (kakud). From that deed his house bears the proud name Kākutstha, borne long after by Rāma himself.", "sources": ["Ram:Bala.70", "BhP:9.6"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "mandhata", "type": "character", "name": "Māndhātā", "aliases": ["Mandhata", "Yuvanashva's son"], "epithets": ["Universal emperor", "Suckled by Indra"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A great cakravartin of the Ikṣvāku line, born wondrously from the side of his father Yuvanāśva and nursed by Indra himself; his dominion is said to have reached from the rising to the setting sun, a byword for a sovereign's sway.", "sources": ["BhP:9.6", "MBh:Vana.126"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "asamanjas", "type": "character", "name": "Asamañjas", "aliases": ["Asamanjas"], "epithets": ["The wayward son of Sagara", "Exiled prince"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The cruel and wayward son of King Sagara, cast out by his father for his misdeeds; yet his own son Aṁśumān grows noble, carrying the solar line onward toward the freeing of Sagara's lost sons.", "sources": ["Ram:Bala.38", "BhP:9.8"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "amshuman", "type": "character", "name": "Aṁśumān", "aliases": ["Amshuman"], "epithets": ["Recoverer of the sacred horse", "Grandfather of Bhagīratha's father"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The virtuous grandson of Sagara who follows the trail of the stolen sacrificial horse to the sage Kapila, finds the ashes of his sixty thousand uncles, and learns that only the heavenly Gaṅgā can grant them rest — a quest his great-grandson Bhagīratha at last fulfils.", "sources": ["Ram:Bala.41"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "aja", "type": "character", "name": "Aja", "aliases": ["Aja"], "epithets": ["Son of Raghu", "Father of Daśaratha"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The noble son of the glorious Raghu and father of Daśaratha; husband of Indumatī, he is remembered in the poets' telling for the depth of his grief when she died, a model of a king's tender love.", "sources": ["Ram:Bala.70", "BhP:9.10"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "nandini", "type": "character", "name": "Nandinī", "aliases": ["Nandini"], "epithets": ["The wish-granting cow", "Daughter of Kāmadhenu"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The celestial wish-cow, daughter of Kāmadhenu, in the hermitage of Vasiṣṭha; King Dilīpa and his queen serve her with such devotion — he even offering his own body to the lion that threatens her — that she grants them the son through whom the line runs on to Bhagīratha.", "sources": ["Ram:Bala.70"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "rohitashva", "type": "character", "name": "Rohitāśva", "aliases": ["Rohitashva", "Rohita"], "epithets": ["Son of Hariścandra"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The son of the truthful king Hariścandra, promised before his birth to Varuṇa and later lost and found again through the long ordeal by which his father's truth is tested to its very limit.", "sources": ["BhP:9.7"], "tags": ["solar-dynasty"], "verify": true },
-    { "id": "kaushalya", "type": "character", "name": "Kausalyā", "aliases": ["Kaushalya"], "epithets": ["Chief queen of Daśaratha", "Mother of Rāma"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The eldest and chief queen of Daśaratha and mother of Rāma; steadfast and gentle, she bears the long sorrow of her son's exile with a dignity that the Rāmāyaṇa holds up as the grief of all mothers.", "sources": ["Ram:Ayodhya.20"], "tags": ["ramayana", "solar-dynasty"], "verify": true },
-    { "id": "sumitra", "type": "character", "name": "Sumitrā", "aliases": ["Sumitra"], "epithets": ["Queen of Daśaratha", "Mother of Lakṣmaṇa and Śatrughna"], "tradition": ["pan-hindu"], "domain": "epic", "description": "A queen of Daśaratha, wise and even-tempered, mother of the twins Lakṣmaṇa and Śatrughna; it is she who counsels that to serve Rāma faithfully in exile is itself the whole of duty.", "sources": ["Ram:Ayodhya.40"], "tags": ["ramayana", "solar-dynasty"], "verify": true }
+    {
+      "id": "kakutstha",
+      "type": "character",
+      "name": "Kakutstha",
+      "aliases": [
+        "Kakutstha",
+        "Puranjaya"
+      ],
+      "epithets": [
+        "He who stood on the hump",
+        "Giver of the name Kākutstha"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "An early king of the solar line who, to aid the gods against the asuras, rode into battle upon Indra, who took the form of a great bull — mounting its hump (kakud). From that deed his house bears the proud name Kākutstha, borne long after by Rāma himself.",
+      "sources": [
+        "Ram:Bala.70",
+        "BhP:9.6"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mandhata",
+      "type": "character",
+      "name": "Māndhātā",
+      "aliases": [
+        "Mandhata",
+        "Yuvanashva's son"
+      ],
+      "epithets": [
+        "Universal emperor",
+        "Suckled by Indra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A great cakravartin of the Ikṣvāku line, born wondrously from the side of his father Yuvanāśva and nursed by Indra himself; his dominion is said to have reached from the rising to the setting sun, a byword for a sovereign's sway.",
+      "sources": [
+        "BhP:9.6",
+        "MBh:Vana.126"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "asamanjas",
+      "type": "character",
+      "name": "Asamañjas",
+      "aliases": [
+        "Asamanjas"
+      ],
+      "epithets": [
+        "The wayward son of Sagara",
+        "Exiled prince"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The cruel and wayward son of King Sagara, cast out by his father for his misdeeds; yet his own son Aṁśumān grows noble, carrying the solar line onward toward the freeing of Sagara's lost sons.",
+      "sources": [
+        "Ram:Bala.38",
+        "BhP:9.8"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "amshuman",
+      "type": "character",
+      "name": "Aṁśumān",
+      "aliases": [
+        "Amshuman"
+      ],
+      "epithets": [
+        "Recoverer of the sacred horse",
+        "Grandfather of Bhagīratha's father"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The virtuous grandson of Sagara who follows the trail of the stolen sacrificial horse to the sage Kapila, finds the ashes of his sixty thousand uncles, and learns that only the heavenly Gaṅgā can grant them rest — a quest his great-grandson Bhagīratha at last fulfils.",
+      "sources": [
+        "Ram:Bala.41"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "aja",
+      "type": "character",
+      "name": "Aja",
+      "aliases": [
+        "Aja"
+      ],
+      "epithets": [
+        "Son of Raghu",
+        "Father of Daśaratha"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The noble son of the glorious Raghu and father of Daśaratha; husband of Indumatī, he is remembered in the poets' telling for the depth of his grief when she died, a model of a king's tender love.",
+      "sources": [
+        "Ram:Bala.70",
+        "BhP:9.10"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nandini",
+      "type": "character",
+      "name": "Nandinī",
+      "aliases": [
+        "Nandini"
+      ],
+      "epithets": [
+        "The wish-granting cow",
+        "Daughter of Kāmadhenu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The celestial wish-cow, daughter of Kāmadhenu, in the hermitage of Vasiṣṭha; King Dilīpa and his queen serve her with such devotion — he even offering his own body to the lion that threatens her — that she grants them the son through whom the line runs on to Bhagīratha.",
+      "sources": [
+        "Ram:Bala.70"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rohitashva",
+      "type": "character",
+      "name": "Rohitāśva",
+      "aliases": [
+        "Rohitashva",
+        "Rohita"
+      ],
+      "epithets": [
+        "Son of Hariścandra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The son of the truthful king Hariścandra, promised before his birth to Varuṇa and later lost and found again through the long ordeal by which his father's truth is tested to its very limit.",
+      "sources": [
+        "BhP:9.7"
+      ],
+      "tags": [
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kaushalya",
+      "type": "character",
+      "name": "Kausalyā",
+      "aliases": [
+        "Kaushalya"
+      ],
+      "epithets": [
+        "Chief queen of Daśaratha",
+        "Mother of Rāma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The eldest and chief queen of Daśaratha and mother of Rāma; steadfast and gentle, she bears the long sorrow of her son's exile with a dignity that the Rāmāyaṇa holds up as the grief of all mothers.",
+      "sources": [
+        "Ram:Ayodhya.20"
+      ],
+      "tags": [
+        "ramayana",
+        "solar-dynasty"
+      ],
+      "verify": true
+    },
+    {
+      "id": "sumitra",
+      "type": "character",
+      "name": "Sumitrā",
+      "aliases": [
+        "Sumitra"
+      ],
+      "epithets": [
+        "Queen of Daśaratha",
+        "Mother of Lakṣmaṇa and Śatrughna"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "A queen of Daśaratha, wise and even-tempered, mother of the twins Lakṣmaṇa and Śatrughna; it is she who counsels that to serve Rāma faithfully in exile is itself the whole of duty.",
+      "sources": [
+        "Ram:Ayodhya.40"
+      ],
+      "tags": [
+        "ramayana",
+        "solar-dynasty"
+      ],
+      "verify": true
+    }
   ]
 }

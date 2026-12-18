@@ -267,9 +267,9 @@ export class UI {
     if (!m || (!m.artist && !m.license && !m.source)) return null;
     const cap = el("div", "art-credit");
     const bits = [];
-    if (m.artist) bits.push(decodeEnt(m.artist));
+    if (m.artist) bits.push(decodeEnt(m.artist).replace(/(Unknown author)(\s*\1)+/gi, "$1").replace(/(anonymous)(\s*\1)+/gi, "$1"));
     if (m.license) bits.push(m.license);
-    const txt = (bits.join(" · ") || "Wikimedia Commons") + " — Wikimedia Commons";
+    const txt = (m.related ? `Art of ${m.related.name} · ` : "") + (bits.join(" · ") || "Wikimedia Commons") + " — Wikimedia Commons";
     if (m.source) {
       const a = document.createElement("a");
       a.href = m.source; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = txt;
@@ -415,9 +415,37 @@ export class UI {
 
     // tradition + tag badges
     const badges = el("div", "badges");
+    if (this.starFn) { const st = this.starFn(id); const sb = el("span", "badge badge-star s-" + st.key, `${st.glyph} ${st.name}`); sb.title = `How hidden this being is in the web of threads — a ${st.name.toLowerCase()} is worth ${st.pts} puṇya when first revealed`; badges.appendChild(sb); }
     for (const t of n.tradition || []) badges.appendChild(el("span", "badge badge-trad", TRADITION_LABEL[t] || t));
     if (n.aliases?.length) badges.appendChild(el("span", "badge badge-alias", "also: " + n.aliases.join(", ")));
     if (badges.children.length) p.appendChild(badges);
+
+    // the festivals that remember this being, with their next true date
+    const fests = this.yearFn?.ready ? [...new Map([...this.yearFn.forBeing(id), ...(this.yearFn.forPlace?.(id) || [])].sort((x, y) => x.date - y.date).map((e) => [e.fest.id, e])).values()].slice(0, 3) : [];
+    if (fests.length) {
+      const fr = el("div", "card-fest");
+      for (const e of fests) {
+        const d = Math.round((new Date(e.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
+        const b = el("button", null, `🪔 ${e.fest.name.split(" · ")[0]} · ${d === 0 ? "today" : e.date.toLocaleDateString(undefined, { day: "numeric", month: "short" })}`);
+        b.title = `${e.fest.name} — ${d === 0 ? "today" : "in " + d + " days"}. Open the Sacred Year`;
+        b.onclick = () => this.yearFn.open(e.fest.id);
+        fr.appendChild(b);
+      }
+      p.appendChild(fr);
+    }
+    // a nakṣatra — or one who rules or was born under one — opens the wheel of the 27 mansions
+    if (this.yearFn?.ready && this.yearFn.openMansions) {
+      const nb = this.graph.neighbors(id);
+      const nakId = nb.some((x) => x.edge.relation === "presided_by" && x.dir === "out") ? id
+        : (nb.find((x) => x.edge.relation === "born_under" && x.dir === "out") || nb.find((x) => x.edge.relation === "presided_by" && x.dir === "in"))?.node.id;
+      if (nakId && this.graph.neighbors(nakId).some((x) => x.edge.relation === "presided_by")) {
+        const fr = p.querySelector(".card-fest") || p.appendChild(el("div", "card-fest"));
+        const b = el("button", null, `☾ ${nakId === id ? "Among the 27 mansions" : this.graph.get(nakId).name + " · the 27 mansions"}`);
+        b.title = "Open the wheel of the Moon's twenty-seven mansions";
+        b.onclick = () => this.yearFn.openMansions(nakId);
+        fr.appendChild(b);
+      }
+    }
 
     // every node gets a visual — real cited artwork where we have it, else a generated emblem
     if (n.media?.image) {
@@ -532,6 +560,10 @@ export class UI {
     const pl = n.place && this.graph.get(n.place);
     if (pl) row("Place", pl.name, () => this.handlers.onNavigate(pl.id));
     const nbrs = this.graph.neighbors(n.id);
+    const star = nbrs.find((x) => x.edge.relation === "born_under" && x.dir === "out");
+    if (star) row("Birth star", star.node.name, () => this.handlers.onNavigate(star.node.id));
+    const lord = nbrs.filter((x) => x.edge.relation === "presided_by" && x.dir === "out").map((x) => x.node);
+    if (lord.length) row("Ruled by", lord.map((x) => x.name).join(" & "), () => this.handlers.onNavigate(lord[0].id));
     if (nbrs.length) {
       const doms = new Set(nbrs.map((x) => this.universeFn && this.universeFn(x.node.id)?.label).filter(Boolean));
       row("Threads", `${new Set(nbrs.map((x) => x.node.id)).size} beings` + (doms.size > 1 ? ` · across ${doms.size} galaxies` : ""));
@@ -548,7 +580,8 @@ export class UI {
     const VERB = { avatar_of: "is an avatāra of", incarnation_of: "is an incarnation of", emanates_from: "emanates from",
       consort_of: "is the consort of", child_of: "is a child of", appears_in: "appears in", narrated_in: "is narrated in",
       rebirth_of: "is a rebirth of", curse_consequence: "follows from", boon: "is bound by a boon to", slays: "slays",
-      slain_by: "is slain by", devotee_of: "is a devotee of", enemy_of: "is an enemy of" };
+      slain_by: "is slain by", devotee_of: "is a devotee of", enemy_of: "is an enemy of",
+      abode_of: "is the abode of", part_of: "is one of", followed_by: "is followed by", set_in: "is set in", disciple_of: "is a disciple of", comments_on: "comments on", critiques: "critiques", identified_with: "is identified with", presided_by: "is presided over by", born_under: "was born under" };
     const DRAMA = ["slays", "slain_by", "rebirth_of", "curse_consequence", "boon", "avatar_of", "incarnation_of", "enemy_of", "consort_of", "child_of", "devotee_of"];
     const edges = this.graph.neighbors(n.id).map((x) => x.edge);
     if (!edges.length) return null;
@@ -656,12 +689,26 @@ export class UI {
       if (x.node.media?.image) { const im = document.createElement("img"); im.src = "../" + x.node.media.image; im.alt = ""; im.loading = "lazy"; pic.appendChild(im); }
       else pic.innerHTML = this._emblem(x.node).innerHTML;
       b.append(pic, el("span", "next-rel", x.label), el("span", "next-name", x.node.name));
-      if (fresh(x)) b.appendChild(el("span", "next-new", "new"));
+      const hook = this._hook(x.node);
+      if (hook) b.appendChild(el("span", "next-hook", hook));
+      if (fresh(x)) {
+        const st = this.starFn ? this.starFn(x.node.id) : null;
+        b.appendChild(el("span", "next-new" + (st && (st.key === "hidden" || st.key === "lost") ? " next-rare" : ""), st && st.key !== "bright" ? `${st.glyph} +${st.pts}` : "new"));
+      }
       b.onclick = () => this.handlers.onNavigate(x.node.id);
       row.appendChild(b);
     }
     box.appendChild(row);
     return box;
+  }
+
+  // a one-line curiosity hook: an epithet, or the first clause of the description, left open
+  _hook(n) {
+    const ep = (n.epithets || [])[0];
+    if (ep && ep.length <= 46) return `“${ep}”`;
+    const d = (n.description || "").split(/(?<=[.;:—])\s+/)[0] || "";
+    if (!d) return null;
+    const w = d.split(/\s+/); return w.length > 9 ? w.slice(0, 9).join(" ") + "…" : d;
   }
 
   _citeRow(sources, verify) {
@@ -803,7 +850,7 @@ export class UI {
   // and a link to each Wikimedia source. Reflects whatever art is currently in media.json.
   showCredits() {
     const credited = this.graph.all()
-      .filter((n) => n.media && n.media.image && (n.media.artist || n.media.license || n.media.source))
+      .filter((n) => n.media && n.media.image && !n.media.related && (n.media.artist || n.media.license || n.media.source))
       .sort((a, b) => (a.name || a.id).localeCompare(b.name || b.id));
     let modal = document.getElementById("credits-modal");
     if (!modal) {
@@ -818,6 +865,7 @@ export class UI {
 
     const top = el("div", "verse-top");
     top.appendChild(el("div", "verse-ref", `Image credits · ${credited.length}`));
+    if (this.galleryFn) { const gb = el("button", "verse-close credits-gal", "🖼 Gallery"); gb.title = "See them all as a gallery"; gb.onclick = () => { this.closeCredits(); this.galleryFn.open(); }; top.appendChild(gb); }
     const x = el("button", "verse-close", "✕");
     x.onclick = () => this.closeCredits();
     top.appendChild(x);

@@ -208,6 +208,16 @@ Direction is **from → to** read as the relation name: `from avatar_of to` mean
 | `slain_by` | from is slain by to | slays |
 | `devotee_of` | from is a devotee of to | devotee |
 | `enemy_of` | from is enemy of to | enemy |
+| `abode_of` | from (place/world) is the dwelling or seat of to | dwells at |
+| `part_of` | from is a member or part of to (a group, set or whole) | includes |
+| `followed_by` | from comes before to in a cosmic sequence (worlds, ages) | follows |
+| `set_in` | from (story/being) takes place at to (place) | scene of |
+| `disciple_of` | from learned from / was taught by to | teacher of |
+| `presided_by` | from (a nakṣatra, month or season) has to as its presiding deity (devatā) | presides over |
+| `born_under` | from was born when the Moon stood in the nakṣatra to (janma-nakṣatra) | birth star of |
+| `comments_on` | from (text) is a commentary or exegesis on to (text) | explained by |
+| `critiques` | from (text) argues against the doctrine of to | critiqued by |
+| `identified_with` | a tradition identifies from with to | identified with |
 
 `slays` / `slain_by` are kept as an explicit pair so either direction can be
 authored naturally; the validator does not require both.

@@ -6,7 +6,7 @@
       "title": "The Dawn of Creation",
       "subtitle": "From the causal waters, a universe is born",
       "icon": "✦",
-      "nodes": ["maha-vishnu", "causal-ocean", "ananta-shesha", "brahma", "multiverse", "mount-meru"]
+      "nodes": ["maha-vishnu", "causal-ocean", "ananta-shesha", "brahma", "multiverse", "meru"]
     },
     {
       "id": "churning",
@@ -27,7 +27,7 @@
       "title": "The Rāmāyaṇa",
       "subtitle": "The exile of Rāma, the loss of Sītā, and the war for her return",
       "icon": "🏹",
-      "nodes": ["rama", "sita", "lakshmana", "hanuman", "jatayu", "sugriva", "ravana", "kumbhakarna", "setu-bandhana"]
+      "nodes": ["rama", "sita", "lakshmana", "hanuman", "jatayu", "sugriva", "ravana", "kumbhakarna", "setu-bandha"]
     },
     {
       "id": "mahabharata",

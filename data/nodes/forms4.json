@@ -1,15 +1,245 @@
 {
   "_comment": "Wave 4 — further iconic forms of Śiva and avatāric forms of Viṣṇu. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "sharabha", "type": "deity", "name": "Śarabha", "aliases": ["Sharabha"], "epithets": ["The part-bird, part-lion form of Śiva", "Who calmed the man-lion"], "tradition": ["shaiva"], "domain": "shiva", "revealLevel": 3, "description": "The fierce composite form — part lion, part bird, many-limbed — that Śiva takes to pacify the uncontainable wrath of Narasiṁha after the slaying of Hiraṇyakaśipu; a Śaiva emblem of a power beyond the fiercest.", "sources": ["LP:1.95", "SkP:1.2"], "tags": ["shiva-form", "fierce"], "verify": true },
-    { "id": "kirata", "type": "deity", "name": "Kirāta", "aliases": ["Kiratarjuna", "Śiva the Hunter"], "epithets": ["Śiva as the mountain hunter", "Who tested Arjuna"], "tradition": ["shaiva"], "domain": "shiva", "revealLevel": 3, "description": "Śiva in the guise of a wild mountain-hunter who contends with Arjuna over a boar and, pleased by his valour, grants him the irresistible Pāśupatāstra — the Kirātārjunīya.", "sources": ["MBh:Vana.39", "SiP:Rudra.Yuddha"], "tags": ["shiva-form"], "verify": true },
-    { "id": "bhikshatana", "type": "deity", "name": "Bhikṣāṭana", "aliases": ["Bhikshatana"], "epithets": ["Śiva the naked beggar", "Wanderer with the skull-bowl"], "tradition": ["shaiva"], "domain": "shiva", "revealLevel": 3, "description": "Śiva as the beautiful naked mendicant who wanders begging with a skull-bowl in penance for severing Brahmā's head, enchanting the wives of the sages of the pine forest and humbling their pride.", "sources": ["SiP:Kotirudra.12", "LP:1.29"], "tags": ["shiva-form"], "verify": true },
-    { "id": "kala-samhara", "type": "deity", "name": "Kālasaṁhāramūrti", "aliases": ["Kalantaka", "Kala-samhara"], "epithets": ["Conqueror of Death", "Who kicked down Yama for his devotee"], "tradition": ["shaiva"], "domain": "shiva", "revealLevel": 3, "description": "Śiva as the destroyer of Time itself, who bursts from the liṅga to strike down Yama when Death comes for the boy-devotee Mārkaṇḍeya, granting him deathlessness at sixteen forever.", "sources": ["SiP:Rudra.16", "MkP:1"], "tags": ["shiva-form", "fierce"], "verify": true },
-    { "id": "vishvarupa", "type": "deity", "name": "Viśvarūpa", "aliases": ["Vishvarupa", "The Universal Form"], "epithets": ["The cosmos as the body of God", "Shown to Arjuna on the field"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 2, "description": "The all-containing universal form Kṛṣṇa reveals to Arjuna in the eleventh chapter of the Gītā — every world, god and being, birth and death, blazing in a single body 'brighter than a thousand suns'.", "sources": ["BG:11.12", "BhP:11.7"], "tags": ["vishnu-form", "theophany"], "verify": true },
-
-    { "id": "rishabha", "type": "avatar", "name": "Ṛṣabha", "aliases": ["Rishabhadeva"], "epithets": ["The ascetic avatāra", "First teacher of renunciation"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 3, "description": "An avatāra of Viṣṇu born as a world-emperor who renounces all to wander as a naked, silent ascetic, teaching the path of detachment; revered also in the Jain tradition as the first Tīrthaṅkara.", "sources": ["BhP:5.3", "BhP:5.5"], "tags": ["avatara"], "verify": true },
-    { "id": "prithu", "type": "avatar", "name": "Pṛthu", "aliases": ["Prithu"], "epithets": ["The first king", "Who milked the earth"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 3, "description": "An avatāra of Viṣṇu, the ideal first sovereign who, when the earth withheld her bounty, pursued her as a cow and 'milked' from her every grain and herb for his people — the earth Pṛthvī bears his name.", "sources": ["BhP:4.15", "BhP:4.18"], "tags": ["avatara"], "verify": true },
-    { "id": "nara-narayana", "type": "avatar", "name": "Nara-Nārāyaṇa", "aliases": ["Nara Narayana"], "epithets": ["The twin sage-avatāras of Badarī", "The eternal ascetics"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 3, "description": "The twin avatāra of Viṣṇu as two sages in perpetual tapas at Badarikāśrama — Nara the man and Nārāyaṇa the god; Arjuna and Kṛṣṇa are said to be their rebirth.", "sources": ["BhP:4.1", "MBh:Shanti.334"], "tags": ["avatara"], "verify": true },
-    { "id": "yajna", "type": "avatar", "name": "Yajña", "aliases": ["Yajna"], "epithets": ["Viṣṇu as Sacrifice itself", "The rite personified"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 3, "description": "An avatāra of Viṣṇu as Sacrifice personified, who in the age of Svāyambhuva Manu takes the throne of Indra and upholds the worlds through the power of the rite.", "sources": ["BhP:4.1", "BhP:8.1"], "tags": ["avatara"], "verify": true }
+    {
+      "id": "sharabha",
+      "type": "deity",
+      "name": "Śarabha",
+      "aliases": [
+        "Sharabha"
+      ],
+      "epithets": [
+        "The part-bird, part-lion form of Śiva",
+        "Who calmed the man-lion"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "revealLevel": 3,
+      "description": "The fierce composite form — part lion, part bird, many-limbed — that Śiva takes to pacify the uncontainable wrath of Narasiṁha after the slaying of Hiraṇyakaśipu; a Śaiva emblem of a power beyond the fiercest.",
+      "sources": [
+        "LP:1.95",
+        "SkP:1.2"
+      ],
+      "tags": [
+        "shiva-form",
+        "fierce"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kirata",
+      "type": "deity",
+      "name": "Kirāta",
+      "aliases": [
+        "Kiratarjuna",
+        "Śiva the Hunter"
+      ],
+      "epithets": [
+        "Śiva as the mountain hunter",
+        "Who tested Arjuna"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "revealLevel": 3,
+      "description": "Śiva in the guise of a wild mountain-hunter who contends with Arjuna over a boar and, pleased by his valour, grants him the irresistible Pāśupatāstra — the Kirātārjunīya.",
+      "sources": [
+        "MBh:Vana.39",
+        "SiP:Rudra.Yuddha"
+      ],
+      "tags": [
+        "shiva-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "bhikshatana",
+      "type": "deity",
+      "name": "Bhikṣāṭana",
+      "aliases": [
+        "Bhikshatana"
+      ],
+      "epithets": [
+        "Śiva the naked beggar",
+        "Wanderer with the skull-bowl"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "revealLevel": 3,
+      "description": "Śiva as the beautiful naked mendicant who wanders begging with a skull-bowl in penance for severing Brahmā's head, enchanting the wives of the sages of the pine forest and humbling their pride.",
+      "sources": [
+        "SiP:Kotirudra.12",
+        "LP:1.29"
+      ],
+      "tags": [
+        "shiva-form"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kala-samhara",
+      "type": "deity",
+      "name": "Kālasaṁhāramūrti",
+      "aliases": [
+        "Kalantaka",
+        "Kala-samhara"
+      ],
+      "epithets": [
+        "Conqueror of Death",
+        "Who kicked down Yama for his devotee"
+      ],
+      "tradition": [
+        "shaiva"
+      ],
+      "domain": "shiva",
+      "revealLevel": 3,
+      "description": "Śiva as the destroyer of Time itself, who bursts from the liṅga to strike down Yama when Death comes for the boy-devotee Mārkaṇḍeya, granting him deathlessness at sixteen forever.",
+      "sources": [
+        "SiP:Rudra.16",
+        "MkP:1"
+      ],
+      "tags": [
+        "shiva-form",
+        "fierce"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vishvarupa",
+      "type": "deity",
+      "name": "Viśvarūpa",
+      "aliases": [
+        "Vishvarupa",
+        "The Universal Form"
+      ],
+      "epithets": [
+        "The cosmos as the body of God",
+        "Shown to Arjuna on the field"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 2,
+      "description": "The all-containing universal form Kṛṣṇa reveals to Arjuna in the eleventh chapter of the Gītā — every world, god and being, birth and death, blazing in a single body 'brighter than a thousand suns'.",
+      "sources": [
+        "BG:11.12",
+        "BhP:11.7"
+      ],
+      "tags": [
+        "vishnu-form",
+        "theophany"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rishabha",
+      "type": "avatar",
+      "name": "Ṛṣabha",
+      "aliases": [
+        "Rishabhadeva"
+      ],
+      "epithets": [
+        "The ascetic avatāra",
+        "First teacher of renunciation"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 3,
+      "description": "An avatāra of Viṣṇu born as a world-emperor who renounces all to wander as a naked, silent ascetic, teaching the path of detachment; revered also in the Jain tradition as the first Tīrthaṅkara.",
+      "sources": [
+        "BhP:5.3",
+        "BhP:5.5"
+      ],
+      "tags": [
+        "avatara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "prithu",
+      "type": "avatar",
+      "name": "Pṛthu",
+      "aliases": [
+        "Prithu"
+      ],
+      "epithets": [
+        "The first king",
+        "Who milked the earth"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 3,
+      "description": "An avatāra of Viṣṇu, the ideal first sovereign who, when the earth withheld her bounty, pursued her as a cow and 'milked' from her every grain and herb for his people — the earth Pṛthvī bears his name.",
+      "sources": [
+        "BhP:4.15",
+        "BhP:4.18"
+      ],
+      "tags": [
+        "avatara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "nara-narayana",
+      "type": "avatar",
+      "name": "Nara-Nārāyaṇa",
+      "aliases": [
+        "Nara Narayana"
+      ],
+      "epithets": [
+        "The twin sage-avatāras of Badarī",
+        "The eternal ascetics"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 3,
+      "description": "The twin avatāra of Viṣṇu as two sages in perpetual tapas at Badarikāśrama — Nara the man and Nārāyaṇa the god; Arjuna and Kṛṣṇa are said to be their rebirth.",
+      "sources": [
+        "BhP:4.1",
+        "MBh:Shanti.334"
+      ],
+      "tags": [
+        "avatara"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yajna",
+      "type": "avatar",
+      "name": "Yajña",
+      "aliases": [
+        "Yajna"
+      ],
+      "epithets": [
+        "Viṣṇu as Sacrifice itself",
+        "The rite personified"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 3,
+      "description": "An avatāra of Viṣṇu as Sacrifice personified, who in the age of Svāyambhuva Manu takes the throne of Indra and upholds the worlds through the power of the rite.",
+      "sources": [
+        "BhP:4.1",
+        "BhP:8.1"
+      ],
+      "tags": [
+        "avatara"
+      ],
+      "verify": true
+    }
   ]
 }

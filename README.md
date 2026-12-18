@@ -4,7 +4,7 @@ An interactive, zoomable map of Hindu cosmology — a cited knowledge graph of d
 sages, epics, sacred places and the stories that bind them, rendered as a living multiverse of
 orbiting universes.
 
-**801 nodes · 1133 relationships · 105 cited sources.** Zero dependencies, no build step, pure
+**787 nodes · 1344 relationships · 111 cited sources · 346 cited life events.** Zero dependencies, no build step, pure
 vanilla JavaScript + HTML5 Canvas. (Three.js is lazy-loaded from a CDN for the optional 3D view.)
 
 **🔗 [Live Demo](https://thestoicrohit.github.io/ananta/engine/)** — explore the interactive cosmos in your browser.

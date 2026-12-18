@@ -1,7 +1,74 @@
 {
   "_comment": "Wave 11 — two tales of Kṛṣṇa's household. Domain 'vishnu'. Each telling carries tradition as an array.",
   "nodes": [
-    { "id": "nagnajiti-bulls", "type": "story", "name": "The Taming of the Seven Bulls", "aliases": ["The winning of Nāgnajitī"], "epithets": ["Seven forms for seven horns"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "How Kṛṣṇa won the princess of Kośala by mastering the seven unmasterable bulls.", "tellings": [ { "label": "Bhāgavata", "summary": "King Nagnajit would give his daughter Satyā only to the suitor who could subdue seven fierce bulls, sharp of horn and never yet yoked, that had gored every man who tried. Kṛṣṇa, before the watching court, multiplied himself into seven forms and seized and bound all seven at once, and so won Nāgnajitī as his queen.", "tradition": ["vaishnava"], "sources": ["BhP:10.58"], "tag": "puranic" } ], "tags": ["yadava"], "verify": true },
-    { "id": "usha-aniruddha", "type": "story", "name": "Uṣā and Aniruddha", "aliases": ["The war with Bāṇāsura", "The Hari-Hara war"], "epithets": ["A dream that brought the gods to war"], "tradition": ["vaishnava"], "domain": "vishnu", "revealLevel": 4, "description": "How a princess's dream of a face she had never seen set Kṛṣṇa and Śiva against one another.", "tellings": [ { "label": "Bhāgavata", "summary": "Uṣā, daughter of the thousand-armed asura Bāṇa, dreams of Aniruddha and has her friend Citralekhā bring him by magic to her chamber. Bāṇa seizes him; Kṛṣṇa, Balarāma and Pradyumna march on the city, and Śiva himself — Bāṇa's protector — comes out to meet them. In the great Hari-Hara war Kṛṣṇa overcomes Śiva's fever-weapon and shears away Bāṇa's thousand arms, sparing his life at Śiva's word, and Uṣā and Aniruddha are wed.", "tradition": ["vaishnava"], "sources": ["BhP:10.63"], "tag": "puranic" } ], "tags": ["yadava"], "verify": true }
+    {
+      "id": "nagnajiti-bulls",
+      "type": "story",
+      "name": "The Taming of the Seven Bulls",
+      "aliases": [
+        "The winning of Nāgnajitī"
+      ],
+      "epithets": [
+        "Seven forms for seven horns"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "How Kṛṣṇa won the princess of Kośala by mastering the seven unmasterable bulls.",
+      "tellings": [
+        {
+          "label": "Bhāgavata",
+          "summary": "King Nagnajit would give his daughter Satyā only to the suitor who could subdue seven fierce bulls, sharp of horn and never yet yoked, that had gored every man who tried. Kṛṣṇa, before the watching court, multiplied himself into seven forms and seized and bound all seven at once, and so won Nāgnajitī as his queen.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:10.58"
+          ],
+          "tag": "puranic"
+        }
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    },
+    {
+      "id": "usha-aniruddha",
+      "type": "story",
+      "name": "Uṣā and Aniruddha",
+      "aliases": [
+        "The war with Bāṇāsura",
+        "The Hari-Hara war"
+      ],
+      "epithets": [
+        "A dream that brought the gods to war"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "revealLevel": 4,
+      "description": "How a princess's dream of a face she had never seen set Kṛṣṇa and Śiva against one another.",
+      "tellings": [
+        {
+          "label": "Bhāgavata",
+          "summary": "Uṣā, daughter of the thousand-armed asura Bāṇa, dreams of Aniruddha and has her friend Citralekhā bring him by magic to her chamber. Bāṇa seizes him; Kṛṣṇa, Balarāma and Pradyumna march on the city, and Śiva himself — Bāṇa's protector — comes out to meet them. In the great Hari-Hara war Kṛṣṇa overcomes Śiva's fever-weapon and shears away Bāṇa's thousand arms, sparing his life at Śiva's word, and Uṣā and Aniruddha are wed.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "BhP:10.63"
+          ],
+          "tag": "puranic"
+        }
+      ],
+      "tags": [
+        "yadava"
+      ],
+      "verify": true
+    }
   ]
 }

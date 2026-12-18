@@ -1,24 +1,557 @@
 {
   "_comment": "The Devas (spec §6 'Others — Indra & the Devas, the Navagraha'). Indra and the chief gods orbit Svarga; the Navagraha (nine grahas) orbit the universe around Meru. Most are Ṛgvedic in origin — cited to the Veda and the Purāṇas, with planetary loci flagged for verification.",
   "nodes": [
-    { "id": "indra", "type": "deity", "name": "Indra", "aliases": ["Śakra", "Devendra", "Purandara"], "epithets": ["King of the Devas", "Lord of Svarga", "Wielder of the vajra", "Slayer of Vṛtra"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 4, "parent": "svarga", "description": "King of the Devas and lord of Svarga, god of storm, rain and war, who wields the thunderbolt (vajra) and rides the white elephant Airāvata. Foremost deity of the Ṛgveda, where he slays the serpent Vṛtra to release the waters; in the Purāṇas his throne is repeatedly imperilled and he is humbled before the avatāras.", "sources": ["RV:1.32", "BhP:6.9", "BhP:8.11"], "tags": ["deva", "dikpala-east"], "verify": true, "_verifyNote": "RV 1.32 is the Vṛtra hymn; confirm BhP loci for Indra episodes." },
-    { "id": "agni", "type": "deity", "name": "Agni", "aliases": ["Vahni", "Hutāśana", "Pāvaka"], "epithets": ["God of fire", "Mouth of the gods", "Carrier of oblations"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The god of fire and the priest of the gods, who carries offerings from humans to the Devas. The very first word of the Ṛgveda invokes him; guardian (dikpāla) of the south-east.", "sources": ["RV:1.1", "AgP:1"], "tags": ["deva", "dikpala-southeast"] },
-    { "id": "vayu", "type": "deity", "name": "Vāyu", "aliases": ["Pavana", "Vāta", "Marut"], "epithets": ["God of wind", "The breath of the cosmos"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The god of wind and vital breath (prāṇa); father of Hanumān and of Bhīma. Guardian of the north-west; narrator of the Vāyu Purāṇa.", "sources": ["RV:1.134", "VaP:1"], "tags": ["deva", "dikpala-northwest"], "verify": true },
-    { "id": "varuna", "type": "deity", "name": "Varuṇa", "aliases": ["Pracetas"], "epithets": ["Lord of the waters", "Keeper of cosmic order (ṛta)"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The ancient sovereign god of the waters and the ocean, upholder of ṛta (cosmic and moral order); guardian of the west. In the Vedas he binds wrongdoers with his noose (pāśa).", "sources": ["RV:1.25", "BhP:8.11"], "tags": ["deva", "dikpala-west"], "verify": true },
-    { "id": "yama", "type": "deity", "name": "Yama", "aliases": ["Dharmarāja", "Yamarāja", "Kāla"], "epithets": ["Lord of death", "Judge of the dead", "Guardian of the south"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The god of death and righteous judge of the departed, son of Sūrya and first mortal to die, who became lord of the ancestors. Guardian (dikpāla) of the south; teacher of Naciketas in the Kaṭha Upaniṣad.", "sources": ["RV:10.14", "KathU:1.1", "GP:2.5"], "tags": ["deva", "dikpala-south"], "verify": true },
-    { "id": "kubera", "type": "deity", "name": "Kubera", "aliases": ["Vaiśravaṇa", "Dhanapati"], "epithets": ["Lord of wealth", "King of the Yakṣas", "Guardian of the north"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The god of wealth and treasure, king of the Yakṣas, guardian (dikpāla) of the north; half-brother of Rāvaṇa, from whom he once held Laṅkā.", "sources": ["RV:10.0", "BhP:4.11"], "tags": ["deva", "dikpala-north"], "verify": true, "_verifyNote": "Kubera is chiefly Purāṇic/epic; confirm best loci (RV reference is weak — may drop)." },
-    { "id": "kama", "type": "deity", "name": "Kāmadeva", "aliases": ["Kāma", "Madana", "Manmatha"], "epithets": ["God of desire", "He who was burned by Śiva"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The god of love and desire, who looses flower-arrows; burned to ash by the fire of Śiva's third eye when he tried to disturb the Lord's meditation, and later restored.", "sources": ["SiP:Rudra.Parvati", "BhP:4.24"], "tags": ["deva"], "verify": true, "_verifyNote": "The burning of Kāma is in the Śiva Purāṇa (Rudra Saṁhitā, Pārvatī Khaṇḍa); confirm chapter." },
-    { "id": "ashvins", "type": "deity", "name": "Aśvins", "aliases": ["Ashwini Kumaras", "Nāsatyas"], "epithets": ["The twin horsemen", "Physicians of the gods"], "tradition": ["pan-hindu"], "yuga": null, "place": "svarga", "tier": 5, "parent": "svarga", "description": "The twin Vedic gods of dawn and healing, physicians of the Devas, who ride a golden chariot; sons of Sūrya and fathers (by boon) of the Pāṇḍava twins Nakula and Sahadeva.", "sources": ["RV:1.3"], "tags": ["deva", "twin"], "verify": true },
-
-    { "id": "navagraha", "type": "deity", "name": "Navagraha", "aliases": ["The Nine Grahas", "The nine planets"], "epithets": ["The nine celestial influences"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 3, "parent": "one-universe", "description": "The nine 'graspers' (grahas) that move around Mount Meru and govern time and destiny: Sūrya, Chandra, Maṅgala, Budha, Bṛhaspati, Śukra, Śani, and the shadow-points Rāhu and Ketu.", "sources": ["BhP:5.22", "BhP:5.23"], "tags": ["navagraha", "jyotisha"], "verify": true, "_verifyNote": "The planetary order and motion is BhP 5.21-5.23; confirm verses." },
-    { "id": "surya", "type": "deity", "name": "Sūrya", "aliases": ["Āditya", "Ravi", "Savitṛ"], "epithets": ["The sun god", "Eye of the cosmos", "Father of Yama and the Aśvins"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The sun god, the visible divinity who crosses the sky in a chariot drawn by seven horses; source of light, time and life, and chief of the Navagraha. The Gāyatrī mantra invokes his effulgence.", "sources": ["RV:1.50", "BhP:5.21"], "tags": ["navagraha", "deva"], "verify": true },
-    { "id": "chandra", "type": "deity", "name": "Chandra", "aliases": ["Soma", "Indu", "Śaśin"], "epithets": ["The moon god", "Lord of the nakṣatras", "Nectar of the night"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The moon god, lord of plants, the mind and the twenty-seven lunar mansions (nakṣatras); waxes and wanes as the gods and ancestors drink his nectar. Ancestor of the Lunar dynasty (Candravaṁśa).", "sources": ["RV:9.1", "BhP:5.22", "BhP:9.14"], "tags": ["navagraha", "deva"], "verify": true },
-    { "id": "mangala", "type": "deity", "name": "Maṅgala", "aliases": ["Kuja", "Aṅgāraka", "Mars"], "epithets": ["The red planet", "Son of the earth"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The planet Mars among the Navagraha, god of war and energy, born of the earth (Bhūmi).", "sources": ["BhP:5.22"], "tags": ["navagraha"], "verify": true },
-    { "id": "budha", "type": "deity", "name": "Budha", "aliases": ["Mercury"], "epithets": ["The planet Mercury", "Son of Chandra"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The planet Mercury among the Navagraha, god of intellect and speech; son of Chandra and progenitor of the Lunar dynasty through Purūravas.", "sources": ["BhP:5.22", "BhP:9.14"], "tags": ["navagraha"], "verify": true },
-    { "id": "brihaspati", "type": "deity", "name": "Bṛhaspati", "aliases": ["Guru", "Jupiter", "Devaguru"], "epithets": ["Preceptor of the gods", "The planet Jupiter"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The preceptor (guru) of the Devas and lord of sacred speech and wisdom; the planet Jupiter among the Navagraha. Rival in counsel to Śukra, guru of the asuras.", "sources": ["RV:2.23", "BhP:5.22"], "tags": ["navagraha", "guru"], "verify": true },
-    { "id": "shukra", "type": "deity", "name": "Śukra", "aliases": ["Shukracharya", "Venus", "Uśanas Kāvya"], "epithets": ["Preceptor of the asuras", "The planet Venus", "Keeper of the mṛtasañjīvanī"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The preceptor (guru) of the asuras, master of the mṛtasañjīvanī lore that revives the dead; the planet Venus among the Navagraha.", "sources": ["BhP:5.22", "BhP:9.18"], "tags": ["navagraha", "guru"], "verify": true },
-    { "id": "shani", "type": "deity", "name": "Śani", "aliases": ["Shani", "Saturn"], "epithets": ["The slow one", "The planet Saturn", "Son of Sūrya"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The planet Saturn among the Navagraha, the stern lord of karma, discipline and time's retribution; son of Sūrya and brother of Yama.", "sources": ["BhP:5.22"], "tags": ["navagraha"], "verify": true },
-    { "id": "rahu", "type": "deity", "name": "Rāhu", "aliases": ["The north lunar node"], "epithets": ["The shadow planet", "Seizer of the sun and moon"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The severed head of the asura who stole a drink of the nectar at the churning; made immortal, he swallows the sun and moon (eclipses) in revenge for their betrayal. The ascending lunar node among the Navagraha.", "sources": ["BhP:8.9", "BhP:5.24.1"], "tags": ["navagraha", "shadow"], "verify": true },
-    { "id": "ketu", "type": "deity", "name": "Ketu", "aliases": ["The south lunar node"], "epithets": ["The shadow planet", "The headless body"], "tradition": ["pan-hindu"], "yuga": null, "place": null, "tier": 4, "parent": "navagraha", "description": "The severed body of the same asura (with Rāhu), the descending lunar node among the Navagraha; associated with mokṣa, mystery and sudden change.", "sources": ["BhP:8.9"], "tags": ["navagraha", "shadow"], "verify": true }
+    {
+      "id": "indra",
+      "type": "deity",
+      "name": "Indra",
+      "aliases": [
+        "Śakra",
+        "Devendra",
+        "Purandara"
+      ],
+      "epithets": [
+        "King of the Devas",
+        "Lord of Svarga",
+        "Wielder of the vajra",
+        "Slayer of Vṛtra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 4,
+      "parent": "svarga",
+      "description": "King of the Devas and lord of Svarga, god of storm, rain and war, who wields the thunderbolt (vajra) and rides the white elephant Airāvata. Foremost deity of the Ṛgveda, where he slays the serpent Vṛtra to release the waters; in the Purāṇas his throne is repeatedly imperilled and he is humbled before the avatāras.",
+      "sources": [
+        "RV:1.32",
+        "BhP:6.9",
+        "BhP:8.11"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-east"
+      ],
+      "verify": true,
+      "_verifyNote": "RV 1.32 is the Vṛtra hymn; confirm BhP loci for Indra episodes."
+    },
+    {
+      "id": "agni",
+      "type": "deity",
+      "name": "Agni",
+      "aliases": [
+        "Vahni",
+        "Hutāśana",
+        "Pāvaka"
+      ],
+      "epithets": [
+        "God of fire",
+        "Mouth of the gods",
+        "Carrier of oblations"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The god of fire and the priest of the gods, who carries offerings from humans to the Devas. The very first word of the Ṛgveda invokes him; guardian (dikpāla) of the south-east.",
+      "sources": [
+        "RV:1.1",
+        "AgP:1"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-southeast"
+      ]
+    },
+    {
+      "id": "vayu",
+      "type": "deity",
+      "name": "Vāyu",
+      "aliases": [
+        "Pavana",
+        "Vāta",
+        "Marut"
+      ],
+      "epithets": [
+        "God of wind",
+        "The breath of the cosmos"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The god of wind and vital breath (prāṇa); father of Hanumān and of Bhīma. Guardian of the north-west; narrator of the Vāyu Purāṇa.",
+      "sources": [
+        "RV:1.134",
+        "VaP:1"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-northwest"
+      ],
+      "verify": true
+    },
+    {
+      "id": "varuna",
+      "type": "deity",
+      "name": "Varuṇa",
+      "aliases": [
+        "Pracetas"
+      ],
+      "epithets": [
+        "Lord of the waters",
+        "Keeper of cosmic order (ṛta)"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The ancient sovereign god of the waters and the ocean, upholder of ṛta (cosmic and moral order); guardian of the west. In the Vedas he binds wrongdoers with his noose (pāśa).",
+      "sources": [
+        "RV:1.25",
+        "BhP:8.11"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-west"
+      ],
+      "verify": true
+    },
+    {
+      "id": "yama",
+      "type": "deity",
+      "name": "Yama",
+      "aliases": [
+        "Dharmarāja",
+        "Yamarāja",
+        "Kāla"
+      ],
+      "epithets": [
+        "Lord of death",
+        "Judge of the dead",
+        "Guardian of the south"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The god of death and righteous judge of the departed, son of Sūrya and first mortal to die, who became lord of the ancestors. Guardian (dikpāla) of the south; teacher of Naciketas in the Kaṭha Upaniṣad.",
+      "sources": [
+        "RV:10.14",
+        "KathU:1.1",
+        "GP:2.5"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-south"
+      ],
+      "verify": true
+    },
+    {
+      "id": "kubera",
+      "type": "deity",
+      "name": "Kubera",
+      "aliases": [
+        "Vaiśravaṇa",
+        "Dhanapati"
+      ],
+      "epithets": [
+        "Lord of wealth",
+        "King of the Yakṣas",
+        "Guardian of the north"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The god of wealth and treasure, king of the Yakṣas, guardian (dikpāla) of the north; half-brother of Rāvaṇa, from whom he once held Laṅkā.",
+      "sources": [
+        "RV:10.0",
+        "BhP:4.11"
+      ],
+      "tags": [
+        "deva",
+        "dikpala-north"
+      ],
+      "verify": true,
+      "_verifyNote": "Kubera is chiefly Purāṇic/epic; confirm best loci (RV reference is weak — may drop)."
+    },
+    {
+      "id": "kama",
+      "type": "deity",
+      "name": "Kāmadeva",
+      "aliases": [
+        "Kāma",
+        "Madana",
+        "Manmatha"
+      ],
+      "epithets": [
+        "God of desire",
+        "He who was burned by Śiva"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The god of love and desire, who looses flower-arrows; burned to ash by the fire of Śiva's third eye when he tried to disturb the Lord's meditation, and later restored.",
+      "sources": [
+        "SiP:Rudra.Parvati",
+        "BhP:4.24"
+      ],
+      "tags": [
+        "deva"
+      ],
+      "verify": true,
+      "_verifyNote": "The burning of Kāma is in the Śiva Purāṇa (Rudra Saṁhitā, Pārvatī Khaṇḍa); confirm chapter."
+    },
+    {
+      "id": "ashvins",
+      "type": "deity",
+      "name": "Aśvins",
+      "aliases": [
+        "Ashwini Kumaras",
+        "Nāsatyas"
+      ],
+      "epithets": [
+        "The twin horsemen",
+        "Physicians of the gods"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": "svarga",
+      "tier": 5,
+      "parent": "svarga",
+      "description": "The twin Vedic gods of dawn and healing, physicians of the Devas, who ride a golden chariot; sons of Sūrya and fathers (by boon) of the Pāṇḍava twins Nakula and Sahadeva.",
+      "sources": [
+        "RV:1.3"
+      ],
+      "tags": [
+        "deva",
+        "twin"
+      ],
+      "verify": true
+    },
+    {
+      "id": "navagraha",
+      "type": "deity",
+      "name": "Navagraha",
+      "aliases": [
+        "The Nine Grahas",
+        "The nine planets"
+      ],
+      "epithets": [
+        "The nine celestial influences"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 3,
+      "parent": "one-universe",
+      "description": "The nine 'graspers' (grahas) that move around Mount Meru and govern time and destiny: Sūrya, Chandra, Maṅgala, Budha, Bṛhaspati, Śukra, Śani, and the shadow-points Rāhu and Ketu.",
+      "sources": [
+        "BhP:5.22",
+        "BhP:5.23"
+      ],
+      "tags": [
+        "navagraha",
+        "jyotisha"
+      ],
+      "verify": true,
+      "_verifyNote": "The planetary order and motion is BhP 5.21-5.23; confirm verses."
+    },
+    {
+      "id": "surya",
+      "type": "deity",
+      "name": "Sūrya",
+      "aliases": [
+        "Āditya",
+        "Ravi",
+        "Savitṛ"
+      ],
+      "epithets": [
+        "The sun god",
+        "Eye of the cosmos",
+        "Father of Yama and the Aśvins"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The sun god, the visible divinity who crosses the sky in a chariot drawn by seven horses; source of light, time and life, and chief of the Navagraha. The Gāyatrī mantra invokes his effulgence.",
+      "sources": [
+        "RV:1.50",
+        "BhP:5.21"
+      ],
+      "tags": [
+        "navagraha",
+        "deva"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chandra",
+      "type": "deity",
+      "name": "Chandra",
+      "aliases": [
+        "Soma",
+        "Indu",
+        "Śaśin"
+      ],
+      "epithets": [
+        "The moon god",
+        "Lord of the nakṣatras",
+        "Nectar of the night"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The moon god, lord of plants, the mind and the twenty-seven lunar mansions (nakṣatras); waxes and wanes as the gods and ancestors drink his nectar. Ancestor of the Lunar dynasty (Candravaṁśa).",
+      "sources": [
+        "RV:9.1",
+        "BhP:5.22",
+        "BhP:9.14"
+      ],
+      "tags": [
+        "navagraha",
+        "deva"
+      ],
+      "verify": true
+    },
+    {
+      "id": "mangala",
+      "type": "deity",
+      "name": "Maṅgala",
+      "aliases": [
+        "Kuja",
+        "Aṅgāraka",
+        "Mars"
+      ],
+      "epithets": [
+        "The red planet",
+        "Son of the earth"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The planet Mars among the Navagraha, god of war and energy, born of the earth (Bhūmi).",
+      "sources": [
+        "BhP:5.22"
+      ],
+      "tags": [
+        "navagraha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "budha",
+      "type": "deity",
+      "name": "Budha",
+      "aliases": [
+        "Mercury"
+      ],
+      "epithets": [
+        "The planet Mercury",
+        "Son of Chandra"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The planet Mercury among the Navagraha, god of intellect and speech; son of Chandra and progenitor of the Lunar dynasty through Purūravas.",
+      "sources": [
+        "BhP:5.22",
+        "BhP:9.14"
+      ],
+      "tags": [
+        "navagraha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "brihaspati",
+      "type": "deity",
+      "name": "Bṛhaspati",
+      "aliases": [
+        "Guru",
+        "Jupiter",
+        "Devaguru"
+      ],
+      "epithets": [
+        "Preceptor of the gods",
+        "The planet Jupiter"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The preceptor (guru) of the Devas and lord of sacred speech and wisdom; the planet Jupiter among the Navagraha. Rival in counsel to Śukra, guru of the asuras.",
+      "sources": [
+        "RV:2.23",
+        "BhP:5.22"
+      ],
+      "tags": [
+        "navagraha",
+        "guru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shukra",
+      "type": "deity",
+      "name": "Śukra",
+      "aliases": [
+        "Shukracharya",
+        "Venus",
+        "Uśanas Kāvya"
+      ],
+      "epithets": [
+        "Preceptor of the asuras",
+        "The planet Venus",
+        "Keeper of the mṛtasañjīvanī"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The preceptor (guru) of the asuras, master of the mṛtasañjīvanī lore that revives the dead; the planet Venus among the Navagraha.",
+      "sources": [
+        "BhP:5.22",
+        "BhP:9.18"
+      ],
+      "tags": [
+        "navagraha",
+        "guru"
+      ],
+      "verify": true
+    },
+    {
+      "id": "shani",
+      "type": "deity",
+      "name": "Śani",
+      "aliases": [
+        "Shani",
+        "Saturn"
+      ],
+      "epithets": [
+        "The slow one",
+        "The planet Saturn",
+        "Son of Sūrya"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The planet Saturn among the Navagraha, the stern lord of karma, discipline and time's retribution; son of Sūrya and brother of Yama.",
+      "sources": [
+        "BhP:5.22"
+      ],
+      "tags": [
+        "navagraha"
+      ],
+      "verify": true
+    },
+    {
+      "id": "rahu",
+      "type": "deity",
+      "name": "Rāhu",
+      "aliases": [
+        "The north lunar node"
+      ],
+      "epithets": [
+        "The shadow planet",
+        "Seizer of the sun and moon"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The severed head of the asura who stole a drink of the nectar at the churning; made immortal, he swallows the sun and moon (eclipses) in revenge for their betrayal. The ascending lunar node among the Navagraha.",
+      "sources": [
+        "BhP:8.9",
+        "BhP:5.24.1"
+      ],
+      "tags": [
+        "navagraha",
+        "shadow"
+      ],
+      "verify": true
+    },
+    {
+      "id": "ketu",
+      "type": "deity",
+      "name": "Ketu",
+      "aliases": [
+        "The south lunar node"
+      ],
+      "epithets": [
+        "The shadow planet",
+        "The headless body"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "yuga": null,
+      "place": null,
+      "tier": 4,
+      "parent": "navagraha",
+      "description": "The severed body of the same asura (with Rāhu), the descending lunar node among the Navagraha; associated with mokṣa, mystery and sudden change.",
+      "sources": [
+        "BhP:8.9"
+      ],
+      "tags": [
+        "navagraha",
+        "shadow"
+      ],
+      "verify": true
+    }
   ]
 }

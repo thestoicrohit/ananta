@@ -1,15 +1,289 @@
 {
   "_comment": "Wave 20 — Sacred Rivers & Mountains. The holy geography of the tradition, each placed in the galaxy of the deity or epic it belongs to. Anchors present: meru, kailasa, kurukshetra, narmada, godavari, kaveri, amarnath, ganga, yamuna, parvati, surya, govardhana-lila, kshira-sagara, agastya, bharadvaja. type=place. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "mandara", "type": "place", "name": "Mount Mandara", "aliases": ["Mandara", "Mandarachala"], "epithets": ["The churning-rod of the gods", "Pivot of the Milk-Ocean"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The great mountain the devas and asuras uprooted to serve as the churning-staff when they churned the Ocean of Milk for the nectar of immortality — upheld from below by Viṣṇu as the tortoise Kūrma while the serpent Vāsuki wound round it as the rope.", "sources": ["BhP:8.6", "MBh:Adi.18"], "tags": ["mountain", "cosmology"], "verify": true },
-    { "id": "himavan", "type": "place", "name": "Himavān", "aliases": ["Himavan", "Himālaya", "Himaraja"], "epithets": ["King of mountains", "Father of Pārvatī and Gaṅgā"], "tradition": ["pan-hindu"], "domain": "shiva", "description": "The lord of the snow-mountains, the Himālaya personified as a king among peaks; father of the goddess Pārvatī who wins Śiva by her penance, and of the river-goddess Gaṅgā — so the holiest of heights is kin to both the Mother and the sacred river.", "sources": ["MBh:Anushasana.84", "Ram:Bala.35"], "tags": ["mountain"], "verify": true },
-    { "id": "vindhya", "type": "place", "name": "The Vindhya", "aliases": ["Vindhya", "Vindhyachala"], "epithets": ["The mountain that bowed", "The range of the south"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The great mountain range of the Deccan which, growing in pride until it threatened to block the sun's path, bowed low before the sage Agastya and promised to stay bent until his return — and so, since the sage went south and never came back, holds its humble height to this day.", "sources": ["MBh:Vana.104", "Ram:Aranya.11"], "tags": ["mountain"], "verify": true },
-    { "id": "govardhana", "type": "place", "name": "Govardhana", "aliases": ["Govardhana", "Giriraja"], "epithets": ["The hill Kṛṣṇa lifted", "King of hills"], "tradition": ["vaishnava"], "domain": "vishnu", "description": "The sacred hill of Vraja which the boy Kṛṣṇa raised upon his little finger for seven days, sheltering the cowherds and their cattle from the deluge Indra sent in wrath — and so taught Vraja to worship the hill and the land that feed them rather than the distant king of heaven.", "sources": ["BhP:10.24", "BhP:10.25"], "tags": ["mountain", "krishna"], "verify": true },
-    { "id": "trikuta", "type": "place", "name": "Mount Trikūṭa", "aliases": ["Trikuta", "Trikutachala"], "epithets": ["The three-peaked mount", "Seat of golden Laṅkā"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The three-peaked mountain rising from the southern sea upon whose summit the golden city of Laṅkā was built — the fortress of Rāvaṇa that the vānara host crossed the ocean to besiege.", "sources": ["Ram:Sundara.2"], "tags": ["mountain", "ramayana"], "verify": true },
-    { "id": "chitrakuta", "type": "place", "name": "Citrakūṭa", "aliases": ["Chitrakuta"], "epithets": ["The hill of Rāma's exile", "Where Bharata came to beg"], "tradition": ["pan-hindu"], "domain": "epic", "description": "The forested hill where Rāma, Sītā and Lakṣmaṇa first made their home in exile, and where Bharata came with the army and the whole court to beg Rāma to return — taking back instead his sandals to set upon the throne.", "sources": ["Ram:Ayodhya.56", "Ram:Ayodhya.99"], "tags": ["mountain", "ramayana"], "verify": true },
-    { "id": "prayaga", "type": "place", "name": "Prayāga", "aliases": ["Prayaga", "Triveṇī Saṅgam"], "epithets": ["King of holy places", "The confluence of three rivers"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The sacred confluence where the Gaṅgā and the Yamunā meet the hidden Sarasvatī — the Triveṇī — holiest of bathing-places, near which lay the hermitage of the sage Bharadvāja who gave Rāma shelter on his way to the forest.", "sources": ["Ram:Ayodhya.54", "MBh:Vana.85"], "tags": ["river", "tirtha"], "verify": true },
-    { "id": "sindhu", "type": "place", "name": "The Sindhu", "aliases": ["Sindhu", "Indus"], "epithets": ["River of the seven rivers", "The western flood"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "The mighty river of the northwest, praised among the sapta-sindhu — the seven sacred rivers — in the oldest hymns, whose name gave the land of Sindhu, Hindu and India itself.", "sources": ["MBh:Bhishma.9"], "tags": ["river"], "verify": true },
-    { "id": "tapti", "type": "place", "name": "The Tāptī", "aliases": ["Tapti", "Tapati"], "epithets": ["Daughter of the Sun", "The river of the west"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "A sacred river of the Deccan, personified as Tapatī, a daughter of Sūrya; the Mahābhārata tells how she wedded the Kuru ancestor Saṁvaraṇa, binding the solar waters to the royal line.", "sources": ["MBh:Adi.171"], "tags": ["river"], "verify": true },
-    { "id": "manasarovar", "type": "place", "name": "Lake Mānasa", "aliases": ["Manasarovar", "Manasa-sarovara"], "epithets": ["The lake of the mind of Brahmā", "Waters below Kailāsa"], "tradition": ["pan-hindu"], "domain": "shiva", "description": "The high, clear lake beneath Mount Kailāsa, said to have arisen first in the mind (manas) of Brahmā; the haunt of swans and the goal of pilgrims who circle the mountain of Śiva.", "sources": ["MBh:Vana.109", "SkP:Manasakhanda"], "tags": ["river", "tirtha"], "verify": true }
+    {
+      "id": "mandara",
+      "type": "place",
+      "name": "Mount Mandara",
+      "aliases": [
+        "Mandara",
+        "Mandarachala"
+      ],
+      "epithets": [
+        "The churning-rod of the gods",
+        "Pivot of the Milk-Ocean"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The great mountain the devas and asuras uprooted to serve as the churning-staff when they churned the Ocean of Milk for the nectar of immortality — upheld from below by Viṣṇu as the tortoise Kūrma while the serpent Vāsuki wound round it as the rope.",
+      "sources": [
+        "BhP:8.6",
+        "MBh:Adi.18"
+      ],
+      "tags": [
+        "mountain",
+        "cosmology"
+      ],
+      "verify": true
+    },
+    {
+      "id": "himavan",
+      "type": "place",
+      "name": "Himavān",
+      "aliases": [
+        "Himavan",
+        "Himālaya",
+        "Himaraja"
+      ],
+      "epithets": [
+        "King of mountains",
+        "Father of Pārvatī and Gaṅgā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "shiva",
+      "description": "The lord of the snow-mountains, the Himālaya personified as a king among peaks; father of the goddess Pārvatī who wins Śiva by her penance, and of the river-goddess Gaṅgā — so the holiest of heights is kin to both the Mother and the sacred river.",
+      "sources": [
+        "MBh:Anushasana.84",
+        "Ram:Bala.35"
+      ],
+      "tags": [
+        "mountain"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vindhya",
+      "type": "place",
+      "name": "The Vindhya",
+      "aliases": [
+        "Vindhya",
+        "Vindhyachala"
+      ],
+      "epithets": [
+        "The mountain that bowed",
+        "The range of the south"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The great mountain range of the Deccan which, growing in pride until it threatened to block the sun's path, bowed low before the sage Agastya and promised to stay bent until his return — and so, since the sage went south and never came back, holds its humble height to this day.",
+      "sources": [
+        "MBh:Vana.104",
+        "Ram:Aranya.11"
+      ],
+      "tags": [
+        "mountain"
+      ],
+      "verify": true
+    },
+    {
+      "id": "govardhana",
+      "type": "place",
+      "name": "Govardhana",
+      "aliases": [
+        "Giriraja",
+        "Govardhan"
+      ],
+      "epithets": [
+        "The hill Kṛṣṇa lifted",
+        "King of hills",
+        "Worshipped as Kṛṣṇa himself"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "vishnu",
+      "description": "The sacred hill of Vraja which the boy Kṛṣṇa raised upon his little finger for seven days, sheltering the cowherds and their cattle from the deluge Indra sent in wrath — and so taught Vraja to worship the hill and the land that feed them rather than the distant king of heaven.",
+      "sources": [
+        "BhP:10.24",
+        "BhP:10.25"
+      ],
+      "tags": [
+        "mountain",
+        "krishna"
+      ],
+      "verify": true,
+      "formerIds": [
+        "govardhan"
+      ]
+    },
+    {
+      "id": "trikuta",
+      "type": "place",
+      "name": "Mount Trikūṭa",
+      "aliases": [
+        "Trikuta",
+        "Trikutachala"
+      ],
+      "epithets": [
+        "The three-peaked mount",
+        "Seat of golden Laṅkā"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "epic",
+      "description": "The three-peaked mountain rising from the southern sea upon whose summit the golden city of Laṅkā was built — the fortress of Rāvaṇa that the vānara host crossed the ocean to besiege.",
+      "sources": [
+        "Ram:Sundara.2"
+      ],
+      "tags": [
+        "mountain",
+        "ramayana"
+      ],
+      "verify": true
+    },
+    {
+      "id": "chitrakuta",
+      "type": "place",
+      "name": "Citrakūṭa",
+      "aliases": [
+        "Chitrakuta",
+        "Chitrakoot"
+      ],
+      "epithets": [
+        "The hill of Rāma's exile",
+        "Where Bharata came to beg",
+        "Hill of Rāma's exile",
+        "Where Bharata begged Rāma to return"
+      ],
+      "tradition": [
+        "vaishnava"
+      ],
+      "domain": "epic",
+      "description": "The forested hill where Rāma, Sītā and Lakṣmaṇa first made their home in exile, and where Bharata came with the army and the whole court to beg Rāma to return — taking back instead his sandals to set upon the throne.",
+      "sources": [
+        "Ram:Ayodhya.56",
+        "Ram:Ayodhya.99",
+        "RCM:2.1"
+      ],
+      "tags": [
+        "mountain",
+        "ramayana"
+      ],
+      "verify": true,
+      "formerIds": [
+        "chitrakoot"
+      ]
+    },
+    {
+      "id": "prayaga",
+      "type": "place",
+      "name": "Prayāga",
+      "aliases": [
+        "Triveṇī Saṅgam",
+        "Prayāga (Triveṇī Saṅgama)",
+        "Prayag",
+        "Allahabad",
+        "Tirtharaja"
+      ],
+      "epithets": [
+        "King of holy places",
+        "The confluence of three rivers",
+        "King of pilgrimage-places",
+        "Meeting of three rivers"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The sacred confluence where the Gaṅgā and the Yamunā meet the hidden Sarasvatī — the Triveṇī — holiest of bathing-places, near which lay the hermitage of the sage Bharadvāja who gave Rāma shelter on his way to the forest.",
+      "sources": [
+        "Ram:Ayodhya.54",
+        "MBh:Vana.85",
+        "MsP:104",
+        "PP:1"
+      ],
+      "tags": [
+        "river",
+        "tirtha"
+      ],
+      "verify": true,
+      "formerIds": [
+        "prayag"
+      ]
+    },
+    {
+      "id": "sindhu",
+      "type": "place",
+      "name": "The Sindhu",
+      "aliases": [
+        "Sindhu",
+        "Indus"
+      ],
+      "epithets": [
+        "River of the seven rivers",
+        "The western flood"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "The mighty river of the northwest, praised among the sapta-sindhu — the seven sacred rivers — in the oldest hymns, whose name gave the land of Sindhu, Hindu and India itself.",
+      "sources": [
+        "MBh:Bhishma.9"
+      ],
+      "tags": [
+        "river"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tapti",
+      "type": "place",
+      "name": "The Tāptī",
+      "aliases": [
+        "Tapti",
+        "Tapati"
+      ],
+      "epithets": [
+        "Daughter of the Sun",
+        "The river of the west"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "A sacred river of the Deccan, personified as Tapatī, a daughter of Sūrya; the Mahābhārata tells how she wedded the Kuru ancestor Saṁvaraṇa, binding the solar waters to the royal line.",
+      "sources": [
+        "MBh:Adi.171"
+      ],
+      "tags": [
+        "river"
+      ],
+      "verify": true
+    },
+    {
+      "id": "manasarovar",
+      "type": "place",
+      "name": "Lake Mānasa",
+      "aliases": [
+        "Manasarovar",
+        "Manasa-sarovara"
+      ],
+      "epithets": [
+        "The lake of the mind of Brahmā",
+        "Waters below Kailāsa"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "shiva",
+      "description": "The high, clear lake beneath Mount Kailāsa, said to have arisen first in the mind (manas) of Brahmā; the haunt of swans and the goal of pilgrims who circle the mountain of Śiva.",
+      "sources": [
+        "MBh:Vana.109",
+        "SkP:Manasakhanda"
+      ],
+      "tags": [
+        "river",
+        "tirtha"
+      ],
+      "verify": true
+    }
   ]
 }

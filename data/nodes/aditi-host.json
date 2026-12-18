@@ -1,16 +1,320 @@
 {
   "_comment": "Wave 15 — The Children of Aditi and the Eight Vasus. The Vedic celestial host: Aditi the boundless mother of the gods (completing the Kaśyapa-wives trio with Diti & Danu), the remaining Ādityas, and the eight elemental Vasus whose cursed chief Dyaus is reborn as Bhīṣma. type=deity; domain cosmos. Loci approximate, flagged verify.",
   "nodes": [
-    { "id": "aditi", "type": "deity", "name": "Aditi", "aliases": ["Aditi"], "epithets": ["The boundless", "Mother of the gods", "Mother of the Ādityas"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 2, "description": "The vast and boundless goddess, daughter of Dakṣa and wife of Kaśyapa, from whom spring the Ādityas — the shining sovereign gods including Sūrya, Indra and Varuṇa; the Vedic Mother of the devas, counterpart to Diti and Danu who bore the asuras.", "sources": ["RV:1.89", "BhP:6.6"], "tags": ["vedic", "progenitor"], "verify": true },
-    { "id": "vivasvat", "type": "deity", "name": "Vivasvat", "aliases": ["Vivasvan", "Vaivasvata"], "epithets": ["The radiant Āditya", "Father of Manu and Yama"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya of the shining sun, son of Aditi; father of Vaivasvata Manu (progenitor of our age), of Yama and Yamī, and of the Aśvins — the solar ancestor of the human race.", "sources": ["RV:10.17", "BhP:6.6"], "tags": ["vedic", "aditya"], "verify": true },
-    { "id": "tvashtr", "type": "deity", "name": "Tvaṣṭṛ", "aliases": ["Tvashtr", "Tvashta"], "epithets": ["The divine craftsman", "Shaper of all forms", "Father of Viśvarūpa"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The Āditya who is the artificer of the gods, shaper of every form in the womb and forger of the weapons of heaven; father of three-headed Viśvarūpa — whose slaying by Indra moves Tvaṣṭṛ to bring forth the dragon Vṛtra.", "sources": ["RV:1.32", "BhP:6.9"], "tags": ["vedic", "aditya"], "verify": true },
-    { "id": "dhara", "type": "deity", "name": "Dhara", "aliases": ["Dhara"], "epithets": ["The Earth-Vasu", "The upholder"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the bright elemental gods of the dwelling-places; Dhara is the Vasu of the bearing earth.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "anila", "type": "deity", "name": "Anila", "aliases": ["Anila"], "epithets": ["The Wind-Vasu"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of the wind and the breath of the worlds, kin to Vāyu.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "anala", "type": "deity", "name": "Anala", "aliases": ["Anala", "Pāvaka"], "epithets": ["The Fire-Vasu"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of fire, the flame upon the hearth and the altar — an aspect of Agni among the host of the Vasus.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "apas", "type": "deity", "name": "Āpa", "aliases": ["Apa", "Apas", "Ahas"], "epithets": ["The Water-Vasu"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of the waters that fill the rivers, seas and sky.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "pratyusha", "type": "deity", "name": "Pratyūṣa", "aliases": ["Pratyusha"], "epithets": ["The Dawn-Vasu"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of the breaking dawn and the first light.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "prabhasa", "type": "deity", "name": "Prabhāsa", "aliases": ["Prabhasa"], "epithets": ["The Light-Vasu", "The shining"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of radiant light; in some tellings it is Prabhāsa, in others Dyaus, who takes Vasiṣṭha's cow and is cursed to the long mortal life of Bhīṣma.", "sources": ["MBh:Adi.66", "MBh:Adi.99"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "dhruva-vasu", "type": "deity", "name": "Dhruva (Vasu)", "aliases": ["Dhruva Vasu"], "epithets": ["The Fixed-Vasu", "The pole-steady one"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "One of the eight Vasus, the Vasu of the fixed and unmoving — associated with the steadfast pole of the turning heavens.", "sources": ["MBh:Adi.66", "BhP:6.6"], "tags": ["vedic", "vasu"], "verify": true },
-    { "id": "dyaus", "type": "deity", "name": "Dyaus", "aliases": ["Dyaus", "Dyaus Pitar"], "epithets": ["The Sky-Vasu", "Father Sky", "Reborn as Bhīṣma"], "tradition": ["pan-hindu"], "domain": "cosmos", "revealLevel": 3, "description": "The eighth and chief of the Vasus, the ancient Father Sky; for stealing the sage Vasiṣṭha's wish-cow at his wife's urging he is cursed to be born a man, and so descends as Bhīṣma, doomed to a long life and a hard vow.", "sources": ["MBh:Adi.99", "RV:1.89"], "tags": ["vedic", "vasu"], "verify": true }
+    {
+      "id": "aditi",
+      "type": "deity",
+      "name": "Aditi",
+      "aliases": [
+        "Aditi"
+      ],
+      "epithets": [
+        "The boundless",
+        "Mother of the gods",
+        "Mother of the Ādityas"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 2,
+      "description": "The vast and boundless goddess, daughter of Dakṣa and wife of Kaśyapa, from whom spring the Ādityas — the shining sovereign gods including Sūrya, Indra and Varuṇa; the Vedic Mother of the devas, counterpart to Diti and Danu who bore the asuras.",
+      "sources": [
+        "RV:1.89",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "progenitor"
+      ],
+      "verify": true
+    },
+    {
+      "id": "vivasvat",
+      "type": "deity",
+      "name": "Vivasvat",
+      "aliases": [
+        "Vivasvan",
+        "Vaivasvata",
+        "Vivasvān"
+      ],
+      "epithets": [
+        "The radiant Āditya",
+        "Father of Manu and Yama"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya of the shining sun, son of Aditi; father of Vaivasvata Manu (progenitor of our age), of Yama and Yamī, and of the Aśvins — the solar ancestor of the human race.",
+      "sources": [
+        "RV:10.17",
+        "BhP:6.6",
+        "BG:4.1"
+      ],
+      "tags": [
+        "vedic",
+        "aditya"
+      ],
+      "verify": true,
+      "formerIds": [
+        "vivasvan"
+      ]
+    },
+    {
+      "id": "tvashtr",
+      "type": "deity",
+      "name": "Tvaṣṭṛ",
+      "aliases": [
+        "Tvashtr",
+        "Tvashta",
+        "Tvashtri"
+      ],
+      "epithets": [
+        "The divine craftsman",
+        "Shaper of all forms",
+        "Father of Viśvarūpa",
+        "The Āditya artificer",
+        "Shaper of forms and the thunderbolt"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The Āditya who is the artificer of the gods, shaper of every form in the womb and forger of the weapons of heaven; father of three-headed Viśvarūpa — whose slaying by Indra moves Tvaṣṭṛ to bring forth the dragon Vṛtra.",
+      "sources": [
+        "RV:1.32",
+        "BhP:6.9",
+        "RV:1.188",
+        "ViP:1.15"
+      ],
+      "tags": [
+        "vedic",
+        "aditya"
+      ],
+      "verify": true,
+      "formerIds": [
+        "tvashtri"
+      ]
+    },
+    {
+      "id": "dhara",
+      "type": "deity",
+      "name": "Dhara",
+      "aliases": [
+        "Dhara"
+      ],
+      "epithets": [
+        "The Earth-Vasu",
+        "The upholder"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the bright elemental gods of the dwelling-places; Dhara is the Vasu of the bearing earth.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "anila",
+      "type": "deity",
+      "name": "Anila",
+      "aliases": [
+        "Anila"
+      ],
+      "epithets": [
+        "The Wind-Vasu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of the wind and the breath of the worlds, kin to Vāyu.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "anala",
+      "type": "deity",
+      "name": "Anala",
+      "aliases": [
+        "Anala",
+        "Pāvaka"
+      ],
+      "epithets": [
+        "The Fire-Vasu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of fire, the flame upon the hearth and the altar — an aspect of Agni among the host of the Vasus.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "apas",
+      "type": "deity",
+      "name": "Āpa",
+      "aliases": [
+        "Apa",
+        "Apas",
+        "Ahas"
+      ],
+      "epithets": [
+        "The Water-Vasu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of the waters that fill the rivers, seas and sky.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "pratyusha",
+      "type": "deity",
+      "name": "Pratyūṣa",
+      "aliases": [
+        "Pratyusha"
+      ],
+      "epithets": [
+        "The Dawn-Vasu"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of the breaking dawn and the first light.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "prabhasa",
+      "type": "deity",
+      "name": "Prabhāsa",
+      "aliases": [
+        "Prabhasa"
+      ],
+      "epithets": [
+        "The Light-Vasu",
+        "The shining"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of radiant light; in some tellings it is Prabhāsa, in others Dyaus, who takes Vasiṣṭha's cow and is cursed to the long mortal life of Bhīṣma.",
+      "sources": [
+        "MBh:Adi.66",
+        "MBh:Adi.99"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dhruva-vasu",
+      "type": "deity",
+      "name": "Dhruva (Vasu)",
+      "aliases": [
+        "Dhruva Vasu"
+      ],
+      "epithets": [
+        "The Fixed-Vasu",
+        "The pole-steady one"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "One of the eight Vasus, the Vasu of the fixed and unmoving — associated with the steadfast pole of the turning heavens.",
+      "sources": [
+        "MBh:Adi.66",
+        "BhP:6.6"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    },
+    {
+      "id": "dyaus",
+      "type": "deity",
+      "name": "Dyaus",
+      "aliases": [
+        "Dyaus",
+        "Dyaus Pitar"
+      ],
+      "epithets": [
+        "The Sky-Vasu",
+        "Father Sky",
+        "Reborn as Bhīṣma"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "revealLevel": 3,
+      "description": "The eighth and chief of the Vasus, the ancient Father Sky; for stealing the sage Vasiṣṭha's wish-cow at his wife's urging he is cursed to be born a man, and so descends as Bhīṣma, doomed to a long life and a hard vow.",
+      "sources": [
+        "MBh:Adi.99",
+        "RV:1.89"
+      ],
+      "tags": [
+        "vedic",
+        "vasu"
+      ],
+      "verify": true
+    }
   ]
 }

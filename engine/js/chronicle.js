@@ -12,6 +12,12 @@ const ERA_COLOR = {
   creation: "#e8c07d", devasura: "#d46a5a", vedic: "#9fd3a8", solar: "#f0a14a",
   ramayana: "#6fb7e8", lunar: "#b9a8f0", mahabharata: "#e58fb6", kali: "#9aa7b4",
 };
+// each age's picture: a cited artwork of the being or story that defines it (images from data/media.json)
+const ERA_ART = {
+  creation: ["brahma", "maha-vishnu"], devasura: ["samudra-manthan", "narasimha"], vedic: ["rig-veda", "vasishtha"],
+  solar: ["bhagiratha", "harishchandra"], ramayana: ["ramayana", "rama"], lunar: ["shakuntala", "yayati"],
+  mahabharata: ["bhagavad-gita", "kurukshetra"], kali: ["kalki", "buddha"],
+};
 const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 
 
@@ -27,14 +33,25 @@ export class Chronicle {
     this.graph = graph; this.engine = engine; this.ui = ui;
     this.voice = voice; this.onOpenBeing = onOpenBeing; this.onMoment = onMoment; this.onClose = onClose; this.setHash = setHash;
     this.root = null; this.active = -1; this.playing = false; this._tok = 0;
-    this._onKey = (e) => this._key(e);
+    this.subject = { kind: "cosmos" }; this._builtKey = null;
+    this._onKey = (e) => this._keydown(e);
   }
   get ready() { return !!this.graph.lives?.events?.length; }
   isOpen() { return !!this.root?.classList.contains("open"); }
 
   // ---------- which moments make the film ----------
+  _key(sub = this.subject) { return sub.kind === "person" ? "life/" + sub.id : sub.kind === "era" ? "age/" + sub.id : "chronicle"; }
   _plan() {
-    const L = this.graph.lives;
+    const L = this.graph.lives, sub = this.subject;
+    if (sub.kind === "person") {
+      const evs = L.of(sub.id);
+      return L.eras.map((era) => { const picked = evs.filter((e) => e.era === era.id); return { era, picked, total: picked.length }; }).filter((c) => c.picked.length);
+    }
+    if (sub.kind === "era") {
+      const era = L.eras.find((e) => e.id === sub.id);
+      const picked = L.events.filter((e) => e.era === sub.id && !e.derived);
+      return era && picked.length ? [{ era, picked, total: picked.length }] : [];
+    }
     const deg = (id) => Math.min(this.graph.neighbors(id).length, 40);
     const chapters = [];
     for (const era of L.eras) {
@@ -71,7 +88,7 @@ export class Chronicle {
     share.setAttribute("aria-label", "Share this chapter"); share.title = "Share this chapter";
     share.onclick = () => {
       const s = this.sections[this.active];
-      shareLink(s?.ev ? "chronicle/" + s.ev.id : "chronicle", share, "The Chronicle — Ānanta");
+      shareLink(this._hashFor(s?.ev?.id), share, "The Chronicle — Ānanta");
     };
     const close = h("button", "chron-btn chron-x", "✕");
     close.setAttribute("aria-label", "Close the Chronicle (Esc)"); close.title = "Close (Esc)";
@@ -93,15 +110,35 @@ export class Chronicle {
     const nMoments = this.graph.lives.events.filter((e) => !e.derived).length;
 
     // opening
+    const sub = this.subject;
     const intro = h("section", "chron-intro");
-    intro.append(
-      h("div", "chron-kicker", "Ānanta · The Chronicle"),
-      h("h1", "chron-hero", "From the lotus to the dark age"),
-      h("p", "chron-lede", `The story of the cosmos as the traditions tell it — ${chapters.length} ages, ${chapters.reduce((a, c) => a + c.picked.length, 0)} defining moments, drawn from ${nMoments} cited ones. The map beside you follows along.`),
-    );
+    const nPicked = chapters.reduce((a, c) => a + c.picked.length, 0);
+    if (sub.kind === "person") {
+      const n = this.graph.get(sub.id);
+      const fig = h("figure", "chron-portrait");
+      if (n.media?.image) { const im = document.createElement("img"); im.src = "../" + n.media.image; im.alt = n.name; fig.appendChild(im); }
+      else if (this.ui._emblem) { fig.classList.add("chron-pic-emblem"); fig.appendChild(this.ui._emblem(n)); }
+      intro.append(fig,
+        h("div", "chron-kicker", "Ānanta · A life"),
+        h("h1", "chron-hero", n.name),
+        h("p", "chron-lede", `${nPicked} moment${nPicked === 1 ? "" : "s"} across ${chapters.length} age${chapters.length === 1 ? "" : "s"}, as the cited texts tell them. The map beside you follows along.`));
+    } else if (sub.kind === "era") {
+      const era = chapters[0]?.era;
+      intro.style.setProperty("--era", ERA_COLOR[era?.id] || "#e8c07d");
+      intro.append(
+        h("div", "chron-kicker", "Ānanta · The Chronicle · one age"),
+        h("h1", "chron-hero", era?.name || ""),
+        h("p", "chron-lede", `Every one of its ${nPicked} cited moments, in the order the traditions tell them. ${era?.blurb || ""}`));
+    } else {
+      intro.append(
+        h("div", "chron-kicker", "Ānanta · The Chronicle"),
+        h("h1", "chron-hero", "From the lotus to the dark age"),
+        h("p", "chron-lede", `The story of the cosmos as the traditions tell it — ${chapters.length} ages, ${nPicked} defining moments, drawn from ${nMoments} cited ones. The map beside you follows along.`),
+      );
+    }
     const cue = h("div", "chron-cue");
     cue.innerHTML = `<span>Scroll</span><i></i>`;
-    const go = h("button", "chron-cta", "▶  Play it as a film");
+    const go = h("button", "chron-cta", sub.kind === "person" ? "▶  Play this life" : "▶  Play it as a film");
     go.onclick = () => this.play();
     intro.append(go, cue);
     add(intro, { kind: "intro" });
@@ -112,20 +149,38 @@ export class Chronicle {
       const es = h("section", "chron-era");
       es.style.setProperty("--era", color);
       const yuga = ch.era.yuga ? this.graph.get(ch.era.yuga)?.name : null;
+      const ai = this.graph.lives.eras.indexOf(ch.era);
+      const artNode = (ERA_ART[ch.era.id] || []).map((id) => this.graph.get(id)).find((n) => n?.media?.image && !n.media.related)
+        || ch.picked.map((e) => this.graph.get(e.who[0])).find((n) => n?.media?.image);
+      if (artNode) {
+        const fig = h("figure", "chron-pic chron-era-pic");
+        const im = document.createElement("img");
+        im.src = "../" + artNode.media.image; im.alt = artNode.name; im.loading = "lazy"; im.decoding = "async";
+        fig.appendChild(im);
+        const cr = this.ui._artCredit?.(artNode.media);
+        if (cr) { cr.classList.add("chron-credit"); fig.appendChild(cr); }
+        fig.appendChild(h("figcaption", "chron-era-cap", artNode.name));
+        es.appendChild(fig);
+      }
       es.append(
-        h("div", "chron-num", ROMAN[ci] || String(ci + 1)),
-        h("div", "chron-kicker", yuga ? `Age ${ci + 1} · ${yuga}` : `Age ${ci + 1}`),
+        h("div", "chron-num", ROMAN[ai] || String(ai + 1)),
+        h("div", "chron-kicker", yuga ? `Age ${ai + 1} · ${yuga}` : `Age ${ai + 1}`),
         h("h2", "chron-era-name", ch.era.name),
         h("p", "chron-lede", ch.era.blurb || ""),
-        h("div", "chron-meta", `${ch.picked.length} of ${ch.total} moments`),
+        h("div", "chron-meta", sub.kind === "cosmos" ? `${ch.picked.length} of ${ch.total} moments` : sub.kind === "person" ? `${ch.picked.length} moment${ch.picked.length === 1 ? "" : "s"} of ${this.graph.get(sub.id).name}'s life` : `${ch.total} moments`),
       );
+      if (sub.kind === "cosmos" && ch.total > ch.picked.length) {
+        const all = h("button", "chron-ghost chron-small chron-all", `See all ${ch.total} moments of this age →`);
+        all.onclick = () => this.open(null, { kind: "era", id: ch.era.id });
+        es.appendChild(all);
+      }
       const ids = [...new Set(ch.picked.flatMap((e) => e.who))].slice(0, 30);
       add(es, { kind: "era", era: ch.era, ids });
 
       // rail dot
       const dot = h("button", "chron-dot");
       dot.style.setProperty("--era", color);
-      dot.style.top = `${(ci / Math.max(chapters.length - 1, 1)) * 100}%`;
+      dot.style.top = chapters.length === 1 ? "50%" : `${(ci / Math.max(chapters.length - 1, 1)) * 100}%`;
       dot.title = ch.era.name; dot.setAttribute("aria-label", ch.era.name);
       const target = this.sections.length - 1;
       dot.onclick = () => this.goTo(target);
@@ -136,15 +191,32 @@ export class Chronicle {
 
     // closing
     const end = h("section", "chron-end");
-    end.append(
-      h("div", "chron-kicker", "And the wheel turns"),
-      h("h2", "chron-hero chron-hero-sm", "Kali is not the end"),
-      h("p", "chron-lede", "In the traditions' telling the ages turn again — Kṛta follows Kali, and the lotus rises once more from Viṣṇu's navel. Every being you met here has its own card, its own life, its own threads."),
-    );
     const acts = h("div", "chron-acts");
-    const b1 = h("button", "chron-cta", "✦ Explore the cosmos"); b1.onclick = () => this.close();
+    if (sub.kind === "cosmos") {
+      end.append(
+        h("div", "chron-kicker", "And the wheel turns"),
+        h("h2", "chron-hero chron-hero-sm", "Kali is not the end"),
+        h("p", "chron-lede", "In the traditions' telling the ages turn again — Kṛta follows Kali, and the lotus rises once more from Viṣṇu's navel. Every being you met here has its own card, its own life, its own threads."),
+      );
+      const b1 = h("button", "chron-cta", "✦ Explore the cosmos"); b1.onclick = () => this.close();
+      acts.appendChild(b1);
+    } else if (sub.kind === "person") {
+      const n = this.graph.get(sub.id);
+      end.append(h("div", "chron-kicker", "The life, as told"), h("h2", "chron-hero chron-hero-sm", n.name),
+        h("p", "chron-lede", "Every name you met along the way has a life of its own — tap any of them above, or step back into the story of the whole cosmos."));
+      const b1 = h("button", "chron-cta", `Open ${n.name}'s card`); b1.onclick = () => { this.close(); this.onOpenBeing?.(sub.id); };
+      const b3 = h("button", "chron-ghost", "✦ The whole Chronicle"); b3.onclick = () => this.open(null, { kind: "cosmos" });
+      acts.append(b1, b3);
+      if (this.atlas?.hasJourney?.(sub.id)) { const b4 = h("button", "chron-ghost", "🗺 Follow the journey"); b4.onclick = () => { this.close(); this.atlas.open({ journey: sub.id }); }; acts.appendChild(b4); }
+    } else {
+      const eras = this.graph.lives.eras, i = eras.findIndex((e) => e.id === sub.id), nx = eras[i + 1];
+      end.append(h("div", "chron-kicker", "The age ends"), h("h2", "chron-hero chron-hero-sm", nx ? `Then comes ${nx.name}` : "And the wheel turns"));
+      if (nx) { const b1 = h("button", "chron-cta", `${nx.name} →`); b1.onclick = () => this.open(null, { kind: "era", id: nx.id }); acts.appendChild(b1); }
+      const b3 = h("button", "chron-ghost", "✦ The whole Chronicle"); b3.onclick = () => this.open(null, { kind: "cosmos" });
+      acts.appendChild(b3);
+    }
     const b2 = h("button", "chron-ghost", "↺ Begin again"); b2.onclick = () => this.goTo(0);
-    acts.append(b1, b2);
+    acts.appendChild(b2);
     end.appendChild(acts);
     add(end, { kind: "end" });
 
@@ -209,25 +281,50 @@ export class Chronicle {
       at.onclick = () => { this.close(); this.atlas.open({ place: ev.place }); };
       foot.appendChild(at);
     }
-    const more = h("button", "chron-ghost chron-small", "⏳ In the timeline");
-    more.onclick = () => { this.close(); this.onMoment?.(ev); };
-    foot.appendChild(more);
+    const L = this.graph.lives, me = this.subject.kind === "person" ? this.subject.id : null;
+    const lifeOf = ev.who.find((w) => w !== me && this.graph.get(w) && L.of(w).length > 1);
+    if (lifeOf) {
+      const more = h("button", "chron-ghost chron-small", `⏳ ${this.graph.get(lifeOf).name}'s life`);
+      more.title = `Follow ${this.graph.get(lifeOf).name}'s whole life from this moment`;
+      more.onclick = () => this.open(ev.id, { kind: "person", id: lifeOf });
+      foot.appendChild(more);
+    }
     sec.appendChild(foot);
     return sec;
   }
 
   // ---------- life ----------
-  open(startEventId) {
+  _hashFor(evId, sub = this.subject) {
+    const base = this._key(sub);
+    return evId ? base + "/" + evId : base;
+  }
+  _teardown() {
+    this.stop();
+    this._reveal?.disconnect(); this._center?.disconnect();
+    clearTimeout(this._frameT);
+    this.root?.remove(); this.root = null; this._builtKey = null;
+  }
+  // open(eventId?, subject?) — subject: {kind:"cosmos"} | {kind:"person", id} | {kind:"era", id}
+  open(startEventId, subject) {
     if (!this.ready) return;
-    if (this.isOpen() && !startEventId) return;
-    if (!this.root) this._build();
+    if (subject) {
+      if (subject.kind === "person" && !this.graph.lives.of(subject.id)?.length) subject = { kind: "cosmos" };
+      if (subject.kind === "era" && !this.graph.lives.eras.some((e) => e.id === subject.id)) subject = { kind: "cosmos" };
+    }
+    const sub = subject || (this.isOpen() ? this.subject : { kind: "cosmos" });
+    const key = this._key(sub);
+    if (this.isOpen() && !startEventId && key === this._builtKey) return;
+    if (this.root && key !== this._builtKey) { const wasOpen = this.isOpen(); this._teardown(); if (wasOpen) this._reopen = true; }
+    this.subject = sub;
+    if (!this.root) { this._build(); this._builtKey = key; if (this._reopen) { this.root.classList.add("open", "instant"); requestAnimationFrame(() => this.root?.classList.remove("instant")); this._reopen = false; } }
     if (this.engine.mode !== "cosmos") document.querySelector('[data-view="cosmos"]')?.click();
     this.ui.hide?.();
     document.body.classList.add("chron-open");
     this.root.classList.add("open");
     window.addEventListener("keydown", this._onKey, true);
     this.active = -1;
-    const start = startEventId ? this.sections.findIndex((s) => s.ev?.id === startEventId) : 0;
+    let start = startEventId ? this.sections.findIndex((s) => s.ev?.id === startEventId) : 0;
+    if (start < 0) start = 0;
     const sc0 = this.scroller.scrollTop;
     requestAnimationFrame(() => {
       if (!startEventId && this.scroller.scrollTop !== sc0) return; // the reader already moved
@@ -235,7 +332,8 @@ export class Chronicle {
       this._activate(Math.max(start, 0), true);
       this._onScroll();
     });
-    this.setHash?.(startEventId ? "chronicle/" + startEventId : "chronicle");
+    this.setHash?.(this._hashFor(startEventId));
+    this.onSubject?.(this.subject);
   }
 
   close() {
@@ -294,17 +392,7 @@ export class Chronicle {
     const sc = this.scroller;
     const max = sc.scrollHeight - sc.clientHeight;
     this.fill.style.transform = `scaleY(${max > 0 ? sc.scrollTop / max : 0})`;
-    // gentle parallax on the pictures near the middle of the column
-    const mid = sc.clientHeight / 2;
-    const top = sc.getBoundingClientRect().top;
-    for (const s of this.sections) {
-      if (s.kind !== "ev") continue;
-      const r = s.node.getBoundingClientRect();
-      const d = r.top - top + r.height / 2 - mid;
-      if (Math.abs(d) > sc.clientHeight * 1.2) continue;
-      const img = s.node.querySelector(".chron-pic img");
-      if (img) img.style.transform = `translateY(${(d * -0.05).toFixed(1)}px) scale(1.08)`;
-    }
+
   }
 
   // ---------- the film ----------
@@ -336,7 +424,7 @@ export class Chronicle {
     this.playBtn.textContent = "▶"; this.playBtn.setAttribute("aria-label", "Play the Chronicle");
   }
 
-  _key(e) {
+  _keydown(e) {
     if (!this.isOpen()) return;
     const tag = e.target?.tagName || "";
     if (tag === "INPUT" || tag === "TEXTAREA") return;

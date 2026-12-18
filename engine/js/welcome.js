@@ -126,7 +126,7 @@ export class Onboarding {
     const small = window.innerWidth <= 760;
     const s = [
       { title: "Welcome to Ānanta",
-        body: "A living map of Hindu cosmology — 801 deities, avatāras, sages, texts, tales and sacred places, every one cited. Each glowing galaxy is a tradition; its sun is a great deity, and what orbits it is kin, avatāra or story." },
+        body: `A living map of Hindu cosmology — ${this.engine.graph?.nodes?.size || 780} deities, avatāras, sages, texts, tales and sacred places, every one cited. Each glowing galaxy is a tradition; its sun is a great deity, and what orbits it is kin, avatāra or story.` },
       { title: "Move through the cosmos",
         body: touch ? "Drag with one finger to travel · pinch to zoom. Names appear as you zoom in." :
           "Drag to travel · scroll to zoom (or use the arrow keys and + / −). Names appear as you zoom in." },
@@ -290,7 +290,7 @@ export class Sharer {
 
     // the picture: cited artwork where we have it, else the being's sacred-geometry emblem
     let img = null, credit = "";
-    if (n.media?.image) {
+    if (n.media?.image && !n.media.related) {
       img = await loadImg("../" + n.media.image);
       if (img) credit = [n.media.artist, n.media.license].filter(Boolean).join(" · ");
     }
@@ -605,9 +605,9 @@ export function showShortcuts() {
   const m = shareModal("Shortcuts");
   const body = m.querySelector(".share-body");
   const rows = [
-    ["/", "Search"], ["Esc", "Step back / close"], ["← ↑ → ↓", "Travel"], ["+  −", "Zoom"],
+    ["Ctrl K", "Go anywhere — any view, being or festival"], ["/", "Search"], ["Esc", "Step back / close"], ["← ↑ → ↓", "Travel"], ["+  −", "Zoom"],
     ["R", "Surprise me — a random being"], ["S", "Save the open being"], ["Z", "Zen — hide all controls"],
-    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["M", "The Sacred Atlas — the cosmos on the land"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
+    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["M", "The Sacred Atlas — the cosmos on the land"], ["P", "The Pilgrim's Path — puṇya, quests, the daily riddle"], ["A", "The Gallery — every cited artwork, whole"], ["Y", "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions"], ["Space  ← →", "In a story: pause, step back, step on (Esc ends it)"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
     ["G", "Guided tour"], ["?", "This sheet"],
   ];
   const list = h("div", "keys");
@@ -621,7 +621,7 @@ export function pickSurprise(graph, isDiscovered) {
   const all = graph.all().filter((n) => n.type !== "yuga");
   const fresh = all.filter((n) => !isDiscovered(n.id));
   const pool = (fresh.length ? fresh : all);
-  const pics = pool.filter((n) => n.media?.image);
+  const pics = pool.filter((n) => n.media?.image && !n.media.related);
   const from = pics.length && Math.random() < 0.75 ? pics : pool;
   return from[Math.floor(Math.random() * from.length)];
 }

@@ -1,7 +1,79 @@
 {
   "_comment": "Wave 10 — two tales of Śiva's sons. Domain 'shiva'. Each telling carries tradition as an array.",
   "nodes": [
-    { "id": "mango-race", "type": "story", "name": "The Race Around the World", "aliases": ["Gaṇeśa and the mango", "The circling of the parents"], "epithets": ["Wisdom outruns swiftness"], "tradition": ["shaiva", "pan-hindu"], "domain": "shiva", "revealLevel": 4, "description": "How Gaṇeśa won the divine fruit from his swifter brother not by speed but by insight.", "tellings": [ { "label": "Purāṇic", "summary": "Nārada brings a fruit of wisdom to be given to whichever son first circles the world. Kārttikeya mounts his peacock and races around the earth; but Gaṇeśa simply walks around Śiva and Pārvatī and bows, saying his parents are the whole world — and wins the fruit, so that insight is honoured above speed.", "tradition": ["shaiva"], "sources": ["SkP:1.1"], "tag": "puranic" } ], "tags": ["ganesha", "murugan"], "verify": true },
-    { "id": "tarakasura-vadha", "type": "story", "name": "Skanda Slays Tārakāsura", "aliases": ["The slaying of Taraka", "Why Skanda was born"], "epithets": ["The child born to end the unkillable"], "tradition": ["shaiva", "pan-hindu"], "domain": "shiva", "revealLevel": 4, "description": "How the war-god was brought into being for a single purpose — to kill the demon no grown god could touch.", "tellings": [ { "label": "Purāṇic", "summary": "Tārakāsura, by his penance, can be slain only by a seven-day-old son of Śiva — and Śiva is sunk in grief and celibacy after Satī's death. The gods contrive the marriage of Śiva and Pārvatī; from their union comes Skanda, who at six days old takes command of the divine army and splits the demon with his vel, freeing the three worlds.", "tradition": ["shaiva"], "sources": ["SiP:1.1", "SkP:1.1"], "tag": "puranic" } ], "tags": ["murugan"], "verify": true }
+    {
+      "id": "mango-race",
+      "type": "story",
+      "name": "The Race Around the World",
+      "aliases": [
+        "Gaṇeśa and the mango",
+        "The circling of the parents"
+      ],
+      "epithets": [
+        "Wisdom outruns swiftness"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "domain": "shiva",
+      "revealLevel": 4,
+      "description": "How Gaṇeśa won the divine fruit from his swifter brother not by speed but by insight.",
+      "tellings": [
+        {
+          "label": "Purāṇic",
+          "summary": "Nārada brings a fruit of wisdom to be given to whichever son first circles the world. Kārttikeya mounts his peacock and races around the earth; but Gaṇeśa simply walks around Śiva and Pārvatī and bows, saying his parents are the whole world — and wins the fruit, so that insight is honoured above speed.",
+          "tradition": [
+            "shaiva"
+          ],
+          "sources": [
+            "SkP:1.1"
+          ],
+          "tag": "puranic"
+        }
+      ],
+      "tags": [
+        "ganesha",
+        "murugan"
+      ],
+      "verify": true
+    },
+    {
+      "id": "tarakasura-vadha",
+      "type": "story",
+      "name": "Skanda Slays Tārakāsura",
+      "aliases": [
+        "The slaying of Taraka",
+        "Why Skanda was born"
+      ],
+      "epithets": [
+        "The child born to end the unkillable"
+      ],
+      "tradition": [
+        "shaiva",
+        "pan-hindu"
+      ],
+      "domain": "shiva",
+      "revealLevel": 4,
+      "description": "How the war-god was brought into being for a single purpose — to kill the demon no grown god could touch.",
+      "tellings": [
+        {
+          "label": "Purāṇic",
+          "summary": "Tārakāsura, by his penance, can be slain only by a seven-day-old son of Śiva — and Śiva is sunk in grief and celibacy after Satī's death. The gods contrive the marriage of Śiva and Pārvatī; from their union comes Skanda, who at six days old takes command of the divine army and splits the demon with his vel, freeing the three worlds.",
+          "tradition": [
+            "shaiva"
+          ],
+          "sources": [
+            "SiP:1.1",
+            "SkP:1.1"
+          ],
+          "tag": "puranic"
+        }
+      ],
+      "tags": [
+        "murugan"
+      ],
+      "verify": true
+    }
   ]
 }

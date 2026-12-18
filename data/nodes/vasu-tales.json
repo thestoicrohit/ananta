@@ -1,6 +1,41 @@
 {
   "_comment": "Wave 15 — the tale of the Vasus' curse and the birth of Bhīṣma. type=story; telling.tradition is an ARRAY.",
   "nodes": [
-    { "id": "vasu-curse", "type": "story", "name": "The Curse of the Vasus", "aliases": ["The birth of Bhishma", "Ganga and the eight Vasus"], "epithets": ["The gods born as mortals", "Seven freed, one bound to a long life"], "tradition": ["pan-hindu"], "domain": "cosmos", "description": "How the eight Vasus, cursed by Vasiṣṭha for stealing his wish-cow, are born as the sons of Gaṅgā and Śantanu — seven drowned at birth to free them, the eighth left to live as Bhīṣma.", "sources": ["MBh:Adi.99"], "tags": ["epic"], "tellings": [ { "tradition": ["pan-hindu"], "summary": "At the urging of his wife the Vasu Dyaus steals Vasiṣṭha's wish-granting cow Nandinī; the sage curses all eight Vasus to be born among men, but relents so that seven shall be freed at once and only Dyaus, the thief, must live out a long mortal life. The goddess Gaṅgā agrees to bear them: she weds king Śantanu on the pledge that he never question her, and as each of seven sons is born she drowns him in her own waters to release the Vasu. When Śantanu at last stays her hand over the eighth, she departs — leaving him that son, Devavrata, who grows into Bhīṣma of the terrible vow.", "sources": ["MBh:Adi.99", "MBh:Adi.100"] } ] }
+    {
+      "id": "vasu-curse",
+      "type": "story",
+      "name": "The Curse of the Vasus",
+      "aliases": [
+        "The birth of Bhishma",
+        "Ganga and the eight Vasus"
+      ],
+      "epithets": [
+        "The gods born as mortals",
+        "Seven freed, one bound to a long life"
+      ],
+      "tradition": [
+        "pan-hindu"
+      ],
+      "domain": "cosmos",
+      "description": "How the eight Vasus, cursed by Vasiṣṭha for stealing his wish-cow, are born as the sons of Gaṅgā and Śantanu — seven drowned at birth to free them, the eighth left to live as Bhīṣma.",
+      "sources": [
+        "MBh:Adi.99"
+      ],
+      "tags": [
+        "epic"
+      ],
+      "tellings": [
+        {
+          "tradition": [
+            "pan-hindu"
+          ],
+          "summary": "At the urging of his wife the Vasu Dyaus steals Vasiṣṭha's wish-granting cow Nandinī; the sage curses all eight Vasus to be born among men, but relents so that seven shall be freed at once and only Dyaus, the thief, must live out a long mortal life. The goddess Gaṅgā agrees to bear them: she weds king Śantanu on the pledge that he never question her, and as each of seven sons is born she drowns him in her own waters to release the Vasu. When Śantanu at last stays her hand over the eighth, she departs — leaving him that son, Devavrata, who grows into Bhīṣma of the terrible vow.",
+          "sources": [
+            "MBh:Adi.99",
+            "MBh:Adi.100"
+          ]
+        }
+      ]
+    }
   ]
 }
