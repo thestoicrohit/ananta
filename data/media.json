@@ -5285,6 +5285,69 @@
       "source": "https://commons.wikimedia.org/wiki/File:Paramahansa_Yogananda_Standard_Pose.jpg",
       "license": "Public domain",
       "image": "assets/art/yogananda.jpg"
+    },
+    "balarama-dasa": {
+      "artist": "Prateek Pattanaik",
+      "file": "Bhakta Kabi Balarama Dasa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhakta_Kabi_Balarama_Dasa.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/balarama-dasa.jpg"
+    },
+    "bhaktivinoda": {
+      "artist": "Unknown artist",
+      "file": "Bhaktivinoda Thakur ca.1910.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bhaktivinoda_Thakur_ca.1910.jpg",
+      "license": "Public domain",
+      "image": "assets/art/bhaktivinoda.jpg"
+    },
+    "chokhamela": {
+      "artist": "AviSonkar",
+      "file": "Sant Chokhamela.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sant_Chokhamela.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/chokhamela.jpg"
+    },
+    "ezhuthachan": {
+      "artist": "Rjwarrier",
+      "file": "Thunchath Ezhuthachan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thunchath_Ezhuthachan.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/ezhuthachan.jpg"
+    },
+    "kanhopatra": {
+      "artist": "AviSonkar",
+      "file": "Kanhopatra (cropped).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kanhopatra_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/kanhopatra.jpg"
+    },
+    "malukdas": {
+      "artist": "Autobotai",
+      "file": "Maluk Das.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maluk_Das.jpg",
+      "license": "CC0",
+      "image": "assets/art/malukdas.jpg"
+    },
+    "narasimha-saraswati": {
+      "artist": "Satish-ansingkar",
+      "file": "Nrusinh Saraswati Maharaj drawn by Satish Ansingkar as is vaisualised from decsription in Gurucharitra.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nrusinh_Saraswati_Maharaj_drawn_by_Satish_Ansingkar_as_is_vaisualised_from_decsription_in_Gurucharitra.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/narasimha-saraswati.jpg"
+    },
+    "nathamuni": {
+      "artist": "Komandur Elayavalli",
+      "file": "NathamuniAalavandar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:NathamuniAalavandar.jpg",
+      "license": "CC BY-SA 4.0",
+      "image": "assets/art/nathamuni.jpg"
+    },
+    "sarada-devi": {
+      "artist": "RKM ARCHIVES",
+      "file": "Sri Ma Sarada Devi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Ma_Sarada_Devi.jpg",
+      "license": "CC BY-SA 2.5",
+      "image": "assets/art/sarada-devi.jpg"
     }
   }
 }

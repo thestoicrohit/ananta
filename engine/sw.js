@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v26";
+const CACHE = "ananta-cache-v27";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
