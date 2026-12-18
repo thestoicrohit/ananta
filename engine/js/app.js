@@ -67,6 +67,7 @@ async function boot() {
   const engine = new ViewEngine(canvas, graph, {
     onSelect: (id) => { ui.show(id); setHash("n/" + id); if (lifeline) lifeline.follow(id); },
     onHover: (id) => preview && preview.onHover(id),
+    onRoam: (on) => document.body.classList.toggle("roaming", on),
     onExit: () => ui.close(),
     onDismiss: () => { ui.hide(); setHash(""); },
     onGalaxy: (dom) => setHash("u/" + dom),
@@ -95,7 +96,7 @@ async function boot() {
     const ch = document.body.classList.contains("chron-open") ? document.querySelector(".chron-col")?.getBoundingClientRect() : null;
     if (ch) return phone ? { top: 10, bottom: innerHeight - ch.top + 10, left: 0, right: 0 } : { top: 20, bottom: 20, left: ch.right + 10, right: 20 };
     return { top: tb ? tb.bottom : 0, bottom: ll ? innerHeight - ll.top : 0, left: phone ? 0 : 120,
-      right: !phone && pn && pn.classList.contains("open") ? pn.getBoundingClientRect().width : 0 };
+      right: phone ? 0 : (pn && pn.classList.contains("open") ? pn.offsetWidth + 10 : 0) + (parseFloat(document.documentElement.style.getPropertyValue("--rail")) || 0) };
   };
   if (lifeline.ready) {
     ui.lifeCount = (id) => graph.lives.of(id).length;
@@ -128,7 +129,7 @@ async function boot() {
         n++;
         if (performance.now() - t0 < 2500) return requestAnimationFrame(tick);
         if (document.hidden || n < 5) return setTimeout(sample, 4000); // paused, not slow
-        if (n / 2.5 < 30) { if (++low >= 2) document.body.classList.add("lite-glass"); else setTimeout(sample, 1500); }
+        if (n / 2.5 < 30) { if (++low >= 2) { document.body.classList.add("lite-glass"); engine.lite = true; } else setTimeout(sample, 1500); }
       };
       requestAnimationFrame(tick);
     };
@@ -384,19 +385,19 @@ async function boot() {
   // keep the chrome stacked cleanly whatever the header wraps to: crumb trail under the
   // header, the minimap under the trail, the legend under the minimap
   const topbarEl = document.querySelector(".topbar"), crumbEl = document.querySelector(".crumbbar");
+  const railEl = utility.querySelector(".tool-rail");
   function layoutChrome() {
     const rs = document.documentElement.style;
-    // the named tools stand in a rail down the left side; the map's own corner furniture makes room
-    const railOn = window.innerWidth > 760, ub = utility.getBoundingClientRect();
-    engine.railW = railOn ? Math.round(ub.width) + 8 : 0;
-    rs.setProperty("--rail", engine.railW + "px");
+    // the named tools stand in a rail down the right side; the card and the timeline make room for it
+    const rail = window.innerWidth > 760 ? Math.round(railEl.getBoundingClientRect().width) + 10 : 0;
+    rs.setProperty("--rail", rail + "px");
     rs.setProperty("--topbar-h", Math.round(topbarEl.getBoundingClientRect().bottom) + "px");
     const cb = crumbEl.getBoundingClientRect();
     const mmTop = Math.round(cb.bottom + 10);
     engine.minimapTop = mmTop;
     rs.setProperty("--legend-top", (window.innerWidth > 760 ? mmTop + 150 + 30 : 120) + "px");
   }
-  if (window.ResizeObserver) { const ro = new ResizeObserver(layoutChrome); ro.observe(topbarEl); ro.observe(utility); }
+  if (window.ResizeObserver) { const ro = new ResizeObserver(layoutChrome); ro.observe(topbarEl); ro.observe(utility); ro.observe(railEl); }
   window.addEventListener("resize", layoutChrome);
   layoutChrome();
 
@@ -834,9 +835,9 @@ async function boot() {
       const firstRun = () => (chronicle?.isOpen() || window.__wantChron) ? setTimeout(firstRun, 1500)
         : (onboarding.done && whatsNewDue()) ? showWhatsNew()
         : onboarding.start(() => setTimeout(() => journey.showDarsana(false), 600));
-      setTimeout(firstRun, 900);
+      setTimeout(firstRun, 3400); // once the flight out of the lotus has landed
     }
-  });
+  }, { quick: () => !!deepLink, hold: (ms) => engine.holdFlight(ms) });
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----

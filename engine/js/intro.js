@@ -1,8 +1,9 @@
 // intro.js — the opening cinematic (spec §3, §12).
 // Full-screen Creation hero with breathing + cursor parallax; on scroll / swipe /
-// arrow / click it seam-blends away to reveal the revolving cosmos behind it.
+// arrow / click we fly into the light behind the lotus, and that same light
+// draws back to become the source at the centre of the cosmos.
 
-export function initIntro(onEnter) {
+export function initIntro(onEnter, { quick = () => false, hold } = {}) {
   const intro = document.getElementById("intro");
   if (!intro) { onEnter(); return; }
   const wrap = intro.querySelector(".hero-wrap");
@@ -11,11 +12,13 @@ export function initIntro(onEnter) {
   function enter() {
     if (entered) return;
     entered = true;
-    intro.classList.add("leaving");
+    const swift = quick() || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (!swift) hold?.(820); // the map waits until the light has filled the screen
+    intro.classList.add(swift ? "leaving-quick" : "leaving");
     document.body.classList.remove("intro-active");
     onEnter();
     // remove after the blend finishes so the canvas is fully interactive
-    setTimeout(() => intro.remove(), 1700);
+    setTimeout(() => intro.remove(), swift ? 700 : 2300);
   }
 
   // cursor parallax — gentle drift of the hero (breathing stays on the inner img)

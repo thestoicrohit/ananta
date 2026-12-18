@@ -84,12 +84,22 @@ html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
 .enter-hint .chev { font-size: 20px; line-height: 1; animation: bob 1.8s ease-in-out infinite; }
 @keyframes bob { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
 
-/* the seam-blend exit: hero zooms in and fades, revealing the cosmos behind */
-.intro.leaving { animation: introLeave 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
-@keyframes introLeave { to { opacity: 0; } }
-.intro.leaving .hero-wrap { animation: heroZoom 1.6s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
-@keyframes heroZoom { to { transform: scale(1.4); } }
-.intro.leaving .intro-content { opacity: 0; transition: opacity 0.45s ease; }
+/* the way in: fly into the light behind the lotus; it fills the sky, then draws back to become the cosmic source */
+.intro.leaving { pointer-events: none; animation: introGround 2.2s linear forwards; }
+@keyframes introGround { 0%, 38% { background: #05090c; } 42%, 100% { background: transparent; } }
+.intro.leaving .hero-wrap { transform-origin: 50% 28%; animation: intoLotus 0.95s cubic-bezier(0.55, 0, 0.85, 0.5) forwards; }
+@keyframes intoLotus { 0% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateY(22vh) scale(5.5); opacity: 0; } }
+.intro.leaving .sun-glow, .intro.leaving .intro-veil { opacity: 0; animation: none; transition: opacity 0.6s ease; }
+.intro.leaving .intro-content { opacity: 0; transition: opacity 0.35s ease; }
+.intro.leaving::after { content: ""; position: absolute; left: 50%; top: 50%; width: 320vmax; height: 320vmax; margin: -160vmax 0 0 -160vmax; border-radius: 50%;
+  background: radial-gradient(circle, #fff6dc 0%, #ffe3a6 14%, rgba(232, 184, 101, 0.92) 30%, rgba(190, 130, 60, 0.45) 46%, rgba(120, 80, 40, 0) 68%);
+  will-change: transform, opacity; animation: lotusLight 2.2s forwards; }
+@keyframes lotusLight {
+  0% { transform: translateY(-22vh) scale(0.02); opacity: 0; animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.6); }
+  38% { transform: none; opacity: 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.25, 1); }
+  44% { transform: none; opacity: 1; animation-timing-function: cubic-bezier(0.2, 0.7, 0.25, 1); }
+  100% { transform: scale(0.03); opacity: 0; } }
+.intro.leaving-quick { pointer-events: none; opacity: 0; transition: opacity 0.6s ease; }
 
 /* chrome stays hidden until the cosmos is revealed */
 .topbar, .crumbbar, .legend, .guide-hint { transition: opacity 0.9s ease 0.3s; }

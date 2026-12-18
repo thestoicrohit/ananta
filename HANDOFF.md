@@ -854,3 +854,19 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
 >   index.html shows a "refresh to see it" button (`#new-version`) when a new service worker takes over an open page.
 >   **Bump CACHE in sw.js on every release**, or that button never appears.
 > - Still English in Hindi mode: timelines, Ask answers, epithets, journey titles/lines, pañcāṅga values.
+> - **Rail moved to the right (supersedes the left rail above)**, at the user's request: the left already holds the
+>   minimap and key. `.tool-rail` (inside `.utility`, wraps .tg-play + .tg-mine) is fixed at the right; Path, Narrate,
+>   Ambience, Hindi and Guide stay in the header. `--rail` now offsets the card, timeline and toasts from the right.
+>   Phones: `.tool-rail` is `display: contents`, bottom bar unchanged. sw v20.
+> - **The map redrawn (2026-12-18, night; sw v21). No new buttons or features, only the look.**
+>   **Decision by the user: NO portraits in the map.** Beings stay stars; pictures belong to cards, Gallery and Chronicle.
+>   - `engine/js/look.js` (new): pre-drawn star/orb/galaxy sprites, curved threads (`bow`, `thread`, `threadOfLight`), `DeepSky` (4 parallax layers),
+>     `flightPath` + `easeFlight` (van Wijk zoom-pan). cosmos.js paints with these; nothing in look.js knows about the data.
+>   - Threads are curved and faint until a being is hovered. Each universe tints the background; its galaxy becomes a quiet mist once you are inside.
+>   - Camera: `_moveCamera(now, dt)` owns flights, smooth wheel zoom, and the glide after a drag. Setting `camTarget` is still how to ask for a move.
+>     `_freeSky()` is the area not covered by card, rail or dock; frame things in that, not in the whole canvas.
+>   - Opening: `initIntro(onEnter, { quick, hold })` flies into the lotus, then out of the same light. Deep links and reduced motion get a short fade.
+>   - Calm: `body.roaming` fades key, minimap, rail and Ask while the map moves; `body.reaching` (pointer near an edge) brings them back.
+>   - `engine.lite` (set on slow machines) drops the travelling lights and simplifies the sky.
+>   - Phones: the overview now fits all eight universes (the old 0.05 minimum zoom cut off the outer ones), names sit above/below their galaxy,
+>     and zooming out never snaps inward (`_minZoom()`).

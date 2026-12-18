@@ -8,6 +8,8 @@
 // Scroll out and ring after ring opens — "nesting outward endlessly". The whole
 // mandala revolves slowly around the source. Network & Timeline are alternate layouts.
 
+import { starSprite, orbSprite, STAR_REACH, galaxySprite, BEND, along, thread, threadOfLight, DeepSky, flightPath, easeFlight } from "./look.js";
+
 const TYPE_COLOR = {
   deity: "#e8c07d", avatar: "#d8a657", character: "#c58a63", figure: "#b0a0b8",
   text: "#7fb0a6", story: "#d98f6d", place: "#86a878", loka: "#6f93a6", yuga: "#b38bc0",
@@ -70,7 +72,7 @@ const ISLAND_ANGLE = {
 };
 // the deeper a body sits in the hierarchy, the closer you must zoom to see it;
 // suns and the great deities always shine so every galaxy reads from afar.
-const DEPTH_REVEAL = { 1: 0.4, 2: 0.66, 3: 0.92 };
+const DEPTH_REVEAL = { 1: 0.3, 2: 0.62, 3: 0.92 };
 const DEPTH_REVEAL_DEEP = 1.15;    // depth 4 and beyond
 const REVEAL_BAND = 0.22;          // zoom-span over which a body fades in
 
@@ -102,13 +104,6 @@ const hexA = (hex, a) => {
   const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
   return `rgba(${r},${g},${b},${a})`;
 };
-// blend two "#rrggbb" colours; t=0 -> a, t=1 -> b
-const mixHex = (a, b, t) => {
-  const pa = a.replace("#", ""), pb = b.replace("#", "");
-  const ch = (s, i) => parseInt(s.slice(i, i + 2), 16);
-  const m = (i) => Math.round(lerp(ch(pa, i), ch(pb, i), t)).toString(16).padStart(2, "0");
-  return `#${m(0)}${m(2)}${m(4)}`;
-};
 
 export class ViewEngine {
   constructor(canvas, graph, handlers = {}) {
@@ -135,7 +130,9 @@ export class ViewEngine {
     this.savedFn = null;   // (id) => bool — draws a small marker on bodies the viewer has saved
     this.festFn = null;    // (id) => bool — a festival of this being is near: a soft lamp-glow
     this._labelBoxes = []; // screen-space label rects from the last frame (names are tappable too)
-    this.dpr = Math.max(1, window.devicePixelRatio || 1);
+    this.dpr = clamp(window.devicePixelRatio || 1, 1, 2); // beyond 2 the eye gains nothing and the device pays for it
+    this.sky = new DeepSky();
+    this._names = new Map(); // how far each name has faded in
 
     this.cam = { x: 0, y: 0, scale: START_SCALE };
     this.camTarget = { x: 0, y: 0, scale: START_SCALE };
@@ -371,7 +368,7 @@ export class ViewEngine {
       if (o === sp.center) continue;
       const b = pos.get(o); if (!b) continue;
       ctx.strokeStyle = `rgba(255,214,140,${0.55 * age})`;
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      thread(ctx, a, b);
     }
     ctx.setLineDash([]);
     for (const o of sp.ids) {
@@ -401,15 +398,15 @@ export class ViewEngine {
       if (ra <= 0.05) continue;
       const onPath = lit && lit.has(id) && lit.has(m.parent);
       if (onPath) {
-        ctx.globalAlpha = 0.5 * ra;
+        ctx.globalAlpha = (m.parent === this.hover ? Math.min(0.3, 3 / (this._childrenOf.get(m.parent)?.length || 1)) : 0.5) * ra; // a sun with sixty planets stays a web, not a burst
         ctx.strokeStyle = "#e9cf98";
         ctx.lineWidth = 1.4 / this.cam.scale;
       } else {
-        ctx.globalAlpha = (lit ? 0.07 : 0.16) * ra;
+        ctx.globalAlpha = (lit ? 0.04 : 0.1) * ra;
         ctx.strokeStyle = DOMAIN_COLOR[m.dom] || "#8899aa";
         ctx.lineWidth = 1 / this.cam.scale;
       }
-      ctx.beginPath(); ctx.moveTo(b.x, b.y); ctx.lineTo(a.x, a.y); ctx.stroke();
+      thread(ctx, b, a, 0.12);
     }
     ctx.restore();
   }
@@ -633,6 +630,9 @@ export class ViewEngine {
     this._zoomLock = performance.now() + 500; // ignore the trailing wheel from the enter gesture
   }
 
+  // as far out as a hand may pull: never closer than the overview itself
+  _minZoom() { return Math.min(0.08, this._homeScale || 0.08); }
+
   // frame every galaxy at once, centred on the cosmic heart
   _frameMultiverse() {
     let ext = 700;
@@ -642,13 +642,14 @@ export class ViewEngine {
       }
     }
     const w = this.canvas.clientWidth || 1200, h = this.canvas.clientHeight || 800;
-    // fit inside the free sky (not under the top bar, the left rail or the dock), leaving a margin
+    // fit inside the free sky (not under the top bar, the tool rail or the dock), leaving a margin
     // for the galaxy titles that float just beyond each galaxy
     const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
     const phone = w <= 760;
     const L = phone ? 0 : Math.max(ins.left || 0, 175), R = ins.right || 0, T = ins.top || 0, B = ins.bottom || 0;
     const fw = Math.max(240, w - L - R - (phone ? 40 : 200)), fh = Math.max(240, h - T - B - 110);
-    const s = clamp(Math.min(fw, fh) / (2 * ext), 0.05, 1.5);
+    const s = clamp(Math.min(fw, fh) / (2 * ext), 0.034, 1.5);
+    this._homeScale = s;
     // centre the cosmos on the middle of the free sky
     this.camTarget = { x: -((L - R) / 2) / s, y: -((T - B) / 2) / s, scale: s };
   }
@@ -700,6 +701,7 @@ export class ViewEngine {
       this._local = this._localLayout(id);
       this.positions = this._localPositions(performance.now() - this.t0);
       this._fitCamera();
+      this._stopDrift();
       const pr = this.positions.get(id);
       if (pr && !this.reducedMotion && sx > -50 && sx < W + 50 && sy > -50 && sy < H + 50) {
         this.cam.scale = this.camTarget.scale * 0.12;
@@ -715,6 +717,7 @@ export class ViewEngine {
       if (p) { this.camTarget.x = p.x; this.camTarget.y = p.y; }
     }
     if (this.handlers.onSelect) this.handlers.onSelect(id);
+    if (this.mode === "cosmos" && this.root === id) this._fitCamera(); // the card is open now: settle in the sky beside it
   }
 
   _focusPoint(id) {
@@ -732,10 +735,18 @@ export class ViewEngine {
       minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
       minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
     }
-    const w = this.canvas.clientWidth, h = this.canvas.clientHeight, pad = 130;
-    this.camTarget.scale = clamp(Math.min(w / ((maxX - minX) + pad * 2), h / ((maxY - minY) + pad * 2)), 0.08, 2.2);
-    this.camTarget.x = (minX + maxX) / 2;
-    this.camTarget.y = (minY + maxY) / 2;
+    const v = this._freeSky(), pad = this.mode === "cosmos" ? 84 : 130;
+    this.camTarget.scale = clamp(Math.min(v.w / ((maxX - minX) + pad * 2), v.h / ((maxY - minY) + pad * 2)), 0.08, 2.2);
+    this.camTarget.x = (minX + maxX) / 2 - v.dx / this.camTarget.scale;
+    this.camTarget.y = (minY + maxY) / 2 - v.dy / this.camTarget.scale;
+  }
+
+  // the part of the screen no card, rail or bar covers, and how far its middle sits from the screen's middle
+  _freeSky() {
+    const W = this.canvas.clientWidth || 1200, H = this.canvas.clientHeight || 800;
+    const i = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
+    const side = W - i.left - i.right >= 240, l = side ? i.left : 0, r = side ? i.right : 0;
+    return { w: W - l - r, h: Math.max(200, H - i.top - i.bottom), dx: (l - r) / 2, dy: (i.top - i.bottom) / 2 };
   }
 
   // the orbiting universes wheel very slowly around the cosmic heart; "cosmos" holds the centre.
@@ -768,12 +779,63 @@ export class ViewEngine {
       this._applyGalaxyDrift(t);
       this.positions = this.root ? this._localPositions(t) : this._mandalaPositions(t);
     }
-    const ck = this.reducedMotion ? 0.3 : 0.075;
-    this.cam.x = lerp(this.cam.x, this.camTarget.x, ck);
-    this.cam.y = lerp(this.cam.y, this.camTarget.y, ck);
-    this.cam.scale = lerp(this.cam.scale, this.camTarget.scale, ck);
+    this._moveCamera(now, dt);
     this._render(t);
   }
+
+  // ---------- the camera ----------
+  // Callers only ever set camTarget. A far target is flown to along a smooth arc (draw back, sail
+  // across, come in); a near one is eased to. The wheel and a released drag glide on their own.
+  _moveCamera(now, dt) {
+    const c = this.cam, g = this.camTarget, last = this._aim, still = Math.exp(-dt / 60);
+    const retarget = !last || last.x !== g.x || last.y !== g.y || last.scale !== g.scale;
+    const there = c.x === g.x && c.y === g.y && c.scale === g.scale;
+    if (retarget) {
+      this._aim = { x: g.x, y: g.y, scale: g.scale };
+      const far = Math.hypot(g.x - c.x, g.y - c.y) * Math.min(c.scale, g.scale) > 160 || Math.abs(Math.log(g.scale / c.scale)) > 0.4;
+      if (there) this._flight = null;
+      else if (far && !this.reducedMotion) {
+        const f = flightPath({ ...c }, { ...g }, Math.max(this.canvas.clientWidth, 400));
+        const under = this._flight && now - this._flight.t0 > 120;
+        this._flight = { ...f, t0: Math.max(now, this._holdUntil || 0), ms: clamp(560 + f.S * 520, 650, 2500), moving: under };
+        this._stopDrift();
+      } else this._flight = null;
+    }
+    const f = this._flight, w = this._wheel, d = this._drift;
+    if (f) {
+      const k = clamp((now - f.t0) / f.ms, 0, 1);
+      if (k >= 1) { c.x = g.x; c.y = g.y; c.scale = g.scale; this._flight = null; }
+      else if (k > 0) Object.assign(c, f.at(easeFlight(k, f.moving)));
+    } else if (w) { // the wheel: the point under the cursor stays under the cursor
+      const ns = Math.abs(Math.log(w.to / c.scale)) < 0.002 ? w.to : c.scale * Math.pow(w.to / c.scale, 1 - still);
+      this._zoomAt(w.mx, w.my, ns);
+      if (ns === w.to) this._wheel = null;
+    } else if (d) {
+      c.x -= (d.x * dt) / c.scale; c.y -= (d.y * dt) / c.scale; g.x = c.x; g.y = c.y;
+      const slow = Math.exp(-dt / 190); d.x *= slow; d.y *= slow;
+      if (Math.hypot(d.x, d.y) < 0.015) this._drift = null;
+      this._aim = { x: g.x, y: g.y, scale: g.scale };
+    } else if (!there) {
+      const k = this.reducedMotion ? 0.3 : 1 - Math.exp(-dt / 150);
+      c.x = lerp(c.x, g.x, k); c.y = lerp(c.y, g.y, k); c.scale = lerp(c.scale, g.scale, k);
+      if (Math.hypot(c.x - g.x, c.y - g.y) * c.scale < 0.05 && Math.abs(c.scale / g.scale - 1) < 0.0005) { c.x = g.x; c.y = g.y; c.scale = g.scale; }
+    }
+    // while the hands are on the sky, the furniture around it steps back
+    const busy = !!(this._wheel || this._drift || this._hand);
+    if (busy) this._movedAt = now;
+    const roaming = busy || now - (this._movedAt || -1e9) < 900;
+    if (roaming !== this.roaming) { this.roaming = roaming; this.handlers.onRoam?.(roaming); }
+    this._hud = lerp(this._hud ?? 1, this.hudShown && !this.hudShown() ? 0.22 : 1, 0.12);
+  }
+  _zoomAt(mx, my, ns) {
+    const c = this.cam, wx = c.x + mx / c.scale, wy = c.y + my / c.scale;
+    c.x = wx - mx / ns; c.y = wy - my / ns; c.scale = ns;
+    this.camTarget.x = c.x; this.camTarget.y = c.y; this.camTarget.scale = ns;
+    this._aim = { x: c.x, y: c.y, scale: ns };
+  }
+  _stopDrift() { this._wheel = this._drift = null; }
+  /** The opening scene holds the first flight until its light has filled the screen. */
+  holdFlight(ms) { this._holdUntil = performance.now() + ms; }
 
   _render(t) {
     const ctx = this.ctx, W = this.canvas.clientWidth, H = this.canvas.clientHeight;
@@ -817,7 +879,11 @@ export class ViewEngine {
 
     // the locator map floats in screen space, on top of everything — in the overview AND
     // after you dive into a node, so you always know which universe you're inside.
-    if (this.mode === "cosmos") this._drawMinimap(ctx, W, H);
+    if (this.mode === "cosmos") {
+      const dim = (this._hud ?? 1) < 0.99;
+      if (!dim) this._drawMinimap(ctx, W, H);
+      else { this._hudDim = this._hud; this._drawMinimap(ctx, W, H); this._hudDim = null; }
+    }
   }
 
   // ---------- locator minimap: "where am I, where is my view" ----------
@@ -837,9 +903,8 @@ export class ViewEngine {
   _flyToGalaxy(dom) {
     const c = this.islandCenter.get(dom); if (!c) return;
     const r = (this.islandMaxR.get(dom) || 300) + 140;
-    const w = this.canvas.clientWidth, h = this.canvas.clientHeight;
-    this.camTarget.x = c.x; this.camTarget.y = c.y;
-    this.camTarget.scale = clamp(Math.min(w, h) / (2 * r), 0.08, 2.0);
+    const v = this._freeSky(), s = clamp(Math.min(v.w, v.h) / (2 * r), 0.08, 2.0);
+    this.camTarget.x = c.x - v.dx / s; this.camTarget.y = c.y - v.dy / s; this.camTarget.scale = s;
     this._zoomLock = performance.now() + 450;
     if (this.handlers.onGalaxy) this.handlers.onGalaxy(dom); // for shareable deep-links
   }
@@ -867,6 +932,8 @@ export class ViewEngine {
     this.selected = id; this.hover = id; this._computeLit();
     this._zoomLock = performance.now() + 550;
     if (this.handlers.onSelect) this.handlers.onSelect(id);
+    const v = this._freeSky(); // and come to rest in the open sky, not behind the card
+    this.camTarget.x = p.x - v.dx / this.camTarget.scale; this.camTarget.y = p.y - v.dy / this.camTarget.scale;
   }
 
   // a comet that flies from one being to another (story steps, timeline play)
@@ -889,7 +956,7 @@ export class ViewEngine {
       const fade = k < 1 ? 1 : Math.max(0, 1 - (now - c.t0 - D) / 600);
       // a gentle arc rather than a straight line
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y;
-      const cx = mx - dy * 0.18, cy = my + dx * 0.18;
+      const cx = mx - dy * BEND, cy = my + dx * BEND;
       const at = (u) => ({ x: (1 - u) * (1 - u) * a.x + 2 * (1 - u) * u * cx + u * u * b.x, y: (1 - u) * (1 - u) * a.y + 2 * (1 - u) * u * cy + u * u * b.y });
       // trail
       ctx.lineCap = "round";
@@ -976,7 +1043,7 @@ export class ViewEngine {
       minX = Math.min(minX, c.x - r); maxX = Math.max(maxX, c.x + r);
       minY = Math.min(minY, c.y - r); maxY = Math.max(maxY, c.y + r);
     }
-    const pad = 14, box = { x: 18 + (this.railW || 0), y: this.minimapTop || 104, w: 150, h: 150 };
+    const pad = 14, box = { x: 18, y: this.minimapTop || 104, w: 150, h: 150 };
     const innerW = box.w - pad * 2, innerH = box.h - pad * 2;
     const spanX = Math.max(1, maxX - minX), spanY = Math.max(1, maxY - minY);
     const scaleM = Math.min(innerW / spanX, innerH / spanY);
@@ -990,7 +1057,8 @@ export class ViewEngine {
     const inSub = !!this.root;
     const curDom = inSub ? this._domain(this.graph.get(this.root) || {})
                          : this._galaxyAt(this.cam.x, this.cam.y, true);
-    ctx.save();
+    const H0 = this._hudDim ?? 1;
+    ctx.save(); ctx.globalAlpha = H0;
     roundRect(ctx, box.x, box.y, box.w, box.h, 10);
     ctx.fillStyle = "rgba(10,16,22,0.62)"; ctx.fill();
     ctx.strokeStyle = "rgba(255,255,255,0.10)"; ctx.lineWidth = 1; ctx.stroke();
@@ -999,11 +1067,11 @@ export class ViewEngine {
     for (const [dom, c] of this.islandCenter) {
       const m = toMM(c.x, c.y);
       const rr = clamp((this.islandMaxR.get(dom) || 200) * scaleM * 0.5, 2.5, 7);
-      ctx.globalAlpha = dom === curDom ? 1 : (inSub ? 0.4 : 0.92);
+      ctx.globalAlpha = H0 * (dom === curDom ? 1 : (inSub ? 0.4 : 0.92));
       ctx.fillStyle = DOMAIN_COLOR[dom] || "#e8c07d";
       ctx.beginPath(); ctx.arc(m.x, m.y, rr, 0, TAU); ctx.fill();
       if (dom === curDom) {
-        ctx.globalAlpha = 1; ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5;
+        ctx.globalAlpha = H0; ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5;
         ctx.beginPath(); ctx.arc(m.x, m.y, rr + 3, 0, TAU); ctx.stroke();
       }
     }
@@ -1012,18 +1080,18 @@ export class ViewEngine {
       const vL = this.cam.x - (W / 2) / this.cam.scale, vT = this.cam.y - (H / 2) / this.cam.scale;
       const vR = this.cam.x + (W / 2) / this.cam.scale, vB = this.cam.y + (H / 2) / this.cam.scale;
       const a = toMM(vL, vT), b = toMM(vR, vB);
-      ctx.globalAlpha = 1; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
+      ctx.globalAlpha = H0; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
       ctx.strokeRect(a.x, a.y, Math.max(3, b.x - a.x), Math.max(3, b.y - a.y));
     } else if (curDom && this.islandCenter.get(curDom)) {
       // a pulsing beacon on the universe you dived into
       const c = this.islandCenter.get(curDom), m = toMM(c.x, c.y);
       const pulse = 5 + 2.4 * Math.sin(performance.now() * 0.004);
-      ctx.globalAlpha = 0.85; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
+      ctx.globalAlpha = 0.85 * H0; ctx.strokeStyle = "rgba(255,240,200,0.9)"; ctx.lineWidth = 1.2;
       ctx.beginPath(); ctx.arc(m.x, m.y, 7 + pulse, 0, TAU); ctx.stroke();
     }
     ctx.restore();
     // caption
-    ctx.save();
+    ctx.save(); ctx.globalAlpha = H0;
     ctx.textAlign = "left"; ctx.textBaseline = "top";
     if (inSub) {
       const rn = this.graph.get(this.root);
@@ -1067,37 +1135,20 @@ export class ViewEngine {
   }
 
   _paintBackground(ctx, W, H, t) {
-    // in a sub-cosmos the whole sky takes the hue of the universe you dived into
-    let c0 = "#16242d", c1 = "#0e1820", c2 = "#070c10", rootDom = null;
-    if (this.mode === "cosmos" && this.root) {
-      const rn = this.graph.get(this.root);
-      rootDom = this._domain(rn || {});
-      const dc = DOMAIN_COLOR[rootDom] || "#4a6b8c";
-      c0 = mixHex(dc, "#0a0f15", 0.66);
-      c1 = mixHex(dc, "#070b10", 0.82);
-      c2 = "#05080c";
-    }
+    // the sky takes the hue of the universe you are in, deepening as you come closer
+    const rootDom = this.mode === "cosmos" && this.root ? this._domain(this.graph.get(this.root) || {}) : null;
+    const near = rootDom || (this.mode === "cosmos" ? this._galaxyAt(this.cam.x, this.cam.y, true) : null);
+    const want = rootDom ? 1 : near ? clamp((this.cam.scale - 0.12) / 0.55, 0, 0.85) : 0;
+    const hue = (near && DOMAIN_COLOR[near]) || "#4a6b8c", aim = [1, 3, 5].map((i) => parseInt(hue.slice(i, i + 2), 16));
+    const tint = (this._tint ||= { c: aim, k: want });
+    tint.c = tint.c.map((v, i) => lerp(v, aim[i], 0.05)); tint.k = lerp(tint.k, want, 0.05);
+    const shade = (base, deep) => { const b = [1, 3, 5].map((i) => parseInt(base.slice(i, i + 2), 16)); return `rgb(${b.map((v, i) => Math.round(lerp(v, lerp(tint.c[i], 9, deep), tint.k * 0.85))).join(",")})`; };
     const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, Math.max(W, H) * 0.8);
-    g.addColorStop(0, c0);
-    g.addColorStop(0.45, c1);
-    g.addColorStop(1, c2);
+    g.addColorStop(0, shade("#13202a", 0.64));
+    g.addColorStop(0.45, shade("#0c151d", 0.82));
+    g.addColorStop(1, shade("#05090d", 0.97));
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.save();
-    // three parallax layers of stars drifting very slowly — the living night sky.
-    // Tied to the scene clock, so the drift stills with the orbits when you rest on a body.
-    const drift = t * 0.0045;
-    for (let i = 0; i < 230; i++) {
-      const depth = (i % 3) + 1; // 1..3 — nearer layers drift faster & shine brighter
-      const px = hash("x" + i) * W, py = hash("y" + i) * H;
-      let x = (px + drift * depth * 6) % W; if (x < 0) x += W;
-      let y = (py + drift * depth * 2.1) % H; if (y < 0) y += H;
-      const tw = 0.3 + 0.55 * Math.abs(Math.sin(t / 1500 + i));
-      ctx.globalAlpha = (0.08 + tw * 0.4) * (0.45 + depth * 0.18);
-      ctx.fillStyle = i % 6 === 0 ? "#e8c07d" : "#bcd3d6";
-      const s = 0.8 + depth * 0.3;
-      ctx.fillRect(x, y, s, s);
-    }
-    ctx.restore();
+    this.sky.draw(ctx, W, H, this.cam, this.reducedMotion ? 0 : t, this.lite);
 
     // a soft luminous bloom of the same hue at the heart of the sub-cosmos
     if (rootDom) {
@@ -1150,12 +1201,12 @@ export class ViewEngine {
       const lit = hoverDom && (lk.a === hoverDom || lk.b === hoverDom);
       if (lit) {
         ctx.lineWidth = 1.6 / this.cam.scale;
-        ctx.strokeStyle = `rgba(196,228,248,${0.34 + w * 0.42})`;
+        ctx.strokeStyle = `rgba(196,228,248,${0.12 + w * 0.3})`;
       } else {
         ctx.lineWidth = 1 / this.cam.scale;
-        ctx.strokeStyle = `rgba(150,195,215,${(hoverDom ? 0.03 : 0.04) + w * 0.12})`;
+        ctx.strokeStyle = `rgba(150,195,215,${(hoverDom ? 0.015 : 0.03) + w * 0.1})`;
       }
-      ctx.beginPath(); ctx.moveTo(A.x, A.y); ctx.lineTo(B.x, B.y); ctx.stroke();
+      thread(ctx, A, B, 0.1);
     }
     ctx.restore();
   }
@@ -1167,14 +1218,15 @@ export class ViewEngine {
     ctx.globalCompositeOperation = "screen";
     for (const [dom, c] of this.islandCenter) {
       const dc = DOMAIN_COLOR[dom]; if (!dc) continue;
-      const breath = 1 + 0.05 * Math.sin(t * 0.0005 + (ISLAND_ANGLE[dom] || 0));
-      const blobR = ((this.islandMaxR.get(dom) || 140) + 360) * breath;
-      const g = ctx.createRadialGradient(c.x, c.y, 0, c.x, c.y, blobR);
-      g.addColorStop(0, hexA(dc, 0.17));
-      g.addColorStop(0.5, hexA(dc, 0.06));
-      g.addColorStop(1, hexA(dc, 0));
-      ctx.fillStyle = g;
-      ctx.beginPath(); ctx.arc(c.x, c.y, blobR, 0, TAU); ctx.fill();
+      const R = ((this.islandMaxR.get(dom) || 140) + 360) * lerp(1.45, 1, clamp((this.cam.scale - 0.1) / 0.3, 0, 1)) * (1 + 0.03 * Math.sin(t * 0.0005 + (ISLAND_ANGLE[dom] || 0))), vb = this._vb;
+      if (vb && (c.x + R < vb.l || c.x - R > vb.r || c.y + R < vb.t || c.y - R > vb.b)) continue;
+      const { cloud, dust } = galaxySprite(dom, dc, hash(dom)), span = R * this.cam.scale;
+      ctx.save(); ctx.translate(c.x, c.y); ctx.rotate(t * 0.000012);
+      ctx.globalAlpha = lerp(1, 0.34, clamp((span - 200) / 380, 0, 1)); // a galaxy from afar; a quiet mist once you are inside, so its beings stand out
+      ctx.drawImage(cloud, -R, -R, R * 2, R * 2);
+      const fine = clamp((460 - span) / 220, 0, 1); // the fine dust dissolves before it could be mistaken for beings
+      if (fine > 0.02 && !this.lite) { ctx.globalAlpha = fine; ctx.drawImage(dust, -R, -R, R * 2, R * 2); }
+      ctx.restore();
     }
     ctx.restore();
   }
@@ -1187,7 +1239,8 @@ export class ViewEngine {
     const k = 1 / this.cam.scale;
     ctx.save();
     ctx.textBaseline = "middle";
-    ctx.font = `600 ${24 * k}px Georgia, serif`;
+    const phone = innerWidth <= 760; // no room at the sides there: each name sits above its galaxy
+    ctx.font = `600 ${(phone ? 17 : 24) * k}px Georgia, serif`;
     ctx.shadowColor = "rgba(0,0,0,0.75)"; ctx.shadowBlur = 8;
     // the free sky: the visible world box minus the HUD (top bar, left rail with the minimap, the dock)
     const vb0 = this._vb;
@@ -1199,9 +1252,9 @@ export class ViewEngine {
       const text = DOMAIN_LABEL[dom];
       const maxR = this.islandMaxR.get(dom) || 140;
       // just beyond the galaxy's edge, and never closer than ~60px on screen to its sun
-      const off = Math.max(maxR + 90, 60 * k);
+      const off = Math.max(maxR + 90, (phone ? 40 : 60) * k);
       const d = Math.hypot(c.x, c.y);
-      const ux = d > 1 ? c.x / d : 0, uy = d > 1 ? c.y / d : -1; // centre galaxy: title above
+      const ux = d > 1 && !phone ? c.x / d : 0, uy = phone ? (c.y > 2000 ? 1 : -1) : d > 1 ? c.y / d : -1; // centre galaxy: title above
       let ax = c.x + ux * off, ay = c.y + uy * off;
       // the title grows AWAY from the centre (left-side galaxies right-aligned, right-side left-aligned)
       const w = ctx.measureText(text).width, hh = 15 * k;
@@ -1240,60 +1293,62 @@ export class ViewEngine {
   // hovering a body draws its relationships across the cosmos, each thread labelled
   _drawHoverWeb(ctx) {
     this._relLabels = [];
-    const h = this.hover;
-    if (!h || h === this.selected || this.mode !== "cosmos" || this.root || this.lens) { this._hoverSince = null; return; }
+    const h = this.hover, s = this.cam.scale;
+    if (!h || (h === this.selected && !this.root) || this.mode !== "cosmos" || this.lens || h === this.root) { this._hoverSince = this._hoverId = null; return; }
     if (this._hoverId !== h) { this._hoverId = h; this._hoverSince = performance.now(); }
     const pos = this.positions; const a = pos && pos.get(h); if (!a) return;
-    const age = Math.min(1, (performance.now() - this._hoverSince) / 250); // fade in, no flicker
-    const nbs = this.graph.neighbors(h);
-    const seenOther = new Set();
-    const k = Math.min(1, Math.sqrt(8 / Math.max(8, nbs.length))); // many threads → each fainter
+    const age = Math.min(1, (performance.now() - this._hoverSince) / 280); // fade in, no flicker
+    const nbs = this.graph.neighbors(h), seen = new Set(), k = Math.min(1, Math.sqrt(10 / Math.max(10, nbs.length)));
+    const col = this.domainColor(h), lights = [];
     ctx.save();
-    ctx.lineWidth = 1.1 / this.cam.scale;
     for (const nb of nbs) {
-      const o = nb.node.id; if (seenOther.has(o)) continue; seenOther.add(o);
+      const o = nb.node.id; if (seen.has(o)) continue; seen.add(o);
       const b = pos.get(o); if (!b) continue;
-      if (this._revealAlpha(o) <= 0.05 && !this.mandala.get(o)?.isRoot) continue;
-      const folk = nb.edge.tag === "folk";
-      ctx.strokeStyle = folk ? `rgba(216,166,87,${0.4 * k * age})` : `rgba(240,214,160,${0.4 * k * age})`;
-      ctx.setLineDash(folk ? [5 / this.cam.scale, 4 / this.cam.scale] : []);
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-      if (nb.label) this._relLabels.push({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2, text: nb.label, d: Math.hypot(b.x - a.x, b.y - a.y), age });
+      if (!this.root && this._revealAlpha(o) <= 0.05 && !this.mandala.get(o)?.isRoot) continue;
+      ctx.setLineDash(nb.edge.tag === "folk" ? [5 / s, 4 / s] : []);
+      const c = threadOfLight(ctx, a, b, "#ffe3ae", this.domainColor(o) || col, 0.85 * k * age, 1.5 / s);
+      lights.push([a, c, b]);
+      if (nb.label) { const q = along(a, c, b, 0.5); this._relLabels.push({ x: q.x, y: q.y, text: nb.label, d: Math.hypot(b.x - a.x, b.y - a.y), age }); }
     }
+    ctx.restore();
+    this._runLights(ctx, lights, age);
+  }
+
+  // small lights running outward along lit threads, so the eye sees what leads where
+  _runLights(ctx, list, age) {
+    if (this.reducedMotion || this.lite || !list.length) return;
+    const s = this.cam.scale, dot = starSprite("#ffe3ae", "#ffd08a", false), T = performance.now() / 2600;
+    ctx.save(); ctx.globalCompositeOperation = "lighter";
+    list.slice(0, 40).forEach(([a, c, b], i) => {
+      const u = (T + i * 0.618) % 1, q = along(a, c, b, u), r = 7 / s;
+      ctx.globalAlpha = Math.sin(Math.PI * u) * 0.8 * age; ctx.drawImage(dot, q.x - r, q.y - r, r * 2, r * 2);
+    });
     ctx.restore();
   }
 
   _drawThreads(ctx) {
     if (!this.selected) return;
     const pos = this.positions; if (!pos) return;
-    const from = this._focusPoint(this.selected);
-    const threads = this.mode === "network"
-      ? (this._networkEdges || [])
-      : this.graph.neighbors(this.selected).map((nb) => ({ edge: nb.edge }));
+    const s = this.cam.scale, net = this.mode === "network", from = this._focusPoint(this.selected);
+    const threads = net ? (this._networkEdges || []) : this.graph.neighbors(this.selected).map((nb) => ({ edge: nb.edge }));
+    // a soft web at rest; when the eye settles on one of its stars, the rest of the web steps back
+    const other = this.hover && this.hover !== this.selected && pos.has(this.hover);
+    const base = (threads.length > 24 ? 0.26 : 0.42) * (other ? 0.35 : 1), lights = [];
+    ctx.save();
     for (const { edge } of threads) {
-      let a, b;
-      if (this.mode === "network") { a = pos.get(edge.from); b = pos.get(edge.to); }
-      else {
-        const otherId = edge.from === this.selected ? edge.to : edge.from;
-        a = from; b = pos.get(otherId);
-      }
-      if (!a || !b) continue;
-      if (this.mode === "cosmos" && !this.root) {
-        const otherId = edge.from === this.selected ? edge.to : edge.from;
-        if (this._revealAlpha(otherId) <= 0.05) continue; // don't draw a thread to a hidden node
-      }
-      const folk = edge.tag === "folk";
-      ctx.save();
-      ctx.lineWidth = (folk ? 1 : 1.2) / this.cam.scale;
-      // soft, not blazing: a heavily-connected being (Śiva, Viṣṇu…) has dozens of threads,
-      // so each one stays faint and they add up to a gentle web rather than a starburst
-      const many = threads.length > 24 ? 0.6 : 1;
-      ctx.strokeStyle = folk ? `rgba(216,166,87,${0.26 * many})` : `rgba(120,210,215,${0.24 * many})`;
-      ctx.shadowBlur = 0;
-      if (folk) ctx.setLineDash([6 / this.cam.scale, 5 / this.cam.scale]);
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-      ctx.restore();
+      const otherId = edge.from === this.selected ? edge.to : edge.from;
+      const a = net ? pos.get(edge.from) : from, b = pos.get(net ? edge.to : otherId);
+      if (!a || !b || a === b) continue;
+      if (this.mode === "cosmos" && !this.root && this._revealAlpha(otherId) <= 0.05) continue; // don't draw a thread to a hidden node
+      const vb = this._vb;
+      if (vb && ((a.x < vb.l && b.x < vb.l) || (a.x > vb.r && b.x > vb.r) || (a.y < vb.t && b.y < vb.t) || (a.y > vb.b && b.y > vb.b))) continue;
+      const folk = edge.tag === "folk", hot = net && other && (edge.from === this.hover || edge.to === this.hover);
+      ctx.setLineDash(folk ? [6 / s, 5 / s] : []);
+      const c = threadOfLight(ctx, a, b, folk ? "#d8a657" : "#bfe3ea", this.domainColor(net ? edge.to : otherId), hot ? 0.85 : base, 1.2 / s);
+      if (!net && !other) lights.push([a, c, b]);
     }
+    ctx.restore();
+    this._runLights(ctx, lights.filter((_, i) => i % Math.ceil(lights.length / 12) === 0), 0.7);
   }
 
   _drawNodes(ctx, t) {
@@ -1317,12 +1372,12 @@ export class ViewEngine {
       const onPath = lit && lit.has(id);
       if (lit && !onPath && !lensHit) a *= 0.4; // dim everything outside the lineage under the cursor
       const seen = !this.discoveredFn || this.discoveredFn(id);
-      if (!seen && this.mode !== "network" && !lensHit && !evHit) a *= 0.4; // undiscovered: a faint unlit silhouette
-      let r = this._nodeRadius(n);
+      if (!seen && this.mode !== "network" && !lensHit && !evHit) a *= 0.68; // undiscovered: a fainter star
+      let r = Math.max(this._nodeRadius(n), ((this.mandala.get(id)?.depth ?? 2) <= 1 ? 2.3 : 1.6) / sc);
       if (lensHit) r = Math.max(r, 3.5 / sc); // keep the theme's bodies visible, but crisp (no bloom)
       if (evHit) r = Math.max(r, 5 / sc);       // and a timeline moment's cast stays visible when framed far out
       const vb = this._vb; // skip anything whose body+glow lies entirely off-screen
-      if (vb) { const m = r * 5; if (p.x + m < vb.l || p.x - m > vb.r || p.y + m < vb.t || p.y - m > vb.b) continue; }
+      if (vb) { const m = r * 8; if (p.x + m < vb.l || p.x - m > vb.r || p.y + m < vb.t || p.y - m > vb.b) continue; }
       const screenR = r * sc;
       // in a sub-cosmos there are few nodes — label them all; else gate by on-screen size.
       // the lineage under the cursor is always named; a lens names its theme (hidden only when framed very far out).
@@ -1349,7 +1404,8 @@ export class ViewEngine {
     q.sort((x, y) => y.pri - x.pri);
     const sc = this.cam.scale, cx = this.cam.x, cy = this.cam.y;
     const small = W < 640;
-    const cap = small ? 70 : 160;
+    const cap = this.root ? (small ? 60 : 120) : small ? 34 : 75, air = this.root ? 0 : small ? 4 : 9; // fewer names, with room around each
+    const seenNow = new Set(), names = this._names;
     const placed = [];
     this._labelBoxes = [];
     const hit = (b) => { for (const o of placed) if (b.l < o.r && b.r > o.l && b.t < o.b && b.b > o.t) return true; return false; };
@@ -1380,15 +1436,19 @@ export class ViewEngine {
       const tw = ctx.measureText(name).width;
       const top = sy + L.r * sc + 3;
       const box = { l: sx - tw / 2 - 2, r: sx + tw / 2 + 2, t: top - 1, b: top + fs + 2 };
-      if (!L.force && hit(box)) continue;
+      const roomy = names.has(L.n.id) ? 0 : air; // a name already showing holds its place, so names do not flicker
+      if (!L.force && hit({ l: box.l - roomy, r: box.r + roomy, t: box.t - roomy, b: box.b + roomy })) continue;
       placed.push(box); count++;
       this._labelBoxes.push({ id: L.n.id, l: box.l, r: box.r, t: box.t, b: box.b });
-      ctx.globalAlpha = Math.min(1, L.force ? 1 : 0.35 + L.a * 0.65);
+      const shown = this.reducedMotion || L.force ? 1 : Math.min(1, (names.get(L.n.id) || 0) + 0.07); // names arrive softly
+      names.set(L.n.id, shown); seenNow.add(L.n.id);
+      ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.35 + L.a * 0.65);
       ctx.strokeStyle = "rgba(6,8,14,0.85)"; ctx.lineWidth = 3;
       ctx.strokeText(name, sx, top);
       ctx.fillStyle = L.sel ? "#fff4d6" : (big ? "#f1e6cc" : "#dfe8ea");
       ctx.fillText(name, sx, top);
     }
+    for (const id of names.keys()) if (!seenNow.has(id)) names.delete(id);
     ctx.globalAlpha = 1; ctx.font = "italic 11px Georgia, serif"; ctx.textBaseline = "middle";
     for (const p of pills) {
       ctx.fillStyle = "rgba(14,20,27,0.88)"; ctx.strokeStyle = "rgba(240,214,160,0.45)"; ctx.lineWidth = 1;
@@ -1403,16 +1463,12 @@ export class ViewEngine {
     const isCore = n.id === "maha-vishnu";
     ctx.save();
     ctx.globalAlpha = alpha;
-    // radiant glow (larger & golden for the core and Trimūrti)
+    // its light: pre-painted, so hundreds cost little. The great ones have rays and breathe slowly.
+    const m = this.mandala.get(n.id), great = !this.lens && (isCore || (m && (m.isRoot || m.rl <= 1)) || n.id === this.root);
     const dc = DOMAIN_COLOR[this._domain(n)] || col; // the node's universe hue
-    const glowR = r * (isCore ? 5 : (this.lens ? 2.1 : 3.8)); // tighter halo under a lens — crisp, no bloom
-    const glow = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, glowR);
-    glow.addColorStop(0, (isCore ? "#ffe9b0" : col) + "cc");
-    glow.addColorStop(0.45, col + "55");
-    glow.addColorStop(0.75, hexA(dc, isCore ? 0 : 0.24)); // outer halo leans to the domain colour
-    glow.addColorStop(1, hexA(dc, 0));
-    ctx.fillStyle = glow;
-    ctx.beginPath(); ctx.arc(p.x, p.y, glowR, 0, TAU); ctx.fill();
+    const breathe = great && !this.reducedMotion ? 1 + 0.06 * Math.sin(performance.now() / 1900 + (m?.seed || 0) * TAU) : 1;
+    const glowR = r * (this.lens ? 2.6 : STAR_REACH) * (isCore ? 1.5 : great ? 1.25 : 1) * breathe;
+    ctx.drawImage(starSprite(isCore ? "#ffe2a0" : col, isCore ? "#e8b765" : dc, great), p.x - glowR, p.y - glowR, glowR * 2, glowR * 2);
     // core — its silhouette says what kind of thing it is:
     //   deity/avatar/character/figure → a disc · story → a spark · text → a slab
     //   place/loka → a ring (a realm) · yuga → a spoked wheel (the turning age)
@@ -1432,7 +1488,7 @@ export class ViewEngine {
       ctx.strokeStyle = "rgba(28,22,36,0.55)"; ctx.lineWidth = Math.max(0.6, r * 0.12);
       for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + Math.cos(a) * r, p.y + Math.sin(a) * r); ctx.stroke(); }
     } else {
-      ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, TAU); ctx.fill();
+      ctx.drawImage(orbSprite(cc), p.x - r, p.y - r, r * 2, r * 2);
     }
     if (this.festFn && this.festFn(n.id)) { // its festival is near: a warm dīpa glow that breathes
       const still = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1453,8 +1509,8 @@ export class ViewEngine {
       ctx.beginPath(); ctx.arc(p.x, p.y, r + 5 / this.cam.scale, 0, TAU); ctx.stroke(); ctx.restore();
     }
     if (selected) {
-      ctx.strokeStyle = "#fff"; ctx.lineWidth = 2 / this.cam.scale;
-      ctx.beginPath(); ctx.arc(p.x, p.y, r + 6 / this.cam.scale, 0, TAU); ctx.stroke();
+      ctx.strokeStyle = "rgba(255,246,222,0.9)"; ctx.lineWidth = 1.3 / this.cam.scale;
+      ctx.beginPath(); ctx.arc(p.x, p.y, r + 7 / this.cam.scale, 0, TAU); ctx.stroke();
     }
     if (label) {
       ctx.fillStyle = "#edf2f3";
@@ -1480,14 +1536,20 @@ export class ViewEngine {
   _bindEvents() {
     const c = this.canvas;
     let dragging = false, moved = false, lastX = 0, lastY = 0;
-    c.addEventListener("mousedown", (e) => { dragging = true; moved = false; lastX = e.clientX; lastY = e.clientY; });
-    window.addEventListener("mouseup", () => { dragging = false; });
+    // a drag remembers its speed, and lets go of the sky gently
+    let vx = 0, vy = 0, vAt = 0;
+    const grab = () => { this._stopDrift(); this._flight = null; this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = this.cam.scale; vx = vy = 0; vAt = performance.now(); };
+    const feel = (dx, dy) => { const n = performance.now(), d = Math.max(8, n - vAt); vAt = n; vx = vx * 0.6 + (dx / d) * 0.4; vy = vy * 0.6 + (dy / d) * 0.4; this._hand = true; };
+    const release = () => { this._hand = false; if (moved && !this.reducedMotion && performance.now() - vAt < 60 && Math.hypot(vx, vy) > 0.12) this._drift = { x: clamp(vx, -3, 3), y: clamp(vy, -3, 3) }; };
+    c.addEventListener("mousedown", (e) => { grab(); dragging = true; moved = false; lastX = e.clientX; lastY = e.clientY; });
+    window.addEventListener("mouseup", () => { if (dragging) release(); dragging = false; });
     window.addEventListener("mousemove", (e) => {
       if (dragging) {
         const dx = (e.clientX - lastX) / this.cam.scale, dy = (e.clientY - lastY) / this.cam.scale;
         if (Math.abs(e.clientX - lastX) + Math.abs(e.clientY - lastY) > 3) moved = true;
         this.cam.x -= dx; this.cam.y -= dy;
         this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y;
+        if (moved) feel(e.clientX - lastX, e.clientY - lastY);
         lastX = e.clientX; lastY = e.clientY;
       } else {
         const id = this._hit(e);
@@ -1535,21 +1597,18 @@ export class ViewEngine {
     c.addEventListener("wheel", (e) => {
       e.preventDefault();
       if (this._zoomLock && performance.now() < this._zoomLock) return; // swallow the enter-gesture's trailing wheel
-      const factor = Math.exp(-e.deltaY * 0.0012);
       const rect = c.getBoundingClientRect();
-      const mx = e.clientX - rect.left - c.clientWidth / 2;
-      const my = e.clientY - rect.top - c.clientHeight / 2;
-      const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
-      const ns = clamp(this.cam.scale * factor, 0.08, 2.6);
-      this.cam.x = wx - mx / ns; this.cam.y = wy - my / ns; this.cam.scale = ns;
-      this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns;
+      this._flight = this._drift = null;
+      const to = clamp((this._wheel ? this._wheel.to : this.cam.scale) * Math.exp(-e.deltaY * 0.0012), this._minZoom(), 2.6);
+      this._wheel = { to, mx: e.clientX - rect.left - c.clientWidth / 2, my: e.clientY - rect.top - c.clientHeight / 2 };
+      if (this.reducedMotion) { this._zoomAt(this._wheel.mx, this._wheel.my, to); this._wheel = null; }
     }, { passive: false });
 
     // ---- touch: one finger pans, two fingers pinch-zoom (taps fall through to click) ----
     let pinchDist = 0;
     c.addEventListener("touchstart", (e) => {
       if (e.touches.length === 1) {
-        dragging = true; moved = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
+        grab(); dragging = true; moved = false; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY;
       } else if (e.touches.length === 2) {
         dragging = false;
         const a = e.touches[0], b = e.touches[1];
@@ -1564,6 +1623,7 @@ export class ViewEngine {
         if (Math.abs(t.clientX - lastX) + Math.abs(t.clientY - lastY) > 3) moved = true;
         this.cam.x -= dx; this.cam.y -= dy;
         this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y;
+        if (moved) feel(t.clientX - lastX, t.clientY - lastY);
         lastX = t.clientX; lastY = t.clientY;
       } else if (e.touches.length === 2) {
         const a = e.touches[0], b = e.touches[1];
@@ -1573,7 +1633,7 @@ export class ViewEngine {
           const mx = (a.clientX + b.clientX) / 2 - rect.left - c.clientWidth / 2;
           const my = (a.clientY + b.clientY) / 2 - rect.top - c.clientHeight / 2;
           const wx = this.cam.x + mx / this.cam.scale, wy = this.cam.y + my / this.cam.scale;
-          const ns = clamp(this.cam.scale * (dist / pinchDist), 0.08, 2.6);
+          const ns = clamp(this.cam.scale * (dist / pinchDist), this._minZoom(), 2.6);
           this.cam.x = wx - mx / ns; this.cam.y = wy - my / ns; this.cam.scale = ns;
           this.camTarget.x = this.cam.x; this.camTarget.y = this.cam.y; this.camTarget.scale = ns;
         }
@@ -1581,7 +1641,7 @@ export class ViewEngine {
       }
     }, { passive: false });
     c.addEventListener("touchend", (e) => {
-      if (e.touches.length === 0) { dragging = false; pinchDist = 0; }
+      if (e.touches.length === 0) { if (dragging) release(); this._hand = false; dragging = false; pinchDist = 0; }
       else if (e.touches.length === 1) { dragging = true; lastX = e.touches[0].clientX; lastY = e.touches[0].clientY; pinchDist = 0; }
     }, { passive: false });
 
@@ -1592,7 +1652,7 @@ export class ViewEngine {
   nudge(dx, dy, zoom = 1) {
     const step = 120 / this.cam.scale;
     this.camTarget.x += dx * step; this.camTarget.y += dy * step;
-    this.camTarget.scale = clamp(this.camTarget.scale * zoom, 0.08, 2.6);
+    this.camTarget.scale = clamp(this.camTarget.scale * zoom, this._minZoom(), 2.6);
   }
 
   _hit(e) {

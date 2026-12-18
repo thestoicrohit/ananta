@@ -100,7 +100,9 @@ export function organizeToolbar(utility, { saved, onSaved, onGuide, onSurprise }
   const mine = group("tg-mine", "Your journey", [q(".journey-btn"), sv]);
   const sound = group("tg-sound", "Sound", [q(".voice-btn"), q(".sound-btn")]);
   utility.innerHTML = "";
-  utility.append(play, mine, sound, gd);
+  const rail = h("div", "tool-rail"); // wide screens: stands down the right side; phones: dissolves into the bottom bar
+  rail.append(play, mine);
+  utility.append(rail, sound, gd);
   utility.setAttribute("role", "toolbar");
   utility.setAttribute("aria-label", "Tools");
 }
@@ -219,8 +221,9 @@ export class Onboarding {
       const ch = c.offsetHeight;
       const top = below + ch < window.innerHeight - 12 ? below : Math.max(12, rect.top - ch - 18);
       c.style.top = top + "px";
-      if (rect.height > 120 && rect.left + rect.width + 30 + cw < window.innerWidth) { // beside a tall target, such as the tool rail
-        c.style.left = rect.left + rect.width + 22 + "px"; c.style.top = Math.max(12, Math.min(rect.top, window.innerHeight - ch - 12)) + "px";
+      const rightOf = rect.left + rect.width + 22, leftOf = rect.left - cw - 22;
+      if (rect.height > 120 && (rightOf + cw + 8 < window.innerWidth || leftOf > 8)) { // beside a tall target, such as the tool rail
+        c.style.left = (rightOf + cw + 8 < window.innerWidth ? rightOf : leftOf) + "px"; c.style.top = Math.max(12, Math.min(rect.top, window.innerHeight - ch - 12)) + "px";
       }
     } else {
       sp.style.display = "none";
@@ -581,6 +584,13 @@ export function setupCalm({ engine, journey, graph, onSurprise, onGuide, onSave 
   };
   ["pointermove", "pointerdown", "keydown", "wheel", "touchstart"].forEach((ev) => window.addEventListener(ev, wake, { passive: true }));
   wake();
+
+  // 3b) while the map is being dragged or zoomed the side furniture steps back; reaching for an edge brings it home
+  window.addEventListener("pointermove", (e) => {
+    const edge = !e.buttons && (e.clientX < 200 || e.clientX > innerWidth - 170 || e.clientY > innerHeight - 110 || e.clientY < 120);
+    body.classList.toggle("reaching", edge);
+  }, { passive: true });
+  engine.hudShown = () => !(body.classList.contains("calm") || (body.classList.contains("roaming") && !body.classList.contains("reaching")));
 
   // 4) zen: hide every control (Z), and the shortcut sheet (?)
   window.addEventListener("keydown", (e) => {

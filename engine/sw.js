@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v19";
+const CACHE = "ananta-cache-v21";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
@@ -12,7 +12,7 @@ self.addEventListener("install", (e) => {
     caches.open(CACHE).then((c) => Promise.all([
       "./", "./index.html", "./css/app.css", "./css/glass.css", "./js/chronicle.js", "./js/atlas.js", "./js/pilgrim.js", "./js/picfit.js", "./js/gallery.js", "./js/year.js", "./js/palette.js", "./js/mansions.js", "./js/thumb.js", "./js/panchanga.js", "./js/focus.js", "../assets/hero-creation-960.webp", "./manifest.webmanifest",
       "./icon.svg", "./js/ambient.js", "./js/app.js", "./js/ask.js",
-      "./js/compare.js", "./js/cosmos.js", "./js/cosmos3d.js", "./js/data.js",
+      "./js/compare.js", "./js/cosmos.js", "./js/look.js", "./js/cosmos3d.js", "./js/data.js",
       "./js/deeptime.js", "./js/intro.js", "./js/journey.js", "./js/lifeline.js",
       "./js/pathfinder.js", "./js/preview.js", "./js/quiz.js", "./js/story.js", "./js/sky.js", "./js/script.js",
       "./js/translit.js", "./js/ui.js", "./js/voice.js", "./js/welcome.js",
