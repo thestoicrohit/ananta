@@ -2,7 +2,7 @@
 // asks you to name it from four choices; distractors are drawn from the same type so it stays
 // fair. Keeps a running score and streak. A playful way to turn exploring into remembering.
 
-import { toDevanagari } from "./translit.js";
+import { devaName } from "./translit.js";
 
 export class Quiz {
   constructor(graph, journey, voice, handlers = {}) {
@@ -79,7 +79,7 @@ export class Quiz {
 
     const opts = qel("div", "quiz-opts");
     for (const opt of options) {
-      const b = qel("button", "quiz-opt", opt.name);
+      const b = qel("button", "quiz-opt", opt.name); b.dataset.id = opt.id;
       b.onclick = () => this._answer(b, opt, answer, opts);
       opts.appendChild(b);
     }
@@ -96,7 +96,7 @@ export class Quiz {
     const correct = chosen.id === answer.id;
     for (const b of opts.querySelectorAll(".quiz-opt")) {
       b.disabled = true;
-      if (b.textContent === answer.name) b.classList.add("right");
+      if (b.dataset.id === answer.id) b.classList.add("right");
     }
     if (correct) { btn.classList.add("right"); this.score++; this.streak++; this.best = Math.max(this.best, this.streak); this._dayStreak();  this.onCorrect?.(); }
     else { btn.classList.add("wrong"); this.streak = 0; }
@@ -105,9 +105,9 @@ export class Quiz {
     foot.innerHTML = "";
     const rev = qel("div", "quiz-reveal");
     rev.appendChild(qel("span", "quiz-rv-name", answer.name + "  "));
-    rev.appendChild(qel("span", "quiz-rv-deva", toDevanagari(answer.name)));
+    rev.appendChild(qel("span", "quiz-rv-deva", devaName(answer)));
     foot.appendChild(rev);
-    if (answer.description) foot.appendChild(qel("div", "quiz-rv-desc", answer.description));
+    if (answer.description) foot.appendChild(qel("div", "quiz-rv-desc", this.graph.about(answer)));
     const row = qel("div", "quiz-actions");
     const openB = qel("button", "quiz-open", "Open ↗");
     openB.onclick = () => { this.close(); this.handlers.onNavigate(answer.id); };
@@ -115,7 +115,7 @@ export class Quiz {
     nextB.onclick = () => { this._locked = false; this._next(); };
     row.appendChild(openB); row.appendChild(nextB);
     foot.appendChild(row);
-    if (this.voice && this.voice.enabled && answer.description) this.voice.speak(answer.name + ". " + answer.description);
+    if (this.voice && this.voice.enabled && answer.description) this.voice.speak(this.graph.hindi ? this.graph.about(answer) : answer.name + ". " + answer.description);
   }
 
   // use the shared emblem generator if the UI exposed it, else a minimal disc

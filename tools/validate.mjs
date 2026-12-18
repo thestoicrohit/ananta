@@ -188,6 +188,17 @@ try {
   if (none.length) console.log(`  note: ${none.length} picture(s) without a preview — run: python tools/thumbs.py`);
 } catch (e) { if (e.code !== "ENOENT") err(`previews: ${e.message}`); }
 
+// --- the two epics (data/epics.json, built by tools/build-epics.mjs) ---
+try {
+  const { existsSync } = await import("fs"), ep = JSON.parse(readFileSync(join(DATA, "epics.json"), "utf8")), hi = JSON.parse(readFileSync(join(DATA, "epics-hi.json"), "utf8"));
+  for (const [key, e] of Object.entries(ep.epics)) for (const b of e.books) for (const s of b.scenes) {
+    const at = `epics.json "${key}/${s.id}"`; for (const id of s.who) if (!nodes.has(id)) err(`${at}: being "${id}" does not exist`);
+    if (!s.sources?.length) err(`${at}: no source`); if (!hi.scenes[`${key}/${b.id}/${s.id}`]?.[1]) err(`${at}: no Hindi`);
+    if (s.img) { if (!existsSync(join(DATA, "..", s.img.image))) err(`${at}: missing picture ${s.img.image}`); if (!s.img.license || !s.img.source) err(`${at}: picture without licence or source`); }
+    else if (!s.pic || !nodes.has(s.pic)) err(`${at}: no picture`);
+  }
+} catch (e) { if (e.code !== "ENOENT") err(`epics.json: ${e.message}`); }
+
 // --- the Sacred Year (data/festivals.json) ---
 try {
   const fy = JSON.parse(readFileSync(join(DATA, "festivals.json"), "utf8"));
@@ -252,6 +263,16 @@ if (livesDoc) {
     checkCitations(ev.sources, where);
     if (ev.verify) verifyList.push(`${where}: ${ev.title}`);
   }
+}
+
+// --- first-load list in index.html: every module app.js reaches by static import, and no file that is gone ---
+{
+  const ENGINE = resolve(__dirname, "..", "engine"), html = readFileSync(join(ENGINE, "index.html"), "utf8"), reach = ["app.js"];
+  for (const m of reach) for (const x of readFileSync(join(ENGINE, "js", m), "utf8").matchAll(/^\s*(?:import|export)\b[^;]*?from\s+"\.\/([\w-]+\.js)"/gm)) if (!reach.includes(x[1])) reach.push(x[1]);
+  const named = [...html.matchAll(/rel="modulepreload" href="js\/([\w-]+\.js)"/g)].map((x) => x[1]);
+  for (const m of reach) if (!named.includes(m)) warnings.push(`index.html: js/${m} is not in the first-load list`);
+  for (const m of named) if (!reach.includes(m)) errors.push(`index.html: first-load list names js/${m}, which nothing imports`);
+  if (html.indexOf("importmap") > html.indexOf("modulepreload")) errors.push("index.html: the import map must come before the module hints");
 }
 
 // --- report ---

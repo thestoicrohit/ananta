@@ -9,7 +9,9 @@
 
 import { SKY_IDS } from "./skyids.js";
 import { tithiName, RASHI } from "./year.js";
+import { toDevanagari, dateLoc } from "./translit.js";
 import { FORWARD_LABEL, INVERSE_LABEL, foldText } from "./data.js";
+import { HindiAsk } from "./hindiask.js";
 import { COLLECTIONS } from "./journey.js";
 
 function norm(s) {
@@ -61,6 +63,7 @@ export class AskEngine {
   constructor(graph, { sky } = {}) {
     this.graph = graph;
     this.sky = sky;
+    this.hindi = new HindiAsk(graph);
     this.last = null; // the being the previous answer was about — so "his children" works
     // a phrase → nodeId index from names + aliases (length ≥ 3), in folded spelling
     this.index = [];
@@ -121,8 +124,16 @@ export class AskEngine {
     return out;
   }
 
+  // Hindi and Hinglish are put into English first; the answer says how the question was read
   ask(raw) {
     raw = String(raw || "").trim();
+    const told = this.epic?.answer(raw); if (told) return told; // a day of the great war, or an epic from the beginning
+    const put = this.hindi.looksHindi(raw) && this.hindi.toEnglish(raw, { last: this.last, year: this.year });
+    let ans = this._ask(put || raw);
+    if (put) { ans.question = raw; if (ans.kind !== "none") ans.note = `Read as “${put.replace(/\?$/, "")}”.`; }
+    return ans;
+  }
+  _ask(raw) {
     const clean = raw.replace(/['’]s\b/gi, ""); // Śiva's → Śiva
     const q = norm(clean);
     const fq = fold(clean);
@@ -416,7 +427,7 @@ export class AskEngine {
     if (!pool.length) return null;
     const scored = [];
     for (const ev of pool) {
-      if (!ev._askT) { ev._askT = fold(ev.title); ev._askS = fold(ev.summary || ""); }
+      if (!ev._askT) { ev._askT = fold(ev.en[0]); ev._askS = fold(ev.en[1] || ""); }
       let s = 0;
       for (const t of terms) {
         const stem = t.length > 5 ? t.slice(0, -1) : t;
@@ -449,7 +460,7 @@ export class AskEngine {
   // one particular moment of a life: the first matching `re`, or `ev` itself
   _pinned(id, re, title, ev) {
     const life = this._life(id);
-    if (!ev) ev = life.find((e) => re.test(norm(e.title))) || life.find((e) => re.test(norm(e.summary || "")));
+    if (!ev) ev = life.find((e) => re.test(norm(e.en[0]))) || life.find((e) => re.test(norm(e.en[1] || "")));
     if (!ev) return null;
     const i = life.indexOf(ev);
     const around = [life[i - 1], life[i + 1]].filter(Boolean);
@@ -524,7 +535,7 @@ export class AskEngine {
     const s = this.sky();
     const nk = this.graph.get(s.nakshatra);
     const lines = [];
-    if (nk) lines.push({ nodeId: nk.id, text: `Moon in ${nk.name}`, note: nk.description ? nk.description.split(/(?<=[.!?])\s+/)[0] : null, cites: nk.sources || [] });
+    if (nk) lines.push({ nodeId: nk.id, text: `Moon in ${nk.name}`, note: this.graph.about(nk).split(/(?<=[.!?।])\s+/)[0] || null, cites: nk.sources || [] });
     const lords = nk ? this.graph.neighbors(nk.id).filter((x) => x.edge.relation === "presided_by" && x.dir === "out") : [];
     for (const x of lords) lines.push({ nodeId: x.node.id, text: `Presiding deity: ${x.node.name}`, note: x.edge.note || null, cites: x.edge.sources || [] });
     const fest = this.year?.ready ? this.year.next() : null;
@@ -572,20 +583,22 @@ export class AskEngine {
       const m = names.find((nm) => fqw.includes(" " + nm + " "));
       if (m && (ask || fqw.trim() === m)) { hit = e; break; }
     }
-    const fmt = (d) => d.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    const hi = this.graph.hindi, F = (fest, k) => (hi && this.graph.fest(fest, k)) || fest[k];
+    const told = (e) => `${fmt(e.date)}${e.month ? `, ${toDevanagari(`${e.month.name} ${tithiName(e.fest.tithi)}`)}` : ""}। ${F(e.fest, "why")} गणना आपके ब्राउज़र में हुई है; क्षेत्र के अनुसार एक दिन का अंतर हो सकता है।`;
+    const fmt = (d) => d.toLocaleDateString(dateLoc(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     const days = (d) => Math.round((new Date(d).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-    const when = (n) => n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`;
+    const when = (n) => hi ? (n === 0 ? "आज" : n === 1 ? "कल" : `${n} दिन में`) : n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`;
     const lineFor = (e) => {
       const lead = this.graph.get(e.fest.nodes[0]);
-      return { nodeId: lead?.id, text: `${e.fest.name} — ${fmt(e.date)} (${when(days(e.date))})`, note: e.fest.why, cites: [] };
+      return { nodeId: lead?.id, text: `${F(e.fest, "name")} — ${fmt(e.date)} (${when(days(e.date))})`, note: F(e.fest, "why"), cites: [] };
     };
     if (hit) {
       const ids = hit.fest.nodes.filter((id) => this.graph.get(id));
       const n = days(hit.date);
-      const lines = ids.map((id) => { const b = this.graph.get(id); return { nodeId: id, text: b.name, note: b.description ? b.description.split(/(?<=[.!?])\s+/)[0] : null, cites: b.sources || [] }; });
+      const lines = ids.map((id) => { const b = this.graph.get(id); return { nodeId: id, text: b.name, note: this.graph.about(b).split(/(?<=[.!?।])\s+/)[0] || null, cites: b.sources || [] }; });
       return {
-        kind: "festival", subject: ids[0], headline: `${hit.fest.name.split(" · ")[0]} is ${when(n)}`,
-        lead: `${fmt(hit.date)}${hit.month ? ` — ${hit.month.name} ${tithiName(hit.fest.tithi)}` : ` — the Sun enters ${RASHI[hit.fest.solar]}`}. ${hit.fest.why}${hit.fest.note ? " " + hit.fest.note : ""} Computed in your browser; regional calendars can differ by a day.`,
+        kind: "festival", subject: ids[0], headline: hi ? `${F(hit.fest, "name").split(" · ")[0]}: ${when(n)}` : `${hit.fest.name.split(" · ")[0]} is ${when(n)}`,
+        lead: hi ? told(hit) : `${fmt(hit.date)}${hit.month ? ` — ${hit.month.name} ${tithiName(hit.fest.tithi)}` : ` — the Sun enters ${RASHI[hit.fest.solar]}`}. ${hit.fest.why}${hit.fest.note ? " " + hit.fest.note : ""} Computed in your browser; regional calendars can differ by a day.`,
         lines, path: ids.slice(0, 1),
         actions: [{ label: "🪔 Open in the Sacred Year", type: "year", id: hit.fest.id }],
         follow: ["What is the next festival?", ...ids.slice(0, 2).map((id) => `Who is ${this._name(id)}?`), "What is today's tithi?"],
@@ -602,8 +615,8 @@ export class AskEngine {
         const n = days(first.date);
         const label = { ekadashi: "Ekādaśī", purnima: "full moon", amavasya: "new moon" }[kindQ];
         return {
-          kind: "festival", subject: first.fest.nodes[0], headline: `The next ${label}: ${first.fest.name.split(" · ")[0]} — ${when(n)}`,
-          lead: `${fmt(first.date)} — ${first.month ? `${first.month.name} ${tithiName(first.fest.tithi)}` : ""}. ${first.fest.why} Computed in your browser; regional calendars can differ by a day.`,
+          kind: "festival", subject: first.fest.nodes[0], headline: hi ? `${{ ekadashi: "अगली एकादशी", purnima: "अगली पूर्णिमा", amavasya: "अगली अमावस्या" }[kindQ]}: ${F(first.fest, "name").split(" · ")[0]}, ${when(n)}` : `The next ${label}: ${first.fest.name.split(" · ")[0]} — ${when(n)}`,
+          lead: hi ? told(first) : `${fmt(first.date)} — ${first.month ? `${first.month.name} ${tithiName(first.fest.tithi)}` : ""}. ${first.fest.why} Computed in your browser; regional calendars can differ by a day.`,
           lines: ahead.slice(1, 5).map(lineFor), path: [],
           actions: [{ label: "🪔 Open in the Sacred Year", type: "year", id: first.fest.id }],
           follow: ["What is the next festival?", "What is today's tithi?", "What is my birth star?"],
@@ -629,7 +642,7 @@ export class AskEngine {
     let list = evs.filter((e, i, a) => a.findIndex((o) => o.fest.id === e.fest.id) === i);
     let head = "The festivals ahead";
     if (/this month|month/.test(q)) { const cut = Date.now() + 31 * 864e5; list = list.filter((e) => e.date.getTime() < cut); head = "Festivals in the next month"; }
-    else if (/\bnext\b|upcoming|coming|soon/.test(q)) { list = list.slice(0, 4); head = `Next: ${list[0]?.fest.name.split(" · ")[0]} — ${when(days(list[0]?.date))}`; }
+    else if (/\bnext\b|upcoming|coming|soon/.test(q)) { list = list.slice(0, 4); head = list[0] ? (hi ? `आगामी: ${F(list[0].fest, "name").split(" · ")[0]}, ${when(days(list[0].date))}` : `Next: ${list[0].fest.name.split(" · ")[0]} — ${when(days(list[0].date))}`) : ""; }
     else list = list.slice(0, 8);
     if (!list.length) return null;
     return {
@@ -670,10 +683,10 @@ export class AskEngine {
       lines.push({ nodeId: nb.node.id, text: `${nb.label} → ${nb.node.name}`, cites: nb.edge.sources || [] });
       if (lines.length >= 6) break;
     }
-    const desc = n.description || "";
+    const desc = this.graph.about(n);
     return {
       kind: "summary", subject: id, headline: n.name,
-      lead: prefixNote ? `${prefixNote} ${desc.split(/(?<=[.!?])\s+/).slice(0, 2).join(" ")}` : desc,
+      lead: prefixNote ? `${prefixNote} ${desc.split(/(?<=[.!?।])\s+/).slice(0, 2).join(" ")}` : desc,
       facts, cites: n.sources || [], image: n.media?.image || null,
       lines, path: [id], suggestions: [],
       actions: this._actionsFor(id, true),
@@ -752,7 +765,7 @@ export class AskEngine {
       const ep = (nb.node.epithets || []).join(" ") + " " + (nb.edge.note || "");
       if (/\b(teacher|guru|preceptor|instructor)\b/i.test(ep) && !seen.has(nb.node.id)) { seen.add(nb.node.id); lines.push({ nodeId: nb.node.id, text: nb.node.name, note: (nb.node.epithets || []).find((e) => /teacher|guru|preceptor/i.test(e)) || nb.edge.note, cites: nb.edge.sources || [] }); }
     }
-    const evs = this._life(id).filter((ev) => RE.test(ev.title + " " + (ev.summary || "")));
+    const evs = this._life(id).filter((ev) => RE.test(ev.en[0] + " " + (ev.en[1] || "")));
     for (const ev of evs) lines.push({ ...this._evLine(ev, id), group: "Moments of learning" });
     if (!lines.length) return null;
     return {

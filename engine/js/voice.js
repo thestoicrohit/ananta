@@ -30,7 +30,7 @@ export class Voice {
     const b = document.createElement("button");
     b.className = "voice-btn";
     b.title = "Narration — read descriptions and stories aloud";
-    b.innerHTML = `<span class="vb-ico">🔈</span>`;
+    b.innerHTML = `<span class="vb-ico"></span>`;
     b.onclick = () => this.toggle();
     container.appendChild(b);
     this._btn = b;
@@ -39,7 +39,6 @@ export class Voice {
   _sync() {
     if (!this._btn) return;
     this._btn.classList.toggle("on", this.enabled);
-    this._btn.querySelector(".vb-ico").textContent = this.enabled ? "🔊" : "🔈";
   }
   toggle() {
     this.enabled = !this.enabled;
@@ -53,20 +52,27 @@ export class Voice {
     if (!this.supported || (!this.enabled && !force) || !text) { if (onEnd) onEnd(); return Promise.resolve(); }
     this.cancel();
     return new Promise((resolve) => {
-      const u = new SpeechSynthesisUtterance(String(text).slice(0, 600));
+      // a browser may stop a long utterance half way, so a long text is read a few sentences at a time
+      const bits = [""]; for (const s of String(text).split(/(?<=[.!?।;])\s+/)) { if (bits.at(-1) && bits.at(-1).length + s.length > 220) bits.push(""); bits[bits.length - 1] += (bits.at(-1) ? " " : "") + s; }
+      const turn = (this._turn = (this._turn || 0) + 1);
+      let voice = this._voice, lang = voice?.lang;
       if (/[\u0900-\u097F]{3}/.test(text)) { // Hindi needs a Hindi voice; an English one would skip it
         const hi = (window.speechSynthesis.getVoices() || []).find((v) => /^hi/i.test(v.lang));
         if (!hi) { this.onNoHindi?.(); if (onEnd) onEnd(); resolve(); return; }
-        u.voice = hi; u.lang = hi.lang;
-      } else if (this._voice) u.voice = this._voice;
-      u.rate = 0.9; u.pitch = 1.0; u.volume = 1.0;
-      const done = () => { this._stopDrone(); if (onEnd) onEnd(); resolve(); };
-      u.onend = done; u.onerror = done;
-      this._startDrone();
-      try { window.speechSynthesis.speak(u); } catch (e) { done(); }
+        voice = hi; lang = hi.lang;
+      }
+      const done = (t) => { if (t === this._turn) this._stopDrone(); if (onEnd) onEnd(); resolve(); };
+      const next = () => {
+        if (turn !== this._turn || !bits.length) return done(turn);
+        const u = new SpeechSynthesisUtterance(bits.shift()); if (voice) { u.voice = voice; u.lang = lang; }
+        u.rate = 0.9; u.pitch = 1.0; u.volume = 1.0; u.onend = next; u.onerror = () => { bits.length = 0; next(); };
+        this._u = u; try { window.speechSynthesis.speak(u); } catch (e) { done(turn); }
+      };
+      this._startDrone(); next();
     });
   }
   cancel() {
+    this._turn = (this._turn || 0) + 1; // whatever was being read does not go on to its next sentence
     if (this.supported) { try { window.speechSynthesis.cancel(); } catch (e) {} }
     this._stopDrone();
   }

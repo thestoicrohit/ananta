@@ -17,7 +17,7 @@ export class Ambient {
     const b = document.createElement("button");
     b.className = "sound-btn";
     b.title = "Sacred ambience";
-    b.textContent = "🔇";
+    b.innerHTML = `<span class="tool-ico"></span>`;
     b.onclick = () => this.toggle(b);
     container.appendChild(b);
     this._btn = b;
@@ -34,7 +34,7 @@ export class Ambient {
       this.ctx.resume();
     } catch (e) { return; }
     this.on = true;
-    if (btn) { btn.textContent = "🔊"; btn.classList.add("on"); }
+    if (btn) { btn.classList.add("on"); }
     const now = this.ctx.currentTime;
     this.master.gain.cancelScheduledValues(now);
     this.master.gain.setValueAtTime(this.master.gain.value, now);
@@ -44,7 +44,7 @@ export class Ambient {
 
   _stop(btn) {
     this.on = false;
-    if (btn) { btn.textContent = "🔇"; btn.classList.remove("on"); }
+    if (btn) { btn.classList.remove("on"); }
     if (this._bellTimer) { clearTimeout(this._bellTimer); this._bellTimer = null; }
     if (this.ctx) {
       const now = this.ctx.currentTime;

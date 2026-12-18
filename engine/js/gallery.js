@@ -8,9 +8,9 @@
 import { thumbSrc, thumbFallback } from "./thumb.js";
 const KINDS = [
   ["all", "All"], ["deity", "Deities"], ["avatar", "Avatāras"], ["character", "Epic beings"], ["figure", "Sages & saints"],
-  ["story", "Stories"], ["text", "Texts"], ["place", "Places & stars"], ["other", "Worlds & ages"],
+  ["scene", "Epic scenes"], ["story", "Stories"], ["text", "Texts"], ["place", "Places & stars"], ["other", "Worlds & ages"],
 ];
-const kindOf = (t) => (["deity", "avatar", "character", "figure", "story", "text", "place"].includes(t) ? t : "other");
+const kindOf = (t) => (["deity", "avatar", "character", "figure", "story", "scene", "text", "place"].includes(t) ? t : "other");
 const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 function h(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -24,6 +24,12 @@ export class Gallery {
     this._onKey = (e) => this._key(e);
   }
   get ready() { return this.items.length > 0; }
+  // the paintings of the two epics join the wall once their book is loaded; the names follow the language
+  _addScenes(list) {
+    this.items.push(...list.map((s) => ({ id: `scene-${s.epic}-${s.id}`, type: "scene", scene: s, get name() { return s.told().title; }, media: s.img })));
+    if (!this.root) return; this._chips(); this._fill();
+  }
+  relang() { if (!this.root || !this.items.some((n) => n.scene)) return; const at = this.isOpen() ? this.cur : -1; this._fill(); this._hi = this.graph.hindi; if (at >= 0) this._openLb(at); }
   isOpen() { return !!this.root?.classList.contains("open"); }
 
   _build() {
@@ -39,15 +45,7 @@ export class Gallery {
     search.addEventListener("input", () => { this.q = fold(search.value.trim()); this._fill(); });
     const x = h("button", "gal-x", "✕"); x.setAttribute("aria-label", "Close the gallery (Esc)"); x.onclick = () => this.close();
     head.append(title, search, x);
-    const chips = this.chipsEl = h("div", "gal-chips");
-    for (const [k, label] of KINDS) {
-      const n = k === "all" ? this.items.length : this.items.filter((it) => kindOf(it.type) === k).length;
-      if (!n) continue;
-      const b = h("button", "gal-chip" + (k === this.kind ? " on" : ""));
-      b.innerHTML = `${label} <em>${n}</em>`;
-      b.onclick = () => { this.kind = k; for (const c of chips.children) c.classList.toggle("on", c === b); this._fill(); this.wall.scrollTop = 0; };
-      chips.appendChild(b);
-    }
+    this.chipsEl = h("div", "gal-chips"); this._chips(); const chips = this.chipsEl;
     this.wall = h("div", "gal-wall");
     this.grid = h("div", "gal-grid");
     this.wall.appendChild(this.grid);
@@ -74,9 +72,20 @@ export class Gallery {
     this._fill();
   }
 
+  _chips() {
+    const chips = this.chipsEl; chips.replaceChildren();
+    for (const [k, label] of KINDS) {
+      const n = k === "all" ? this.items.length : this.items.filter((it) => kindOf(it.type) === k).length;
+      if (!n) continue;
+      const b = h("button", "gal-chip" + (k === this.kind ? " on" : ""));
+      b.innerHTML = `${label} <em>${n}</em>`;
+      b.onclick = () => { this.kind = k; for (const c of chips.children) c.classList.toggle("on", c === b); this._fill(); this.wall.scrollTop = 0; };
+      chips.appendChild(b);
+    }
+  }
   _list() {
     return this.items.filter((n) => (this.kind === "all" || kindOf(n.type) === this.kind)
-      && (!this.q || fold(n.name).includes(this.q) || (n.aliases || []).some((a) => fold(a).includes(this.q)) || fold(n.media.file).includes(this.q)));
+      && (!this.q || fold(n.name).includes(this.q) || (n.aliases || []).some((a) => fold(a).includes(this.q)) || fold(n.media.file || n.media.artist).includes(this.q)));
   }
   _fill() {
     const list = this.list = this._list();
@@ -106,15 +115,15 @@ export class Gallery {
     this.lbImg.src = "../" + n.media.image; this.lbImg.alt = n.name;
     this.lbStage.style.setProperty("--pic", `url("${new URL("../" + n.media.image, location.href).href}")`); // absolute: a relative url() in a custom property resolves against the stylesheet
     const info = this.lbInfo; info.replaceChildren();
-    const kindLabel = { deity: "Deity", avatar: "Avatāra", character: "Being of the epics", figure: "Sage or saint", story: "Story", text: "Text", place: "Place", loka: "World", yuga: "Age" }[n.type] || n.type;
+    const kindLabel = { deity: "Deity", avatar: "Avatāra", character: "Being of the epics", figure: "Sage or saint", story: "Story", scene: "Scene of the epics", text: "Text", place: "Place", loka: "World", yuga: "Age" }[n.type] || n.type;
     info.append(h("div", "gal-lb-kicker", `${kindLabel} · ${i + 1} of ${this.list.length}`), h("h3", "gal-lb-name", n.name));
-    if (n.epithets?.length) info.appendChild(h("div", "gal-lb-epi", n.epithets.slice(0, 2).join(" · ")));
-    info.appendChild(h("p", "gal-lb-desc", this.graph.about(n)));
+    if (n.epithets?.length) info.appendChild(h("div", "gal-lb-epi", this.graph.epi(n).slice(0, 2).join(" · ")));
+    info.appendChild(h("p", "gal-lb-desc", n.scene ? n.scene.told().text : this.graph.about(n)));
     const art = h("div", "gal-lb-art", n.media.file ? n.media.file.replace(/\.(jpe?g|png|tiff?|gif|svg)$/i, "") : "");
     info.appendChild(art);
     const cr = this.ui._artCredit?.(n.media); if (cr) { cr.classList.add("gal-lb-credit"); info.appendChild(cr); }
     const acts = h("div", "gal-lb-acts");
-    const open = h("button", "gal-cta", `Open ${n.name}`); open.onclick = () => { this.close(); this.onOpenBeing?.(n.id); };
+    const open = h("button", "gal-cta", `Open ${n.name}`); open.onclick = () => { this.close(); if (n.scene) n.scene.open(); else this.onOpenBeing?.(n.id); }; if (n.scene) open.textContent = "Open this scene";
     acts.appendChild(open);
     info.appendChild(acts);
     this.lb.classList.add("open");
@@ -127,7 +136,8 @@ export class Gallery {
 
   open(id) {
     if (!this.ready) return;
-    if (!this.root) this._build();
+    if (this.scenesFn) { const get = this.scenesFn; this.scenesFn = null; get().then((l) => { this._addScenes(l); if (id && /^scene-/.test(id) && this.isOpen()) this.open(id); }).catch(() => {}); }
+    if (!this.root) this._build(); else if (this._hi !== this.graph.hindi && this.items.some((n) => n.scene)) this._fill(); this._hi = this.graph.hindi;
     this.ui.hide?.();
     document.body.classList.add("gal-open");
     this.root.classList.add("open");

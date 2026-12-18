@@ -4,7 +4,11 @@
 // added there turns up here by itself.
 // =====================================================================================
 import { setThumb } from "./thumb.js";
-const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ṁṃ]/g, "m").toLowerCase();
+import { foldText } from "./data.js";
+import { soundOut } from "./hinglish.js";
+import { devaName, dateLoc } from "./translit.js";
+const said = new Map(), hindiName = (n) => { let v = said.get(n.id); if (v == null) said.set(n.id, (v = fold(devaName(n)))); return v; }; // राम, Ram
+const fold = (s) => (/[\u0900-\u097F]/.test(s || "") ? soundOut(s) : s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[ṁṃ]/g, "m").toLowerCase();
 function h(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
 // how well `q` matches `text`: word-start beats substring beats loose subsequence
@@ -29,14 +33,15 @@ const DESCRIBE = {
   yugas: "Show only the four ages", lokas: "Show only the worlds", "sacred places": "Show only the holy places", "nine grahas": "Show only the planets",
 };
 
-export function initPalette({ graph, navigate, year, recent = () => [], extras = [] }) {
+import { svg } from "./icons.js";
+export function initPalette({ graph, navigate, year, find = () => [], recent = () => [], extras = [] }) {
   let root, input, list, items = [], sel = 0, lastFocus = null;
 
   function harvest() {
     const acts = [];
     const seen = new Set();
     for (const b of document.querySelectorAll(".utility button.tool, .topbar button, .viewtabs button, .view-tabs button, .filters button")) {
-      if (b.offsetParent === null && !b.closest(".utility")) continue;
+      if (b.offsetParent === null && !b.closest(".utility, .filters")) continue;
       const label = (b.querySelector(".tool-label")?.textContent || b.textContent || "").replace(/^[^\p{L}]+/u, "").replace(/\d[\d,]*/g, "").trim();
       if (b.classList.contains("tool-more")) continue;
       if (!label || label.length < 2 || label.length > 30 || seen.has(label.toLowerCase())) continue;
@@ -46,7 +51,7 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
       const tip = b.dataset.tip || b.title || b.getAttribute("aria-label") || DESCRIBE[label.toLowerCase()] || "";
       const key = (tip.match(/\(([A-Z?])\)\s*$/) || [])[1] || "";
       const rank = b.closest(".utility") ? 0 : b.classList.contains("filter") ? 3 : 2;
-      acts.push({ kind: "act", rank, ico, label: b.classList.contains("filter") ? `Filter · ${label}` : label, sub: tip.replace(/\s*\([A-Z?]\)\s*$/, ""), key, run: () => b.click() });
+      acts.push({ kind: "act", rank, ico, draw: b.dataset.ico, label: b.classList.contains("filter") ? `Filter · ${label}` : label, sub: tip.replace(/\s*\([A-Z?]\)\s*$/, ""), key, run: () => b.click() });
     }
     return acts.concat(extras.map((x) => ({ kind: "act", rank: 1, ...x }))).sort((p, q) => p.rank - q.rank);
   }
@@ -88,7 +93,7 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
     if ((A[0]?.s || 0) >= 45) A = A.filter((x) => x.s >= 25); // a clear hit: drop the letters-in-order noise
     const B = [];
     for (const n of graph.all()) {
-      let s = score(fq, n.name);
+      let s = Math.max(score(fq, n.name), score(fq, hindiName(n)) * 0.98);
       for (const al of n.aliases || []) s = Math.max(s, score(fq, al) * 0.92);
       for (const ep of n.epithets || []) s = Math.max(s, score(fq, ep) * 0.6);
       if (s > 0) B.push({ n, s: s + (n.media?.image && !n.media.related ? 2 : 0) + Math.min(6, (graph.degree?.(n.id) || 0) / 4) });
@@ -97,24 +102,26 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
     // loose (letters-in-order) matches only when nothing better turned up
     const strong = (arr) => (arr[0]?.s || 0) >= 45 ? arr.filter((x) => x.s >= 40) : arr;
     const F = year?.ready ? year.events().filter((e, i, arr) => arr.findIndex((o) => o.fest.id === e.fest.id) === i)
-      .map((e) => ({ e, s: Math.max(score(fq, e.fest.name), ...(e.fest.aka || []).map((x) => score(fq, x))) })).filter((x) => x.s >= 40).sort((x, y) => y.s - x.s).slice(0, 4) : [];
+      .map((e) => ({ e, s: Math.max(score(fq, e.fest.name), score(foldText(q), foldText(graph.fest(e.fest, "name"))), ...[e.fest.name, ...(e.fest.aka || [])].map((x) => score(foldText(q), foldText(x))), ...(e.fest.aka || []).map((x) => score(fq, x))) })).filter((x) => x.s >= 40).sort((x, y) => y.s - x.s).slice(0, 4) : [];
+    const E = find((text) => score(fq, text)).filter((x) => x.s >= 40).sort((x, y) => y.s - x.s).slice(0, 5);
     // the strongest group leads
     const groups = [
       { s: A[0]?.s || 0, rows: A.map((x) => ({ ...x.a, group: "Go to" })) },
       { s: B[0]?.s || 0, rows: strong(B).slice(0, 8).map((x) => beingItem(x.n)) },
       { s: F[0]?.s || 0, rows: F.map((x) => festItem(x.e, "Festivals")) },
+      { s: (E[0]?.s || 0) - 1, rows: E.map((x) => ({ kind: "scene", group: "Scenes from the epics", draw: "epic", ...x })) },
     ].sort((x, y) => y.s - x.s);
     for (const g of groups) out.push(...g.rows);
     return out;
   }
   function beingItem(n) {
     const pic = n.media?.image || null;
-    const sub = [n.type, (n.epithets || [])[0]].filter(Boolean).join(" · ");
+    const sub = [n.type, graph.epi(n)[0]].filter(Boolean).join(" · ");
     return { kind: "being", group: "Beings", label: n.name, sub, pic, run: () => navigate(n.id) };
   }
   function festItem(e, group) {
     const d = Math.round((new Date(e.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-    return { kind: "fest", group, ico: "🪔", label: e.fest.name, sub: `${e.date.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" })} · ${d === 0 ? "today" : d === 1 ? "tomorrow" : "in " + d + " days"}`, run: () => year.open(e.fest.id) };
+    return { kind: "fest", group, ico: "🪔", label: e.fest.name, sub: `${e.date.toLocaleDateString(dateLoc(), { weekday: "short", day: "numeric", month: "short" })} · ${d === 0 ? "today" : d === 1 ? "tomorrow" : "in " + d + " days"}`, run: () => year.open(e.fest.id) };
   }
 
   function render() {
@@ -125,7 +132,7 @@ export function initPalette({ graph, navigate, year, recent = () => [], extras =
       if (it.group !== g) { g = it.group; list.appendChild(h("div", "pal-g", g)); }
       const r = h("button", "pal-row"); r.setAttribute("role", "option"); r.tabIndex = -1;
       const ic = h("span", "pal-ri");
-      if (it.pic) { const im = h("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, it.pic); ic.appendChild(im); } else ic.textContent = it.ico || "◆";
+      if (it.pic) { const im = h("img"); im.alt = ""; im.loading = "lazy"; setThumb(im, it.pic); ic.appendChild(im); } else if (it.draw) ic.innerHTML = svg(it.draw); else ic.textContent = it.ico || "◆";
       const tx = h("span", "pal-rt"); tx.append(h("b", null, it.label)); if (it.sub) tx.append(h("i", null, it.sub));
       r.append(ic, tx);
       if (it.key) r.appendChild(h("kbd", "pal-rk", it.key));

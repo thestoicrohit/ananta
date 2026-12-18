@@ -1,0 +1,3088 @@
+{
+  "_comment": "Hindi for the site's own words beyond the short list in engine/js/script.js. phrases: whole texts. patterns: [regular expression, Hindi], where $1 is a captured piece as it stands and {1} the same piece in Hindi. Hinglish is spelled from these.",
+  "phrases": {
+    "Cards to send your family": "परिवार को भेजने के लिए कार्ड",
+    "Today, a festival or a family birthday as a picture card, in your language and with your name on it. Open a festival and press Send a card.": "आज का दिन, कोई त्योहार या परिवार का जन्मदिन: एक सुंदर चित्र-कार्ड में, आपकी भाषा में और आपके नाम के साथ। कोई त्योहार खोलें और कार्ड भेजें दबाएँ।",
+    "Advaita": "अद्वैत",
+    "Folk": "लोक परंपरा",
+    "Regional": "क्षेत्रीय",
+    "Account": "कथा",
+    "Art of": "चित्र:",
+    "Close card": "कार्ड बंद करें",
+    "Close (or click empty space)": "बंद करें (या खाली जगह पर क्लिक करें)",
+    "📍 Atlas": "📍 मानचित्र",
+    "Open the wheel of the Moon's twenty-seven mansions": "चंद्र के सत्ताईस नक्षत्रों का चक्र खोलें",
+    "Find it in the real sky above you now": "इसे अभी अपने ऊपर के असली आकाश में देखें",
+    "See where it stands among the fourteen worlds": "चौदह लोकों में इसका स्थान देखें",
+    "⚑ Some precise scripture loci on this node are flagged for human verification before they are treated as study-grade.": "⚑ यहाँ कुछ ग्रंथ-संदर्भ अभी जाँचे जाने बाकी हैं; अध्ययन में उपयोग से पहले उनकी पुष्टि करें।",
+    "first sight ✧": "पहला दर्शन ✧",
+    "is an avatāra of": "इनके अवतार हैं:",
+    "In the timeline": "कालरेखा में",
+    "Among the 27 mansions": "27 नक्षत्रों में",
+    "Read the verse": "श्लोक पढ़ें",
+    "Translation": "अनुवाद",
+    "⚑ Sanskrit transcribed for this project; translation is the project's own. Confirm against a critical edition before citing as study-grade.": "⚑ संस्कृत पाठ इसी परियोजना के लिए लिखा गया है और अनुवाद भी यहीं का है। अध्ययन में उद्धृत करने से पहले प्रामाणिक संस्करण से मिला लें।",
+    "The living word — original Sanskrit with the project's plain rendering. Tap 🔊 to hear a verse read.": "मूल संस्कृत और सरल अनुवाद। श्लोक सुनने के लिए 🔊 दबाएँ।",
+    "🖼 Gallery": "🖼 चित्रशाला",
+    "See them all as a gallery": "सबको चित्रशाला में देखें",
+    "Moments in the timeline": "कालरेखा के क्षण",
+    "Recent": "हाल के",
+    "Popular": "लोकप्रिय",
+    "Did you mean…": "क्या आप यह खोज रहे हैं…",
+    "Back to the cosmos": "ब्रह्मांड पर लौटें",
+    "Short paths through the map, a few minutes each": "मानचित्र की छोटी यात्राएँ, कुछ मिनट की",
+    "Sunrise, tithi, nakṣatra, yoga, karaṇa and the hours of any day — for your place": "आपके स्थान के लिए किसी भी दिन का सूर्योदय, तिथि, नक्षत्र, योग, करण और समय",
+    "The Moon's road through the nakṣatras — their deities, who was born under each, and where the Moon is now": "नक्षत्रों में चंद्र का मार्ग: उनके देवता, उनमें कौन जन्मा और चंद्र अभी कहाँ है",
+    "Your birth star and zodiac signs": "आपका जन्म-नक्षत्र और राशियाँ",
+    "From your date of birth: The nakṣatra, tithi and lunar month you were born under — and your next lunar birthday": "आपकी जन्मतिथि से: जन्म का नक्षत्र, तिथि, चंद्र मास और अगला चंद्र जन्मदिन",
+    "Sacred places near me": "मेरे पास के तीर्थ",
+    "The Atlas finds the holy places closest to you — your location stays on this device": "आपके सबसे पास के तीर्थ; आपका स्थान इसी डिवाइस पर रहता है",
+    "Home — the whole cosmos": "मुखपृष्ठ: पूरा ब्रह्मांड",
+    "Back out to every galaxy (Esc)": "सब आकाशगंगाओं पर लौटें (Esc)",
+    "Learn who is who": "जानें कौन कौन है",
+    "Every universe, family by family, as one scroll (B)": "हर ब्रह्मांड, परिवार दर परिवार, एक ही पन्ने में (B)",
+    "All the universes": "सारे ब्रह्मांड",
+    "Choose any of the eleven and fly there (U)": "ग्यारह में से कोई चुनें और वहाँ पहुँचें (U)",
+    "Search": "खोज",
+    "Find a being by name (/)": "नाम से खोजें (/)",
+    "Keyboard shortcuts": "कीबोर्ड शॉर्टकट",
+    "Every key at a glance (?)": "सब कुंजियाँ एक नज़र में (?)",
+    "Language: English, Hindi, Hinglish": "भाषा: अंग्रेज़ी, हिंदी, हिंग्लिश",
+    "Change the language of the whole site (D)": "पूरी साइट की भाषा बदलें (D)",
+    "Zen": "शांत दृश्य",
+    "Hide every control — just the sky (Z)": "सब बटन छिपाएँ, केवल आकाश (Z)",
+    "Go anywhere": "कहीं भी जाएँ",
+    "Go anywhere — any view, being or festival": "कहीं भी जाएँ: कोई दृश्य, देव या उत्सव",
+    "Go anywhere (Ctrl K)": "कहीं भी जाएँ (Ctrl K)",
+    "Everything — every view, tool and festival (Ctrl K)": "सब कुछ: हर दृश्य, सुविधा और उत्सव (Ctrl K)",
+    "More — every view and tool": "और: हर दृश्य और सुविधा",
+    "Today's Pañcāṅga — sunrise, tithi, nakṣatra and the hours": "आज का पंचांग: सूर्योदय, तिथि, नक्षत्र और समय",
+    "Today's Pañcāṅga — sunrise, tithi, nakṣatra, the hours and a verse": "आज का पंचांग: सूर्योदय, तिथि, नक्षत्र, समय और एक श्लोक",
+    "Today's Pañcāṅga and verse": "आज का पंचांग और श्लोक",
+    "Tonight's lunar mansion — open it on the map": "आज रात का नक्षत्र; मानचित्र पर खोलें",
+    "Language": "भाषा",
+    "This device has no Hindi voice to read with": "इस डिवाइस में हिंदी आवाज़ नहीं है",
+    "★ Saved to your constellation": "★ आपके तारामंडल में सहेजा",
+    "Removed from your constellation": "आपके तारामंडल से हटाया",
+    "📖 Verse Hall": "📖 श्लोक भवन",
+    "✦ Image credits": "✦ चित्र श्रेय",
+    "✦ Beholding…": "✦ दर्शन…",
+    "Who are Śiva's children?": "शिव की संतान कौन हैं?",
+    "When did Arjuna win Draupadī?": "अर्जुन ने द्रौपदी को कब जीता?",
+    "Where did Rāma and Hanumān meet?": "राम और हनुमान कहाँ मिले?",
+    "How is Hanumān connected to Bhīma?": "हनुमान और भीम का क्या संबंध है?",
+    "Family of Kṛṣṇa": "कृष्ण का परिवार",
+    "Who slew Rāvaṇa?": "रावण को किसने मारा?",
+    "The dice game": "द्यूत का खेल",
+    "How was Gaṇeśa born?": "गणेश का जन्म कैसे हुआ?",
+    "Where did Rāma go?": "राम कहाँ-कहाँ गए?",
+    "Avatāras of Viṣṇu": "विष्णु के अवतार",
+    "What is today's tithi?": "आज कौन सी तिथि है?",
+    "Compare Karṇa and Arjuna": "कर्ण और अर्जुन की तुलना",
+    "Life of Sītā": "सीता का जीवन",
+    "Who worships Śiva?": "शिव को कौन पूजता है?",
+    "Surprise me": "कुछ भी दिखाएँ",
+    "When is Diwali?": "दिवाली कब है?",
+    "What is the next festival?": "अगला उत्सव कौन सा है?",
+    "What is my birth star?": "मेरा जन्म-नक्षत्र क्या है?",
+    "When is the next Ekādaśī?": "अगली एकादशी कब है?",
+    "When is sunrise today?": "आज सूर्योदय कब है?",
+    "Where is Saturn in the sky?": "आकाश में शनि कहाँ है?",
+    "Show me the Seven Sages": "सप्तर्षि दिखाएँ",
+    "Who is the goddess of wealth?": "धन की देवी कौन हैं?",
+    "Who taught Arjuna?": "अर्जुन के गुरु कौन थे?",
+    "List the twelve jyotirliṅgas": "बारह ज्योतिर्लिंग कौन से हैं",
+    "Who came first, Rāma or Kṛṣṇa?": "पहले कौन आए, राम या कृष्ण?",
+    "Who are the Pāṇḍavas?": "पांडव कौन हैं?",
+    "Ask aloud": "बोलकर पूछें",
+    "Ask aloud. Your browser's own speech service turns your words into text; on some browsers that happens online": "बोलकर पूछें। आपका ब्राउज़र आपकी बात को लिखता है; कुछ ब्राउज़र इसके लिए इंटरनेट का उपयोग करते हैं",
+    "The microphone is off for this site. You can still type": "इस साइट के लिए माइक बंद है। आप लिख सकते हैं",
+    "I didn't catch that. Try again, or type it": "समझ नहीं आया। फिर बोलें या लिखें",
+    "Close": "बंद करें",
+    "Ask anything about the cosmos": "ब्रह्मांड के बारे में कुछ भी पूछें",
+    "Family, lives, meetings, slayings, avatāras, how two beings connect, a moment by name, today's sky — every answer cited.": "परिवार, जीवन, मिलन, वध, अवतार, दो का संबंध, कोई क्षण या आज का आकाश: हर उत्तर प्रमाण सहित। हिंदी, हिंग्लिश या अंग्रेज़ी में पूछें।",
+    "You asked": "आपने पूछा",
+    "Try": "आज़माएँ",
+    "Open this moment in the timeline": "यह क्षण कालरेखा में खोलें",
+    "Ask next": "आगे पूछें",
+    "🔗 Share this answer": "🔗 यह उत्तर साझा करें",
+    "Copy a link that asks this question": "इस प्रश्न का लिंक कॉपी करें",
+    "⇄ Compare them": "⇄ इनकी तुलना करें",
+    "🪔 Open in the Sacred Year": "🪔 पावन वर्ष में खोलें",
+    "☾ The 27 mansions": "☾ 27 नक्षत्र",
+    "⏳ See it on the timeline": "⏳ कालरेखा पर देखें",
+    "◎ Show them on the map": "◎ मानचित्र पर दिखाएँ",
+    "◎ Open on the map": "◎ मानचित्र पर खोलें",
+    "◎ Show them all on the map": "◎ सबको मानचित्र पर दिखाएँ",
+    "◎ Find it on the map": "◎ मानचित्र पर खोजें",
+    "🪔 The whole Sacred Year": "🪔 पूरा पावन वर्ष",
+    "🗺 Follow the journey": "🗺 यात्रा पर चलें",
+    "📍 On the Sacred Atlas": "📍 तीर्थ मानचित्र पर",
+    "📍 On the atlas": "📍 मानचित्र पर",
+    "❁ Open the Fourteen Worlds": "❁ चौदह लोक खोलें",
+    "✶ Open the Book of Stars": "✶ तारों की पुस्तक खोलें",
+    "✧ See the sky now": "✧ अभी का आकाश देखें",
+    "✦ Find my birth star": "✦ मेरा जन्म-नक्षत्र खोजें",
+    "☾ Open the Living Sky": "☾ जीवंत आकाश खोलें",
+    "☀ Today's Pañcāṅga": "☀ आज का पंचांग",
+    "☀ Open today's Pañcāṅga": "☀ आज का पंचांग खोलें",
+    "The fourteen worlds": "चौदह लोक",
+    "I could not find that in the cosmos yet": "यह अभी ब्रह्मांड में नहीं मिला",
+    "Try naming a deity, sage, text or story — or ask how two of them connect, who someone's family is, or what happened in their life.": "किसी देव, ऋषि, ग्रंथ या कथा का नाम लिखें, या पूछें कि दो कैसे जुड़े हैं, किसी का परिवार कौन है, या उनके जीवन में क्या हुआ। जैसे \"रावण को किसने मारा?\"",
+    "They aren't linked in the current graph. Open either to explore outward.": "ये अभी जुड़े हुए नहीं हैं। आगे देखने के लिए किसी एक को खोलें।",
+    "The sky has 88 official constellations. The Book of Stars shows them all from real star positions, with 627 comets and their orbits, the nebulae, and the date of the next meteor shower.": "आकाश में 88 मान्य तारामंडल हैं। तारों की पुस्तक उन्हें तारों के असली स्थान से दिखाती है, साथ में 627 धूमकेतु, नीहारिकाएँ और अगली उल्का वर्षा की तिथि।",
+    "The Living Sky shows the true place of the stars and grahas for this hour, worked out in your browser. Choose your place at the foot of the view.": "जीवंत आकाश इस घड़ी तारों और ग्रहों का असली स्थान दिखाता है। नीचे अपना स्थान चुनें।",
+    "Seven worlds rise from the earth to Satya, and seven lie below it. The view shows them in order, with the distances the Viṣṇu Purāṇa gives.": "पृथ्वी से सत्यलोक तक सात लोक ऊपर हैं और सात नीचे। यह दृश्य उन्हें विष्णु पुराण की दूरियों के साथ क्रम से दिखाता है।",
+    "Opening them side by side…": "दोनों को साथ खोल रहे हैं…",
+    "From the cited threads and timeline:": "प्रमाणित सूत्रों और कालरेखा से:",
+    "Each on the day whose sunrise (or noon, dusk, midnight, as its custom asks) sees its tithi — computed in your browser.": "हर उत्सव अपनी तिथि के सही दिन पर; गणना आपके ब्राउज़र में हुई है।",
+    "Where these are kept above all — each on its true day, computed in your browser.": "जहाँ ये विशेष रूप से मनाए जाते हैं, हर एक अपने सही दिन पर।",
+    "Beings who share a parent or are named as brother or sister:": "जिनके माता या पिता एक हैं, या जो भाई-बहन कहे गए हैं:",
+    "Moments of learning": "सीखने के क्षण",
+    "↻ Replay the tour": "↻ परिचय फिर देखें",
+    "Open": "खोलें",
+    "Open ↗": "खोलें ↗",
+    "Dismiss": "हटाएँ",
+    "Tomorrow": "कल",
+    "tomorrow": "कल",
+    "today": "आज",
+    "yesterday": "कल",
+    "By the lunar calendar": "चंद्र पंचांग से",
+    "What orbits what": "कौन किसकी परिक्रमा में",
+    "New in Ānanta": "Ānanta में नया",
+    "Explore the cosmos": "ब्रह्मांड देखें",
+    "Family birthdays": "परिवार के जन्मदिन",
+    "Easier to travel": "घूमना आसान",
+    "Show me around": "मुझे घुमाएँ",
+    "The Book of Stars": "तारों की पुस्तक",
+    "The Fourteen Worlds": "चौदह लोक",
+    "The universe of saints": "संतों का ब्रह्मांड",
+    "The Living Sky": "जीवंत आकाश",
+    "The wheel of time": "काल का चक्र",
+    "Today, with a verse": "आज, एक श्लोक के साथ",
+    "Creation & the Devas": "सृष्टि और देवता",
+    "The Ages": "कालचक्र",
+    "The Library": "ग्रंथालय",
+    "Beings & Creatures": "प्राणी और जीव",
+    "Saints & Sages": "संत और ऋषि",
+    "Vaiṣṇava": "वैष्णव",
+    "Śaiva": "शैव",
+    "Śākta": "शाक्त",
+    "Smārta": "स्मार्त",
+    "Vedic": "वैदिक",
+    "The Trimūrti, Indra and the devas who keep the world": "त्रिमूर्ति, इंद्र और जगत को सँभालने वाले देव",
+    "Viṣṇu, his avatāras and those who love him": "विष्णु, उनके अवतार और उनके भक्त",
+    "Śiva, his household and his fierce forms": "शिव, उनका परिवार और उनके उग्र रूप",
+    "The Goddess in her many forms": "देवी अपने अनेक रूपों में",
+    "Rāma's road from Ayodhyā to Laṅkā": "अयोध्या से लंका तक राम का मार्ग",
+    "The Pāṇḍavas, the Kauravas and the great war": "पांडव, कौरव और महायुद्ध",
+    "Seers, teachers and poets of every age": "हर युग के ऋषि, गुरु और कवि",
+    "Asuras, nāgas and wondrous creatures": "असुर, नाग और अद्भुत जीव",
+    "The four ages and the turning wheel of time": "चार युग और काल का घूमता चक्र",
+    "The Vedas, Purāṇas and other texts": "वेद, पुराण और अन्य ग्रंथ",
+    "Every world, the planets and the Moon's mansions": "सब लोक, ग्रह और नक्षत्र",
+    "Travel between the universes": "ब्रह्मांडों के बीच यात्रा",
+    "Others in this universe": "इस ब्रह्मांड के अन्य",
+    "End the tour": "भ्रमण समाप्त करें",
+    "Look around myself": "मैं स्वयं देखूँगा",
+    "Back one": "एक पीछे",
+    "Next": "आगे",
+    "Next ▸": "आगे ▸",
+    "Next ›": "आगे ›",
+    "Pause": "रोकें",
+    "Play": "चलाएँ",
+    "Back to the universes": "ब्रह्मांडों पर लौटें",
+    "All eleven universes": "सभी ग्यारह ब्रह्मांड",
+    "All the universes (U)": "सारे ब्रह्मांड (U)",
+    "The universe before": "पिछला ब्रह्मांड",
+    "The next universe": "अगला ब्रह्मांड",
+    "✧ Meet someone new": "✧ किसी नए से मिलें",
+    "▶ Show me around": "▶ मुझे घुमाएँ",
+    "✧ Show me around": "✧ मुझे घुमाएँ",
+    "❁ Learn": "❁ सीखें",
+    "Learn who is who here, family by family": "यहाँ कौन कौन है, परिवार दर परिवार जानें",
+    "Where to?": "कहाँ चलें?",
+    "See them all together": "सबको साथ देखें",
+    "Step back to the whole sky": "पूरे आकाश पर लौटें",
+    "Śakti Pīṭha": "शक्तिपीठ",
+    "Jyotirliṅga": "ज्योतिर्लिंग",
+    "Dhām": "धाम",
+    "Temple": "मंदिर",
+    "River": "नदी",
+    "City": "नगर",
+    "Epic site": "महाकाव्य का स्थल",
+    "Mountain": "पर्वत",
+    "Traditional identification": "परंपरागत पहचान",
+    "A region — plotted at its centre": "एक क्षेत्र, बीच में अंकित",
+    "The Twelve Jyotirliṅgas": "बारह ज्योतिर्लिंग",
+    "The twelve self-manifest liṅgas of light, from Somnāth by the western sea to Rāmeśvaram at the tip of the south.": "प्रकाश के बारह स्वयंभू लिंग, पश्चिमी समुद्र के सोमनाथ से दक्षिण छोर के रामेश्वरम तक।",
+    "The Char Dhām": "चार धाम",
+    "The four abodes at the four quarters of the land — Badrīnāth, Purī, Rāmeśvaram and Dvārakā — joined into one great circuit.": "देश की चारों दिशाओं के चार धाम: बद्रीनाथ, पुरी, रामेश्वरम और द्वारका, एक महान परिक्रमा में।",
+    "The Śakti Pīṭhas": "शक्तिपीठ",
+    "Seats of the Goddess, where the parts of Satī's body fell as Śiva carried her through the worlds.": "देवी के पीठ, जहाँ शिव के साथ लोकों में घूमते समय सती के अंग गिरे।",
+    "The Mokṣa-purīs": "मोक्षपुरियाँ",
+    "The cities held to grant liberation — Ayodhyā, Mathurā, Haridvār, Kāśī, Kāñcī, Ujjayinī and Dvārakā (those on this map).": "मोक्ष देने वाले नगर: अयोध्या, मथुरा, हरिद्वार, काशी, कांची, उज्जयिनी और द्वारका।",
+    "The land of the Mahābhārata": "महाभारत की भूमि",
+    "Where the great war's story happens — from Hāstinapura and Indraprastha to Kurukṣetra, Mathurā and Dvārakā.": "जहाँ महायुद्ध की कथा घटी: हस्तिनापुर और इंद्रप्रस्थ से कुरुक्षेत्र, मथुरा और द्वारका तक।",
+    "The land of the Rāmāyaṇa": "रामायण की भूमि",
+    "Every place a cited Rāmāyaṇa moment names, from Ayodhyā and Mithilā down to Laṅkā.": "रामायण में आया हर स्थान, अयोध्या और मिथिला से लंका तक।",
+    "The Sacred Atlas": "तीर्थ मानचित्र",
+    "Ānanta · The Sacred Atlas": "Ānanta · तीर्थ मानचित्र",
+    "Zoom in": "बड़ा करें",
+    "Zoom out": "छोटा करें",
+    "Show all of Bhārata": "पूरा भारत दिखाएँ",
+    "Close the atlas (Esc)": "मानचित्र बंद करें (Esc)",
+    "Schematic map · modern sites; “traditional” places are identifications, not certainties": "सरल मानचित्र · आज के स्थल; परंपरागत स्थान पहचान हैं, निश्चित प्रमाण नहीं",
+    "This browser cannot share a location.": "यह ब्राउज़र स्थान नहीं बता सकता।",
+    "📍 Finding you…": "📍 आपको खोज रहे हैं…",
+    "Your location stays on this device — it is never sent anywhere.": "आपका स्थान इसी डिवाइस पर रहता है, कहीं नहीं भेजा जाता।",
+    "Location was not shared — that's fine; the map works the same without it.": "स्थान साझा नहीं हुआ। कोई बात नहीं, मानचित्र उसके बिना भी चलता है।",
+    "Your location could not be found just now.": "अभी आपका स्थान नहीं मिल सका।",
+    "Bhārata, the land of the stories": "भारत, कथाओं की भूमि",
+    "Find the sacred places closest to you — your location stays on this device": "अपने सबसे पास के तीर्थ खोजें; आपका स्थान इसी डिवाइस पर रहता है",
+    "Follow a life": "किसी के जीवन के साथ चलें",
+    "Pilgrim circuits": "तीर्थ परिक्रमाएँ",
+    "Key": "कुंजी",
+    "‹ Back to the journey": "‹ यात्रा पर लौटें",
+    "‹ Back to the circuit": "‹ परिक्रमा पर लौटें",
+    "‹ The Atlas": "‹ मानचित्र",
+    "Open the full card": "पूरा कार्ड खोलें",
+    "▶  Travel it": "▶  यात्रा करें",
+    "Open card": "कार्ड खोलें",
+    "· beyond the map": "· मानचित्र से परे",
+    "First being…": "पहला नाम…",
+    "Compare with…": "किससे तुलना…",
+    "Moments": "क्षण",
+    "Choose a second being to compare with.": "तुलना के लिए दूसरा चुनें।",
+    "Choose two beings.": "दो चुनें।",
+    "How they are linked": "ये कैसे जुड़े हैं",
+    "◎ Show the chain on the map": "◎ यह कड़ी मानचित्र पर दिखाएँ",
+    "No chain of cited threads joins them yet.": "अभी कोई प्रमाणित कड़ी इन्हें नहीं जोड़ती।",
+    "Where they met": "ये कहाँ मिले",
+    "The texts in this map don't place them in the same moment.": "इस मानचित्र के ग्रंथ इन्हें एक ही क्षण में नहीं दिखाते।",
+    "No directly shared threads.": "कोई साझा सूत्र नहीं।",
+    "The Sun": "सूर्य",
+    "The Moon": "चंद्र",
+    "Sun": "सूर्य",
+    "Moon": "चंद्र",
+    "Mars": "मंगल",
+    "Mercury": "बुध",
+    "Jupiter": "बृहस्पति",
+    "Venus": "शुक्र",
+    "Saturn": "शनि",
+    "Earth": "पृथ्वी",
+    "Neptune": "नेपच्यून",
+    "The Moon's ascending node: a point, not a body": "चंद्र के मार्ग का चढ़ता बिंदु: एक बिंदु है, पिंड नहीं",
+    "The Moon's descending node: a point, not a body": "चंद्र के मार्ग का उतरता बिंदु: एक बिंदु है, पिंड नहीं",
+    "The Seven Sages": "सप्तर्षि",
+    "Below the horizon now": "अभी क्षितिज के नीचे",
+    "Almost straight overhead": "लगभग सिर के ठीक ऊपर",
+    "Close this card": "यह कार्ड बंद करें",
+    "The Moon is in this mansion at this hour.": "इस घड़ी चंद्र इसी नक्षत्र में है।",
+    "Finish": "समाप्त",
+    "Open the story": "कथा खोलें",
+    "Open its story": "इसकी कथा खोलें",
+    "Open its full story": "इसकी पूरी कथा खोलें",
+    "Find Arundhatī": "अरुंधती को खोजें",
+    "Nothing named is up right now": "अभी कोई नामित तारा ऊपर नहीं है",
+    "Close the sky (Esc)": "आकाश बंद करें (Esc)",
+    "🧭 Hold up my phone": "🧭 फ़ोन ऊपर उठाएँ",
+    "The sky follows your phone as you turn": "आपके घूमने पर आकाश फ़ोन के साथ चलता है",
+    "📷 Camera": "📷 कैमरा",
+    "Show the real view behind the stars. The picture never leaves your phone": "तारों के पीछे असली दृश्य दिखाएँ। चित्र आपके फ़ोन से बाहर नहीं जाता",
+    "Time of day": "दिन का समय",
+    "Now": "अभी",
+    "Tonight": "आज रात",
+    "The sky over which place?": "किस स्थान का आकाश?",
+    "📍 Where I am": "📍 जहाँ मैं हूँ",
+    "A day earlier": "एक दिन पहले",
+    "A day later": "एक दिन बाद",
+    "Pause the sky": "आकाश रोकें",
+    "Watch the sky turn": "आकाश को घूमते देखें",
+    "The Sun is up. These stars are there, behind the blue.": "सूर्य निकला है। ये तारे नीले आकाश के पीछे हैं।",
+    "Your location wasn't shared. Choose a place from the list": "स्थान साझा नहीं हुआ। सूची से कोई स्थान चुनें",
+    "Motion access wasn't given. You can still drag the sky": "फ़ोन की गति की अनुमति नहीं मिली। आप आकाश को खींच सकते हैं",
+    "Hold your phone up and turn slowly": "फ़ोन ऊपर उठाएँ और धीरे-धीरे घूमें",
+    "This device has no compass to follow": "इस डिवाइस में दिशासूचक नहीं है",
+    "The camera couldn't be opened. The sky works without it": "कैमरा नहीं खुल सका। आकाश उसके बिना भी चलता है",
+    "The sky could not be loaded. Check your connection and try again": "आकाश नहीं खुल सका। इंटरनेट देखकर फिर कोशिश करें",
+    "Round the north pole": "उत्तरी ध्रुव के चारों ओर",
+    "Northern spring": "वसंत का आकाश",
+    "Northern summer": "गर्मियों का आकाश",
+    "Northern autumn": "शरद का आकाश",
+    "Northern winter": "सर्दियों का आकाश",
+    "The southern sky": "दक्षिणी आकाश",
+    "January": "जनवरी",
+    "February": "फ़रवरी",
+    "March": "मार्च",
+    "April": "अप्रैल",
+    "May": "मई",
+    "June": "जून",
+    "July": "जुलाई",
+    "August": "अगस्त",
+    "September": "सितंबर",
+    "October": "अक्टूबर",
+    "November": "नवंबर",
+    "December": "दिसंबर",
+    "Open star cluster": "खुला तारागुच्छ",
+    "Globular star cluster": "गोल तारागुच्छ",
+    "Nebula": "नीहारिका",
+    "Planetary nebula": "ग्रहीय नीहारिका",
+    "Cluster and nebula": "तारागुच्छ और नीहारिका",
+    "Wreck of a supernova": "फटे तारे के अवशेष",
+    "Black hole": "ब्लैक होल",
+    "Double star": "युग्म तारा",
+    "Group of stars": "तारों का समूह",
+    "The star book could not be loaded. Check your connection and open it again.": "तारों की पुस्तक नहीं खुल सकी। इंटरनेट देखकर फिर खोलें।",
+    "All 88 found. You have walked the whole sky.": "सभी 88 मिल गए। आपने पूरा आकाश घूम लिया।",
+    "Nakṣatras here": "यहाँ के नक्षत्र",
+    "Look closer": "पास से देखें",
+    "✧ In tonight's sky": "✧ आज रात के आकाश में",
+    "A pattern of bright stars": "चमकीले तारों की आकृति",
+    "Meteor shower · just past its peak": "उल्का वर्षा · चरम अभी बीता है",
+    "Meteor shower · active now": "उल्का वर्षा · अभी चल रही है",
+    "Meteor shower": "उल्का वर्षा",
+    "Dust of": "इसकी धूल:",
+    "☄ Play the shower": "☄ उल्का वर्षा दिखाएँ",
+    "Where it stands today": "आज यह कहाँ है",
+    "Asteroid, parent of meteors": "क्षुद्रग्रह, उल्काओं का स्रोत",
+    "Lost comet": "खोया धूमकेतु",
+    "Visitor from another star": "दूसरे तारे से आया अतिथि",
+    "Returning comet": "लौटने वाला धूमकेतु",
+    "Long-period comet": "लंबी अवधि का धूमकेतु",
+    "Its meteors": "इसकी उल्काएँ",
+    "The comet's path round the Sun, seen from above": "सूर्य के चारों ओर धूमकेतु का मार्ग, ऊपर से",
+    "Lost": "खोया हुआ",
+    "Star": "तारा",
+    "Star pattern": "तारा-आकृति",
+    "Star patterns": "तारा-आकृतियाँ",
+    "Nothing in the sky by that name.": "आकाश में इस नाम का कुछ नहीं।",
+    "The next to come first": "अगली सबसे पहले",
+    "Rocks from space, in plain words": "अंतरिक्ष की चट्टानें, सरल शब्दों में",
+    "See one": "एक देखें",
+    "Famous": "प्रसिद्ध",
+    "Nearest the Sun now": "अभी सूर्य के सबसे पास",
+    "The rest of Messier's list": "मेसियर सूची के बाकी",
+    "Tap its stars. No names, no lines.": "इसके तारे दबाएँ। न नाम, न रेखाएँ।",
+    "Show me": "दिखाएँ",
+    "Stop": "रोकें",
+    "No figure there. Try a brighter group.": "वहाँ कोई आकृति नहीं। अधिक चमकीला समूह आज़माएँ।",
+    "Close the Book of Stars (Esc)": "तारों की पुस्तक बंद करें (Esc)",
+    "Find a star, comet, M31…": "तारा, धूमकेतु, M31 खोजें…",
+    "Constellations": "तारामंडल",
+    "Meteors": "उल्काएँ",
+    "Comets": "धूमकेतु",
+    "Nebulae": "नीहारिकाएँ",
+    "☰ List": "☰ सूची",
+    "✧ Find it": "✧ खोजें",
+    "Walk the zodiac": "राशिचक्र घूमें",
+    "Whole sky": "पूरा आकाश",
+    "Six times as far again as Tapas lies above Jana. Those who reach it do not die again.": "जनलोक से तपोलोक जितना ऊपर है, उससे छह गुना और ऊपर। जो यहाँ पहुँचते हैं वे फिर नहीं मरते।",
+    "80 million yojanas above Jana-loka. Its Vairāja gods cannot be burned.": "जनलोक से 8 करोड़ योजन ऊपर। इसके वैराज देव जल नहीं सकते।",
+    "20 million yojanas above Mahar-loka. Sanandana and Brahmā's other pure-minded sons live here.": "महर्लोक से 2 करोड़ योजन ऊपर। सनंदन और ब्रह्मा के अन्य निर्मल पुत्र यहाँ रहते हैं।",
+    "10 million yojanas above Dhruva. When the three worlds burn it is left empty, but it is not destroyed.": "ध्रुव से 1 करोड़ योजन ऊपर। तीनों लोक जलते हैं तो यह खाली हो जाता है, पर नष्ट नहीं होता।",
+    "All that lies between the Sun and Dhruva, 1,400,000 yojanas, is Svarga. The grahas turn within it, tethered to the pole star.": "सूर्य और ध्रुव के बीच का सब, 14 लाख योजन, स्वर्ग है। ग्रह ध्रुव से बँधे इसी में घूमते हैं।",
+    "From the earth up to the Sun, 100,000 yojanas: the road of the siddhas and the silent sages.": "पृथ्वी से सूर्य तक, 1 लाख योजन: सिद्धों और मुनियों का मार्ग।",
+    "Seven islands, each ringed by its own sea, and each twice as wide as the one within. We live on the innermost, Jambūdvīpa, round golden Meru.": "सात द्वीप, हर एक अपने समुद्र से घिरा और भीतर वाले से दुगुना चौड़ा। हम सबसे भीतर के जंबूद्वीप पर, सोने के मेरु के चारों ओर रहते हैं।",
+    "Beneath the earth and its waters lie the hells, many in number. Each deed is answered there, and then the soul goes on.": "पृथ्वी और उसके जल के नीचे अनेक नरक हैं। वहाँ हर कर्म का फल मिलता है, फिर जीव आगे बढ़ जाता है।",
+    "Below the lower worlds. He wears the whole earth on his thousand hoods like a garland, and when he yawns it trembles.": "नीचे के लोकों के भी नीचे। वे पूरी पृथ्वी को हज़ार फणों पर माला की तरह धारण करते हैं, और उनकी जम्हाई से वह काँप उठती है।",
+    "The source. From him the lotus rises that holds every world above, and countless other eggs like this one.": "मूल स्रोत। इन्हीं से वह कमल उठता है जो ऊपर के सब लोकों को धारण करता है, और ऐसे अनगिनत ब्रह्मांड भी।",
+    "100,000 yojanas above the earth": "पृथ्वी से 1 लाख योजन ऊपर",
+    "100,000 above the Sun": "सूर्य से 1 लाख ऊपर",
+    "100,000 above the Moon": "चंद्र से 1 लाख ऊपर",
+    "200,000 above the stars": "नक्षत्रों से 2 लाख ऊपर",
+    "200,000 above Budha": "बुध से 2 लाख ऊपर",
+    "200,000 above Śukra": "शुक्र से 2 लाख ऊपर",
+    "200,000 above Maṅgala": "मंगल से 2 लाख ऊपर",
+    "200,000 above Bṛhaspati": "बृहस्पति से 2 लाख ऊपर",
+    "The Seven Sages, 100,000 above Śani": "सप्तर्षि, शनि से 1 लाख ऊपर",
+    "100,000 above the Seven Sages, the post to which all the wheels are tied": "सप्तर्षियों से 1 लाख ऊपर, वह खंभा जिससे सब चक्र बँधे हैं",
+    "✧ Rise through the worlds": "✧ लोकों में ऊपर उठें",
+    "In the wheels of heaven": "स्वर्ग के चक्रों में",
+    "On the earth-circle": "भूमंडल पर",
+    "Beneath the fourteen": "चौदह लोकों के नीचे",
+    "Meru and the islands": "मेरु और द्वीप",
+    "Here you meet": "यहाँ मिलेंगे",
+    "↑ Higher": "↑ ऊपर",
+    "↓ Deeper": "↓ नीचे",
+    "Close the worlds (Esc)": "लोक बंद करें (Esc)",
+    "The egg of Brahmā, as the Purāṇas describe it": "ब्रह्मांड, जैसा पुराण बताते हैं",
+    "The ladder of worlds": "लोकों की सीढ़ी",
+    "Swipe up to pass through the worlds ↓": "लोकों से गुज़रने के लिए ऊपर सरकाएँ ↓",
+    "Scroll to pass through the worlds ↓": "लोकों से गुज़रने के लिए स्क्रोल करें ↓",
+    "Whole egg": "पूरा ब्रह्मांड",
+    "The planets": "ग्रह",
+    "The earth": "पृथ्वी",
+    "All": "सब",
+    "Deities": "देवता",
+    "Avatāras": "अवतार",
+    "Epic beings": "महाकाव्य के पात्र",
+    "Epic scenes": "महाकाव्य के दृश्य",
+    "Scene of the epics": "महाकाव्य का एक दृश्य",
+    "Open this scene": "यह दृश्य खोलें",
+    "Sages & saints": "ऋषि और संत",
+    "Places & stars": "स्थान और तारे",
+    "Worlds & ages": "लोक और युग",
+    "Characters": "पात्र",
+    "Figures": "ऋषि और संत",
+    "Texts": "ग्रंथ",
+    "Places": "स्थान",
+    "The Gallery": "चित्रशाला",
+    "Find a picture — Kṛṣṇa, Kailāsa, Gītā…": "चित्र खोजें: कृष्ण, कैलास, गीता…",
+    "Search the gallery": "चित्रशाला में खोजें",
+    "Close the gallery (Esc)": "चित्रशाला बंद करें (Esc)",
+    "Previous picture": "पिछला चित्र",
+    "Next picture": "अगला चित्र",
+    "Back to the wall": "सब चित्रों पर लौटें",
+    "No picture by that name — try another spelling.": "इस नाम का चित्र नहीं मिला। दूसरी वर्तनी आज़माएँ।",
+    "Being of the epics": "महाकाव्य का पात्र",
+    "Sage or saint": "ऋषि या संत",
+    "World": "लोक",
+    "Play it for me (Space)": "अपने आप चलाएँ (Space)",
+    "All the families": "सारे परिवार",
+    "Share this page": "यह पन्ना साझा करें",
+    "Where you are": "आप यहाँ हैं",
+    "Other universes": "अन्य ब्रह्मांड",
+    "Start reading": "पढ़ना शुरू करें",
+    "That is the whole family": "यह पूरा परिवार है",
+    "Next to them on the map:": "मानचित्र पर इनके पास:",
+    "That was the last family of this universe. Another is waiting:": "यह इस ब्रह्मांड का अंतिम परिवार था। अगला प्रतीक्षा में है:",
+    "Yes, that is right.": "हाँ, सही है।",
+    "Read again": "फिर पढ़ें",
+    "Do you remember?": "क्या याद है?",
+    "Jijñāsu": "जिज्ञासु",
+    "Yātrī": "यात्री",
+    "Śraddhāvān": "श्रद्धावान",
+    "Sādhaka": "साधक",
+    "Jñānī": "ज्ञानी",
+    "Muni": "मुनि",
+    "Ṛṣi": "ऋषि",
+    "Brahmarṣi": "ब्रह्मर्षि",
+    "puṇya": "पुण्य",
+    "the seeker — one who longs to know": "जो जानना चाहे",
+    "the pilgrim — one who has set out": "जो यात्रा पर निकल पड़ा",
+    "the faithful — one who trusts the road": "जिसे मार्ग पर विश्वास है",
+    "the practitioner — one who walks it daily": "जो प्रतिदिन चलता है",
+    "the knower — one who has seen much": "जिसने बहुत देखा है",
+    "the silent sage": "मौन ऋषि",
+    "the seer — one who sees the hymns": "जो मंत्रों को देखता है",
+    "seer of Brahman — Vasiṣṭha's rank, the one Viśvāmitra strove for": "ब्रह्म का द्रष्टा: वसिष्ठ का पद, जिसके लिए विश्वामित्र ने तप किया",
+    "Bright star": "उज्ज्वल तारा",
+    "Faint star": "मंद तारा",
+    "Hidden star": "छिपा तारा",
+    "Lost star": "खोया तारा",
+    "Reveal 3 beings you have never met": "तीन ऐसों से मिलें जिनसे कभी नहीं मिले",
+    "Open a story and read how it is told": "एक कथा खोलकर पढ़ें",
+    "Read a verse in the scripture reader": "एक श्लोक पढ़ें",
+    "Ask the cosmos a question": "ब्रह्मांड से एक प्रश्न पूछें",
+    "Name 2 beings in the Darśana quiz": "प्रश्नोत्तरी में दो के नाम बताएँ",
+    "Walk through a being's timeline": "किसी के जीवन की कालरेखा देखें",
+    "Follow a life across the Sacred Atlas": "तीर्थ मानचित्र पर किसी की यात्रा के साथ चलें",
+    "Visit 2 sacred places on the Atlas": "मानचित्र पर दो तीर्थ देखें",
+    "Solve the riddle of the day": "आज की पहेली बूझें",
+    "A verse read": "एक श्लोक पढ़ा",
+    "A journey followed": "एक यात्रा पूरी",
+    "A life walked": "एक जीवन देखा",
+    "A chapter of the Chronicle": "इतिवृत्त का एक अध्याय",
+    "A question asked": "एक प्रश्न पूछा",
+    "Named in the quiz": "प्रश्नोत्तरी में पहचाना",
+    "Riddle solved": "पहेली बूझी",
+    "Pūrṇa — all three today": "पूर्ण: आज के तीनों",
+    "Yātrā complete": "यात्रा पूर्ण",
+    "The Pilgrim's Path": "साधक का पथ",
+    "The Pilgrim's Path — your puṇya, rank, today's three and the riddle of the day (P)": "साधक का पथ: आपका पुण्य, पद, आज के तीन काम और पहेली (P)",
+    "Today's three": "आज के तीन काम",
+    "The summit of the path.": "पथ का शिखर।",
+    "✦ Pūrṇa — all three done today. Tomorrow brings three more.": "✦ पूर्ण: आज के तीनों काम हो गए। कल तीन नए आएँगे।",
+    "The riddle of the day": "आज की पहेली",
+    "Solved — it was": "बूझ ली, उत्तर था",
+    "Another clue": "एक और संकेत",
+    "So close": "बस थोड़ा और",
+    "Search the cosmos": "ब्रह्मांड में खोजें",
+    "Stars of the cosmos": "ब्रह्मांड के तारे",
+    "Every being is a star. The famous blaze bright; the obscure are hidden or lost — and worth far more when you reveal them. Brightness is fixed by how hidden a being is in the web of threads, never by chance.": "यहाँ हर कोई एक तारा है। प्रसिद्ध तारे तेज़ चमकते हैं; कम जाने-माने छिपे या खोए हैं और उन्हें खोजने पर अधिक पुण्य मिलता है। चमक इस पर निर्भर है कि वह सूत्रों के जाल में कितना छिपा है, संयोग पर नहीं।",
+    "Your rarest finds": "आपकी सबसे दुर्लभ खोजें",
+    "Continue": "आगे बढ़ें",
+    "All three done today": "आज के तीनों काम पूरे",
+    "+60 puṇya · tomorrow brings three more": "+60 पुण्य · कल तीन नए आएँगे",
+    "The Trimūrti": "त्रिमूर्ति",
+    "The Ten Descents": "दशावतार",
+    "The Four Ages": "चार युग",
+    "The Four Vedas": "चार वेद",
+    "The Worlds": "लोक",
+    "The Five Pāṇḍavas": "पाँच पांडव",
+    "The House of Rāma": "राम का घराना",
+    "The Nine Grahas": "नवग्रह",
+    "The Nine Durgās": "नवदुर्गा",
+    "The Ten Mahāvidyās": "दस महाविद्याएँ",
+    "The Seven Mothers": "सप्तमातृकाएँ",
+    "The Four Dhāmas": "चार धाम",
+    "The Twelve Āḻvārs": "बारह आळ्वार",
+    "The Four Śaiva Teachers": "चार शैव गुरु",
+    "First Light": "पहली किरण",
+    "You beheld your first being": "आपने पहला दर्शन किया",
+    "A Pantheon": "देवमंडल",
+    "Twenty-five beings beheld": "पच्चीस के दर्शन",
+    "Scripture Student": "शास्त्र-विद्यार्थी",
+    "Three verses read": "तीन श्लोक पढ़े",
+    "Walker of the Ages": "युगों का यात्री",
+    "All four yugas beheld": "चारों युग देखे",
+    "Every avatāra found": "सब अवतार मिले",
+    "A Hundred Forms": "सौ रूप",
+    "One hundred discovered": "सौ खोजे",
+    "Half the Heavens": "आधा आकाश",
+    "Half the cosmos revealed": "आधा ब्रह्मांड प्रकट",
+    "Pūrṇa — Fullness": "पूर्ण",
+    "The whole cosmos revealed": "पूरा ब्रह्मांड प्रकट",
+    "✦ Revealed": "✦ प्रकट",
+    "📖 Verse read": "📖 श्लोक पढ़ा",
+    "Collection complete": "संग्रह पूर्ण",
+    "Milestone unlocked": "नया पड़ाव",
+    "Your journey through the cosmos": "ब्रह्मांड में आपकी यात्रा",
+    "Your Journey": "आपकी यात्रा",
+    "Your journey": "आपकी यात्रा",
+    "revealed": "देखा",
+    "The cosmos brightens as you discover it. Keep exploring — the dark is still full of light.": "आप जितना खोजते हैं, ब्रह्मांड उतना चमकता है। खोजते रहें, अंधेरे में अभी बहुत प्रकाश है।",
+    "Where you've been": "आप कहाँ-कहाँ गए",
+    "just now": "अभी",
+    "Collections": "संग्रह",
+    "Undiscovered": "अनदेखा",
+    "Milestones": "पड़ाव",
+    "Locked": "अभी बंद",
+    "✦  Share your constellation": "✦  अपना तारामंडल साझा करें",
+    "✦  Behold today's darśana": "✦  आज के दर्शन करें",
+    "Darśana of the day": "आज के दर्शन",
+    "Later": "बाद में",
+    "Lahiri ayanāṃśa": "लाहिरी अयनांश",
+    "midnight": "आधी रात",
+    "6 am": "सुबह 6",
+    "noon": "दोपहर",
+    "6 pm": "शाम 6",
+    "daylight": "दिन का प्रकाश",
+    "weekday": "वार",
+    "the day of": "इनका दिन:",
+    "lunar day": "चंद्र दिवस",
+    "Moon's mansion": "चंद्र का नक्षत्र",
+    "Sun + Moon": "सूर्य + चंद्र",
+    "half a tithi": "आधी तिथि",
+    "to the next sunrise": "अगले सूर्योदय तक",
+    "Sun · Moon signs": "सूर्य · चंद्र राशि",
+    "Abhijit": "अभिजित",
+    "Aries": "मेष",
+    "Taurus": "वृषभ",
+    "Gemini": "मिथुन",
+    "Cancer": "कर्क",
+    "Leo": "सिंह",
+    "Virgo": "कन्या",
+    "Libra": "तुला",
+    "Scorpio": "वृश्चिक",
+    "Sagittarius": "धनु",
+    "Capricorn": "मकर",
+    "Aquarius": "कुंभ",
+    "Pisces": "मीन",
+    "Vaiṣṇava calendars keep it a day later when the tenth tithi still touches dawn.": "दशमी भोर को छुए तो वैष्णव पंचांग इसे एक दिन बाद मानते हैं।",
+    "Close the Sacred Year (Esc)": "पावन वर्ष बंद करें (Esc)",
+    "Download the coming year's festivals as a calendar file (.ics) — opens in Google, Apple or Outlook calendars": "आने वाले वर्ष के उत्सव कैलेंडर फ़ाइल (.ics) में लें; Google, Apple या Outlook कैलेंडर में खुलती है",
+    "The coming year as a wheel of lunar months and festivals": "चंद्र मासों और उत्सवों के चक्र में आने वाला वर्ष",
+    "This browser would not let it be saved": "यह ब्राउज़र सहेजने नहीं दे रहा",
+    "Save the birthdays of the people you love. See each one's birth star, and the day their lunar birthday falls this year. They stay on this device.": "अपनों के जन्मदिन सहेजें। हर एक का जन्म-नक्षत्र और इस वर्ष का चंद्र जन्मदिन देखें। ये इसी डिवाइस पर रहते हैं।",
+    "By the lunar calendar, so the date moves each year. Kept only on this device.": "चंद्र पंचांग से, इसलिए तारीख़ हर वर्ष बदलती है। केवल इसी डिवाइस पर रहता है।",
+    "Add them to my calendar": "इन्हें मेरे कैलेंडर में जोड़ें",
+    "Lunar birthdays for the next three years": "अगले तीन वर्षों के चंद्र जन्मदिन",
+    "Three years of birthdays saved. Open the file to add them to your calendar.": "तीन वर्षों के जन्मदिन सहेजे गए। कैलेंडर में जोड़ने के लिए फ़ाइल खोलें।",
+    "Undo": "वापस लाएँ",
+    "The Moon now": "अभी चंद्र",
+    "The sky at the hour of your birth": "आपके जन्म की घड़ी का आकाश",
+    "The sky right now · enter your date of birth to see your own": "अभी का आकाश · अपना देखने के लिए जन्मतिथि भरें",
+    "Moon sign · your rāśi": "चंद्र राशि · आपकी राशि",
+    "Sun sign · Indian": "सूर्य राशि · भारतीय",
+    "Zodiac sign · Western": "राशि · पश्चिमी",
+    "Day of the week": "सप्ताह का दिन",
+    "Add your birth time for a surer Moon sign.": "चंद्र राशि को पक्का करने के लिए जन्म का समय जोड़ें।",
+    "The Indian and Western zodiacs start from different points, so the two Sun signs often differ. Times are read in this device's time zone.": "भारतीय और पश्चिमी राशिचक्र अलग बिंदुओं से शुरू होते हैं, इसलिए दोनों सूर्य राशियाँ अक्सर अलग होती हैं। समय इस डिवाइस के समय क्षेत्र में पढ़ा जाता है।",
+    "Your lunar birthday": "आपका चंद्र जन्मदिन",
+    "Save to family birthdays": "परिवार के जन्मदिनों में सहेजें",
+    "Whose birthday is this?": "यह किसका जन्मदिन है?",
+    "Story Mode — watch a myth unfold across the cosmos": "कथा: ब्रह्मांड में कथा को घटते देखें",
+    "Pick a path and sit back: the map carries you from one being to the next, a few minutes each. Turn on 🔊 Narrate to hear it.": "एक मार्ग चुनें और आराम से देखें: मानचित्र आपको एक से दूसरे तक ले जाता है, कुछ ही मिनट में। सुनने के लिए 🔊 वाचन चालू करें।",
+    "The story of": "कथा:",
+    "Previous stop": "पिछला पड़ाव",
+    "Play or pause": "चलाएँ या रोकें",
+    "Next stop": "अगला पड़ाव",
+    "End the journey": "यात्रा समाप्त करें",
+    "Link copied — it opens this journey from the start": "लिंक कॉपी हुआ, यह यात्रा शुरू से खोलता है",
+    "Replay": "फिर चलाएँ",
+    "You have walked every journey.": "आपने सब यात्राएँ पूरी कर लीं।",
+    "Timeline": "कालरेखा",
+    "Play through": "चलाते जाएँ",
+    "Back to the history of the whole cosmos": "पूरे ब्रह्मांड के इतिहास पर लौटें",
+    "Close the timeline (Esc)": "कालरेखा बंद करें (Esc)",
+    "Close the timeline": "कालरेखा बंद करें",
+    "This life": "यह जीवन",
+    "🔗 Share": "🔗 साझा करें",
+    "Copy a link that opens the timeline at this moment": "इस क्षण का लिंक कॉपी करें",
+    "Link copied ✓": "लिंक कॉपी हुआ ✓",
+    "Link copied": "लिंक कॉपी हुआ",
+    "Copy this link:": "यह लिंक कॉपी करें:",
+    "Sources": "प्रमाण",
+    "Guided journeys — short paths through the cosmos, a few minutes each": "यात्राएँ: ब्रह्मांड के छोटे मार्ग, कुछ ही मिनट के",
+    "Trace a thread": "सूत्र खोजें",
+    "Trace a thread — find how any two beings are connected": "सूत्र खोजें: कोई भी दो कैसे जुड़े हैं",
+    "Trace a thread between any two beings": "किन्हीं दो के बीच का सूत्र खोजें",
+    "Trace the thread": "सूत्र खोजें",
+    "Choose two beings and see how the cosmos links them.": "दो चुनें और देखें कि ब्रह्मांड उन्हें कैसे जोड़ता है।",
+    "From — e.g. Śiva": "किससे, जैसे शिव",
+    "To — e.g. the churning": "किस तक, जैसे समुद्र मंथन",
+    "No thread links them in the current graph. Open either to explore outward.": "इस मानचित्र में इन्हें जोड़ने वाला कोई सूत्र नहीं है। किसी एक को खोलकर आगे खोजें।",
+    "Pick a being for both ends from the suggestions.": "दोनों सिरों के लिए सुझावों में से एक-एक चुनें।",
+    "Those are the same being — pick two different ones.": "ये दोनों एक ही हैं। दो अलग चुनें।",
+    "Darśana quiz — can you name the beings?": "प्रश्नोत्तरी: क्या आप इन्हें पहचानते हैं?",
+    "Who is this?": "ये कौन हैं?",
+    "Darśana": "दर्शन",
+    "Your journey — every being you have opened so far": "आपकी यात्रा: अब तक आप जिनसे मिले",
+    "Narration — read cards and stories aloud": "वाचन: कार्ड और कथाएँ सुनें",
+    "Narration — read descriptions and stories aloud": "वाचन: विवरण और कथाएँ सुनें",
+    "Sacred ambience — a soft drone in the background": "नाद: पीछे धीमा मधुर स्वर",
+    "My constellation": "मेरा तारामंडल",
+    "My constellation — saved beings": "मेरा तारामंडल: सहेजे हुए",
+    "My constellation — beings you have saved (☆ on any card)": "मेरा तारामंडल: आपके सहेजे हुए (कार्ड पर ☆)",
+    "Guide — a 30-second tour of how to explore": "मार्गदर्शन: 30 सेकंड में जानें कैसे घूमें",
+    "Show the guided tour": "परिचय दिखाएँ",
+    "Surprise me — fly to a random being you haven't met (R)": "अचरज: किसी अनदेखे के पास पहुँचें (R)",
+    "Surprise me — a random being": "अचरज: कोई भी एक",
+    "Sound": "ध्वनि",
+    "Tools": "सुविधाएँ",
+    "Move through the cosmos": "ब्रह्मांड में घूमें",
+    "Drag with one finger to travel · pinch to zoom. Names appear as you zoom in.": "एक उँगली से खींचकर घूमें · दो उँगलियों से पास आएँ। पास आने पर नाम दिखते हैं।",
+    "Drag to travel · scroll to zoom (or use the arrow keys and + / −). Names appear as you zoom in.": "खींचकर घूमें · स्क्रोल से पास आएँ (या तीर वाली कुंजियाँ और + / −)। पास आने पर नाम दिखते हैं।",
+    "Tap anything to open it": "किसी को भी दबाकर खोलें",
+    "Tap": "दबाएँ",
+    "Click": "क्लिक करें",
+    "any glowing body — or its name — to open its card: picture, story, sources and every connection.": "किसी भी चमकते तारे या उसके नाम पर: चित्र, कथा, प्रमाण और सब संबंध खुल जाएँगे।",
+    "to step back out.": "से बाहर लौटें।",
+    "Your map": "आपका मानचित्र",
+    "The small map shows every universe and where you are. Click a galaxy on it to fly there.": "छोटा मानचित्र सब ब्रह्मांड और आपका स्थान दिखाता है। वहाँ पहुँचने के लिए किसी आकाशगंगा पर क्लिक करें।",
+    "Find any being": "किसी को भी खोजें",
+    "Search by name — Narasiṁha, Bhāgavata, Kurukṣetra…": "नाम से खोजें: नरसिंह, भागवत, कुरुक्षेत्र…",
+    "Press / from anywhere.": "कहीं से भी / दबाएँ।",
+    "Not sure where to begin?": "कहाँ से शुरू करें?",
+    "Stories holds guided journeys — “Who is who?” meets the seven great names in about two minutes. Trace shows how any two beings are connected; Quiz tests what you remember.": "कथाओं में छोटी यात्राएँ हैं: \"कौन कौन है\" दो मिनट में सात बड़े नामों से मिलाती है। पथ दिखाता है कि कोई दो कैसे जुड़े हैं; प्रश्नोत्तरी आपकी याद परखती है।",
+    "On any card, ☆ Save adds it to your own constellation; ↗ Share sends a link or a picture card. Reopen this guide any time from “? Guide”.": "कार्ड पर ☆ से उसे अपने तारामंडल में जोड़ें; ↗ से लिंक या चित्र भेजें। यह परिचय कभी भी \"? मार्गदर्शन\" से खोलें।",
+    "Guided tour": "परिचय",
+    "Skip tour": "छोड़ें",
+    "Back": "पीछे",
+    "Begin exploring": "घूमना शुरू करें",
+    "Painting the card…": "कार्ड बन रहा है…",
+    "Link to this being": "इसका लिंक",
+    "Copy link": "लिंक कॉपी करें",
+    "Save image": "चित्र सहेजें",
+    "A shared constellation": "साझा तारामंडल",
+    "Nothing saved yet. Open any being and tap ☆ Save — it joins your own constellation here, marked with a gold ring in the cosmos.": "अभी कुछ सहेजा नहीं है। किसी को भी खोलकर ☆ दबाएँ; वह यहाँ आपके तारामंडल में जुड़ेगा और मानचित्र पर सुनहरे घेरे में दिखेगा।",
+    "Save all to my constellation": "सबको मेरे तारामंडल में सहेजें",
+    "Link to your constellation": "आपके तारामंडल का लिंक",
+    "Save as image": "चित्र के रूप में सहेजें",
+    "Show what the shapes mean": "आकृतियों का अर्थ दिखाएँ",
+    "Fold the key away": "कुंजी बंद करें",
+    "Zen — press Z to bring the controls back": "शांत दृश्य: बटन लौटाने के लिए Z दबाएँ",
+    "Controls back": "बटन लौट आए",
+    "Shortcuts": "शॉर्टकट",
+    "Step back / close": "पीछे / बंद",
+    "Travel": "यात्रा",
+    "Zoom": "पास-दूर",
+    "Save the open being": "खुले कार्ड को सहेजें",
+    "Zen — hide all controls": "शांत दृश्य: सब बटन छिपाएँ",
+    "The Chronicle": "इतिवृत्त",
+    "The Chronicle — the cosmos as one scroll": "इतिवृत्त: एक ही पन्ने में ब्रह्मांड की कथा",
+    "Learn who is who, family by family": "कौन कौन है, परिवार दर परिवार",
+    "The Fourteen Worlds — climb them, one by one": "चौदह लोक: एक-एक कर चढ़ें",
+    "The Book of Stars — constellations, comets, meteors": "तारों की पुस्तक: तारामंडल, धूमकेतु, उल्काएँ",
+    "Before and after: the universe, or the being whose card is open": "पिछला और अगला: ब्रह्मांड, या खुला कार्ड",
+    "Show me around this universe": "इस ब्रह्मांड में घुमाएँ",
+    "The Sacred Atlas — the cosmos on the land": "तीर्थ मानचित्र: धरती पर ब्रह्मांड",
+    "The Pilgrim's Path — puṇya, quests, the daily riddle": "साधक का पथ: पुण्य, काम और रोज़ की पहेली",
+    "The Gallery — every cited artwork, whole": "चित्रशाला: हर चित्र पूरा",
+    "The Living Sky — the real stars and planets above you now": "जीवंत आकाश: अभी आपके ऊपर के असली तारे और ग्रह",
+    "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions": "पावन वर्ष: सही दिन पर उत्सव, और ☾ में 27 नक्षत्र",
+    "In a story: pause, step back, step on (Esc ends it)": "कथा में: रोकें, पीछे, आगे (Esc से समाप्त)",
+    "Earlier / later moment": "पिछला / अगला क्षण",
+    "This sheet": "यह सूची",
+    "On touch: drag to travel · pinch to zoom · tap to open · press and hold to peek.": "फ़ोन पर: खींचकर घूमें · दो उँगलियों से पास आएँ · दबाकर खोलें · देर तक दबाकर झलक देखें।",
+    "The whole cosmos — galaxies of beings": "पूरा ब्रह्मांड, सब आकाशगंगाएँ",
+    "Every thread at once — the web of relations": "सारे सूत्र एक साथ: संबंधों का जाल",
+    "Arrange every being by its yuga": "सबको उनके युग के अनुसार देखें",
+    "Fly through the cosmos in three dimensions": "ब्रह्मांड में तीन आयामों में उड़ें",
+    "Show only the four ages": "केवल चार युग दिखाएँ",
+    "Show only the worlds": "केवल लोक दिखाएँ",
+    "Show only the holy places": "केवल तीर्थ दिखाएँ",
+    "Show only the planets": "केवल ग्रह दिखाएँ",
+    "choose": "चुनें",
+    "go": "जाएँ",
+    "anytime": "कभी भी",
+    "Nothing by that name — try another spelling, or press Enter to ask the cosmos.": "इस नाम का कुछ नहीं मिला। दूसरी वर्तनी आज़माएँ, या Enter दबाकर ब्रह्मांड से पूछें।",
+    "Descends as": "इनके रूप में अवतरित",
+    "Your birth star and zodiac signs, from your date of birth": "जन्मतिथि से आपका जन्म-नक्षत्र और राशियाँ",
+    "Today's Panchang — sunrise, tithi, nakshatra, the hours and a verse": "आज का पंचांग: सूर्योदय, तिथि, नक्षत्र, समय और एक श्लोक",
+    "The Sacred Year — the festivals of the coming year on their true days": "पावन वर्ष: आने वाले वर्ष के उत्सव अपने सही दिन पर",
+    "The Chronicle — the whole cosmos told as one scroll, the map following along": "इतिवृत्त: पूरे ब्रह्मांड की कथा एक ही पन्ने में, साथ चलता मानचित्र",
+    "Learn who is who — every universe, family by family, as one scroll": "कौन कौन है: हर ब्रह्मांड, परिवार दर परिवार, एक ही पन्ने में",
+    "Darshan quiz — can you name the beings?": "प्रश्नोत्तरी: क्या आप इन्हें पहचानते हैं?",
+    "The Living Sky — the real stars and planets above you now, each with its story": "जीवंत आकाश: अभी आपके ऊपर के असली तारे और ग्रह, हर एक की कथा के साथ",
+    "The Book of Stars — all 88 constellations, comets, meteor showers and nebulae": "तारों की पुस्तक: सभी 88 तारामंडल, धूमकेतु, उल्का वर्षाएँ और नीहारिकाएँ",
+    "Surprise me — fly to a random being you haven't met": "अचरज: किसी अनदेखे के पास पहुँचें",
+    "The Gallery — all cited artworks on one wall": "चित्रशाला: सब चित्र एक साथ",
+    "The Chronicle of the Cosmos": "ब्रह्मांड का इतिवृत्त",
+    "Play the Chronicle": "इतिवृत्त चलाएँ",
+    "Play — let it unfold (Space)": "चलाएँ (Space)",
+    "Share this chapter": "यह अध्याय साझा करें",
+    "Close the Chronicle (Esc)": "इतिवृत्त बंद करें (Esc)",
+    "Close (Esc)": "बंद करें (Esc)",
+    "Ānanta · A life": "Ānanta · एक जीवन",
+    "Ānanta · The Chronicle": "Ānanta · इतिवृत्त",
+    "Ānanta · The Chronicle · one age": "Ānanta · इतिवृत्त · एक युग",
+    "From the lotus to the dark age": "कमल से कलियुग तक",
+    "Scroll": "स्क्रोल करें",
+    "▶  Play this life": "▶  यह जीवन देखें",
+    "▶  Play it as a film": "▶  फ़िल्म की तरह चलाएँ",
+    "And the wheel turns": "और चक्र घूमता है",
+    "Kali is not the end": "कलि अंत नहीं है",
+    "In the traditions' telling the ages turn again — Kṛta follows Kali, and the lotus rises once more from Viṣṇu's navel. Every being you met here has its own card, its own life, its own threads.": "परंपरा कहती है कि युग फिर घूमते हैं: कलि के बाद सतयुग आता है और विष्णु की नाभि से कमल फिर उठता है। यहाँ मिले हर एक का अपना कार्ड, अपना जीवन और अपने सूत्र हैं।",
+    "✦ Explore the cosmos": "✦ ब्रह्मांड देखें",
+    "The life, as told": "जीवन, जैसा कहा गया",
+    "Every name you met along the way has a life of its own — tap any of them above, or step back into the story of the whole cosmos.": "राह में मिले हर नाम का अपना जीवन है। ऊपर किसी को भी दबाएँ, या पूरे ब्रह्मांड की कथा पर लौटें।",
+    "✦ The whole Chronicle": "✦ पूरा इतिवृत्त",
+    "The age ends": "युग समाप्त होता है",
+    "↺ Begin again": "↺ फिर से शुरू करें",
+    "Scroll to enter the cosmos": "ब्रह्मांड में प्रवेश के लिए स्क्रोल करें",
+    "The dawn of creation": "सृष्टि की भोर",
+    "Loading the cosmos…": "ब्रह्मांड खुल रहा है…",
+    "Network and By age, redrawn": "जाल और युगानुसार, नए रूप में",
+    "Network shows one being with everyone tied to them, grouped by how they are related. By age sets the four ages side by side, best known first.": "जाल एक को उसके सब संबंधियों के साथ दिखाता है, संबंध के अनुसार समूहों में। युगानुसार चारों युग साथ-साथ दिखाता है, सबसे प्रसिद्ध पहले।",
+    "The site in Hinglish": "साइट अब हिंग्लिश में",
+    "Choose English, हिंदी or Hinglish from the language button. The timeline, the journeys and every tagline now speak all three.": "भाषा के बटन से अंग्रेज़ी, हिंदी या हिंग्लिश चुनें। कालरेखा, यात्राएँ और सारी पंक्तियाँ अब तीनों में हैं।",
+    "☾ Among the 27 mansions": "☾ 27 नक्षत्रों में",
+    "north": "उत्तर",
+    "north-east": "उत्तर-पूर्व",
+    "east": "पूर्व",
+    "south-east": "दक्षिण-पूर्व",
+    "south": "दक्षिण",
+    "south-west": "दक्षिण-पश्चिम",
+    "west": "पश्चिम",
+    "north-west": "उत्तर-पश्चिम",
+    "· ✓ walked": "· ✓ पूरी",
+    "✓ walked": "✓ पूरी",
+    "Welcome to Ānanta": "Ānanta में आपका स्वागत है",
+    "first": "पहला",
+    "second": "दूसरा",
+    "third": "तीसरा",
+    "fourth": "चौथा",
+    "fifth": "पाँचवाँ",
+    "sixth": "छठा",
+    "seventh": "सातवाँ",
+    "highest": "सबसे ऊँचा",
+    "lowest": "सबसे नीचा",
+    "· we are here": "· हम यहाँ हैं",
+    "bright": "शुक्ल",
+    "dark": "कृष्ण",
+    "deity": "देवता",
+    "avatar": "अवतार",
+    "character": "पात्र",
+    "figure": "ऋषि/संत",
+    "text": "ग्रंथ",
+    "story": "कथा",
+    "place": "स्थान",
+    "loka": "लोक",
+    "yuga": "युग",
+    "northeast": "उत्तर-पूर्व",
+    "southeast": "दक्षिण-पूर्व",
+    "southwest": "दक्षिण-पश्चिम",
+    "northwest": "उत्तर-पश्चिम",
+    "Jan": "जनवरी",
+    "Feb": "फ़रवरी",
+    "Mar": "मार्च",
+    "Apr": "अप्रैल",
+    "Jun": "जून",
+    "Jul": "जुलाई",
+    "Aug": "अगस्त",
+    "Sep": "सितंबर",
+    "Oct": "अक्टूबर",
+    "Nov": "नवंबर",
+    "Dec": "दिसंबर",
+    "@Sun": "रवि",
+    "@Mon": "सोम",
+    "@Tue": "मंगल",
+    "@Wed": "बुध",
+    "@Thu": "गुरु",
+    "@Fri": "शुक्र",
+    "@Sat": "शनि",
+    "Kṛṣṇa's declaration of his repeated descent (avatāra) — the charter of the Daśāvatāra.": "बार-बार अवतार लेने की कृष्ण की घोषणा, दशावतार का आधार।",
+    "The opening verse of the Īśa Upaniṣad.": "ईश उपनिषद का पहला मंत्र।",
+    "The mahāvākya 'tat tvam asi' — Uddālaka's teaching to his son Śvetaketu (6.8.7).": "महावाक्य 'तत् त्वम् असि': पुत्र श्वेतकेतु को उद्दालक का उपदेश (6.8.7)।",
+    "The mahāvākya of the Bṛhadāraṇyaka (1.4.10): knowing thus, the sage became the All.": "बृहदारण्यक का महावाक्य (1.4.10): इसे जानकर ऋषि सर्वरूप हो गए।",
+    "The mahāvākya of the Aitareya (Ṛgveda tradition).": "ऐतरेय का महावाक्य (ऋग्वेद परंपरा)।",
+    "The opening of the Māṇḍūkya, on Oṁ and the states of consciousness.": "मांडूक्य का आरंभ: ओम् और चेतना की अवस्थाएँ।",
+    "The definition of Brahman from the Brahmānanda Vallī (2.1.1).": "ब्रह्मानंद वल्ली (2.1.1) से ब्रह्म की परिभाषा।",
+    "The very first verse of the Ṛgveda — the opening words of the śruti tradition.": "ऋग्वेद का सबसे पहला मंत्र, श्रुति परंपरा के आरंभिक शब्द।",
+    "The Gāyatrī mantra, addressed to Savitṛ — the most venerated verse of the tradition.": "सविता को अर्पित गायत्री मंत्र, परंपरा का सबसे पूजित मंत्र।",
+    "The first śloka of the thousand names of Viṣṇu, taught by Bhīṣma to Yudhiṣṭhira.": "विष्णु सहस्रनाम का पहला श्लोक, जो भीष्म ने युधिष्ठिर को सिखाया।",
+    "The refrain of the Tantric hymn in the Devī Māhātmya, saluting the Goddess as consciousness, power, peace and every force in all that is.": "देवी माहात्म्य के स्तोत्र की टेक, जो देवी को चेतना, शक्ति, शांति और हर बल के रूप में प्रणाम करती है।",
+    "The first verse of Tulsīdās's forty-verse hymn to Hanumān.": "तुलसीदास की हनुमान चालीसा की पहली चौपाई।",
+    "The famous opening of the Saundarya Laharī, declaring the inseparability of Śiva and the Goddess.": "सौंदर्यलहरी का प्रसिद्ध आरंभ: शिव और देवी अलग नहीं हैं।",
+    "The opening of the hymn ascribed to Rāvaṇa, its thundering meter miming the dance of Śiva.": "रावण का माना जाने वाला स्तोत्र; इसका गरजता छंद शिव के नृत्य जैसा है।",
+    "Kṛṣṇa to the grieving Arjuna, on the Self.": "दुखी अर्जुन से कृष्ण, आत्मा के बारे में।",
+    "The Gītā's image for rebirth.": "पुनर्जन्म के लिए गीता का चित्र।",
+    "The heart of karma-yoga: work done without grasping at its result.": "कर्मयोग का सार: फल पकड़े बिना किया गया काम।",
+    "From the chapter on meditation.": "ध्यान के अध्याय से।",
+    "A promise to the devoted.": "भक्तों को दिया वचन।",
+    "Why the smallest offering is enough.": "सबसे छोटा अर्पण भी क्यों पर्याप्त है।",
+    "Near the close of the teaching. The traditions read 'letting go of all dharmas' differently.": "उपदेश के अंत के पास। 'सब धर्मों को छोड़कर' का अर्थ परंपराएँ अलग-अलग करती हैं।",
+    "From Yama's teaching to Naciketas.": "नचिकेता को यम के उपदेश से।",
+    "The verse also stands in the Ṛgveda (1.164.20).": "यह मंत्र ऋग्वेद (1.164.20) में भी है।",
+    "Its first words are India's national motto.": "इसके पहले शब्द भारत का राष्ट्रीय आदर्श वाक्य हैं।",
+    "The purifying prayers; the Upaniṣad itself explains that darkness means death and light the deathless.": "पवित्र करने वाली प्रार्थनाएँ; उपनिषद स्वयं बताता है कि अंधकार मृत्यु है और प्रकाश अमरता।",
+    "A teacher's parting words to students who have finished their study.": "शिक्षा पूरी करने वाले शिष्यों से गुरु के विदाई के शब्द।",
+    "The opening of a hymn to the Viśvedevas, all the gods.": "विश्वेदेवों, यानी सब देवों, के सूक्त का आरंभ।",
+    "From the riddle hymn of Dīrghatamas.": "दीर्घतमा के पहेली-सूक्त से।",
+    "The Mahāmṛtyuñjaya mantra, sung to Śiva as the three-eyed.": "महामृत्युंजय मंत्र, तीन नेत्रों वाले शिव के लिए।",
+    "The last verse of the last hymn of the Ṛgveda.": "ऋग्वेद के अंतिम सूक्त का अंतिम मंत्र।",
+    "📍 Janakpur (Nepal) is traditionally Janaka's Mithilā": "📍 जनकपुर (नेपाल) परंपरा में जनक की मिथिला है",
+    "📍 Citrakūṭa hills on the Uttar Pradesh–Madhya Pradesh border": "📍 उत्तर प्रदेश और मध्य प्रदेश की सीमा पर चित्रकूट की पहाड़ियाँ",
+    "📍 Daṇḍakāraṇya — the forest belt of central India, plotted at its rough centre": "📍 दंडकारण्य: मध्य भारत का वन क्षेत्र, बीच में अंकित",
+    "📍 Nashik, on the Godāvarī": "📍 गोदावरी पर नासिक",
+    "📍 the Hampi region on the Tuṅgabhadrā": "📍 तुंगभद्रा पर हंपी क्षेत्र",
+    "📍 traditionally identified with Sri Lanka; the identification is debated": "📍 परंपरा में श्रीलंका; इस पहचान पर मतभेद है",
+    "📍 the mountain of Laṅkā in the epic; placed beside it": "📍 महाकाव्य में लंका का पर्वत; उसके पास अंकित",
+    "📍 the Purana Qila mound in Delhi": "📍 दिल्ली में पुराना क़िला का टीला",
+    "📍 the Goddess's shrine at Śrīśailam, beside Mallikārjuna": "📍 श्रीशैलम में मल्लिकार्जुन के पास देवी का मंदिर",
+    "📍 Deoghar — one of the sites claimed as this Jyotirliṅga": "📍 देवघर: इस ज्योतिर्लिंग के माने गए स्थानों में से एक",
+    "📍 Mandar Hill (Banka, Bihar) is locally identified with the churning-mountain": "📍 मंदार पर्वत (बाँका, बिहार) को स्थानीय लोग मंथन का पर्वत मानते हैं",
+    "📍 Mount Kailash in Tibet, revered as Śiva's Kailāsa": "📍 तिब्बत का कैलास पर्वत, शिव का कैलास",
+    "📍 the Himālaya, plotted along its central arc": "📍 हिमालय, बीच की चाप पर अंकित",
+    "📍 the Vindhya range, plotted at its centre": "📍 विंध्य पर्वतमाला, बीच में अंकित",
+    "Delhi": "दिल्ली",
+    "Tirupati": "तिरुपति",
+    "Cennai": "चेन्नई",
+    "Kaulava": "कौलव",
+    "Taitila": "तैतिल",
+    "Bava": "बव",
+    "Gara": "गर",
+    "Dhanus": "धनु",
+    "Dhanu": "धनु",
+    "Karka": "कर्क",
+    "Kumbha": "कुंभ",
+    "Makara": "मकर",
+    "Mithuna": "मिथुन",
+    "Pan-Hindu": "सर्व हिंदू",
+    "Southern tradition": "दक्षिण की परंपरा",
+    "Uttara Kāṇḍa": "उत्तर कांड",
+    "Skanda Purāṇa / folk": "स्कंद पुराण / लोककथा",
+    "Bhāgavata / Vāyu Purāṇa": "भागवत / वायु पुराण",
+    "Śiva Purāṇa (I) — Śiva arrives": "शिव पुराण (1): शिव आते हैं",
+    "Śiva Purāṇa (II) — Brahmā from Śiva": "शिव पुराण (2): शिव से ब्रह्मा",
+    "Bhāgavata — Catuḥślokī (2.9)": "भागवत: चतुःश्लोकी (2.9)",
+    "Devī Māhātmya (Mārkaṇḍeya Purāṇa)": "देवी माहात्म्य (मार्कंडेय पुराण)",
+    "beheld ✦": "देखा ✦",
+    "beheld": "देखा",
+    "new": "नया",
+    "folk": "लोककथा",
+    "Puranic": "पौराणिक",
+    "puranic": "पौराणिक",
+    "@Bala": "बाल कांड",
+    "@Ayodhya": "अयोध्या कांड",
+    "@Aranya": "अरण्य कांड",
+    "@Kish": "किष्किंधा कांड",
+    "@Sundara": "सुंदर कांड",
+    "@Yuddha": "युद्ध कांड",
+    "@Uttara": "उत्तर कांड",
+    "@Adi": "आदि पर्व",
+    "@Sabha": "सभा पर्व",
+    "@Vana": "वन पर्व",
+    "@Virata": "विराट पर्व",
+    "@Udyoga": "उद्योग पर्व",
+    "@Bhishma": "भीष्म पर्व",
+    "@Drona": "द्रोण पर्व",
+    "@Karna": "कर्ण पर्व",
+    "@Shalya": "शल्य पर्व",
+    "@Sauptika": "सौप्तिक पर्व",
+    "@Stri": "स्त्री पर्व",
+    "@Shanti": "शांति पर्व",
+    "@Anushasana": "अनुशासन पर्व",
+    "@Ashvamedhika": "आश्वमेधिक पर्व",
+    "@Ashramavasika": "आश्रमवासिक पर्व",
+    "@Mausala": "मौसल पर्व",
+    "@Mahaprasthanika": "महाप्रस्थानिक पर्व",
+    "@Svargarohana": "स्वर्गारोहण पर्व",
+    "is an incarnation of": "इनके अंशावतार हैं:",
+    "emanates from": "इनसे प्रकट हैं:",
+    "is the consort of": "इनके जीवनसाथी हैं:",
+    "is a child of": "इनकी संतान हैं:",
+    "is narrated in": "इस ग्रंथ में वर्णित:",
+    "is a rebirth of": "इनका पुनर्जन्म हैं:",
+    "follows from": "इसका परिणाम:",
+    "is bound by a boon to": "इनके वर से बँधे हैं:",
+    "is slain by": "इनके हाथों मारे गए:",
+    "is a devotee of": "इनके भक्त हैं:",
+    "is an enemy of": "इनके शत्रु हैं:",
+    "is the abode of": "इनका धाम है:",
+    "is one of": "इस समूह में हैं:",
+    "is followed by": "इसके बाद आता है:",
+    "is set in": "यहाँ घटित:",
+    "is a disciple of": "इनके शिष्य हैं:",
+    "comments on": "इसकी व्याख्या:",
+    "is identified with": "इनसे अभिन्न:",
+    "is a sibling of": "इनके भाई-बहन हैं:",
+    "is a companion of": "इनके साथी हैं:",
+    "is a descendant of": "इनके वंशज हैं:",
+    "is linked with": "इनसे जुड़े हैं:",
+    "Divya Prabandham": "दिव्य प्रबंधम",
+    "Devī Māhātmya (Durgā Saptaśatī)": "देवी माहात्म्य (दुर्गा सप्तशती)",
+    "Sthalapurāṇa & regional tradition": "स्थलपुराण और क्षेत्रीय परंपरा",
+    "Śaṅkara-digvijaya (Mādhavīya)": "शंकर-दिग्विजय (माधवीय)",
+    "Guruparamparā-prabhāvam": "गुरुपरंपरा-प्रभावम",
+    "Madhva-vijaya": "मध्व-विजय",
+    "Bhaktamāla": "भक्तमाल",
+    "Bhaktavijaya": "भक्तविजय",
+    "Gurucaritra": "गुरुचरित्र",
+    "Tiruviḷaiyāṭal Purāṇam": "तिरुविळैयाडल पुराणम",
+    "Tantracūḍāmaṇi (Pīṭhanirṇaya)": "तंत्रचूड़ामणि (पीठनिर्णय)",
+    "Śrī Sāī Satcarita": "श्री साईं सच्चरित",
+    "Śrī Śrī Rāmakṛṣṇa Kathāmṛta": "श्री श्री रामकृष्ण कथामृत",
+    "Autobiography of a Yogi": "योगी कथामृत",
+    "Historical record and standard biographies": "ऐतिहासिक अभिलेख और मान्य जीवनियाँ",
+    "Aitareya Brāhmaṇa": "ऐतरेय ब्राह्मण",
+    "Taittirīya Brāhmaṇa": "तैत्तिरीय ब्राह्मण",
+    "Mahābhāgavata Purāṇa": "महाभागवत पुराण",
+    "Brāhmasphuṭasiddhānta": "ब्राह्मस्फुटसिद्धांत",
+    "Līlāvatī": "लीलावती",
+    "The Sacred Atlas — the cosmos on the land of Bhārata (M)": "पवित्र मानचित्र: भारतभूमि पर ब्रह्मांड (M)",
+    "Open the Sacred Year — festivals on their true days": "पवित्र वर्ष खोलें: त्योहार अपने सही दिनों पर",
+    "Open the Chronicle — the story of the cosmos as one scroll": "इतिवृत्त खोलें: ब्रह्मांड की कथा एक ही धारा में",
+    "Open the Living Sky — the real stars and planets above you now": "जीवंत आकाश खोलें: अभी आपके ऊपर के असली तारे और ग्रह",
+    "Open the Book of Stars — all 88 constellations, comets and meteor showers": "तारों की पुस्तक खोलें: सभी 88 तारामंडल, धूमकेतु और उल्का वर्षा",
+    "Open the Gallery of cited artworks": "चित्रशाला खोलें",
+    "Earlier ( [ )": "पहले ( [ )",
+    "Later ( ] )": "आगे ( ] )",
+    "Play through (turn on Narrate to hear it read)": "पूरा चलाएँ (सुनने के लिए वाचन चालू करें)",
+    "The day before": "पिछला दिन",
+    "Choose a day": "दिन चुनें",
+    "The day after": "अगला दिन",
+    "Sunrise and moonrise for which place?": "किस स्थान का सूर्योदय और चंद्रोदय?",
+    "Read it with its transliteration and note": "लिप्यंतरण और टिप्पणी के साथ पढ़ें",
+    "See it on the wheel of 27 mansions": "27 नक्षत्रों के चक्र पर देखें",
+    "The last muhūrta but one of the night — the hour kept for prayer and study": "रात का अंतिम से पहला मुहूर्त: प्रार्थना और अध्ययन का समय",
+    "The eighth of the day's fifteen muhūrtas, at noon": "दिन के पंद्रह मुहूर्तों में आठवाँ, दोपहर में",
+    "An eighth of the daylight many, above all in the south, avoid for new beginnings": "दिन का आठवाँ भाग, जिसमें बहुत लोग, विशेषकर दक्षिण में, नया काम शुरू नहीं करते",
+    "Ages": "युग",
+    "The sky. Drag to look around, or use the buttons below to find a star or planet.": "आकाश। देखने के लिए खींचें, या तारा या ग्रह खोजने के लिए नीचे के बटन दबाएँ।",
+    "The fourteen worlds, one above another. Drag to turn them, or use the ladder of names to travel.": "चौदह लोक, एक के ऊपर एक। घुमाने के लिए खींचें, या यात्रा के लिए नामों की सीढ़ी का प्रयोग करें।",
+    "Every place you open is stamped on your map with a white ring.": "खोला हुआ हर स्थान आपके मानचित्र पर सफ़ेद घेरे से अंकित होता है।",
+    "Sindhu": "सिंधु",
+    "Vindhya": "विंध्य",
+    "Tirumala": "तिरुमला",
+    "Leo Minor": "लघु सिंह",
+    "✧ Star": "✧ तारा",
+    "Ujjayinī": "उज्जयिनी",
+    "The whole sky with its 88 constellations. Drag to move, scroll or pinch to zoom, or use the list.": "88 तारामंडलों सहित पूरा आकाश। चलाने के लिए खींचें, बड़ा करने के लिए स्क्रॉल या पिंच करें, या सूची का प्रयोग करें।",
+    "Purāṇic": "पौराणिक",
+    "· click to open": "· खोलने के लिए क्लिक करें",
+    "slain by": "वध करने वाले",
+    "devotees": "भक्त",
+    "avatāras": "अवतार",
+    "children": "संतान",
+    "parents": "माता-पिता",
+    "disciples": "शिष्य",
+    "enemies": "शत्रु",
+    "consorts": "जीवनसाथी",
+    "slays": "जिनका वध किया",
+    "slew": "जिनका वध किया",
+    "teachers": "गुरु",
+    "companions": "साथी",
+    "What is today's tithi": "आज की तिथि क्या है",
+    "What is the next festival": "अगला उत्सव कौन सा है",
+    "What is my birth star": "मेरा जन्म-नक्षत्र क्या है",
+    "When is sunrise today": "आज सूर्योदय कब है",
+    "Who are the Pāṇḍavas": "पांडव कौन हैं",
+    "Who are the seven sages": "सप्तर्षि कौन हैं",
+    "Who is the goddess of wealth": "धन की देवी कौन हैं",
+    "When is the next Ekadashi": "अगली एकादशी कब है",
+    "When is the next full moon": "अगली पूर्णिमा कब है",
+    "When is the next new moon": "अगली अमावस्या कब है",
+    "When is the next meteor shower": "अगली उल्का वर्षा कब है",
+    "Show me the fourteen worlds": "चौदह लोक दिखाओ",
+    "Show me the constellations": "तारामंडल दिखाओ",
+    "Festivals this month": "इस महीने के उत्सव",
+    "The festivals ahead": "आने वाले उत्सव",
+    "Festivals in the next month": "अगले एक महीने के उत्सव",
+    "Who are the trimurti": "त्रिमूर्ति कौन हैं",
+    "List the nine planets": "नवग्रह कौन हैं",
+    "List the four dhams": "चार धाम कौन से हैं",
+    "List the four Vedas": "चार वेद कौन से हैं",
+    "List the ten avatars": "दशावतार कौन हैं",
+    "List the nine Durgas": "नवदुर्गा कौन हैं",
+    "List the ten Mahāvidyās": "दस महाविद्याएँ कौन हैं",
+    "List the seven mothers": "सप्तमातृकाएँ कौन हैं",
+    "List the yugas": "चार युग कौन से हैं",
+    "List the alvars": "आळ्वार कौन हैं",
+    "List the nayanmars": "नायनार कौन हैं",
+    "Yes": "हाँ",
+    "siblings": "भाई-बहन",
+    "avatars": "अवतार",
+    "Who is the god of learning": "विद्या के देवता कौन हैं",
+    "Who is the goddess of learning": "विद्या की देवी कौन हैं",
+    "Who is the god of knowledge": "ज्ञान के देवता कौन हैं",
+    "Who is the goddess of knowledge": "ज्ञान की देवी कौन हैं",
+    "Who is the god of wisdom": "बुद्धि के देवता कौन हैं",
+    "Who is the goddess of wisdom": "बुद्धि की देवी कौन हैं",
+    "Who is the god of wealth": "धन के देवता कौन हैं",
+    "Who is the god of death": "मृत्यु के देवता कौन हैं",
+    "Who is the goddess of death": "मृत्यु की देवी कौन हैं",
+    "Who is the god of rain": "वर्षा के देवता कौन हैं",
+    "Who is the goddess of rain": "वर्षा की देवी कौन हैं",
+    "Who is the god of wind": "वायु के देवता कौन हैं",
+    "Who is the goddess of wind": "वायु की देवी कौन हैं",
+    "Who is the god of fire": "अग्नि के देवता कौन हैं",
+    "Who is the goddess of fire": "अग्नि की देवी कौन हैं",
+    "Who is the god of sea": "समुद्र के देवता कौन हैं",
+    "Who is the goddess of sea": "समुद्र की देवी कौन हैं",
+    "Who is the god of water": "जल के देवता कौन हैं",
+    "Who is the goddess of water": "जल की देवी कौन हैं",
+    "Who is the god of love": "प्रेम के देवता कौन हैं",
+    "Who is the goddess of love": "प्रेम की देवी कौन हैं",
+    "Who is the god of war": "युद्ध के देवता कौन हैं",
+    "Who is the goddess of war": "युद्ध की देवी कौन हैं",
+    "Who is the god of music": "संगीत के देवता कौन हैं",
+    "Who is the goddess of music": "संगीत की देवी कौन हैं",
+    "Who is the god of snakes": "सर्पों के देवता कौन हैं",
+    "Who is the goddess of snakes": "सर्पों की देवी कौन हैं",
+    "Who is the god of creation": "सृष्टि के देवता कौन हैं",
+    "Who is the goddess of creation": "सृष्टि की देवी कौन हैं",
+    "Who is the god of destruction": "संहार के देवता कौन हैं",
+    "Who is the goddess of destruction": "संहार की देवी कौन हैं",
+    "Who is the god of obstacles": "विघ्नों के देवता कौन हैं",
+    "Who is the goddess of obstacles": "विघ्नों की देवी कौन हैं",
+    "Who is the god of dawn": "उषा के देवता कौन हैं",
+    "Who is the goddess of dawn": "उषा की देवी कौन हैं",
+    "Who is the god of justice": "न्याय के देवता कौन हैं",
+    "Who is the goddess of justice": "न्याय की देवी कौन हैं",
+    "Who is the god of dharma": "धर्म के देवता कौन हैं",
+    "Who is the goddess of dharma": "धर्म की देवी कौन हैं",
+    "Who is the god of the gods": "देवों के देवता कौन हैं",
+    "Who is the goddess of the gods": "देवों की देवी कौन हैं",
+    "Who is the god of the asuras": "असुरों के देवता कौन हैं",
+    "Who is the goddess of the asuras": "असुरों की देवी कौन हैं",
+    "Who is the god of heaven": "स्वर्ग के देवता कौन हैं",
+    "Who is the goddess of heaven": "स्वर्ग की देवी कौन हैं",
+    "Who is the god of medicine": "चिकित्सा के देवता कौन हैं",
+    "Who is the goddess of medicine": "चिकित्सा की देवी कौन हैं",
+    "the svayamvara": "स्वयंवर",
+    "the exile forest": "वनवास",
+    "the abduct carries off": "हरण",
+    "the dice game": "जुआ",
+    "the bridge": "सेतु",
+    "the churning ocean": "मंथन",
+    "the poison": "विष",
+    "the nectar": "अमृत",
+    "the bow": "धनुष",
+    "the vow": "प्रतिज्ञा",
+    "the austerity tapas": "तपस्या",
+    "the crowned coronation": "राज्याभिषेक",
+    "the chakravyuha": "चक्रव्यूह",
+    "the win wins": "जीत",
+    "the burns burning": "दहन",
+    "the lifts": "उठाना",
+    "the war battle": "युद्ध",
+    "the disrobing": "चीरहरण",
+    "the steals": "चोरी",
+    "Ask in your own language": "अपनी भाषा में पूछें",
+    "Ask in Hindi or Hinglish, typed or aloud: “Ravan ko kisne mara?” Search understands राम as well as Rama.": "हिंदी या हिंग्लिश में लिखकर या बोलकर पूछें: \"रावण को किसने मारा?\" खोज अब हिंदी नाम भी समझती है।",
+    "✉ Send today's card": "✉ आज का कार्ड भेजें",
+    "✉ Send this day's card": "✉ इस दिन का कार्ड भेजें",
+    "🪔 Send a card": "🪔 कार्ड भेजें",
+    "The Moon is in": "चंद्र अभी यहाँ है",
+    "The Moon is here now.": "चंद्र अभी यहीं है।",
+    "The Sun is in this mansion now.": "सूर्य अभी इसी नक्षत्र में है।",
+    "all day": "पूरे दिन",
+    "✶ Faint star": "✶ मंद तारा",
+    "▶ Fly along the thread": "▶ इस सूत्र पर उड़ें",
+    "Timeline — history / a being's life": "समयरेखा: इतिहास या किसी का जीवन",
+    "Kāśī": "काशी",
+    "Mumbaī": "मुंबई",
+    "Kolkātā": "कोलकाता",
+    "Beṅgaḷūru": "बेंगलुरु",
+    "Purī": "पुरी",
+    "Epics": "महाकाव्य",
+    "The two epics, scene by scene": "दोनों महाकाव्य, दृश्य दर दृश्य",
+    "The Rāmāyaṇa and the Mahābhārata, scene by scene across the land (I)": "रामायण और महाभारत, भूमि पर दृश्य दर दृश्य (I)",
+    "The Rāmāyaṇa and the Mahābhārata, scene by scene across the land": "रामायण और महाभारत, पूरी भूमि पर दृश्य दर दृश्य",
+    "Scenes from the epics": "महाकाव्यों के दृश्य",
+    "The two great epics, told whole": "दोनों महाकाव्य, पूरी कथा",
+    "Scroll through the Rāmāyaṇa and the Mahābhārata in 120 scenes while the road draws itself across the land. 82 show an old painting of that very moment; tap it to see it large. At Kurukṣetra the armies move in the arrays the text names.": "रामायण और महाभारत को 120 दृश्यों में पढ़ें, और साथ-साथ कथा का मार्ग भूमि पर बनता जाता है। 82 दृश्यों में उसी क्षण का पुराना चित्र है; बड़ा देखने के लिए उसे छुएँ। कुरुक्षेत्र में सेनाएँ उन व्यूहों में चलती हैं जिनके नाम ग्रंथ देता है।"
+  },
+  "patterns": [
+    [
+      "The Gallery — all (\\d+) cited artworks on one wall",
+      "चित्रशाला: सभी $1 चित्र एक साथ"
+    ],
+    [
+      "↓ (.+)",
+      "↓ {1}"
+    ],
+    [
+      "(\\d+) steps? along the thread",
+      "सूत्र पर $1 कदम"
+    ],
+    [
+      "Nakṣatra (\\d+) of 27",
+      "27 में से $1वाँ नक्षत्र"
+    ],
+    [
+      "Ruled by (.+)",
+      "अधिपति {1}"
+    ],
+    [
+      "The Moon is here now — until (.+)\\.",
+      "चंद्र अभी यहीं है, $1 तक।"
+    ],
+    [
+      "The Moon next enters it (.+)\\.",
+      "चंद्र यहाँ फिर $1 को आएगा।"
+    ],
+    [
+      "Born under it: (.+)\\.",
+      "इसमें जन्मे: {,1}।"
+    ],
+    [
+      "Spans ([\\d.]+)°–([\\d.]+)° of the sidereal zodiac\\.",
+      "निरयन राशिचक्र में $1° से $2° तक।"
+    ],
+    [
+      "← (.+)",
+      "← {1}"
+    ],
+    [
+      "Related art — one of (.+)",
+      "संबंधित चित्र: {1}"
+    ],
+    [
+      "When did (.+) and (.+) svayamvara",
+      "{1} और {2}: स्वयंवर"
+    ],
+    [
+      "When did (.+) and (.+) exile forest",
+      "{1} और {2}: वनवास"
+    ],
+    [
+      "When did (.+) and (.+) abduct carries off",
+      "{1} और {2}: हरण"
+    ],
+    [
+      "When did (.+) and (.+) dice game",
+      "{1} और {2}: जुआ"
+    ],
+    [
+      "When did (.+) and (.+) bridge",
+      "{1} और {2}: सेतु"
+    ],
+    [
+      "When did (.+) and (.+) churning ocean",
+      "{1} और {2}: मंथन"
+    ],
+    [
+      "When did (.+) and (.+) poison",
+      "{1} और {2}: विष"
+    ],
+    [
+      "When did (.+) and (.+) nectar",
+      "{1} और {2}: अमृत"
+    ],
+    [
+      "When did (.+) and (.+) bow",
+      "{1} और {2}: धनुष"
+    ],
+    [
+      "When did (.+) and (.+) vow",
+      "{1} और {2}: प्रतिज्ञा"
+    ],
+    [
+      "When did (.+) and (.+) austerity tapas",
+      "{1} और {2}: तपस्या"
+    ],
+    [
+      "When did (.+) and (.+) crowned coronation",
+      "{1} और {2}: राज्याभिषेक"
+    ],
+    [
+      "When did (.+) and (.+) chakravyuha",
+      "{1} और {2}: चक्रव्यूह"
+    ],
+    [
+      "When did (.+) and (.+) win wins",
+      "{1} और {2}: जीत"
+    ],
+    [
+      "When did (.+) and (.+) burns burning",
+      "{1} और {2}: दहन"
+    ],
+    [
+      "When did (.+) and (.+) lifts",
+      "{1} और {2}: उठाना"
+    ],
+    [
+      "When did (.+) and (.+) war battle",
+      "{1} और {2}: युद्ध"
+    ],
+    [
+      "When did (.+) and (.+) disrobing",
+      "{1} और {2}: चीरहरण"
+    ],
+    [
+      "When did (.+) and (.+) steals",
+      "{1} और {2}: चोरी"
+    ],
+    [
+      "When did (.+) svayamvara",
+      "{1}: स्वयंवर"
+    ],
+    [
+      "When did (.+) exile forest",
+      "{1}: वनवास"
+    ],
+    [
+      "When did (.+) abduct carries off",
+      "{1}: हरण"
+    ],
+    [
+      "When did (.+) dice game",
+      "{1}: जुआ"
+    ],
+    [
+      "When did (.+) bridge",
+      "{1}: सेतु"
+    ],
+    [
+      "When did (.+) churning ocean",
+      "{1}: मंथन"
+    ],
+    [
+      "When did (.+) poison",
+      "{1}: विष"
+    ],
+    [
+      "When did (.+) nectar",
+      "{1}: अमृत"
+    ],
+    [
+      "When did (.+) bow",
+      "{1}: धनुष"
+    ],
+    [
+      "When did (.+) vow",
+      "{1}: प्रतिज्ञा"
+    ],
+    [
+      "When did (.+) austerity tapas",
+      "{1}: तपस्या"
+    ],
+    [
+      "When did (.+) crowned coronation",
+      "{1}: राज्याभिषेक"
+    ],
+    [
+      "When did (.+) chakravyuha",
+      "{1}: चक्रव्यूह"
+    ],
+    [
+      "When did (.+) win wins",
+      "{1}: जीत"
+    ],
+    [
+      "When did (.+) burns burning",
+      "{1}: दहन"
+    ],
+    [
+      "When did (.+) lifts",
+      "{1}: उठाना"
+    ],
+    [
+      "When did (.+) war battle",
+      "{1}: युद्ध"
+    ],
+    [
+      "When did (.+) disrobing",
+      "{1}: चीरहरण"
+    ],
+    [
+      "When did (.+) steals",
+      "{1}: चोरी"
+    ],
+    [
+      "How many (children|siblings|consorts|avatars) of (.+)",
+      "{2}: कितने {1}"
+    ],
+    [
+      "(?:friends) of (.+)",
+      "{1} के मित्र"
+    ],
+    [
+      "enemies of (.+)",
+      "{1} के शत्रु"
+    ],
+    [
+      "(?:boons) of (.+)",
+      "{1} के वरदान"
+    ],
+    [
+      "curse of (.+)",
+      "{1} का शाप"
+    ],
+    [
+      "Where is (.+) in the sky",
+      "{1} आकाश में कहाँ है"
+    ],
+    [
+      "Festivals at (.+)",
+      "{1} के उत्सव"
+    ],
+    [
+      "What is the birth star of (.+)",
+      "{1} का जन्म-नक्षत्र"
+    ],
+    [
+      "Who serves (.+)",
+      "{1} के सेवक कौन हैं"
+    ],
+    [
+      "Who is the (?:king|queen) of (.+)",
+      "$1 के शासक कौन थे"
+    ],
+    [
+      "Read as “(.+)”\\.",
+      "मैंने यह समझा: {1}"
+    ],
+    [
+      "Whom did (.+) slay",
+      "{1} ने किसका वध किया"
+    ],
+    [
+      "Who slew (.+)",
+      "{1} का वध किसने किया"
+    ],
+    [
+      "Where did (.+) and (.+) meet",
+      "{1} और {2} कहाँ मिले"
+    ],
+    [
+      "Where did (.+) go",
+      "{1} कहाँ-कहाँ गए"
+    ],
+    [
+      "How is (.+) connected to (.+)",
+      "{1} और {2} कैसे जुड़े हैं"
+    ],
+    [
+      "When is (.+)",
+      "{1} कब है"
+    ],
+    [
+      "Who is worshipped at (.+)",
+      "{1} में किसकी पूजा होती है"
+    ],
+    [
+      "Who are the parents of (.+)",
+      "{1} के माता-पिता कौन हैं"
+    ],
+    [
+      "Who are the children of (.+)",
+      "{1} की संतान कौन हैं"
+    ],
+    [
+      "Who taught (.+)",
+      "{1} के गुरु कौन थे"
+    ],
+    [
+      "Who worships (.+)",
+      "{1} के भक्त कौन हैं"
+    ],
+    [
+      "Who (?:is|are) (.+)",
+      "{1} का परिचय"
+    ],
+    [
+      "What is (.+)",
+      "{1} का परिचय"
+    ],
+    [
+      "How was (.+) born",
+      "{1} का जन्म कैसे हुआ"
+    ],
+    [
+      "Compare (.+) and (.+)",
+      "{1} और {2} की तुलना"
+    ],
+    [
+      "consorts of (.+)",
+      "{1} के जीवनसाथी"
+    ],
+    [
+      "siblings of (.+)",
+      "{1} के भाई-बहन"
+    ],
+    [
+      "avatars of (.+)",
+      "{1} के अवतार"
+    ],
+    [
+      "Who wrote (.+)",
+      "{1} के रचयिता"
+    ],
+    [
+      "Who came first, (.+) or (.+)",
+      "पहले कौन आए, {1} या {2}"
+    ],
+    [
+      "(.+) first appears",
+      "{1} पहली बार"
+    ],
+    [
+      "with ([A-ZĀ-ỿ].+)",
+      "साथ में {,1}"
+    ],
+    [
+      "Tithi (\\d+) of 30 · the Moon is (\\d+)% lit and waxing(.*?)\\. Computed in your browser.*",
+      "तिथि 30 में से $1 · चंद्र $2% प्रकाशित और बढ़ता हुआ। आपके ब्राउज़र में गिना गया (लाहिरी अयनांश); सीमा के पास कुछ मिनट का अंतर हो सकता है।"
+    ],
+    [
+      "Tithi (\\d+) of 30 · the Moon is (\\d+)% lit and waning(.*?)\\. Computed in your browser.*",
+      "तिथि 30 में से $1 · चंद्र $2% प्रकाशित और घटता हुआ। आपके ब्राउज़र में गिना गया (लाहिरी अयनांश); सीमा के पास कुछ मिनट का अंतर हो सकता है।"
+    ],
+    [
+      "Whom did (.+) slay\\?",
+      "{1} ने किसका वध किया?"
+    ],
+    [
+      "Who slew (.+)\\?",
+      "{1} का वध किसने किया?"
+    ],
+    [
+      "Where did (.+) and (.+) meet\\?",
+      "{1} और {2} कहाँ मिले?"
+    ],
+    [
+      "Where did (.+) go\\?",
+      "{1} कहाँ-कहाँ गए?"
+    ],
+    [
+      "Devotees of (.+)",
+      "{1} के भक्त"
+    ],
+    [
+      "Avatāras of (.+)",
+      "{1} के अवतार"
+    ],
+    [
+      "How is (.+) connected to (.+)\\?",
+      "{1} और {2} कैसे जुड़े हैं?"
+    ],
+    [
+      "When is (.+)\\?",
+      "{1} कब है?"
+    ],
+    [
+      "Who is worshipped at (.+)\\?",
+      "{1} में किसकी पूजा होती है?"
+    ],
+    [
+      "(\\d+) moments? in the timeline",
+      "कालरेखा में $1 क्षण"
+    ],
+    [
+      "The cited threads record (\\d+):",
+      "प्रमाणित सूत्रों में $1 मिले:"
+    ],
+    [
+      "also a child of (.+)",
+      "{1} की भी संतान"
+    ],
+    [
+      "through (.+)",
+      "{1} के माध्यम से"
+    ],
+    [
+      "(.+): siblings \\((\\d+)\\)",
+      "{1}: भाई-बहन ($2)"
+    ],
+    [
+      "(.+): slain by \\((\\d+)\\)",
+      "{1} का वध करने वाले ($2)"
+    ],
+    [
+      "(.+): (.+) \\((\\d+)\\)",
+      "{1}: {2} ($3)"
+    ],
+    [
+      "(.+) has no siblings recorded.*",
+      "{1} के भाई-बहन का उल्लेख नहीं मिला।"
+    ],
+    [
+      "(.+) has no family recorded in the cited threads\\.",
+      "प्रमाणित सूत्रों में {1} के परिवार का उल्लेख नहीं है।"
+    ],
+    [
+      "(\\d+) parents?",
+      "$1 माता-पिता"
+    ],
+    [
+      "(\\d+) siblings?",
+      "$1 भाई-बहन"
+    ],
+    [
+      "(\\d+) consorts?",
+      "$1 जीवनसाथी"
+    ],
+    [
+      "(\\d+) child(?:ren)?",
+      "$1 संतान"
+    ],
+    [
+      "About (.+), from your last question\\.",
+      "आपके पिछले प्रश्न से: {1}।"
+    ],
+    [
+      "Reading “(.+)” as (.+)\\.",
+      "\"$1\" को {2} मानकर उत्तर।"
+    ],
+    [
+      "(.+), in the sky above you",
+      "{1}, आपके ऊपर के आकाश में"
+    ],
+    [
+      "Moonrise (.+) · moonset (.+)",
+      "चंद्रोदय $1 · चंद्रास्त $2"
+    ],
+    [
+      "Abhijit (\\d.+)",
+      "अभिजित $1"
+    ],
+    [
+      "Brahma-muhūrta (\\d.+)",
+      "ब्रह्म मुहूर्त $1"
+    ],
+    [
+      "The avatāras of Viṣṇu \\((\\d+)\\)",
+      "विष्णु के अवतार ($1)"
+    ],
+    [
+      "(.+) and (.+) appear together",
+      "{1} और {2} साथ-साथ आते हैं"
+    ],
+    [
+      "(.+) comes first",
+      "पहले आते हैं {1}"
+    ],
+    [
+      "Both first appear in (.+)\\.",
+      "दोनों पहली बार {1} में आते हैं।"
+    ],
+    [
+      "(.+) first appears in (.+); (.+) in (.+)\\. \\(By the order of the cited timeline.*",
+      "{1} पहली बार {2} में आते हैं; {3}, {4} में। (यह कालरेखा का क्रम है, इतिहास नहीं।)"
+    ],
+    [
+      "The next (.+): (.+) — (.+)",
+      "अगला {1}: {2}, {3}"
+    ],
+    [
+      "(\\d+) connections?(.*)",
+      "$1 संबंध{2}"
+    ],
+    [
+      "Circuit · (\\d+) of (\\d+) visited",
+      "यात्रा-चक्र · $2 में से $1 देखे"
+    ],
+    [
+      "rebirth of (?!→)(.+)",
+      "पूर्वजन्म: {1}"
+    ],
+    [
+      "serves (?!→)(.+)",
+      "जिनकी सेवा की: {1}"
+    ],
+    [
+      "appears in (?!→)(.+)",
+      "जिसमें आते हैं: {1}"
+    ],
+    [
+      "child of (?!→)(.+)",
+      "जिनकी संतान: {1}"
+    ],
+    [
+      "consort of (?!→)(.+)",
+      "जिनके जीवनसाथी: {1}"
+    ],
+    [
+      "part of (?!→)(.+)",
+      "जिसका भाग: {1}"
+    ],
+    [
+      "set in (?!→)(.+)",
+      "जहाँ घटित: {1}"
+    ],
+    [
+      "narrated in (?!→)(.+)",
+      "जिसमें वर्णित: {1}"
+    ],
+    [
+      "slain by (?!→)(.+)",
+      "जिनके हाथों मारे गए: {1}"
+    ],
+    [
+      "slays (?!→)(.+)",
+      "जिन्हें मारा: {1}"
+    ],
+    [
+      "devotee of (?!→)(.+)",
+      "जिनके भक्त: {1}"
+    ],
+    [
+      "disciple of (?!→)(.+)",
+      "जिनके शिष्य: {1}"
+    ],
+    [
+      "companion of (?!→)(.+)",
+      "जिनके साथी: {1}"
+    ],
+    [
+      "descendant of (?!→)(.+)",
+      "जिनके वंशज: {1}"
+    ],
+    [
+      "sibling of (?!→)(.+)",
+      "जिनके भाई-बहन: {1}"
+    ],
+    [
+      "linked with (?!→)(.+)",
+      "जिनसे जुड़े: {1}"
+    ],
+    [
+      "abode of (?!→)(.+)",
+      "जिनका धाम: {1}"
+    ],
+    [
+      "avatāra of (?!→)(.+)",
+      "जिनके अवतार: {1}"
+    ],
+    [
+      "incarnation of (?!→)(.+)",
+      "जिनके अंशावतार: {1}"
+    ],
+    [
+      "enemy of (?!→)(.+)",
+      "जिनके शत्रु: {1}"
+    ],
+    [
+      "follows from (?!→)(.+)",
+      "जिसका परिणाम: {1}"
+    ],
+    [
+      "comments on (?!→)(.+)",
+      "जिसकी व्याख्या: {1}"
+    ],
+    [
+      "identified with (?!→)(.+)",
+      "जिनसे अभिन्न: {1}"
+    ],
+    [
+      "ruled by (?!→)(.+)",
+      "अधिपति: {1}"
+    ],
+    [
+      "presided over by (?!→)(.+)",
+      "अधिपति: {1}"
+    ],
+    [
+      "Tithi (\\d+) of 30 · computed in your browser .+",
+      "तिथि 30 में से $1 · आपके ब्राउज़र में गिनी गई (लाहिरी अयनांश); सीमा के पास कुछ मिनट का अंतर हो सकता है"
+    ],
+    [
+      "(Śukla|Kṛṣṇa) (\\S+) · Moon in (.+), ruled by (.+)",
+      "{1} {2} · चंद्र {3} में, अधिपति {4}"
+    ],
+    [
+      "The sky now: Moon in (.+), (.+); Sun in (.+)",
+      "अभी का आकाश: चंद्र {1}, {2} में; सूर्य {3} में"
+    ],
+    [
+      "The day as a dial: sunrise (.+), sunset (.+)",
+      "दिन का चक्र: सूर्योदय $1, सूर्यास्त $2"
+    ],
+    [
+      "([\\d,]+) of ([\\d,]+) places",
+      "$2 में से $1 स्थान"
+    ],
+    [
+      "◇ Related art · (.+)",
+      "◇ संबंधित चित्र · {1}"
+    ],
+    [
+      "Related art — (.+)",
+      "संबंधित चित्र: {1}"
+    ],
+    [
+      "◉ (.+)",
+      "◉ {1}"
+    ],
+    [
+      "“(.+)”",
+      "“{1}”"
+    ],
+    [
+      "also: (.+)",
+      "अन्य नाम: {,1}"
+    ],
+    [
+      "(.+) · ([\\d,]+) of ([\\d,]+) beheld",
+      "{1} · $3 में से $2 देखे"
+    ],
+    [
+      "\\+ (\\d+) more earlier",
+      "+ इससे पहले $1 और"
+    ],
+    [
+      "(January|February|March|April|May|June|July|August|September|October|November|December) (\\d+), (\\d{4})",
+      "$2 {1} $3"
+    ],
+    [
+      "(Sun|Mon|Tue|Wed|Thu|Fri|Sat), (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d+)",
+      "{@1}, $3 {2}"
+    ],
+    [
+      "(Sun|Mon|Tue|Wed|Thu|Fri|Sat), (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d+) · in (\\d+) days?",
+      "{@1}, $3 {2} · $4 दिन में"
+    ],
+    [
+      "Art of (.+?)( ·)?",
+      "चित्र: {1}$2"
+    ],
+    [
+      "Walk through (.+)'s (\\d+) moments in the texts, and who was there",
+      "{1} के जीवन के $2 क्षण और उनमें कौन-कौन थे"
+    ],
+    [
+      "See (.+) on the Sacred Atlas, with what happened there",
+      "{1} को तीर्थ मानचित्र पर देखें, और वहाँ क्या हुआ"
+    ],
+    [
+      "Follow (.+)'s journey across the land, stop by stop",
+      "{1} की यात्रा, पड़ाव दर पड़ाव"
+    ],
+    [
+      "Follow (.+)'s journey",
+      "{1} की यात्रा के साथ चलें"
+    ],
+    [
+      "Follow (.+)'s whole life from this moment",
+      "इस क्षण से {1} का पूरा जीवन देखें"
+    ],
+    [
+      "(.+)'s journey — (\\d+) places",
+      "{1} की यात्रा: $2 स्थान"
+    ],
+    [
+      "Compare (.+) with another being — how they're linked and where they met",
+      "{1} की किसी और से तुलना: कैसे जुड़े हैं और कहाँ मिले"
+    ],
+    [
+      "How hidden this being is in the web of threads — an? (.+) is worth (\\d+) puṇya when first revealed",
+      "यह सूत्रों के जाल में कितना छिपा है; पहली बार मिलने पर $2 पुण्य"
+    ],
+    [
+      "✦ (.+ star)",
+      "✦ {1}"
+    ],
+    [
+      "(.+) — in (\\d+) days?\\. Open the Sacred Year",
+      "{1}: $2 दिन में। पावन वर्ष खोलें"
+    ],
+    [
+      "(.+) — today\\. Open the Sacred Year",
+      "{1}: आज। पावन वर्ष खोलें"
+    ],
+    [
+      "(.+) — open the Sacred Year",
+      "{1}: पावन वर्ष खोलें"
+    ],
+    [
+      "☾ (.+) · the 27 mansions",
+      "☾ {1} · 27 नक्षत्र"
+    ],
+    [
+      "Parallel tellings \\((\\d+)\\)",
+      "अन्य कथाएँ ($1)"
+    ],
+    [
+      "All threads \\((\\d+)\\)",
+      "सारे सूत्र ($1)"
+    ],
+    [
+      "Sources \\((\\d+)\\)",
+      "प्रमाण ($1)"
+    ],
+    [
+      "· across (\\d+) galax(?:y|ies)",
+      "· $1 आकाशगंगाओं में"
+    ],
+    [
+      "(\\d+) beings? · across (\\d+) galax(?:y|ies)",
+      "$1 · $2 आकाशगंगाओं में"
+    ],
+    [
+      "(\\d+) source references?",
+      "$1 ग्रंथ-संदर्भ"
+    ],
+    [
+      "(\\d+) versions? of the story",
+      "कथा के $1 रूप"
+    ],
+    [
+      "with (\\d+) others?",
+      "$1 और के साथ"
+    ],
+    [
+      "⏳ All (\\d+) moments",
+      "⏳ सभी $1 क्षण"
+    ],
+    [
+      "All (\\d+) moments",
+      "सभी $1 क्षण"
+    ],
+    [
+      "Open (.+) ↗",
+      "{1} खोलें ↗"
+    ],
+    [
+      "Open (.+)'s card",
+      "{1} का कार्ड खोलें"
+    ],
+    [
+      "Open (.+) on the map",
+      "{1} को मानचित्र पर खोलें"
+    ],
+    [
+      "🪔 Open (.+)",
+      "🪔 {1} खोलें"
+    ],
+    [
+      "Open (.+)",
+      "{1} खोलें"
+    ],
+    [
+      "The Verse Hall · (\\d+)",
+      "श्लोक भवन · $1"
+    ],
+    [
+      "Image credits · (\\d+)",
+      "चित्र श्रेय · $1"
+    ],
+    [
+      "No match for “(.+)” — .*",
+      "\"$1\" नहीं मिला। दूसरी वर्तनी आज़माएँ।"
+    ],
+    [
+      "Guided journey · (.+)",
+      "यात्रा · {1}"
+    ],
+    [
+      "Moon in (.+)",
+      "चंद्र {1} में"
+    ],
+    [
+      "(Śukla|Kṛṣṇa) (\\S+) · Moon in (.+)",
+      "{1} {2} · चंद्र {3} में"
+    ],
+    [
+      "Śukla (\\S+)",
+      "शुक्ल {1}"
+    ],
+    [
+      "Kṛṣṇa (Pratipadā|Dvitīyā|Tṛtīyā|Caturthī|Pañcamī|Ṣaṣṭhī|Saptamī|Aṣṭamī|Navamī|Daśamī|Ekādaśī|Dvādaśī|Trayodaśī|Caturdaśī|Amāvāsyā)",
+      "कृष्ण {1}"
+    ],
+    [
+      "(.+) presides over (.+) — open on the map",
+      "{1}, {2} के अधिपति; मानचित्र पर खोलें"
+    ],
+    [
+      "Ask the cosmos — e\\.g\\. (.+)",
+      "ब्रह्मांड से पूछें, जैसे $1"
+    ],
+    [
+      "in (\\d+) days?",
+      "$1 दिन में"
+    ],
+    [
+      "in (\\d+) days ?· (.+)",
+      "$1 दिन में · {2}"
+    ],
+    [
+      "(.+) · in (\\d+) days?",
+      "{1} · $2 दिन में"
+    ],
+    [
+      "(.+) · today",
+      "{1} · आज"
+    ],
+    [
+      "(.+) · tomorrow",
+      "{1} · कल"
+    ],
+    [
+      "(\\d+) days? ago",
+      "$1 दिन पहले"
+    ],
+    [
+      "(\\d+)d ago",
+      "$1 दिन पहले"
+    ],
+    [
+      "(\\d+)h ago",
+      "$1 घंटे पहले"
+    ],
+    [
+      "(\\d+)m ago",
+      "$1 मिनट पहले"
+    ],
+    [
+      "until (.+)",
+      "$1 तक"
+    ],
+    [
+      "🪔 Next: (.+)",
+      "🪔 आगामी: {1}"
+    ],
+    [
+      "Daylight — (.+) to (.+)",
+      "दिन का प्रकाश: $1 से $2"
+    ],
+    [
+      "Abhijit — (.+) to (.+)",
+      "अभिजित: $1 से $2"
+    ],
+    [
+      "Rāhu-kāla — (.+) to (.+)",
+      "राहुकाल: $1 से $2"
+    ],
+    [
+      "Now — (.+)",
+      "अभी: $1"
+    ],
+    [
+      "Worked out in your browser for (.+?)\\. The Hindu day runs from sunrise to sunrise\\..*",
+      "{1} के लिए आपके ब्राउज़र में गणना। हिंदू दिन सूर्योदय से सूर्योदय तक चलता है। अन्य पंचांगों में कुछ मिनट का अंतर हो सकता है।"
+    ],
+    [
+      "Dates are computed in your browser from the Sun and Moon .*",
+      "तारीख़ें आपके ब्राउज़र में सूर्य और चंद्र से निकाली जाती हैं (लाहिरी अयनांश): अमांत चंद्र मास, और हर उत्सव उस दिन जिसके सूर्योदय, दोपहर, संध्या या आधी रात पर उसकी तिथि हो। क्षेत्रीय पंचांगों में एक दिन का अंतर हो सकता है।"
+    ],
+    [
+      "Today: (.+)",
+      "आज: {1}"
+    ],
+    [
+      "Presiding deity: (.+)",
+      "अधिपति देवता: {1}"
+    ],
+    [
+      "Where (.+)'s story happens",
+      "{1} की कथा कहाँ घटी"
+    ],
+    [
+      "The life of (.+)",
+      "{1} का जीवन"
+    ],
+    [
+      "Life of (.+)",
+      "{1} का जीवन"
+    ],
+    [
+      "The family of (.+)",
+      "{1} का परिवार"
+    ],
+    [
+      "Family of (.+)",
+      "{1} का परिवार"
+    ],
+    [
+      "Moments in the life of (.+)",
+      "{1} के जीवन के क्षण"
+    ],
+    [
+      "No thread between (.+) and (.+) yet",
+      "{1} और {2} के बीच अभी कोई सूत्र नहीं"
+    ],
+    [
+      "How (.+) connects to (.+)",
+      "{1} और {2} कैसे जुड़े हैं"
+    ],
+    [
+      "Festivals kept at (.+)",
+      "{1} के उत्सव"
+    ],
+    [
+      "(.+): teachers & lessons",
+      "{1}: गुरु और शिक्षा"
+    ],
+    [
+      "(.+) and (.+): where their stories cross",
+      "{1} और {2}: जहाँ कथाएँ मिलती हैं"
+    ],
+    [
+      "(\\d+) shared moments? in the cited timeline:",
+      "कालरेखा में $1 साझा क्षण:"
+    ],
+    [
+      "(\\d+) places? named in the cited moments:",
+      "कथाओं में आए $1 स्थान:"
+    ],
+    [
+      "(\\d+) steps? along the thread:",
+      "सूत्र पर $1 कदम:"
+    ],
+    [
+      "(.+) — (avatar of|incarnation of|emanates from|consort of|child of|parent of|appears in|narrated in|rebirth of|leads to|boon|slays|slain by|devotee of|enemy of|abode of|one of|followed by|set in|disciple of|teacher of|identified with|presided over by|presides over|born under|birth star of|sibling of|serves|served by|companion of|descendant of|ancestor of|linked with|revered by|scene of) — (.+)",
+      "{1} · {2} · {3}"
+    ],
+    [
+      "(avatar of|consort of|child of|parent of|slays|slain by|devotee of|enemy of|disciple of|teacher of|sibling of|serves|companion of) → (.+)",
+      "{1} → {2}"
+    ],
+    [
+      "⏳ Open the timeline · (\\d+)",
+      "⏳ कालरेखा खोलें · $1"
+    ],
+    [
+      "(\\d+) moments? · meets (\\d+) beings?",
+      "$1 क्षण · $2 से मिलन"
+    ],
+    [
+      "(\\d+) moments in the texts — open the timeline",
+      "ग्रंथों में $1 क्षण; कालरेखा खोलें"
+    ],
+    [
+      "(\\d+) cited moments · (\\d+) ages",
+      "$1 प्रमाणित क्षण · $2 काल"
+    ],
+    [
+      "(\\d+) moments? across (\\d+) ages?, as the cited texts tell them\\. The map beside you follows along\\.",
+      "$2 कालों में $1 क्षण, जैसा ग्रंथ बताते हैं। साथ का मानचित्र पीछे चलता है।"
+    ],
+    [
+      "Every one of its (\\d+) cited moments, in the order the traditions tell them\\. ?(.*)",
+      "इसके सभी $1 क्षण, उसी क्रम में जिसमें परंपरा सुनाती है। $2"
+    ],
+    [
+      "The story of the cosmos as the traditions tell it — (\\d+) ages, (\\d+) defining moments, drawn from (\\d+) cited ones\\. .*",
+      "ब्रह्मांड की कथा, जैसी परंपरा सुनाती है: $1 काल और $2 प्रमुख क्षण, $3 में से चुने हुए। साथ का मानचित्र पीछे चलता है।"
+    ],
+    [
+      "Age (\\d+)",
+      "काल $1"
+    ],
+    [
+      "Age (\\d+) · (.+)",
+      "काल $1 · {2}"
+    ],
+    [
+      "(\\d+) of (\\d+) moments",
+      "$2 में से $1 क्षण"
+    ],
+    [
+      "(\\d+) moments? of (.+)'s life",
+      "{2} के जीवन के $1 क्षण"
+    ],
+    [
+      "(\\d+) moments?",
+      "$1 क्षण"
+    ],
+    [
+      "See all (\\d+) moments of this age →",
+      "इस काल के सभी $1 क्षण देखें →"
+    ],
+    [
+      "Then comes (.+)",
+      "फिर आता है {1}"
+    ],
+    [
+      "(.+) →",
+      "{1} →"
+    ],
+    [
+      "⏳ (.+)'s life",
+      "⏳ {1} का जीवन"
+    ],
+    [
+      "(.+) — open, and follow their own life \\((\\d+) moments\\) from this meeting",
+      "{1}: यहाँ से उनका अपना जीवन देखें ($2 क्षण)"
+    ],
+    [
+      "Read all (\\d+) →",
+      "सभी $1 पढ़ें →"
+    ],
+    [
+      "That was the heart of (.+)",
+      "यह था {1} का सार"
+    ],
+    [
+      "There are (\\d+) more to meet here\\.",
+      "यहाँ $1 और मिलने को हैं।"
+    ],
+    [
+      "Show me (.+)",
+      "{1} दिखाएँ"
+    ],
+    [
+      "Back to (.+)",
+      "{1} पर लौटें"
+    ],
+    [
+      "↩ Back to (.+)",
+      "↩ {1} पर लौटें"
+    ],
+    [
+      "You are here · (\\d+) of (\\d+) met",
+      "आप यहाँ हैं · $2 में से $1 से मिले"
+    ],
+    [
+      "(\\d+) of (\\d+) met",
+      "$2 में से $1 से मिले"
+    ],
+    [
+      "(\\d+) of (\\d+) read",
+      "$2 में से $1 पढ़े"
+    ],
+    [
+      "(\\d+) to read about, in (\\d+) families",
+      "$2 परिवारों में $1 के बारे में पढ़ें"
+    ],
+    [
+      "(\\d+) to meet, one at a time\\. Scroll down, or choose a name\\.",
+      "एक-एक कर $1 से मिलें। नीचे स्क्रोल करें या कोई नाम चुनें।"
+    ],
+    [
+      "It is (.+)\\.",
+      "ये हैं {1}।"
+    ],
+    [
+      "Do you remember\\? (\\d+) of (\\d+)",
+      "क्या याद है? $2 में से $1"
+    ],
+    [
+      "You are far from Bhārata — the nearest is ([\\d,]+) km away\\. .*",
+      "आप भारत से दूर हैं; सबसे पास का तीर्थ $1 किमी दूर है। (आपका स्थान इसी डिवाइस पर रहता है।)"
+    ],
+    [
+      "(\\d+) sacred places of the cosmos at their place on the earth — .*",
+      "ब्रह्मांड के $1 तीर्थ धरती पर अपने स्थान पर: नदियाँ, पर्वत, तीर्थ परिक्रमाएँ और ग्रंथों में कही यात्राएँ।"
+    ],
+    [
+      "What happened here · (\\d+)",
+      "यहाँ क्या हुआ · $1"
+    ],
+    [
+      "How they are linked · (\\d+) steps?",
+      "ये कैसे जुड़े हैं · $1 कदम"
+    ],
+    [
+      "Where they met · (\\d+)",
+      "ये कहाँ मिले · $1"
+    ],
+    [
+      "In common · (\\d+)",
+      "समान · $1"
+    ],
+    [
+      "Only (.+): (\\d+) threads · only (.+): (\\d+)",
+      "केवल {1}: $2 सूत्र · केवल {3}: $4"
+    ],
+    [
+      "(\\d+)° up in the (.+)",
+      "{2} में $1° ऊपर"
+    ],
+    [
+      "rises about (.+)",
+      "लगभग $1 पर उदय"
+    ],
+    [
+      "sets about (.+)",
+      "लगभग $1 पर अस्त"
+    ],
+    [
+      "(Śukla|Kṛṣṇa) (\\S+) · the Moon is in (.+)",
+      "{1} {2} · चंद्र {3} में है"
+    ],
+    [
+      "Best seen on (\\w+) evenings\\..*",
+      "{1} की शामों में सबसे अच्छा दिखता है।"
+    ],
+    [
+      "(\\d+) of 88 constellations found",
+      "88 में से $1 तारामंडल मिले"
+    ],
+    [
+      "☄ Next shower: (.+)",
+      "☄ अगली उल्का वर्षा: $1"
+    ],
+    [
+      "This is (.+)",
+      "यह है $1"
+    ],
+    [
+      "Find (.+), the (.+)",
+      "$1 खोजें"
+    ],
+    [
+      "Not yet: that is (.+)\\.",
+      "अभी नहीं: वह {1} है।"
+    ],
+    [
+      "Now near (.+)\\.",
+      "अभी {1} के पास।"
+    ],
+    [
+      "(\\d+) of (\\d+) cited artworks",
+      "$2 में से $1 चित्र"
+    ],
+    [
+      "(.+) · (\\d+) of (\\d+)",
+      "{1} · $3 में से $2"
+    ],
+    [
+      "(\\d+) of (\\d+)",
+      "$2 में से $1"
+    ],
+    [
+      "Open a being of the (.+) tradition",
+      "{1} परंपरा में से किसी को खोलें"
+    ],
+    [
+      "Find one of (.+)",
+      "{1} में से एक को खोजें"
+    ],
+    [
+      "Read the Chronicle into “(.+)”",
+      "इतिवृत्त में \"{1}\" तक पढ़ें"
+    ],
+    [
+      "Look near (.+) — (.+)\\.",
+      "{1} के पास देखें: {2}।"
+    ],
+    [
+      "([\\d,]+) puṇya to (.+) — (.+)",
+      "{2} तक $1 पुण्य"
+    ],
+    [
+      "(\\d+) days? on the path",
+      "पथ पर $1 दिन"
+    ],
+    [
+      "Best (\\d+) · every 7 days on the path earns a rest day that covers a missed one",
+      "सबसे लंबा $1 · पथ पर हर 7 दिन में एक विश्राम दिन मिलता है, जो छूटे दिन को भर देता है"
+    ],
+    [
+      "Best (\\d+) · (\\d+) rest days? .*",
+      "सबसे लंबा $1 · $2 विश्राम दिन"
+    ],
+    [
+      "Worth (\\d+) puṇya — find and open it",
+      "$1 पुण्य: खोजकर खोलें"
+    ],
+    [
+      "Tomorrow's riddle hides an? .*",
+      "कल एक नई पहेली आएगी।"
+    ],
+    [
+      "Travel to (.+) and look among its threads",
+      "{1} तक जाएँ और उनके सूत्रों में देखें"
+    ],
+    [
+      "· near (.+)",
+      "· {1} के पास"
+    ],
+    [
+      "(\\d+)\\. A teacher or saint\\.",
+      "$1. एक गुरु या संत।"
+    ],
+    [
+      "(.+) found",
+      "{1} मिला"
+    ],
+    [
+      "one of the .+ of the cosmos · \\+(\\d+)",
+      "ब्रह्मांड के दुर्लभ नामों में से एक · +$1"
+    ],
+    [
+      "\\+(\\d+) puṇya · a new riddle tomorrow",
+      "+$1 पुण्य · कल नई पहेली"
+    ],
+    [
+      "all (\\d+) places received · \\+120 puṇya",
+      "सभी $1 स्थान देखे · +120 पुण्य"
+    ],
+    [
+      "(.+) · ([\\d,]+) puṇya · ([\\d,]+) to (.+) · today (\\d)/3(.*)",
+      "{1} · $2 पुण्य · {4} तक $3 · आज $5/3$6"
+    ],
+    [
+      "(\\d+) of (\\d+) beings beheld · (\\d+) verses studied",
+      "$2 में से $1 के दर्शन · $3 श्लोक पढ़े"
+    ],
+    [
+      "All (\\d+) beheld",
+      "सभी $1 के दर्शन"
+    ],
+    [
+      "(\\d+) more earlier",
+      "इससे पहले $1 और"
+    ],
+    [
+      "My constellation — (\\d+) of (\\d+) beings beheld",
+      "मेरा तारामंडल: $2 में से $1 के दर्शन"
+    ],
+    [
+      "Score (\\d+) · Streak (\\d+)",
+      "अंक $1 · लगातार $2"
+    ],
+    [
+      "(\\d+) stops? · about (\\d+) min(.*)",
+      "$1 पड़ाव · लगभग $2 मिनट{3}"
+    ],
+    [
+      "You met (.+)\\.",
+      "आप इनसे मिले: $1।"
+    ],
+    [
+      "(\\d+) of (\\d+) journeys walked\\.",
+      "$2 में से $1 यात्राएँ पूरी।"
+    ],
+    [
+      "Stay with (.+)",
+      "{1} के साथ रहें"
+    ],
+    [
+      "(\\d+) beings? you have saved\\. Tap one to fly to it\\.",
+      "आपने $1 सहेजे हैं। किसी के पास पहुँचने के लिए दबाएँ।"
+    ],
+    [
+      "(\\d+) beings someone shared with you\\.",
+      "किसी ने आपके साथ $1 साझा किए हैं।"
+    ],
+    [
+      "Remove (.+)",
+      "{1} हटाएँ"
+    ],
+    [
+      "Share (.+)",
+      "{1} साझा करें"
+    ],
+    [
+      "Share card for (.+)",
+      "{1} का कार्ड साझा करें"
+    ],
+    [
+      "Show (.+)'s birth sky",
+      "{1} के जन्म का आकाश दिखाएँ"
+    ],
+    [
+      "A living map of Hindu cosmology — (\\d+) deities, .*",
+      "हिंदू ब्रह्मांड-विद्या का जीवंत मानचित्र: $1 देव, अवतार, ऋषि, ग्रंथ, कथाएँ और तीर्थ, सब प्रमाण सहित। हर चमकती आकाशगंगा एक परंपरा है; उसका सूर्य एक महान देव है और उसके चारों ओर उसी की कथा घूमती है।"
+    ],
+    [
+      "The (first|second|third|fourth|fifth|sixth|seventh|highest|lowest) of the seven upper worlds(.*)",
+      "ऊपर के सात लोकों में {1}{2}"
+    ],
+    [
+      "The (first|second|third|fourth|fifth|sixth|seventh|highest|lowest) of the seven lower worlds",
+      "नीचे के सात लोकों में {1}"
+    ],
+    [
+      "10,000 yojanas deep, with (.+) ground\\. .*",
+      "10,000 योजन गहरा। यहाँ से लौटे नारद ने देवों से कहा कि नीचे के लोक स्वर्ग से भी सुंदर हैं। वहाँ सूर्य बिना जलाए चमकता है और सर्पों के फणों की मणियाँ अंधकार दूर करती हैं।"
+    ],
+    [
+      "The eleventh day of the (bright|dark) fortnight of (.+) — a fast .*",
+      "{2} {1} पक्ष का ग्यारहवाँ दिन: विष्णु के लिए सूर्योदय से अगली सुबह के पारण तक का व्रत।"
+    ],
+    [
+      "The full moon of (.+) — .*",
+      "{1} की पूर्णिमा: अनेक घरों में सत्यनारायण पूजा और व्रत।"
+    ],
+    [
+      "The new moon that closes (.+) — .*",
+      "{1} की अमावस्या: पितरों का दिन, उन्हें जल और तिल अर्पित किए जाते हैं।"
+    ],
+    [
+      "Your lunar birthday — (.+) — falls on (.+), (.+)\\.",
+      "आपका चंद्र जन्मदिन $2 को है, {3}।"
+    ],
+    [
+      "Also born under (.+): (.+)\\.",
+      "{1} में ये भी जन्मे: $2।"
+    ],
+    [
+      "(.+) saved\\. Add another by changing the date above\\.",
+      "{1} सहेजा। दूसरा जोड़ने के लिए ऊपर तारीख़ बदलें।"
+    ],
+    [
+      "(\\d+) festival days saved — open the file to add them to your calendar",
+      "$1 उत्सव सहेजे गए; कैलेंडर में जोड़ने के लिए फ़ाइल खोलें"
+    ],
+    [
+      "(.+) Saṅkrānti — the Sun enters (.+)",
+      "{1} संक्रांति: सूर्य का {2} में प्रवेश"
+    ],
+    [
+      "The Sun enters (.+)",
+      "सूर्य का {1} में प्रवेश"
+    ],
+    [
+      "See (.+) in the Sacred Atlas",
+      "{1} को तीर्थ मानचित्र पर देखें"
+    ],
+    [
+      "Watch “(.+)” unfold across the cosmos",
+      "ब्रह्मांड में \"{1}\" की कथा देखें"
+    ],
+    [
+      "(.+) — show its festivals",
+      "{1} के उत्सव देखें"
+    ],
+    [
+      "(.+) (Śukla|Kṛṣṇa) (\\S+) · Vikrama (\\d+) · Śaka (\\d+)",
+      "{1} {2} {3} · विक्रम $4 · शक $5"
+    ],
+    [
+      "dharma on (\\d) legs?",
+      "धर्म $1 चरणों पर"
+    ],
+    [
+      "([\\d,]+) human years",
+      "$1 मानव वर्ष"
+    ],
+    [
+      "(deity|avatar|character|figure|text|story|place|loka|yuga) · (.+)",
+      "{1} · {2}"
+    ],
+    [
+      "The Gallery — all (\\d+) cited artworks on one wall(.*)",
+      "चित्रशाला: सभी $1 चित्र एक साथ$2"
+    ],
+    [
+      "(.+) \\(([A-Z/?])\\)",
+      "{1} ($2)"
+    ],
+    [
+      "(.+) ↗",
+      "{1} ↗"
+    ],
+    [
+      "(.+) — (.+)",
+      "{1}: {2}"
+    ],
+    [
+      "(.+) → (.+)",
+      "{1} → {2}"
+    ]
+  ],
+  "notes": {
+    "The infinite universes emanate from Mahā-Viṣṇu.": "अनंत ब्रह्मांड महाविष्णु से प्रकट होते हैं।",
+    "A single Brahmāṇḍa within the infinite multiverse.": "अनंत ब्रह्मांडों के बीच एक ब्रह्मांड।",
+    "The preserver within a universe as an aspect of the transcendent Viṣṇu.": "एक ब्रह्मांड के भीतर पालनकर्ता, परम विष्णु का एक रूप।",
+    "Viṣṇu reclines on Śeṣa upon the causal waters.": "विष्णु कारण-जल पर शेष पर शयन करते हैं।",
+    "Lakṣmī at Viṣṇu's feet.": "लक्ष्मी विष्णु के चरणों में।",
+    "Born on the navel-lotus.": "नाभि-कमल पर जन्मे।",
+    "In the Śaiva tellings Śiva is present at the origin.": "शैव कथाओं में शिव आदि में ही उपस्थित हैं।",
+    "Brahmā born from the lotus of Viṣṇu's navel (Vaiṣṇava telling).": "विष्णु की नाभि के कमल से जन्मे ब्रह्मा (वैष्णव कथा)।",
+    "Śeṣa as the serpent-couch and expansion of the Lord.": "शेष, प्रभु की सर्पशय्या और उनका ही विस्तार।",
+    "In the Bhāgavata/Gauḍīya view Kṛṣṇa is Svayaṁ Bhagavān, source rather than part (BhP 1.3.28).": "भागवत और गौड़ीय मत में कृष्ण स्वयं भगवान हैं, अंश नहीं, स्रोत (भागवत 1.3.28)।",
+    "Some lists give Balarāma as ninth in place of Buddha — a version difference, not an error.": "कुछ सूचियों में बुद्ध के स्थान पर बलराम नौवें हैं। यह परंपरा का भेद है, भूल नहीं।",
+    "Supports Mount Mandara on his back.": "मंदर पर्वत को अपनी पीठ पर धारण करते हैं।",
+    "Emerges and chooses Viṣṇu.": "प्रकट होकर विष्णु को चुनती हैं।",
+    "Drinks the Hālāhala poison, becoming blue-throated.": "हालाहल विष पीकर नीलकंठ हो जाते हैं।",
+    "Gatekeeper of Vaikuṇṭha, cursed to three asura births.": "वैकुंठ के द्वारपाल, जिन्हें तीन असुर जन्मों का शाप मिला।",
+    "First birth of Jaya.": "जय का पहला जन्म।",
+    "Second birth of Jaya.": "जय का दूसरा जन्म।",
+    "Third birth of Jaya.": "जय का तीसरा जन्म।",
+    "First birth of Vijaya.": "विजय का पहला जन्म।",
+    "Second birth of Vijaya.": "विजय का दूसरा जन्म।",
+    "Third birth of Vijaya.": "विजय का तीसरा जन्म।",
+    "Narasiṁha appears in answer to Prahlāda's faith.": "प्रह्लाद की श्रद्धा के उत्तर में नरसिंह प्रकट होते हैं।",
+    "Rāma strikes Vāli from concealment during the duel with Sugrīva — the seed of the karmic thread.": "सुग्रीव से लड़ते वाली को राम छिपकर बाण मारते हैं; यही कर्म-सूत्र का बीज है।",
+    "Estranged brothers; Sugrīva allies with Rāma against Vāli.": "बिछड़े भाई; सुग्रीव वाली के विरुद्ध राम से मित्रता करते हैं।",
+    "Traditional/folk identification: the karma of Rāma's concealed arrow returns as Jara's arrow. NOT stated in the canonical epics — shown but tagged folk.": "लोक मान्यता: राम के छिपे बाण का कर्म जरा के बाण में लौटता है। मूल महाकाव्यों में यह नहीं कहा गया, इसलिए इसे लोककथा लिखा है।",
+    "Jara mistakes Kṛṣṇa's foot for a deer; the arrow ends Kṛṣṇa's earthly life.": "जरा कृष्ण के पैर को हिरण समझ लेता है; उसके बाण से कृष्ण का पृथ्वी का जीवन पूरा होता है।",
+    "A living bridge — appears in both epics.": "दोनों महाकाव्यों को जोड़ने वाले; वे दोनों में आते हैं।",
+    "Teacher of Bhīṣma, Droṇa and Karṇa.": "भीष्म, द्रोण और कर्ण के गुरु।",
+    "Kṛṣṇa speaks the Gītā at Kurukṣetra.": "कृष्ण कुरुक्षेत्र में गीता कहते हैं।",
+    "The first mind-born sons.": "पहले मानसपुत्र।",
+    "Barred at Vaikuṇṭha, the Kumāras curse the gatekeepers to three earthly births.": "वैकुंठ में रोके जाने पर कुमार द्वारपालों को तीन जन्मों का शाप देते हैं।",
+    "The curse that sets the three-birth thread in motion.": "वह शाप जिससे तीन जन्मों का सूत्र शुरू होता है।",
+    "Indra among the Ādityas, sons of Kaśyapa and Aditi.": "आदित्यों में इंद्र, कश्यप और अदिति के पुत्र।",
+    "Chief of the Ādityas.": "आदित्यों में प्रमुख।",
+    "The Daityas, sons of Kaśyapa and Diti — kin of the gods they oppose.": "दैत्य, कश्यप और दिति के पुत्र; जिन देवों से लड़ते हैं उन्हीं के भाई।",
+    "Rival preceptors — guru of the Devas vs guru of the asuras.": "प्रतिद्वंद्वी गुरु: एक देवों के, एक असुरों के।",
+    "Steals a sip of the nectar; beheaded, becomes Rāhu and Ketu.": "अमृत का एक घूँट चुराता है; सिर कटने पर राहु और केतु बनता है।",
+    "As Satī, before her rebirth as Pārvatī.": "सती रूप में, पार्वती बनकर जन्मने से पहले।",
+    "Kālī springs from the brow of the enraged Durgā.": "क्रुद्ध दुर्गा की भौंह से काली प्रकट होती हैं।",
+    "Śākta perspective: Lakṣmī, Sarasvatī and Pārvatī are forms of the one Great Goddess.": "शाक्त दृष्टि: लक्ष्मी, सरस्वती और पार्वती एक ही महादेवी के रूप हैं।",
+    "Śākta perspective.": "शाक्त दृष्टि।",
+    "The eagle-mount (vāhana) of Viṣṇu.": "विष्णु का वाहन, गरुड़।",
+    "Viṣṇu rushes to the rescue on Garuḍa.": "विष्णु गरुड़ पर बचाने दौड़ते हैं।",
+    "Son of the wind-god.": "पवनदेव के पुत्र।",
+    "The model bhakta.": "आदर्श भक्त।",
+    "Author and a character.": "रचयिता भी और पात्र भी।",
+    "Compiler of the Purāṇas.": "पुराणों के संकलनकर्ता।",
+    "The ādi-kavi, author and a character.": "आदिकवि, रचयिता भी और पात्र भी।",
+    "Narrator to Parīkṣit.": "परीक्षित को कथा सुनाने वाले।",
+    "Narrator of the Viṣṇu Purāṇa.": "विष्णु पुराण के वक्ता।",
+    "Seer of the Gāyatrī.": "गायत्री के द्रष्टा।",
+    "Grandson of Vasiṣṭha (through Śakti).": "वसिष्ठ के पौत्र (शक्ति से)।",
+    "Of the Bhārgava line.": "भार्गव वंश के।",
+    "Belongs to the Śukla Yajurveda.": "शुक्ल यजुर्वेद से जुड़ा।",
+    "Of the Kṛṣṇa (Black) Yajurveda.": "कृष्ण यजुर्वेद का।",
+    "The Gītā sits within the Bhīṣma Parva.": "गीता भीष्म पर्व के भीतर है।",
+    "Bādarāyaṇa systematizes the Upaniṣads.": "बादरायण उपनिषदों को सूत्रबद्ध करते हैं।",
+    "Wrote the defining Advaita commentary (Śārīraka Bhāṣya).": "अद्वैत का मूल भाष्य (शारीरक भाष्य) लिखा।",
+    "Wrote the Śrī Bhāṣya (Viśiṣṭādvaita).": "श्रीभाष्य (विशिष्टाद्वैत) लिखा।",
+    "Wrote the Dvaita commentary.": "द्वैत भाष्य लिखा।",
+    "Ananta-Śeṣa rests beneath the lowest world, bearing the universe.": "अनंत शेष सबसे नीचे के लोक के नीचे ब्रह्मांड को धारण किए हैं।",
+    "Lakṣmī descends as Sītā to accompany Rāma.": "राम के साथ के लिए लक्ष्मी सीता बनकर उतरती हैं।",
+    "Abducts Sītā; slain by Rāma.": "सीता का हरण करता है; राम के हाथों मारा जाता है।",
+    "The supreme model of loving devotion (prema).": "प्रेम-भक्ति का सर्वोच्च आदर्श।",
+    "Friend and disciple; hears the Gītā.": "मित्र और शिष्य; गीता सुनते हैं।",
+    "The Gītā is spoken to Arjuna.": "गीता अर्जुन से कही गई।",
+    "The 108 Upaniṣads are distributed across the four Vedas as their concluding knowledge-portion (Vedānta).": "108 उपनिषद चारों वेदों में उनके अंतिम ज्ञान-भाग (वेदांत) के रूप में बँटे हैं।",
+    "Of the Kṛṣṇa Yajurveda recension.": "कृष्ण यजुर्वेद की शाखा का।",
+    "Of the Kṛṣṇa Yajurveda.": "कृष्ण यजुर्वेद का।",
+    "The Vyākaraṇa Vedāṅga — a limb auxiliary to the Vedic corpus.": "व्याकरण वेदांग, वेद का एक सहायक अंग।",
+    "One of the eighteen Upa Purāṇas.": "अठारह उपपुराणों में से एक।",
+    "Counted among the Upa Purāṇas in the standard list.": "मान्य सूची में उपपुराणों में गिना जाता है।",
+    "The Goddess as Kālī and Kāmākhyā.": "काली और कामाख्या रूप में देवी।",
+    "The Vaiṣṇava Āgama, traditionally revealed by Viṣṇu; the vyūha doctrine of his emanations.": "वैष्णव आगम, जिसे विष्णु ने प्रकट किया माना जाता है; उनके व्यूहों का सिद्धांत।",
+    "The older Vaiṣṇava temple-ritual Āgama.": "मंदिर-पूजा का पुराना वैष्णव आगम।",
+    "Revealed to Vasugupta; foundation of Kashmir Śaivism.": "वसुगुप्त को प्रकट हुआ; कश्मीर शैव मत की नींव।",
+    "Spoken by Bhairava (Śiva) to the Goddess.": "भैरव (शिव) ने देवी से कहा।",
+    "Śiva's teaching to the Goddess; a Śākta/Kaula Tantra.": "देवी को शिव का उपदेश; एक शाक्त-कौल तंत्र।",
+    "A prakaraṇa within the Advaita Vedānta tradition.": "अद्वैत वेदांत परंपरा का एक प्रकरण ग्रंथ।",
+    "An Advaita prakaraṇa.": "एक अद्वैत प्रकरण ग्रंथ।",
+    "An introductory Advaita manual.": "अद्वैत की आरंभिक पुस्तक।",
+    "A systematic Advaita treatise.": "अद्वैत का व्यवस्थित ग्रंथ।",
+    "An independent nondual (Advaita) text.": "एक स्वतंत्र अद्वैत ग्रंथ।",
+    "A monumental nondual text in the Advaita current.": "अद्वैत धारा का एक विशाल ग्रंथ।",
+    "Traditionally attributed to Śaṅkara.": "परंपरा से शंकर की रचना मानी जाती है।",
+    "Attributed to Śaṅkara.": "शंकर की रचना मानी जाती है।",
+    "Traditionally ascribed to Śaṅkara.": "परंपरा इसे शंकर का बताती है।",
+    "Its author.": "इसके रचयिता।",
+    "The teacher who narrates it.": "इसे सुनाने वाले गुरु।",
+    "The young Rāma is its hearer.": "युवा राम इसके श्रोता हैं।",
+    "Its subject.": "इसका विषय।",
+    "Expounds the Bhāgavata's theology of devotion.": "भागवत के भक्ति-सिद्धांत को समझाता है।",
+    "Its traditional author.": "इसके परंपरागत रचयिता।",
+    "The Gītagovinda is the great poem of Rādhā.": "गीतगोविंद राधा का महान काव्य है।",
+    "Foremost of the Āḻvārs; his Tiruvāymoḻi anchors the corpus.": "आळ्वारों में प्रमुख; उनकी तिरुवायमोळि इस संग्रह का आधार है।",
+    "The one woman Āḻvār.": "एकमात्र महिला आळ्वार।",
+    "The Nāyanārs' Tamil Śaiva canon, hymned to Śiva.": "नायनारों का तमिल शैव संग्रह, शिव की स्तुति में।",
+    "Balarāma is held to be Śeṣa descended.": "बलराम शेष के अवतार माने जाते हैं।",
+    "Teacher of Janaka in the Aṣṭāvakra Gītā.": "अष्टावक्र गीता में जनक के गुरु।",
+    "Recovers the Vedas from Madhu and Kaiṭabha.": "मधु और कैटभ से वेद वापस लाते हैं।",
+    "The Mothers are the host of the Great Goddess.": "मातृकाएँ महादेवी की सेना हैं।",
+    "Born as Yogamāyā at Kṛṣṇa's birth.": "कृष्ण के जन्म पर योगमाया रूप में जन्मीं।",
+    "Weds Śiva as Sundareśvara at Madurai.": "मदुरै में सुंदरेश्वर रूपी शिव से विवाह करती हैं।",
+    "Born of a drop of Śiva's sweat.": "शिव के पसीने की बूँद से जन्मे।",
+    "Born of the fire of Śiva's third eye.": "शिव के तीसरे नेत्र की अग्नि से जन्मा।",
+    "Foster daughter, found in the tulasī garden.": "पाली हुई पुत्री, तुलसी वन में मिली।",
+    "Author of the Periya Purāṇam.": "पेरिय पुराणम के रचयिता।",
+    "Author of the Tantrāloka.": "तंत्रालोक के रचयिता।",
+    "Author of the Jñāneśvarī.": "ज्ञानेश्वरी के रचयिता।",
+    "Author of the Māṇḍūkya Kārikā.": "मांडूक्य कारिका के रचयिता।",
+    "Foremost disciple of Rāmakṛṣṇa.": "रामकृष्ण के प्रमुख शिष्य।",
+    "Devotee of Śiva as Aruṇācala.": "अरुणाचल रूप में शिव के भक्त।",
+    "Bhīṣma recites the thousand names from the bed of arrows.": "भीष्म बाणशय्या से सहस्रनाम सुनाते हैं।",
+    "Ascribed reciter of the hymn.": "स्तोत्र के वक्ता माने जाते हैं।",
+    "Attributed author.": "रचयिता माने जाते हैं।",
+    "Kṛṣṇa first taught the yoga to Vivasvān.": "कृष्ण ने यह योग सबसे पहले विवस्वान को सिखाया।",
+    "Saved from the deluge by Viṣṇu as Matsya.": "मत्स्य रूपी विष्णु ने प्रलय से बचाया।",
+    "Founder of the solar dynasty.": "सूर्यवंश के संस्थापक।",
+    "Of the line of Raghu (grandson).": "रघु के वंश के (पौत्र)।",
+    "Founder of the lunar dynasty.": "चंद्रवंश के संस्थापक।",
+    "Daughter of Viśvāmitra and the apsarā Menakā.": "विश्वामित्र और अप्सरा मेनका की पुत्री।",
+    "Later ancestor in the Bhārata line.": "भरत वंश के बाद के पूर्वज।",
+    "Of the Kuru line.": "कुरुवंश के।",
+    "Rose from the furrow of Mithilā.": "मिथिला की हल-रेखा से निकलीं।",
+    "Takes this form to pacify Narasiṁha's wrath.": "नरसिंह का क्रोध शांत करने को यह रूप लेते हैं।",
+    "Strikes down Death to save Mārkaṇḍeya.": "मार्कंडेय को बचाने के लिए मृत्यु को गिराते हैं।",
+    "His whole devotion was to his guru.": "उनकी सारी भक्ति अपने गुरु के लिए थी।",
+    "Companion of Caitanya; the nāmācārya.": "चैतन्य के साथी; नामाचार्य।",
+    "Listed among the Śakti Pīṭhas.": "शक्तिपीठों में गिना जाता है।",
+    "Priest and visionary of the Kālī temple.": "काली मंदिर के पुजारी और द्रष्टा।",
+    "Founded the southern maṭha.": "दक्षिण का मठ स्थापित किया।",
+    "Founded the Kṛṣṇa temple.": "कृष्ण मंदिर की स्थापना की।",
+    "The image is said to have turned to face him.": "कहते हैं कि मूर्ति उन्हें देखने को मुड़ गई।",
+    "The code is ascribed to Manu.": "यह संहिता मनु की मानी जाती है।",
+    "One of the 27 nakṣatra-wives of the Moon.": "चंद्र की 27 नक्षत्र-पत्नियों में से एक।",
+    "The Moon's favourite wife; his lingering with her brought the curse of waning.": "चंद्र की सबसे प्रिय पत्नी; उन्हीं के साथ रहने से चंद्र को क्षय का शाप मिला।",
+    "A daughter of Dakṣa given to Soma.": "सोम को दी गई दक्ष की पुत्री।",
+    "Śakti Pīṭha born of Satī's fallen body after the Dakṣa sacrifice.": "दक्ष-यज्ञ के बाद सती के गिरे अंग से बना शक्तिपीठ।",
+    "The Aṣṭādhyāyī is the master text of grammar.": "अष्टाध्यायी व्याकरण का मूल ग्रंथ है।",
+    "Pāṇini, foremost grammarian.": "पाणिनि, सबसे बड़े वैयाकरण।",
+    "Patañjali's Mahābhāṣya defends and expounds Pāṇini.": "पतंजलि का महाभाष्य पाणिनि की व्याख्या और रक्षा करता है।",
+    "Yāska composed the Nirukta.": "यास्क ने निरुक्त रचा।",
+    "Piṅgala codified the metres.": "पिंगल ने छंदों को सूत्रबद्ध किया।",
+    "Phonetics preserves the chanted Veda.": "उच्चारण-शास्त्र गाए जाने वाले वेद को सुरक्षित रखता है।",
+    "The Kalpa Sūtras attach chiefly to the Yajurveda.": "कल्पसूत्र मुख्यतः यजुर्वेद से जुड़े हैं।",
+    "The oldest text of the Jyotiṣa limb.": "ज्योतिष अंग का सबसे पुराना ग्रंथ।",
+    "A foundational siddhāntic text.": "सिद्धांत ज्योतिष का आधार ग्रंथ।",
+    "Encyclopaedic text of the Jyotiṣa tradition.": "ज्योतिष परंपरा का विश्वकोश।",
+    "Āryabhaṭa, astronomer-mathematician.": "आर्यभट, खगोलशास्त्री और गणितज्ञ।",
+    "Varāhamihira, astronomer of Ujjain.": "वराहमिहिर, उज्जैन के खगोलशास्त्री।",
+    "Brahmagupta, mathematician of zero.": "ब्रह्मगुप्त, शून्य के गणितज्ञ।",
+    "Bhāskara II, crown of mathematicians.": "भास्कर द्वितीय, गणितज्ञों के मुकुट।",
+    "Framed as revealed by an emissary of the Sun.": "माना जाता है कि सूर्य के दूत ने इसे प्रकट किया।",
+    "Āyurveda is said to descend from Dhanvantari.": "कहते हैं कि आयुर्वेद धन्वंतरि से आया।",
+    "The foundational text of internal medicine.": "चिकित्सा का आधार ग्रंथ।",
+    "The foundational text of surgery.": "शल्यचिकित्सा का आधार ग्रंथ।",
+    "Caraka, physician.": "चरक, वैद्य।",
+    "Suśruta, father of surgery.": "सुश्रुत, शल्यचिकित्सा के जनक।",
+    "Suśruta learned surgery from Dhanvantari at Kāśī.": "सुश्रुत ने काशी में धन्वंतरि से शल्यचिकित्सा सीखी।",
+    "Caraka redacted the Saṁhitā.": "चरक ने संहिता का संपादन किया।",
+    "Suśruta's surgical treatise.": "सुश्रुत का शल्यचिकित्सा ग्रंथ।",
+    "Paraśurāma, master of weapons.": "परशुराम, शस्त्रों के आचार्य।",
+    "Droṇa, teacher of arms to the princes.": "द्रोण, राजकुमारों के शस्त्रगुरु।",
+    "The master text of the performing arts.": "नाट्य और कला का मूल ग्रंथ।",
+    "The art of performance is said to come from Brahmā.": "नाट्यकला ब्रह्मा से आई मानी जाती है।",
+    "The Gandharvas, celestial musicians.": "गंधर्व, स्वर्ग के गायक।",
+    "Nārada, the vīṇā-bearing sage of song.": "नारद, वीणाधारी गायक ऋषि।",
+    "Bharata, to whom the treatise is ascribed.": "भरत, जिन्हें यह ग्रंथ अर्पित है।",
+    "Brahmā is said to have given Bharata the art of drama.": "कहते हैं कि ब्रह्मा ने भरत को नाट्यकला दी।",
+    "Architecture descends from the divine architect.": "वास्तुकला देवशिल्पी से आई है।",
+    "Kauṭilya composed the Arthaśāstra.": "कौटिल्य ने अर्थशास्त्र रचा।",
+    "Āryabhaṭa composed the Āryabhaṭīya.": "आर्यभट ने आर्यभटीय रचा।",
+    "Varāhamihira composed the Bṛhat Saṁhitā.": "वराहमिहिर ने बृहत्संहिता रची।",
+    "Worshipped Droṇa as guru though refused teaching.": "शिक्षा न मिलने पर भी द्रोण को गुरु मानकर पूजा।",
+    "Son of Ghaṭotkaca, grandson of Bhīma.": "घटोत्कच के पुत्र, भीम के पौत्र।",
+    "Gave his head to Kṛṣṇa.": "अपना सिर कृष्ण को दे दिया।",
+    "Son of Arjuna and the Nāga princess Ulūpī.": "अर्जुन और नागकन्या उलूपी के पुत्र।",
+    "Son of Arjuna and Citrāṅgadā.": "अर्जुन और चित्रांगदा के पुत्र।",
+    "Struck down his father in the Aśvamedha battle, then revived him.": "अश्वमेध के युद्ध में पिता को गिराया, फिर जिलाया।",
+    "Married Bhīma in the forest.": "वन में भीम से विवाह किया।",
+    "Son of Bhīma and Hiḍimbā.": "भीम और हिडिंबी के पुत्र।",
+    "Narrates the Gītā to Dhṛtarāṣṭra.": "धृतराष्ट्र को गीता सुनाते हैं।",
+    "Built the Maya Sabhā for the Pāṇḍavas.": "पांडवों के लिए मयसभा बनाई।",
+    "Daughter of the asura architect Maya.": "असुर शिल्पी मय की पुत्री।",
+    "The asura architect, a master of the building science.": "असुर शिल्पी, निर्माण-विद्या के आचार्य।",
+    "The Niṣāda king, Rāma's friend.": "निषादराज, राम के मित्र।",
+    "Cut free and burned by Rāma, released from his curse.": "राम के हाथों कटकर और जलकर शाप से मुक्त हुआ।",
+    "Elder brother of Jaṭāyu who located Sītā.": "जटायु के बड़े भाई, जिन्होंने सीता का पता बताया।",
+    "The kind rākṣasī who comforted Sītā.": "दयालु राक्षसी जिसने सीता को धीरज दिया।",
+    "Held in tradition to be the daughter of Gaṇeśa.": "परंपरा में गणेश की पुत्री मानी जाती हैं।",
+    "Born of Śiva and Mohinī.": "शिव और मोहिनी से जन्मे।",
+    "Guardian of the Goddess Mīnākṣī and her city.": "देवी मीनाक्षी और उनके नगर के रक्षक।",
+    "The serpent warrior-saint, venerated within the Śaiva fold.": "नागों से जुड़े वीर संत, शैव परंपरा में पूज्य।",
+    "Honoured as an incarnation of Kṛṣṇa.": "कृष्ण के अवतार माने जाते हैं।",
+    "Venerated as an incarnation of the water-lord Varuṇa.": "जल के स्वामी वरुण के अवतार माने जाते हैं।",
+    "Worshipped together with Sūrya at the Chhath.": "छठ में सूर्य के साथ पूजी जाती हैं।",
+    "First of the Navadurga.": "नवदुर्गा में पहली।",
+    "Second of the Navadurga.": "नवदुर्गा में दूसरी।",
+    "Third of the Navadurga.": "नवदुर्गा में तीसरी।",
+    "Fourth of the Navadurga.": "नवदुर्गा में चौथी।",
+    "Fifth of the Navadurga.": "नवदुर्गा में पाँचवीं।",
+    "Sixth of the Navadurga.": "नवदुर्गा में छठी।",
+    "Seventh of the Navadurga.": "नवदुर्गा में सातवीं।",
+    "Eighth of the Navadurga.": "नवदुर्गा में आठवीं।",
+    "Ninth of the Navadurga.": "नवदुर्गा में नौवीं।",
+    "Satī reborn as the daughter of the mountain.": "पर्वत की पुत्री रूप में फिर जन्मी सती।",
+    "Pārvatī in her ascetic penance.": "तपस्या करती पार्वती।",
+    "Skandamātā is the Goddess as mother of Skanda.": "स्कंदमाता स्कंद की माता रूप में देवी हैं।",
+    "The warrior form who struck down Mahiṣa.": "महिषासुर को मारने वाला योद्धा रूप।",
+    "Slain by Arjuna by sundown in vengeance for Abhimanyu.": "अभिमन्यु के बदले में सूर्यास्त तक अर्जुन के हाथों मारा गया।",
+    "Sealed the Cakravyūha behind Abhimanyu.": "अभिमन्यु के पीछे चक्रव्यूह बंद कर दिया।",
+    "The last Kaurava commander, slain by Yudhiṣṭhira.": "कौरवों का अंतिम सेनापति, युधिष्ठिर के हाथों मारा गया।",
+    "Draupadī rose from Drupada's sacrificial fire.": "द्रौपदी द्रुपद की यज्ञाग्नि से उठीं।",
+    "Boyhood friend turned bitter foe.": "बचपन के मित्र, जो कट्टर शत्रु बने।",
+    "Born of fire to slay Droṇa, and did.": "द्रोण को मारने के लिए अग्नि से जन्मे, और मारा।",
+    "Slain by Arjuna after loosing the Vaiṣṇava weapon.": "वैष्णवास्त्र चलाने के बाद अर्जुन के हाथों मारे गए।",
+    "Slain by Hanumān in Pātāla.": "पाताल में हनुमान के हाथों मारा गया।",
+    "Hanumān, the son of Kesarī.": "हनुमान, केसरी के पुत्र।",
+    "Rāvaṇa's general, felled by Nīla.": "रावण का सेनापति, नील के हाथों गिरा।",
+    "Murugan's bride won by love.": "मुरुगन की वधू, प्रेम से पाई हुई।",
+    "Given to the war-god as commander of the gods.": "देवों के सेनापति को दी गईं।",
+    "Daughter of Indra.": "इंद्र की पुत्री।",
+    "The six-faced form of Skanda.": "स्कंद का छह मुख वाला रूप।",
+    "The mouse that bears Gaṇeśa.": "गणेश को उठाने वाला मूषक।",
+    "Prosperity and attainment, consorts of Gaṇeśa.": "ऋद्धि और सिद्धि, गणेश की पत्नियाँ।",
+    "The apsara's love for the mortal king.": "मरणशील राजा के लिए अप्सरा का प्रेम।",
+    "Born from the thigh of Nārāyaṇa.": "नारायण की जाँघ से जन्मी।",
+    "Daughter of Menakā and Viśvāmitra.": "मेनका और विश्वामित्र की पुत्री।",
+    "Undoing of Sunda and Upasunda.": "सुंद और उपसुंद के विनाश का कारण।",
+    "Bested by Arjuna at the Gaṅgā.": "गंगा तट पर अर्जुन से हारा।",
+    "Gandharva singer of the heavens.": "स्वर्ग का गंधर्व गायक।",
+    "Subjects of the lord of wealth.": "धन के स्वामी की प्रजा।",
+    "Ghoul-attendants of Śiva.": "शिव के भूतगण।",
+    "Born to slay the demon no grown god could kill.": "उस असुर को मारने जन्मे जिसे कोई बड़ा देव नहीं मार सका।",
+    "Kāma reborn as Kṛṣṇa's son.": "कृष्ण के पुत्र रूप में फिर जन्मे कामदेव।",
+    "Kaṁsa, who deposed his father Ugrasena.": "कंस, जिसने पिता उग्रसेन को गद्दी से हटाया।",
+    "Killed by Balarāma over a game of dice.": "पासों के खेल पर बलराम के हाथों मारा गया।",
+    "The wager over Uccaiḥśravas enslaves Vinatā to Kadru.": "उच्चैःश्रवा की शर्त से विनता कद्रू की दासी बनती हैं।",
+    "Śeṣa is the couch and tāmasic power of Viṣṇu.": "शेष विष्णु की शय्या और उनकी तामसी शक्ति हैं।",
+    "Vāsuki is the churning-rope about Mount Mandara.": "मंदर पर लिपटी मंथन की रस्सी वासुकि हैं।",
+    "Vāsuki coils as the garland of Śiva's throat.": "वासुकि शिव के कंठ की माला बनते हैं।",
+    "The eagle and the serpents are foes from the nectar-raid.": "अमृत लाने के समय से गरुड़ और सर्प शत्रु हैं।",
+    "Holikā, sister of Hiraṇyakaśipu.": "होलिका, हिरण्यकशिपु की बहन।",
+    "The eternal rivalry of the two gurus.": "दोनों गुरुओं की सनातन प्रतिस्पर्धा।",
+    "Śukra won the Mṛtasañjīvanī by his penance to Śiva.": "शिव की तपस्या से शुक्राचार्य ने मृतसंजीवनी पाई।",
+    "Cāmuṇḍā springs from the brow of the Goddess as Kālī.": "चामुंडा काली रूप में देवी की भौंह से निकलती हैं।",
+    "Gaṇeśa is the Gaṇa-pati, lord of the hosts.": "गणेश गणपति हैं, गणों के स्वामी।",
+    "Viṣṇu as the dwarf is born to Aditi, the youngest Āditya.": "वामन रूप विष्णु अदिति के सबसे छोटे आदित्य हैं।",
+    "Tvaṣṭṛ brings forth Vṛtra to avenge Viśvarūpa.": "विश्वरूप का बदला लेने को त्वष्टा वृत्र को रचते हैं।",
+    "Aṅgada, son of Vālī and Tārā.": "अंगद, वाली और तारा के पुत्र।",
+    "Rāvaṇa's boon of near-invincibility from Brahmā.": "ब्रह्मा से रावण को लगभग अजेय होने का वर।",
+    "Soma (Chandra), born of the sage Atri.": "सोम (चंद्र), ऋषि अत्रि से जन्मे।",
+    "Gaṅgā as elder daughter of Himavān, sister of Pārvatī.": "गंगा, हिमवान की बड़ी पुत्री और पार्वती की बहन।",
+    "Yamunā (Yamī), daughter of Sūrya, sister of Yama.": "यमुना (यमी), सूर्य की पुत्री और यम की बहन।",
+    "Born to Kuntī by Dharma's mantra.": "धर्म के मंत्र से कुंती के यहाँ जन्मे।",
+    "Pāṇḍu's eldest, born by Kuntī's mantra.": "पांडु के ज्येष्ठ, कुंती के मंत्र से जन्मे।",
+    "Fathered by Dharma, identified with Yama.": "धर्म के पुत्र, जो यम माने जाते हैं।",
+    "Son of the Wind.": "पवनदेव के पुत्र।",
+    "Son of Indra.": "इंद्र के पुत्र।",
+    "Born to Mādrī by the Aśvins.": "अश्विनीकुमारों से माद्री के यहाँ जन्मे।",
+    "Kuntī's firstborn, set adrift before her marriage.": "कुंती के पहले पुत्र, जिन्हें विवाह से पहले बहा दिया गया।",
+    "Son of the Sun.": "सूर्य के पुत्र।",
+    "Fathered by Vyāsa on Ambikā by niyoga.": "नियोग से अंबिका और व्यास के पुत्र।",
+    "Fathered by Vyāsa on Ambālikā by niyoga.": "नियोग से अंबालिका और व्यास के पुत्र।",
+    "Fathered by Vyāsa on a maid.": "एक दासी से व्यास के पुत्र।",
+    "Found by Janaka in a ploughed furrow; his daughter by adoption.": "जनक को हल की रेखा में मिलीं; उनकी गोद ली पुत्री।",
+    "Foster son, raised in Gokula.": "पाले हुए पुत्र, गोकुल में बड़े हुए।",
+    "Ahalyā is the wife of the sage Gautama.": "अहल्या ऋषि गौतम की पत्नी हैं।",
+    "Rāma's coming frees Ahalyā from the curse.": "राम के आने से अहल्या शाप से मुक्त होती हैं।",
+    "Gautama's penance wins the Gaṅgā down to the Deccan as the Godāvarī (Gautamī).": "गौतम के तप से गंगा दक्षिण में गोदावरी (गौतमी) बनकर आती हैं।",
+    "Vyāsa entrusts the Sāmaveda to his disciple Jaimini.": "व्यास सामवेद अपने शिष्य जैमिनि को सौंपते हैं।",
+    "Mīmāṁsā is counted among the fourteen branches of sacred learning.": "मीमांसा चौदह विद्याओं में गिनी जाती है।",
+    "Nyāya is counted among the fourteen branches of sacred learning.": "न्याय चौदह विद्याओं में गिना जाता है।",
+    "The Brahma Sūtra argues against the Vaiśeṣika theory of atoms.": "ब्रह्मसूत्र वैशेषिक के परमाणु सिद्धांत का खंडन करता है।",
+    "The Brahma Sūtra argues against the Sāṁkhya doctrine of an unconscious prakṛti as first cause.": "ब्रह्मसूत्र सांख्य के इस मत का खंडन करता है कि जड़ प्रकृति आदि कारण है।",
+    "The Kārikā names the sage (Kapila) as the first teacher of Sāṁkhya, who gave it to Āsuri.": "कारिका ऋषि कपिल को सांख्य का पहला आचार्य बताती है, जिन्होंने इसे आसुरि को दिया।",
+    "Gauḍapāda's verses explain the Māṇḍūkya Upaniṣad.": "गौडपाद के श्लोक मांडूक्य उपनिषद को समझाते हैं।",
+    "Yāska explains the obscure words of the Ṛgveda.": "यास्क ऋग्वेद के कठिन शब्द समझाते हैं।",
+    "Nirukta is named among the six limbs of learning.": "निरुक्त छह वेदांगों में गिना जाता है।",
+    "Chandas is named among the six limbs of learning.": "छंद छह वेदांगों में गिना जाता है।",
+    "The Arthaśāstra opens in homage to Śukra and Bṛhaspati, the first teachers of statecraft.": "अर्थशास्त्र राजनीति के पहले आचार्य शुक्र और बृहस्पति को प्रणाम से शुरू होता है।",
+    "The Arthaśāstra opens in homage to Śukra and Bṛhaspati.": "अर्थशास्त्र शुक्र और बृहस्पति को प्रणाम से शुरू होता है।",
+    "Kabīr lived and wove in Banaras.": "कबीर बनारस में रहे और वहीं कपड़ा बुना।",
+    "Mahā-Viṣṇu reclines on the causal waters.": "महाविष्णु कारण-जल पर शयन करते हैं।",
+    "Brahmā — rajas, creation.": "ब्रह्मा: रजस, सृष्टि।",
+    "Viṣṇu — sattva, preservation.": "विष्णु: सत्त्व, पालन।",
+    "Śiva — tamas, dissolution.": "शिव: तमस, संहार।",
+    "The twelve sons of Aditi.": "अदिति के बारह पुत्र।",
+    "Indra (Śakra) is counted among the Ādityas.": "इंद्र (शक्र) आदित्यों में गिने जाते हैं।",
+    "Urukrama — Vāmana, the youngest Āditya.": "उरुक्रम: वामन, सबसे छोटे आदित्य।",
+    "Diti's unborn son, cut into many by Indra, becomes the Maruts.": "दिति का गर्भ, जिसे इंद्र ने कई टुकड़ों में काटा, मरुत बनता है।",
+    "The serpents are the thousand sons of Kadrū.": "सर्प कद्रू के हज़ार पुत्र हैं।",
+    "Śeṣa, first of the serpents.": "शेष, सर्पों में पहले।",
+    "A hymn asks Nirṛti, decay, to depart.": "एक सूक्त निर्ऋति, यानी क्षय, से चले जाने को कहता है।",
+    "Īśāna is Śiva's fifth, upward face and lord of the north-east.": "ईशान शिव का पाँचवाँ, ऊपर की ओर का मुख है, ईशान कोण के स्वामी।",
+    "Many village shrines honour Dharma as a solar lord; others see in him a survival of older traditions.": "अनेक गाँवों में धर्म सूर्य-देव रूप में पूजे जाते हैं; कुछ इसमें पुरानी परंपराओं की छाप देखते हैं।",
+    "Vāmana gives Sutala to Bali and guards his gate.": "वामन बलि को सुतल देते हैं और उनके द्वार की रक्षा करते हैं।",
+    "Śiva dwells there as Hāṭakeśvara.": "शिव वहाँ हाटकेश्वर रूप में रहते हैं।",
+    "Bhṛgu and the great sages outlast the lower worlds' dissolution here.": "निचले लोकों के प्रलय में भृगु और महर्षि यहाँ बचे रहते हैं।",
+    "Rāma's forest hermitage on the Godāvarī.": "गोदावरी के तट पर राम का वन-आश्रम।",
+    "\"Mathurā, where Hari is ever present.\"": "\"मथुरा, जहाँ हरि सदा उपस्थित हैं।\"",
+    "Śaunaka's sages hold their long sacrifice in the Naimiṣa forest.": "शौनक के ऋषि नैमिष वन में लंबा यज्ञ करते हैं।",
+    "Rāma visits Bharadvāja's hermitage at the confluence.": "राम संगम पर भरद्वाज के आश्रम जाते हैं।",
+    "Dadhīci gives his bones for Indra's vajra.": "दधीचि इंद्र के वज्र के लिए अपनी अस्थियाँ देते हैं।",
+    "Restored to youth by the Aśvins, Cyavana wins them a share of soma.": "अश्विनीकुमारों से यौवन पाकर च्यवन उन्हें सोम का भाग दिलाते हैं।",
+    "The Harivaṁśa is the khila (appendix) of the Mahābhārata.": "हरिवंश महाभारत का खिल (परिशिष्ट) है।",
+    "The pillar of light, told at length in the Liṅga Purāṇa.": "प्रकाश का स्तंभ, जिसकी कथा लिंग पुराण विस्तार से कहता है।",
+    "Varāha teaches Bhūmi.": "वराह भूमि को उपदेश देते हैं।",
+    "Kūrma speaks this Purāṇa during the churning.": "मंथन के समय कूर्म यह पुराण कहते हैं।",
+    "Matsya teaches Manu.": "मत्स्य मनु को उपदेश देते हैं।",
+    "Viṣṇu teaches Garuḍa.": "विष्णु गरुड़ को उपदेश देते हैं।",
+    "Agni narrates it to Vasiṣṭha.": "अग्नि इसे वसिष्ठ को सुनाते हैं।",
+    "Its first part is devoted to the worship of the Sun.": "इसका पहला भाग सूर्य की पूजा पर है।",
+    "The thousand names come from the Lalitopākhyāna of the Brahmāṇḍa.": "सहस्रनाम ब्रह्मांड पुराण के ललितोपाख्यान से आता है।",
+    "Viśvanātha.": "विश्वनाथ।",
+    "Mahākāla.": "महाकाल।",
+    "The liṅga Rāma is said to have set up.": "कहते हैं कि यह लिंग राम ने स्थापित किया।",
+    "Pārvatī as Bhramarāmbā.": "भ्रमरांबा रूप में पार्वती।",
+    "Nara–Nārāyaṇa's penance at Badarikāśrama.": "बदरिकाश्रम में नर-नारायण का तप।",
+    "The Śakti Pīṭha where Satī's yoni fell.": "वह शक्तिपीठ जहाँ सती की योनि गिरी।",
+    "A Śakti Pīṭha of Satī, worshipped as flame.": "सती का शक्तिपीठ, ज्वाला रूप में पूजित।",
+    "The virgin goddess waiting for Śiva.": "शिव की प्रतीक्षा करती कुमारी देवी।",
+    "Gaṅgādvāra — where the Gaṅgā leaves the hills.": "गंगाद्वार, जहाँ गंगा पर्वतों से निकलती है।",
+    "The Narmadā springs from Śiva's body.": "नर्मदा शिव के शरीर से निकलती है।",
+    "Kāverī flows from Agastya's water-pot, overturned by Gaṇeśa as a crow.": "कावेरी अगस्त्य के कमंडलु से बहती है, जिसे कौआ बने गणेश ने उलट दिया।",
+    "The Viṣṇudharmottara is framed as Mārkaṇḍeya's teaching to King Vajra.": "विष्णुधर्मोत्तर राजा वज्र को मार्कंडेय का उपदेश है।",
+    "The Avadhūta Gītā is ascribed to Dattātreya.": "अवधूत गीता दत्तात्रेय की मानी जाती है।",
+    "Meru stands at the centre of Bhū-maṇḍala.": "मेरु भूमंडल के बीच खड़ा है।",
+    "Kaca's story unfolds at the court of the Dānava king Vṛṣaparvan, whose priest is Śukra.": "कच की कथा दानवराज वृषपर्वा की सभा में घटती है, जिनके पुरोहित शुक्र हैं।",
+    "Dhara, Dhruva, Soma, Ahaḥ, Anila, Anala, Pratyūṣa and Prabhāsa — the eight Vasus.": "धर, ध्रुव, सोम, अहः, अनिल, अनल, प्रत्यूष और प्रभास: आठ वसु।",
+    "The Viṣṇu Purāṇa's list names Āpa among the Vasus.": "विष्णु पुराण की सूची में वसुओं में आप का नाम है।",
+    "Citraratha, king of the Gandharvas, meets the Pāṇḍavas on the Gaṅgā.": "गंधर्वराज चित्ररथ गंगा पर पांडवों से मिलते हैं।",
+    "Its presiding deity (nakṣatra-devatā), named in the nakṣatreṣṭi of the Taittirīya Brāhmaṇa.": "इसके अधिपति देवता, जिनका नाम तैत्तिरीय ब्राह्मण की नक्षत्रेष्टि में आता है।",
+    "Rohiṇī belongs to Prajāpati — Brahmā as lord of creatures.": "रोहिणी प्रजापति की है: प्राणियों के स्वामी ब्रह्मा।",
+    "Mṛgaśiras belongs to Soma, the Moon himself.": "मृगशिरा सोम, यानी स्वयं चंद्र, का है।",
+    "Ārdrā belongs to Rudra.": "आर्द्रा रुद्र का है।",
+    "Viśākhā belongs jointly to Indra and Agni (Indrāgnī).": "विशाखा इंद्र और अग्नि दोनों का है।",
+    "Pūrva Bhādrapadā belongs to Aja Ekapād, the one-footed goat — counted among the eleven Rudras.": "पूर्व भाद्रपदा एक पैर वाले अज एकपाद का है, जो ग्यारह रुद्रों में गिने जाते हैं।",
+    "Uttara Bhādrapadā belongs to Ahirbudhnya, the serpent of the deep — counted among the eleven Rudras.": "उत्तर भाद्रपदा गहराई के सर्प अहिर्बुध्न्य का है, जो ग्यारह रुद्रों में गिने जाते हैं।",
+    "Jaṭāyu names himself the son of Aruṇa, with Sampāti his elder brother.": "जटायु स्वयं को अरुण का पुत्र और संपाति को बड़ा भाई बताते हैं।",
+    "Sampāti, elder son of Aruṇa.": "संपाति, अरुण के बड़े पुत्र।",
+    "Cut down by Rāvaṇa while trying to save Sītā; he lives just long enough to tell Rāma.": "सीता को बचाते हुए रावण के हाथों घायल; राम को बताने भर जीते हैं।",
+    "The golden deer: Rāma’s arrow strikes Mārīca, who cries out in Rāma’s voice as he dies.": "स्वर्ण मृग: राम का बाण मारीच को लगता है और मरते हुए वह राम की आवाज़ में पुकारता है।",
+    "Tāṭakā’s son.": "ताटका का पुत्र।",
+    "Kaikasī’s daughter, sister of Rāvaṇa, Kumbhakarṇa and Vibhīṣaṇa.": "कैकसी की पुत्री; रावण, कुंभकर्ण और विभीषण की बहन।",
+    "Spurned in Pañcavaṭī, she is mutilated by Lakṣmaṇa — the spark of the war.": "पंचवटी में ठुकराई गई और लक्ष्मण के हाथों विरूप हुई; यही युद्ध की चिंगारी है।",
+    "He besieges Mathurā again and again, until the Yādavas withdraw to Dvārakā.": "वह मथुरा को बार-बार घेरता है, जब तक यादव द्वारका नहीं चले जाते।",
+    "Bhūmi’s son; after his death she comes before Kṛṣṇa with the stolen earrings of Aditi.": "भूमि का पुत्र; उसकी मृत्यु के बाद वे अदिति के चुराए कुंडल लेकर कृष्ण के पास आती हैं।",
+    "The night raid on the sleeping camp.": "सोते शिविर पर रात का आक्रमण।",
+    "The city raised from the Khāṇḍava forest for the Pāṇḍavas.": "पांडवों के लिए खांडव वन से बसाया गया नगर।",
+    "The Kuru capital.": "कुरुओं की राजधानी।",
+    "Kṛṣṇa’s childhood among the cowherds.": "ग्वालों के बीच कृष्ण का बचपन।",
+    "The churning of the Ocean of Milk.": "क्षीरसागर का मंथन।",
+    "The gods go to the shore of the milk ocean to pray to Viṣṇu who rests there.": "देव क्षीरसागर के तट पर जाकर वहाँ विराजे विष्णु से प्रार्थना करते हैं।",
+    "Uddhava, foremost of the Yādava counsellors, a pupil of Bṛhaspati.": "उद्धव, यादव मंत्रियों में प्रमुख और बृहस्पति के शिष्य।",
+    "Nārada teaches the young prince, who would rather stay an ascetic than rule.": "नारद उस युवा राजकुमार को सिखाते हैं जो राज्य से अधिक तप चाहता है।",
+    "Born from Viṣṇu’s ear-wax as he sleeps, Madhu and Kaiṭabha set upon Brahmā on the lotus.": "सोते विष्णु के कान के मैल से जन्मे मधु और कैटभ कमल पर बैठे ब्रह्मा पर टूट पड़ते हैं।",
+    "The king whose lap Dhruva is pushed from.": "वह राजा जिसकी गोद से ध्रुव हटाए गए।",
+    "Vālmīki teaches the twins his poem, and they sing it before Rāma.": "वाल्मीकि जुड़वाँ भाइयों को अपना काव्य सिखाते हैं और वे उसे राम के सामने गाते हैं।",
+    "Born to Atri and Anasūyā — a portion of Śiva, as Dattātreya is of Viṣṇu and Soma of Brahmā.": "अत्रि और अनसूया के पुत्र; शिव का अंश, जैसे दत्तात्रेय विष्णु के और सोम ब्रह्मा के।",
+    "Pleased by her service, Durvāsā gives the girl a mantra to call any god — and she tries it on the Sun.": "सेवा से प्रसन्न दुर्वासा कन्या को किसी भी देव को बुलाने का मंत्र देते हैं, और वह उसे सूर्य पर आज़माती है।",
+    "Offered half his wealth as he leaves for the forest, she asks instead what makes one immortal.": "वन जाते पति आधा धन देते हैं; वे पूछती हैं कि अमर किससे होते हैं।",
+    "The father who teaches his son “tat tvam asi”.": "वह पिता जो पुत्र को \"तत् त्वम् असि\" सिखाते हैं।",
+    "Maghā belongs to the Pitṛs, the ancestors.": "मघा पितरों, यानी पूर्वजों, का है।",
+    "Uttarāṣāḍhā belongs to the Viśvedevas, all the gods together.": "उत्तराषाढ़ा विश्वेदेवों, यानी सब देवों, का है।",
+    "The fortieth chapter of the Vājasaneyi Saṃhitā of the Śukla Yajurveda.": "शुक्ल यजुर्वेद की वाजसनेयी संहिता का चालीसवाँ अध्याय।",
+    "From the Talavakāra (Jaiminīya) Brāhmaṇa of the Sāmaveda.": "सामवेद के तलवकार (जैमिनीय) ब्राह्मण से।",
+    "Within the Aitareya Āraṇyaka of the Ṛgveda.": "ऋग्वेद के ऐतरेय आरण्यक के भीतर।",
+    "The close of the Taittirīya Āraṇyaka, Kṛṣṇa Yajurveda.": "कृष्ण यजुर्वेद के तैत्तिरीय आरण्यक का अंत।",
+    "An Upaniṣad of the Atharvaveda.": "अथर्ववेद का एक उपनिषद।",
+    "An Upaniṣad of the Kṛṣṇa Yajurveda.": "कृष्ण यजुर्वेद का एक उपनिषद।",
+    "The Maitrāyaṇīya Upaniṣad of the Kṛṣṇa Yajurveda.": "कृष्ण यजुर्वेद का मैत्रायणीय उपनिषद।",
+    "A Marāṭhī commentary on the Gītā, verse by verse.": "गीता की मराठी टीका, श्लोक-श्लोक।",
+    "Traditionally ascribed to Tulsīdās.": "परंपरा से तुलसीदास की रचना।",
+    "Revealed, in the Kashmir tradition, by Śiva to Vasugupta.": "कश्मीर परंपरा में, शिव ने वसुगुप्त को प्रकट किया।",
+    "Bhairava answers Bhairavī’s questions.": "भैरव भैरवी के प्रश्नों के उत्तर देते हैं।",
+    "As Bhairavī, she asks.": "भैरवी रूप में वे पूछती हैं।",
+    "Sadāśiva teaches Pārvatī.": "सदाशिव पार्वती को उपदेश देते हैं।",
+    "One of the Āḻvārs whose hymns it gathers.": "उन आळ्वारों में से एक जिनके स्तोत्र इसमें हैं।",
+    "The Gāyatrī mantra is RV 3.62.10.": "गायत्री मंत्र ऋग्वेद 3.62.10 है।",
+    "She asks; Varāha answers.": "वे पूछती हैं; वराह उत्तर देते हैं।",
+    "The pillar of fire.": "अग्नि का स्तंभ।",
+    "Named for the Wind, who first spoke it.": "वायु के नाम पर, जिन्होंने इसे पहले कहा।",
+    "The Lalitopākhyāna.": "ललितोपाख्यान।",
+    "She feeds the world from her own body in a drought.": "सूखे में वे अपने शरीर से जगत को खिलाती हैं।",
+    "Kāla Bhairava, the guardian of Kāśī.": "काल भैरव, काशी के रक्षक।",
+    "The city Kṛṣṇa raised from the sea.": "समुद्र से निकालकर कृष्ण का बसाया नगर।",
+    "A mind-born son.": "एक मानसपुत्र।",
+    "Eldest of the four Kumāras, born of Brahmā’s mind.": "चारों कुमारों में ज्येष्ठ, ब्रह्मा के मन से जन्मे।",
+    "He gives his bones for Indra’s thunderbolt.": "वे इंद्र के वज्र के लिए अपनी अस्थियाँ देते हैं।",
+    "The Devī-Bhāgavata names the nāga-maiden Jaratkāru as Manasā.": "देवीभागवत नागकन्या जरत्कारु को मनसा कहता है।",
+    "Born on Caitra Navamī with the Moon in Punarvasu, whose deity is Aditi.": "चैत्र नवमी को, पुनर्वसु के चंद्र में जन्मे, जिसकी देवता अदिति हैं।",
+    "The twins were born under the serpents’ star.": "जुड़वाँ भाई सर्पों के नक्षत्र में जन्मे।",
+    "At midnight, the Moon in Rohiṇī.": "आधी रात को, चंद्र रोहिणी में।",
+    "Sumitrā comforts the grieving Kausalyā.": "सुमित्रा दुखी कौसल्या को धीरज देती हैं।",
+    "Himavān's two daughters, Gaṅgā the elder and Umā the younger.": "हिमवान की दो पुत्रियाँ, बड़ी गंगा और छोटी उमा।",
+    "Three brothers: Mālyavān, Sumālin and Mālin.": "तीन भाई: माल्यवान, सुमाली और माली।",
+    "The old grandfather counsels Rāvaṇa to give Sītā back.": "वृद्ध नाना रावण को सीता लौटाने की सलाह देते हैं।",
+    "He shapes the illusion of Rāma's severed head.": "वह राम के कटे सिर का मायावी रूप बनाता है।",
+    "She tells the guards her dream of Rāma's victory.": "वह पहरेदारों को राम की विजय का अपना स्वप्न सुनाती है।",
+    "He becomes the golden deer.": "वह स्वर्ण मृग बन जाता है।",
+    "The old bear reminds Hanumān of his own strength.": "वृद्ध ऋक्षराज हनुमान को उनका बल याद दिलाते हैं।",
+    "The ape avenges his friend Naraka.": "वह वानर अपने मित्र नरक का बदला लेता है।",
+    "Indra became a bull and the king rode upon his hump.": "इंद्र बैल बने और राजा उनके ककुद पर चढ़कर लड़े।",
+    "Duryodhana makes the charioteer's son king of Aṅga.": "दुर्योधन सारथी के पुत्र को अंगदेश का राजा बनाता है।",
+    "He warns Yudhiṣṭhira in riddling speech of the house of lac.": "वे पहेली में युधिष्ठिर को लाक्षागृह की चेतावनी देते हैं।",
+    "Vyāsa gives him the sight by which he tells the war.": "व्यास उन्हें वह दृष्टि देते हैं जिससे वे युद्ध का वर्णन करते हैं।",
+    "The king of Madra drives Karṇa's chariot and wounds him with words.": "मद्र के राजा कर्ण का रथ हाँकते हैं और शब्दों से उन्हें घायल करते हैं।",
+    "He carries her over the mountains.": "वह उन्हें पर्वतों के पार उठाकर ले जाता है।",
+    "He carries off Duryodhana's daughter Lakṣmaṇā.": "वे दुर्योधन की पुत्री लक्ष्मणा को ले जाते हैं।",
+    "He builds the hall of wonders for the Pāṇḍavas.": "वह पांडवों के लिए अद्भुत सभा बनाता है।",
+    "The sisters' wager was on the colour of his tail.": "बहनों की शर्त उसकी पूँछ के रंग पर थी।",
+    "She raises the child in Śambara's kitchen, knowing him for Kāma reborn.": "वे शंबर की रसोई में बालक को पालती हैं, यह जानकर कि वह कामदेव है।",
+    "Rāma's hut stood near the river's bank.": "राम की कुटी नदी के तट के पास थी।",
+    "The mountain bowed to Agastya and has waited, bowed, ever since.": "पर्वत अगस्त्य के आगे झुका और तब से झुका हुआ प्रतीक्षा कर रहा है।",
+    "He goes up to the Sun to ask her hand for King Saṁvaraṇa.": "वे राजा संवरण के लिए उनका हाथ माँगने सूर्य तक जाते हैं।",
+    "Named in the Viṣṇu Purāṇa’s list of the eighteen.": "विष्णु पुराण की अठारह की सूची में नाम है।",
+    "The owl and the tortoise are asked, one after the other, if they remember King Indradyumna.": "उल्लू और कछुए से एक-एक कर पूछा जाता है कि क्या उन्हें राजा इंद्रद्युम्न याद हैं।",
+    "They fight side by side in the war of gods and asuras.": "देवासुर युद्ध में वे साथ-साथ लड़ते हैं।",
+    "The Moon, wasting under Dakṣa's curse, worships Śiva here and is restored to wax and wane.": "दक्ष के शाप से क्षीण होते चंद्र यहाँ शिव को पूजते हैं और घटने-बढ़ने का वर पाते हैं।",
+    "The mountain Vindhya worshipped Śiva here, longing to outgrow Meru.": "मेरु से बड़ा होने की चाह में विंध्य पर्वत ने यहाँ शिव को पूजा।",
+    "At the prayer of Nara and Nārāyaṇa, Śiva stayed at Kedāra.": "नर और नारायण की प्रार्थना पर शिव केदार में रह गए।",
+    "Its demon Bhīma is told of as a son of Kumbhakarṇa.": "इसका असुर भीम कुंभकर्ण का पुत्र कहा जाता है।",
+    "Śiva and the river Godāvarī came here for the sage Gautama.": "ऋषि गौतम के लिए शिव और गोदावरी यहाँ आए।",
+    "The Godāvarī rises beside it.": "गोदावरी इसके पास से निकलती है।",
+    "Rāvaṇa set down the liṅga he was carrying home, and could not lift it again.": "रावण ने घर ले जाते लिंग को यहाँ रखा और फिर उठा न सका।",
+    "Rāma worships Śiva on the shore before crossing to Laṅkā.": "लंका जाने से पहले राम तट पर शिव को पूजते हैं।",
+    "The lake that Brahmā made with his mind, on Mount Kailāsa.": "कैलास पर ब्रह्मा के मन से बना सरोवर।",
+    "It was at Puṣkara that Menakā found the sage.": "पुष्कर में ही मेनका को ऋषि मिले।",
+    "Dakṣa's sacrifice is set at Gaṅgādvāra in later tellings; here the Ganges leaves the hills.": "बाद की कथाओं में दक्ष का यज्ञ गंगाद्वार पर होता है; यहीं गंगा पर्वतों से निकलती है।",
+    "The thousand-armed king dammed the river with his arms.": "हज़ार भुजाओं वाले राजा ने अपनी भुजाओं से नदी रोक दी।",
+    "Naraka of Prāgjyotiṣa is made guardian of the shrine.": "प्राग्ज्योतिष का नरक इस मंदिर का रक्षक बनाया जाता है।",
+    "Kālī is the goddess of its temple.": "काली इसके मंदिर की देवी हैं।",
+    "He was head of the monastery there.": "वे वहाँ के मठ के प्रमुख थे।",
+    "The nine forms, in the order the Kavaca names them.": "नौ रूप, उसी क्रम में जिसमें कवच उन्हें गिनाता है।",
+    "She goes with Vīrabhadra to Dakṣa's sacrifice.": "वे वीरभद्र के साथ दक्ष के यज्ञ में जाती हैं।",
+    "North and south, the goddess who brings and cools fever.": "उत्तर और दक्षिण में, ज्वर लाने और शांत करने वाली देवी।",
+    "The two brides of Skanda.": "स्कंद की दोनों पत्नियाँ।",
+    "The silent teacher, with the four sages at his feet.": "मौन गुरु, जिनके चरणों में चार ऋषि हैं।",
+    "Born where a drop of Śiva's sweat fell, and raised by the Earth.": "जहाँ शिव के पसीने की बूँद गिरी वहाँ जन्मे और पृथ्वी ने पाला।",
+    "The two Vārakarī saints are remembered as friends on the road.": "दोनों वारकरी संत राह के मित्र माने जाते हैं।",
+    "He gave the Jñāneśvarī its settled text.": "उन्होंने ज्ञानेश्वरी का पाठ निश्चित किया।",
+    "He says that Nāmdev came to him in a dream and bade him sing.": "वे कहते हैं कि नामदेव स्वप्न में आए और गाने को कहा।",
+    "The Trinity of Carnatic music, born in the same town.": "कर्नाटक संगीत की त्रिमूर्ति, एक ही नगर में जन्मी।",
+    "He wrote a song for each of the planets.": "उन्होंने हर ग्रह के लिए एक गीत रचा।",
+    "So tradition, and several songs under her name, tell it.": "परंपरा और उनके नाम के कई गीत ऐसा कहते हैं।",
+    "The Periya Purāṇam was first recited in its hall.": "पेरिय पुराणम पहली बार इसी के मंडप में सुनाया गया।",
+    "Two voices of Kashmir's Śaiva path.": "कश्मीर के शैव मार्ग की दो आवाज़ें।",
+    "He defends Rāmānuja's reading.": "वे रामानुज की व्याख्या की रक्षा करते हैं।",
+    "Śaṅkara honours him as his teacher's teacher.": "शंकर उन्हें अपने गुरु के गुरु रूप में मान देते हैं।",
+    "So the Puṣṭimārga remembers it.": "पुष्टिमार्ग इसे ऐसे ही याद करता है।",
+    "“Arise, awake” was his watchword.": "\"उठो, जागो\" उनका मंत्र था।",
+    "He put it into Tamil prose.": "उन्होंने इसे तमिल गद्य में लिखा।",
+    "Logic and atomism became sister schools.": "तर्क और परमाणुवाद बहन दर्शन बन गए।",
+    "The practice and the theory of one vision.": "एक ही दृष्टि का अभ्यास और सिद्धांत।",
+    "The two ritual traditions of Vaiṣṇava temples.": "वैष्णव मंदिरों की दो पूजा-परंपराएँ।",
+    "He builds on Brahmagupta's work.": "वे ब्रह्मगुप्त के काम को आगे बढ़ाते हैं।",
+    "He explains the old words of the hymns.": "वे सूक्तों के पुराने शब्द समझाते हैं।",
+    "Brahmā gives him the fifth Veda, the art of drama.": "ब्रह्मा उन्हें पाँचवाँ वेद, नाट्यकला, देते हैं।",
+    "Two of the six limbs of the Veda.": "वेद के छह अंगों में से दो।",
+    "Sagara's sons meet them one by one as they dig round the earth.": "पृथ्वी के चारों ओर खोदते सगर-पुत्र उनसे एक-एक कर मिलते हैं।",
+    "The harmless snake who was once a sage, and whom Ruru spares.": "वह निर्विष सर्प जो पहले ऋषि था और जिसे रुरु छोड़ देते हैं।",
+    "He had taken her from his brother.": "उसने उन्हें अपने भाई से छीन लिया था।",
+    "Kabandha, set free, sends Rāma to her.": "मुक्त होकर कबंध राम को उनके पास भेजता है।",
+    "Friends since Draupadī's wedding; together they feed the Khāṇḍava forest to Agni.": "द्रौपदी के विवाह से मित्र; साथ मिलकर खांडव वन अग्नि को खिलाते हैं।",
+    "His dearest friend and minister, sent to comfort Vraja.": "उनके सबसे प्रिय मित्र और मंत्री, व्रज को धीरज देने भेजे गए।",
+    "They swear friendship with fire as witness.": "वे अग्नि को साक्षी मानकर मित्रता की शपथ लेते हैं।",
+    "Viṣṇu asks him to be his mount and the emblem on his banner.": "विष्णु उनसे अपना वाहन और ध्वज का चिह्न बनने को कहते हैं।",
+    "In the modern popular telling she is born to Gaṇeśa and his two consorts.": "आज की लोकप्रिय कथा में वे गणेश और उनकी दोनों पत्नियों की पुत्री हैं।",
+    "Both are Śāstā, the son of Hari and Hara; village and hill shrine keep different forms.": "दोनों शास्ता हैं, हरि और हर के पुत्र; गाँव और पहाड़ी के मंदिर अलग रूप रखते हैं।",
+    "Counted together among the five Pīrs of Rajasthan.": "राजस्थान के पाँच पीरों में साथ गिने जाते हैं।",
+    "Called upon as lord over snakes and their venom.": "सर्पों और उनके विष के स्वामी रूप में पुकारे जाते हैं।",
+    "He rises from the waters of the Indus.": "वे सिंधु के जल से उठते हैं।",
+    "Worshipped in the form of a tortoise-stone.": "कछुए के आकार के पत्थर रूप में पूजे जाते हैं।",
+    "Worshipped at Jejuri as Mārtaṇḍa Bhairava.": "जेजुरी में मार्तंड भैरव रूप में पूजे जाते हैं।",
+    "Both wander with Brahmā's skull as a begging bowl.": "दोनों ब्रह्मा का कपाल भिक्षापात्र बनाकर घूमते हैं।",
+    "Bhīṣma tells her story to Yudhiṣṭhira.": "भीष्म उनकी कथा युधिष्ठिर को सुनाते हैं।",
+    "Bhīṣma tells the story to show what is owed to a guest.": "भीष्म यह कथा बताते हैं कि अतिथि का क्या अधिकार है।",
+    "He comes to the king's great sacrifice, and laughs at it.": "वह राजा के महायज्ञ में आता है और उस पर हँसता है।",
+    "The hymn to the house speaks next to the watchdog, Saramā's son.": "गृह-सूक्त आगे सरमा के पुत्र, पहरे के कुत्ते, से बात करता है।",
+    "The same hymn blesses Sītā, the furrow.": "वही सूक्त सीता, यानी हल की रेखा, को आशीर्वाद देता है।",
+    "Two trials of Hanumān's one leap.": "हनुमान की एक ही छलाँग की दो परीक्षाएँ।",
+    "He saw her carried across the sky.": "उन्होंने उन्हें आकाश में ले जाते देखा।",
+    "The king of Kāśī was his ally, and the discus burned the city.": "काशी का राजा उसका मित्र था और चक्र ने नगर जला दिया।",
+    "Nārada tells the parable.": "नारद यह दृष्टांत सुनाते हैं।",
+    "Goddess and jyotirliṅga share the one hill.": "देवी और ज्योतिर्लिंग एक ही पर्वत पर हैं।",
+    "Tradition has him take the seat of all-knowledge here.": "परंपरा कहती है कि यहीं वे सर्वज्ञपीठ पर बैठे।",
+    "She stands among the Yoginīs in their circular temples.": "वे योगिनियों के साथ उनके गोल मंदिरों में हैं।",
+    "Here she heard the secret of immortality.": "यहाँ उन्होंने अमरता का रहस्य सुना।",
+    "As Sundareśvara, Mīnākṣī's bridegroom.": "मीनाक्षी के वर सुंदरेश्वर रूप में।",
+    "The river parts to hold the temple-island.": "नदी बँटकर मंदिर के द्वीप को घेरती है।",
+    "In the river's own legend Agastya's wife becomes the Kāverī.": "नदी की अपनी कथा में अगस्त्य की पत्नी कावेरी बन जाती हैं।",
+    "His is the first reign.": "पहला मन्वंतर इन्हीं का है।",
+    "His is the present reign, the seventh.": "वर्तमान, सातवाँ मन्वंतर इन्हीं का है।",
+    "Śiva as the one who makes an end even of Time.": "शिव, जो काल का भी अंत करते हैं।",
+    "The present day of Brahmā is named for the Boar.": "ब्रह्मा का वर्तमान दिन वराह के नाम पर है।",
+    "The ruts of his chariot wheels became the seven seas between the islands.": "उनके रथ के पहियों की लीकें द्वीपों के बीच सात समुद्र बन गईं।"
+  },
+  "loci": {
+    "Adi": "आदि",
+    "Madhya": "मध्य",
+    "Antya": "अंत्य",
+    "Amalanadhipiran": "अमलनादिपिरान",
+    "Andal": "आंडाल",
+    "Avanti": "अवंती",
+    "Bahinabai": "बहिणाबाई",
+    "Bala": "बाल कांड",
+    "Changdev": "चांगदेव",
+    "Chokhamela": "चोखामेळा",
+    "DM": "देवी माहात्म्य",
+    "Dakshineswar": "दक्षिणेश्वर",
+    "Dhanna": "धन्ना",
+    "Gora": "गोरा",
+    "Haridas": "हरिदास",
+    "Haridasa": "हरिदास",
+    "Harivansh": "हरिवंश",
+    "Iyarpa": "इयर्पा",
+    "Janabai": "जनाबाई",
+    "Jayadeva": "जयदेव",
+    "Jnanadeva": "ज्ञानदेव",
+    "Kabir": "कबीर",
+    "Kailasa": "कैलास",
+    "Kalakriya": "कालक्रिया",
+    "Kanhopatra": "कान्होपात्रा",
+    "Kannappa": "कण्णप्प",
+    "Karaikkal-Ammaiyar": "कारैक्काल अम्मैयार",
+    "Kashi": "काशी",
+    "Kavaca": "कवच",
+    "Kaveri": "कावेरी",
+    "Kedara": "केदार",
+    "Kotirudra": "कोटिरुद्र",
+    "Kulasekhara": "कुलशेखर",
+    "Lalitopakhyana": "ललितोपाख्यान",
+    "Lanka": "लंका कांड",
+    "Lokacarya": "लोकाचार्य",
+    "Maheshvara": "माहेश्वर",
+    "Manasakhanda": "मानसखंड",
+    "Manavala": "मणवाळ",
+    "Meenakshi": "मीनाक्षी",
+    "Mira": "मीरा",
+    "Mudhal-Alvars": "मुदल आळ्वार",
+    "Muktabai": "मुक्ताबाई",
+    "Murugan": "मुरुगन",
+    "Nabhadas": "नाभादास",
+    "Namdev": "नामदेव",
+    "Nammalvar": "नम्माळ्वार",
+    "Narinari": "नरि नारि",
+    "Nathamuni": "नाथमुनि",
+    "Nivritti": "निवृत्ति",
+    "Pandharpur": "पंढरपुर",
+    "Periya-Tirumoli": "पेरिय तिरुमोळि",
+    "Perumal-Tirumoli": "पेरुमाळ तिरुमोळि",
+    "Pipa": "पीपा",
+    "Pith": "पीठनिर्णय",
+    "Prabhasa": "प्रभास",
+    "Pundalika": "पुंडलीक",
+    "Ramananda": "रामानंद",
+    "Ramanuja": "रामानुज",
+    "Reva": "रेवा",
+    "Rudra": "रुद्र",
+    "Kumara": "कुमार",
+    "Parvati": "पार्वती",
+    "Sati": "सती",
+    "Srishti": "सृष्टि",
+    "Yuddha": "युद्ध",
+    "Sabarimala": "सबरीमला",
+    "Savata": "सावता",
+    "Shatarudra": "शतरुद्र",
+    "Sopan": "सोपान",
+    "Sundara": "सुंदर कांड",
+    "Surdas": "सूरदास",
+    "Sutra": "सूत्रस्थान",
+    "Taduttatkonda": "तडुत्ताट्कोंड",
+    "Tirujnanasambandar": "तिरुज्ञानसंबंदर",
+    "Tirumangai": "तिरुमंगै",
+    "Tirumular": "तिरुमूलर",
+    "Tirunalaippovar": "तिरुनाळैप्पोवार",
+    "Tirunavukkaracar": "तिरुनावुक्करसर",
+    "Tirupati": "तिरुपति",
+    "Tiruppan": "तिरुप्पाण",
+    "Tiruppavai": "तिरुप्पावै",
+    "Tiruvaiyaru": "तिरुवैयारु",
+    "Tiruvaymoli": "तिरुवायमोळि",
+    "Tukaram": "तुकाराम",
+    "Tulsidas": "तुलसीदास",
+    "Udupi": "उडुपी",
+    "Utkala": "उत्कल",
+    "Uttara": "उत्तर",
+    "Vayaviya": "वायवीय",
+    "Vidyeshvara": "विद्येश्वर",
+    "Vitthalnath": "विट्ठलनाथ",
+    "Yamuna": "यामुन"
+  }
+}

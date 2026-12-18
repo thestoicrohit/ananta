@@ -157,6 +157,7 @@ export class Lifeline {
     this._set(ix);
   }
 
+  relang() { if (this.root) this.setPerson(this.person, this.list[this.cur]?.id); }
   _defaultIx() { const i = this.list.findIndex((e) => e.era === "ramayana"); return i < 0 ? 0 : i; }
 
   _render() {

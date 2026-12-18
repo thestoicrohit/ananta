@@ -8,6 +8,7 @@
 // Scroll out and ring after ring opens — "nesting outward endlessly". The whole
 // mandala revolves slowly around the source. Network & Timeline are alternate layouts.
 
+import { inHindi } from "./script.js";
 import { starSprite, orbSprite, STAR_REACH, galaxySprite, BEND, along, thread, threadOfLight, DeepSky, flightPath, easeFlight } from "./look.js";
 import { Firmament, MapSky } from "./heavens.js";
 import { FIGURES, DRAW, TOWER_VIEW } from "./figures.js";
@@ -67,8 +68,8 @@ const ORBIT_SPEED_MAX = 0.00042;   // cap so the innermost bodies never spin diz
 const MAX_ORBIT_DEPTH = 3;          // a body may hang at most 4 levels below its galaxy's sun
 const DEPTH_MIN_R = [0, 300, 132, 74, 48, 34]; // floor radius of a parent's child-ring, by the children's depth
 const RING_GAP = 22;               // clear space kept between adjacent sibling sub-trees
-const GALAXY_GAP = 380;            // clear space kept between whole universes
-const WORLDS_GAP = 900;            // and between them all and the Fourteen Worlds, which stand apart
+const GALAXY_GAP = 560;            // clear space kept between whole universes
+const WORLDS_GAP = 620;            // and between them all and the Fourteen Worlds, which stand apart
 // how much of each child's sub-tree width to reserve. 1 = never-overlap everywhere (very spread);
 // a little under 1 packs the deep, late-revealed leaves tighter so galaxies stay compact & legible.
 const SUBTREE_SPREAD = 0.62;
@@ -561,36 +562,35 @@ export class ViewEngine {
   }
 
   // ---------- network (ego graph) ----------
+  // the chosen being at the centre, everyone tied to it around; each kind of tie keeps together and is named
   _layoutNetwork(id) {
-    const map = new Map();
+    const map = new Map(); this._netGroups = []; this._netOf = id;
     if (!this.graph.get(id)) return map;
     map.set(id, { x: 0, y: 0 });
-    const nbrs = dedupeNeighbors(this.graph.neighbors(id));
-    const R = 230 + nbrs.length * 6;
-    nbrs.forEach((nb, i) => {
-      const a = (TAU * i) / Math.max(1, nbrs.length) - Math.PI / 2;
-      map.set(nb.node.id, { x: Math.cos(a) * R, y: Math.sin(a) * R });
-    });
+    const nbrs = dedupeNeighbors(this.graph.neighbors(id)), n = nbrs.length, size = {};
+    for (const nb of nbrs) size[nb.label] = (size[nb.label] || 0) + 1;
+    nbrs.sort((a, b) => size[b.label] - size[a.label] || (a.label < b.label ? -1 : a.label > b.label ? 1 : 0));
+    const v = this._freeSky(), wide = clamp(v.w / v.h, 0.7, 1.7), kx = Math.sqrt(wide), ky = 1 / kx;
+    const rings = Math.max(1, Math.ceil(n / 20)), R0 = 200 + Math.min(n, 20) * 5 + (rings - 1) * 45, at = (i, r) => { const a = (TAU * i) / Math.max(1, n) - Math.PI / 2; return { x: Math.cos(a) * r * kx, y: Math.sin(a) * r * ky }; };
+    nbrs.forEach((nb, i) => map.set(nb.node.id, at(i, R0 + (i % rings) * 95))); // many ties stand in several rings, so their names have room
+    for (let i = 0; i < n;) { const label = nbrs[i].label, k = size[label]; this._netGroups.push({ ...at(i + (k - 1) / 2, R0 * 0.62), text: label, d: n - k, age: 1 }); i += k; }
     this._networkEdges = collectEgoEdges(this.graph, id, nbrs);
     return map;
   }
 
   // ---------- timeline ----------
+  // the four ages side by side, the best-known of each at the top. Those who belong to every age are not here.
   _layoutTimeline() {
     const yugas = this.graph.all().filter((n) => n.meta?.order && n.type === "yuga")
       .sort((a, b) => (a.meta?.order ?? 0) - (b.meta?.order ?? 0));
-    const colW = 320, map = new Map();
-    const bands = new Map();
-    yugas.forEach((y, i) => { bands.set(y.id, i * colW); map.set(y.id, { x: i * colW, y: -300 }); });
-    const timelessX = yugas.length * colW;
-    const stack = new Map();
-    for (const n of this.graph.all()) {
-      if (bands.has(n.id)) continue;
-      let x = n.yuga && bands.has(n.yuga) ? bands.get(n.yuga) : timelessX;
-      const k = stack.get(x) || 0; stack.set(x, k + 1);
-      map.set(n.id, { x: x + ((k % 3) * 85 - 85), y: -200 + k * 40 });
-    }
-    this._timelineMeta = { yugas, colW, timelessX };
+    const colW = 520, map = new Map(), count = [];
+    yugas.forEach((y, i) => {
+      map.set(y.id, { x: i * colW, y: -262 });
+      const who = this.graph.all().filter((n) => n.yuga === y.id && n.id !== y.id).sort((a, b) => this.graph.neighbors(b.id).length - this.graph.neighbors(a.id).length);
+      count.push(who.length);
+      who.forEach((n, k) => map.set(n.id, { x: i * colW + ((k % 4) - 1.5) * 124, y: -200 + Math.floor(k / 4) * 62 + (k % 2) * 26 }));
+    });
+    this._timelineMeta = { yugas, colW, count, rows: Math.ceil(Math.max(...count) / 4) };
     return map;
   }
 
@@ -598,7 +598,7 @@ export class ViewEngine {
   setMode(mode) {
     this._exitLens(); // a lens is a cosmos-overview tool; leave it when changing views
     this.mode = mode;
-    if (mode === "network" && this.selected) this.positions = this._layoutNetwork(this.selected);
+    if (mode === "network") this.positions = this._layoutNetwork(this.selected);
     if (mode === "timeline") this.positions = this._layoutTimeline();
     if (mode === "network" || mode === "timeline") this._fitCamera();
     if (mode === "cosmos") { if (this.selected) this.focus(this.selected); else this.home(); }
@@ -683,7 +683,12 @@ export class ViewEngine {
     if (this.mode !== "timeline") return;
     const m = this._timelineMeta; if (!m) return;
     const i = m.yugas.findIndex((y) => y.id === id);
-    if (i >= 0) { this.camTarget.x = i * m.colW; this.camTarget.y = 60; this.camTarget.scale = 0.72; }
+    if (i < 0) return;
+    // the age fills the free sky from its heading down, and no empty space is left at either end
+    const v = this._freeSky(), s = clamp(v.w / (m.colW * 2.3), 0.66, 0.95), half = v.w / 2 / s, l = -m.colW / 2 + half, r = (m.yugas.length - 0.5) * m.colW - half;
+    this.camTarget.x = (l > r ? (v.w / s < m.colW * 1.6 ? i * m.colW : (l + r) / 2) : clamp(i * m.colW, l, r)) - v.dx / s;
+    this.camTarget.y = -352 - (v.dy - v.h / 2 + (innerWidth < 760 ? 46 : 0)) / s; // on a phone the trail sits above the heading
+    this.camTarget.scale = s;
   }
 
   // return to the grand overview — the whole multiverse of island-galaxies
@@ -707,8 +712,8 @@ export class ViewEngine {
     // for the galaxy titles that float just beyond each galaxy
     const ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 };
     const phone = w <= 760;
-    const L = phone ? 0 : Math.max(ins.left || 0, 175), R = ins.right || 0, T = ins.top || 0, B = ins.bottom || 0;
-    const fw = Math.max(240, w - L - R - (phone ? 40 : 200)), fh = Math.max(240, h - T - B - 110);
+    const L = phone ? 0 : Math.max(ins.left || 0, 175), R = ins.right || 0, T = ins.top || 0, B = Math.max(ins.bottom || 0, phone ? 126 : 156); // the travel bar always has its place
+    const fw = Math.max(240, w - L - R - (phone ? 24 : 110)), fh = Math.max(240, h - T - B - (phone ? 60 : 70));
     const s = clamp(Math.min(fw / (box.r - box.l), fh / (box.b - box.t)), 0.026, 1.5);
     this._homeScale = s;
     // centre the cosmos on the middle of the free sky
@@ -778,6 +783,7 @@ export class ViewEngine {
       if (p) { this.camTarget.x = p.x; this.camTarget.y = p.y; }
     }
     if (this.handlers.onSelect) this.handlers.onSelect(id);
+    if (this.mode === "network") { this.positions = this._layoutNetwork(id); this._fitCamera(); }
     if (this.mode === "cosmos" && this.root === id) this._fitCamera(); // the card is open now: settle in the sky beside it
   }
 
@@ -1209,15 +1215,16 @@ export class ViewEngine {
     }
     ctx.restore();
     // caption
+    const hi = this.script === "deva";
     ctx.save(); ctx.globalAlpha = H0;
     ctx.textAlign = "left"; ctx.textBaseline = "top";
     if (inSub) {
       const rn = this.graph.get(this.root);
       ctx.font = "600 12px Georgia, serif";
       ctx.fillStyle = hexA(DOMAIN_COLOR[curDom] || "#e8c07d", 0.95);
-      ctx.fillText("▸ " + (rn ? rn.name : ""), box.x, box.y + box.h + 6);
+      ctx.fillText("▸ " + (rn ? (hi && this.devaFn?.(rn)) || rn.name : ""), box.x, box.y + box.h + 6);
       ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.5)";
-      ctx.fillText("in " + this._uni(curDom) + " · click map to leave", box.x, box.y + box.h + 22);
+      ctx.fillText(hi ? this._uni(curDom) + " में · बाहर आने के लिए मानचित्र दबाएँ" : "in " + this._uni(curDom) + " · click map to leave", box.x, box.y + box.h + 22);
     } else {
       if (curDom) {
         ctx.font = "600 12px Georgia, serif";
@@ -1225,7 +1232,7 @@ export class ViewEngine {
         ctx.fillText("● " + this._uni(curDom), box.x, box.y + box.h + 6);
       }
       ctx.font = "400 10px Georgia, serif"; ctx.fillStyle = "rgba(200,212,220,0.42)";
-      ctx.fillText("click the map to travel", box.x, box.y + box.h + 22);
+      ctx.fillText(hi ? "यात्रा के लिए मानचित्र दबाएँ" : "click the map to travel", box.x, box.y + box.h + 22);
     }
     ctx.restore();
   }
@@ -1260,16 +1267,16 @@ export class ViewEngine {
     const hue = (near && DOMAIN_COLOR[near]) || "#4a6b8c", aim = [1, 3, 5].map((i) => parseInt(hue.slice(i, i + 2), 16));
     const tint = (this._tint ||= { c: aim, k: want });
     tint.c = tint.c.map((v, i) => lerp(v, aim[i], 0.05)); tint.k = lerp(tint.k, want, 0.05);
-    const shade = (base, deep) => { const b = [1, 3, 5].map((i) => parseInt(base.slice(i, i + 2), 16)); return `rgb(${b.map((v, i) => Math.round(lerp(v, lerp(tint.c[i], 9, deep), tint.k * 0.85))).join(",")})`; };
+    const shade = (base, deep) => { const b = [1, 3, 5].map((i) => parseInt(base.slice(i, i + 2), 16)); return `rgb(${b.map((v, i) => Math.round(lerp(v, lerp(tint.c[i], 9, deep), tint.k * 0.6))).join(",")})`; };
     const g = ctx.createRadialGradient(W / 2, H / 2, 0, W / 2, H / 2, Math.max(W, H) * 0.8);
-    g.addColorStop(0, shade("#13202a", 0.64));
-    g.addColorStop(0.45, shade("#0c151d", 0.82));
-    g.addColorStop(1, shade("#05090d", 0.97));
+    g.addColorStop(0, shade("#17223d", 0.64));
+    g.addColorStop(0.45, shade("#0d152a", 0.82));
+    g.addColorStop(1, shade("#060914", 0.97));
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     // where the universes stand: no star names there, and the sky softens behind the one you are near
     const keep = []; if (this.mode === "cosmos" && !this.root && this.islandCenter) for (const [dom, c] of this.islandCenter) { const r = (this.islandMaxR.get(dom) || 200) * this.cam.scale, x = (c.x - this.cam.x) * this.cam.scale + W / 2, y = (c.y - this.cam.y) * this.cam.scale + H / 2; if (x + r > 0 && x - r < W && y + r > 0 && y - r < H) keep.push({ x, y, r: r * 1.04 }); }
     this.sky.draw(ctx, W, H, this.cam, this.reducedMotion ? 0 : t, this.lite, { home: this._homeScale, calm: this.reducedMotion || this.lite, dim: this.lens ? 0.45 : this.mode !== "cosmos" ? 0.5 : this.root ? 0.6 : 1, keep });
-    for (const q of keep) { const k = clamp((q.r - 120) / 200, 0, 0.72); if (k < 0.02) continue; const v = ctx.createRadialGradient(q.x, q.y, q.r * 0.6, q.x, q.y, q.r * 1.12); v.addColorStop(0, `rgba(9,14,20,${k})`); v.addColorStop(1, "rgba(9,14,20,0)"); ctx.fillStyle = v; ctx.fillRect(q.x - q.r * 1.12, q.y - q.r * 1.12, q.r * 2.24, q.r * 2.24); }
+    for (const q of keep) { const k = clamp((q.r - 120) / 200, 0, 0.72); if (k < 0.02) continue; const v = ctx.createRadialGradient(q.x, q.y, q.r * 0.6, q.x, q.y, q.r * 1.12); v.addColorStop(0, `rgba(9,13,26,${k})`); v.addColorStop(1, "rgba(9,13,26,0)"); ctx.fillStyle = v; ctx.fillRect(q.x - q.r * 1.12, q.y - q.r * 1.12, q.r * 2.24, q.r * 2.24); }
     if (this.firm.data && this.sky.v) this.firm.events(ctx, W, H, this.sky.v, { map: true, still: this.reducedMotion || document.body.classList.contains("gal-open"), dim: this.mode !== "cosmos" || this.lens || this.root ? 0.6 : 1 }); // shooting stars and fireballs shine at full strength
 
     // a soft luminous bloom of the same hue at the heart of the sub-cosmos
@@ -1373,7 +1380,7 @@ export class ViewEngine {
     if (la <= 0.02) return;
     const W = this.canvas.clientWidth, H = this.canvas.clientHeight, phone = W <= 760;
     const near = clamp((sc - 0.1) / 0.2, 0, 1); // far off the names are small; they grow as you approach
-    const fs = Math.round(lerp(phone ? 11.5 : 17, phone ? 18 : 24, near) * 2) / 2, hh = fs * 0.62;
+    const fs = Math.round(lerp(phone ? 13 : 16.5, phone ? 18 : 24, near) * 2) / 2, hh = fs * 0.62;
     const now = performance.now(), ins = now - (this._insAt || -1e9) < 250 ? this._ins : ((this._insAt = now), (this._ins = (this.insetsFn && this.insetsFn()) || { top: 0, bottom: 0, left: 0, right: 0 })); // measuring the page is dear: a few times a second is enough
     const sky = { l: (phone ? 0 : Math.max(ins.left || 0, 175)) + 12, r: W - (ins.right || 0) - 12, t: (ins.top || 0) + 12, b: H - (ins.bottom || 0) - 12 };
     ctx.save();
@@ -1388,11 +1395,12 @@ export class ViewEngine {
       all.push({ dom, x, y, R, text, w: ctx.measureText(text).width / 2 + 5 });
     }
     all.sort((a, b) => Math.hypot(a.x - W / 2, a.y - H / 2) - Math.hypot(b.x - W / 2, b.y - H / 2)); // the crowded middle chooses first
-    const sides = this._titleSide || (this._titleSide = new Map()), placed = [];
+    const sides = this._titleSide || (this._titleSide = new Map());
     const over = (p, w, o) => Math.max(0, Math.min(p[0] + w, o.r) - Math.max(p[0] - w, o.l)) * Math.max(0, Math.min(p[1] + hh, o.b) - Math.max(p[1] - hh, o.t));
-    for (const g of all) {
+    const room = phone ? 3 : 8; // clear air kept around every name
+    for (let pass = 0; pass < 3; pass++) for (const g of all) { // the first to choose may choose again once the rest have settled
       const up = Math.max(g.R * lerp(0.86, 1.06, near), 14) + hh, out = Math.max(g.R * 0.8, 14) + g.w;
-      const spots = [[0, -up], [0, up], [out, 0], [-out, 0], [out * 0.8, -up * 0.75], [-out * 0.8, -up * 0.75], [out * 0.8, up * 0.75], [-out * 0.8, up * 0.75]];
+      const spots = [[0, -up], [0, up], [out, 0], [-out, 0], [out * 0.8, -up * 0.75], [-out * 0.8, -up * 0.75], [out * 0.8, up * 0.75], [-out * 0.8, up * 0.75], [g.w * 0.6, -up], [-g.w * 0.6, -up], [g.w * 0.6, up], [-g.w * 0.6, up], [0, -up - hh * 1.6], [0, up + hh * 1.6]];
       const inView = g.x - g.R > 0 && g.x + g.R < W && g.y - g.R > 0 && g.y + g.R < H, held = sides.get(g.dom);
       let best = null;
       spots.forEach(([dx, dy], k) => {
@@ -1401,18 +1409,23 @@ export class ViewEngine {
         if (inView) { p[0] = clamp(p[0], sky.l + g.w, Math.max(sky.l + g.w, sky.r - g.w)); p[1] = clamp(p[1], sky.t + hh, Math.max(sky.t + hh, sky.b - hh)); }
         if (g.dom === "cosmos" && g.R > 170) p[1] = Math.max(p[1], sky.t + hh + 46); // under its button
         let cost = k * 12 + (k === held ? -90 : 0); // and it keeps its side while it can, so names do not hop about
-        for (const o of placed) cost += over(p, g.w, o) * 6;
-        for (const o of all) { const q = Math.max(o.R * 0.34, 7); cost += over(p, g.w, { l: o.x - q, r: o.x + q, t: o.y - q, b: o.y + q }) * 1.5; } // leave every heart uncovered
+        for (const o of all) {
+          if (o !== g && o.box) cost += over(p, g.w + room, { l: o.box.l, r: o.box.r, t: o.box.t - room / 2, b: o.box.b + room / 2 }) * 8;
+          const q = Math.max(o.R * (o === g ? 0.5 : 0.72), 7); cost += over(p, g.w, { l: o.x - q, r: o.x + q, t: o.y - q, b: o.y + q }) * (phone ? 3 : 1.5); // and off the galaxies themselves
+        }
         if (!best || cost < best.cost) best = { cost, k, p };
       });
-      sides.set(g.dom, best.k);
+      g.best = best; g.box = { l: best.p[0] - g.w, r: best.p[0] + g.w, t: best.p[1] - hh, b: best.p[1] + hh };
+    }
+    for (const g of all) {
+      const best = g.best; sides.set(g.dom, best.k);
       // glide to a new side rather than jump there
       const at = g.at = this._titleAt?.get(g.dom) || [best.p[0] - g.x, best.p[1] - g.y], e = this.reducedMotion || near > 0 ? 1 : 0.14;
       at[0] += (best.p[0] - g.x - at[0]) * e; at[1] += (best.p[1] - g.y - at[1]) * e;
       (this._titleAt ||= new Map()).set(g.dom, at);
-      placed.push({ l: best.p[0] - g.w, r: best.p[0] + g.w, t: best.p[1] - hh, b: best.p[1] + hh });
-      if (la > 0.3) this._titleBoxes.push(placed[placed.length - 1]); // the names of beings keep clear of it
-      ctx.fillStyle = hexA(DOMAIN_COLOR[g.dom] || "#e8c07d", 0.88 * la);
+      if (la > 0.3) this._titleBoxes.push(g.box); // the names of beings keep clear of it
+      if (!phone && g.box.b < sky.t - 4) continue; // a name that would slide beneath the header waits for its signpost
+      ctx.fillStyle = hexA(DOMAIN_COLOR[g.dom] || "#eac482", 0.96 * la);
       ctx.fillText(g.text, g.x + at[0], g.y + at[1]); if (g.dom === "cosmos") this._worldsName = { x: g.x + at[0], y: g.y + at[1], h: hh };
     }
     ctx.restore();
@@ -1421,24 +1434,21 @@ export class ViewEngine {
 
   _drawTimelineBands(ctx) {
     const m = this._timelineMeta; if (!m) return;
-    ctx.save();
-    ctx.font = "600 22px Georgia, serif"; ctx.textAlign = "center";
+    const hi = this.script === "deva", tall = 180 + m.rows * 62;
+    ctx.save(); ctx.textAlign = "center";
     m.yugas.forEach((y, i) => {
-      const x = i * m.colW;
-      const on = y.id === this.epoch;
-      ctx.fillStyle = on ? "rgba(232,192,125,0.10)" : (i % 2 ? "rgba(255,255,255,0.025)" : "rgba(255,255,255,0.05)");
-      ctx.fillRect(x - m.colW / 2, -340, m.colW, 1000);
-      ctx.fillStyle = on ? "#f0d9a8" : TYPE_COLOR.yuga; ctx.fillText(y.name, x, -312);
+      const x = i * m.colW, on = y.id === this.epoch;
+      ctx.fillStyle = on ? "rgba(234,196,130,0.09)" : "rgba(255,255,255,0.03)";
+      ctx.beginPath(); ctx.roundRect(x - m.colW / 2 + 8, -346, m.colW - 16, tall, 22); ctx.fill();
+      ctx.font = "600 24px Georgia, serif"; ctx.fillStyle = on ? "#f8e3b6" : TYPE_COLOR.yuga; ctx.fillText(hi ? this._deva(y) : y.name, x, -310);
+      ctx.font = "15px Georgia, serif"; ctx.fillStyle = "#b4bacb"; ctx.fillText(hi ? `${m.count[i]} पात्र` : `${m.count[i]} beings`, x, -286);
     });
-    ctx.fillStyle = "rgba(255,255,255,0.03)";
-    ctx.fillRect(m.timelessX - m.colW / 2, -340, m.colW, 1000);
-    ctx.fillStyle = "#8aa0a6"; ctx.fillText("Timeless", m.timelessX, -312);
     ctx.restore();
   }
 
   // hovering a body draws its relationships across the cosmos, each thread labelled
   _drawHoverWeb(ctx) {
-    this._relLabels = [];
+    this._relLabels = this.mode === "network" ? (this._netGroups || []).map((g) => ({ ...g, text: this.script === "deva" ? inHindi(g.text) : g.text })) : [];
     const h = this.hover, s = this.cam.scale;
     if (!h || (h === this.selected && !this.root) || this.mode !== "cosmos" || this.lens || h === this.root) { this._hoverSince = this._hoverId = null; return; }
     if (this._hoverId !== h) { this._hoverId = h; this._hoverSince = performance.now(); }
@@ -1454,7 +1464,7 @@ export class ViewEngine {
       ctx.setLineDash(nb.edge.tag === "folk" ? [5 / s, 4 / s] : []);
       const c = threadOfLight(ctx, a, b, "#ffe3ae", this.domainColor(o) || col, 0.85 * k * age, 1.5 / s);
       lights.push([a, c, b]);
-      if (nb.label) { const q = along(a, c, b, 0.5); this._relLabels.push({ x: q.x, y: q.y, text: nb.label, d: Math.hypot(b.x - a.x, b.y - a.y), age }); }
+      if (nb.label) { const q = along(a, c, b, 0.5); this._relLabels.push({ x: q.x, y: q.y, text: this.script === "deva" ? inHindi(nb.label) : nb.label, d: Math.hypot(b.x - a.x, b.y - a.y), age }); }
     }
     ctx.restore();
     this._runLights(ctx, lights, age);
@@ -1473,16 +1483,17 @@ export class ViewEngine {
   }
 
   _drawThreads(ctx) {
-    if (!this.selected) return;
+    const net = this.mode === "network", me = this.selected || (net && this._netOf);
+    if (!me) return;
     const pos = this.positions; if (!pos) return;
-    const s = this.cam.scale, net = this.mode === "network", from = this._focusPoint(this.selected);
-    const threads = net ? (this._networkEdges || []) : this.graph.neighbors(this.selected).map((nb) => ({ edge: nb.edge }));
+    const s = this.cam.scale, from = this._focusPoint(me);
+    const threads = net ? (this._networkEdges || []) : this.graph.neighbors(me).map((nb) => ({ edge: nb.edge }));
     // a soft web at rest; when the eye settles on one of its stars, the rest of the web steps back
-    const other = this.hover && this.hover !== this.selected && pos.has(this.hover);
+    const other = this.hover && this.hover !== me && pos.has(this.hover);
     const base = (threads.length > 24 ? 0.26 : 0.42) * (other ? 0.35 : 1), lights = [];
     ctx.save();
     for (const { edge } of threads) {
-      const otherId = edge.from === this.selected ? edge.to : edge.from;
+      const otherId = edge.from === me ? edge.to : edge.from;
       const a = net ? pos.get(edge.from) : from, b = pos.get(net ? edge.to : otherId);
       if (!a || !b || a === b) continue;
       if (this.mode === "cosmos" && !this.root && this._revealAlpha(otherId) <= 0.05) continue; // don't draw a thread to a hidden node
@@ -1563,7 +1574,7 @@ export class ViewEngine {
     // relation pills on the hover web (only once the eye has settled on a body)
     const rels = (this._relLabels || []).filter((r) => r.age > 0.6).sort((x, y) => x.d - y.d).slice(0, small ? 6 : 14);
     const pills = [];
-    ctx.font = "italic 11px Georgia, serif";
+    ctx.font = "italic 12.5px Georgia, serif";
     for (const r of rels) {
       const sx = (r.x - cx) * sc + W / 2, sy = (r.y - cy) * sc + H / 2;
       if (sx < 0 || sx > W || sy < 0 || sy > H) continue;
@@ -1577,7 +1588,7 @@ export class ViewEngine {
       const sx = (L.p.x - cx) * sc + W / 2, sy = (L.p.y - cy) * sc + H / 2;
       if (sx < -80 || sx > W + 80 || sy < -30 || sy > H + 30) continue;
       const big = L.sel || L.rl <= 1;
-      const fs = L.sel ? 14 : big ? 12.5 : (small ? 11 : 11.5);
+      const fs = L.sel ? 15.5 : big ? 14 : (small ? 12.5 : 13);
       ctx.font = `${L.sel ? 600 : (big ? 500 : 400)} ${fs}px Georgia, serif`;
       const name = this.script === "deva" ? this._deva(L.n) : L.n.name;
       const tw = ctx.measureText(name).width;
@@ -1593,7 +1604,7 @@ export class ViewEngine {
       this._labelBoxes.push({ id: L.n.id, l: box.l, r: box.r, t: box.t, b: box.b });
       const shown = this.reducedMotion || L.force ? 1 : Math.min(1, (names.get(L.n.id) || 0) + 0.07); // names arrive softly
       names.set(L.n.id, shown); seenNow.add(L.n.id);
-      ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.48 + L.a * 0.52);
+      ctx.globalAlpha = shown * Math.min(1, L.force ? 1 : 0.74 + L.a * 0.26);
       ctx.strokeStyle = "rgba(6,8,14,0.85)"; ctx.lineWidth = 3;
       ctx.strokeText(name, sx + beside, top);
       ctx.fillStyle = (!L.sel && this.kin?.color(L.n.id)) || (L.sel ? "#fff4d6" : big ? "#f1e6cc" : "#dfe8ea"); // in the colour of its family
@@ -1607,7 +1618,7 @@ export class ViewEngine {
       }
     }
     for (const id of names.keys()) if (!seenNow.has(id)) names.delete(id);
-    ctx.globalAlpha = 1; ctx.font = "italic 11px Georgia, serif"; ctx.textBaseline = "middle";
+    ctx.globalAlpha = 1; ctx.font = "italic 12.5px Georgia, serif"; ctx.textBaseline = "middle";
     for (const p of pills) {
       ctx.fillStyle = "rgba(14,20,27,0.88)"; ctx.strokeStyle = "rgba(240,214,160,0.45)"; ctx.lineWidth = 1;
       roundRect(ctx, p.box.l, p.box.t, p.box.r - p.box.l, p.box.b - p.box.t, 9); ctx.fill(); ctx.stroke();

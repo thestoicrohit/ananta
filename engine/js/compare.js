@@ -1,6 +1,8 @@
 // Compare — two beings side by side: who they are, the shortest chain of cited threads between
 // them, the beings they share, and the moments in the texts where they actually met.
 import { shareModal } from "./welcome.js";
+import { devaName } from "./translit.js";
+import { inHinglish } from "./script.js";
 
 function h(tag, cls, text) {
   const e = document.createElement(tag);
@@ -30,9 +32,10 @@ export class Compare {
     const wrap = h("div", "cmp-pick");
     const inp = h("input", "cmp-input");
     inp.placeholder = which === "a" ? "First being…" : "Compare with…";
-    inp.value = n ? n.name : "";
+    inp.value = n ? (this.graph.hindi ? inHinglish(devaName(n)) : n.name) : "";
     inp.setAttribute("aria-label", inp.placeholder);
     const list = h("div", "cmp-results");
+    inp.onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); list.querySelector("button")?.click(); } };
     inp.oninput = () => {
       list.innerHTML = "";
       const q = inp.value.trim(); if (!q) return;

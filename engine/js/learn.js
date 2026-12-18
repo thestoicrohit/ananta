@@ -88,7 +88,7 @@ export class Learn extends Chronicle {
     const age = n.yuga && this.graph.get(n.yuga) ? this.nameOf(n.yuga) : null, other = deva ? n.name : this.engine._deva(n);
     const title = h("h3", "chron-title ln-title", this.nameOf(id)); if (other && other !== this.nameOf(id)) title.append(h("span", "ln-other", other));
     s.append(fig, h("div", "chron-kicker", [T(`${i + 1} of ${f.ids.length}`, `${f.ids.length} में से ${i + 1}`), age].filter(Boolean).join(" · ")), title);
-    if (!deva && n.epithets?.length) s.append(h("p", "ln-epi", n.epithets.slice(0, 3).join(" · ")));
+    if (n.epithets?.length && (!deva || this.graph.epi(n) !== n.epithets)) s.append(h("p", "ln-epi", this.graph.epi(n).slice(0, 3).join(" · ")));
     s.append(h("p", "chron-text", this.graph.about(n)));
     const seen = new Set([id]), near = this.graph.neighbors(id).filter((x) => !seen.has(x.node.id) && seen.add(x.node.id)).sort((a, b) => this.graph.neighbors(b.node.id).length - this.graph.neighbors(a.node.id).length).slice(0, 4), who = h("div", "chron-who");
     for (const x of near) { const b = h("button", "chron-chip ln-chip"), c = this.kin.color(x.node.id); if (c) b.style.setProperty("--era", c); if (!deva && x.label) b.append(h("i", null, x.label + " ")); b.append(h("b", null, this.nameOf(x.node.id))); b.onclick = () => this.openBeing(x.node.id); who.append(b); }
@@ -128,7 +128,7 @@ export class Learn extends Chronicle {
     if (s.kind === "being") { E.setEventLight(null); E.visit(s.id); } else { this._light(s.kind === "contents" ? [] : s.ids); E.frame(s.ids); }
   }
   _activate(i, now) {
-    if (i === this.active || !this.sections[i]) return; super._activate(i, now); const s = this.sections[i]; clearTimeout(this._readT); this.setHash?.(this._hashFor(s.id));
+    if (i === this.active || !this.sections[i]) return; super._activate(i, now); const s = this.sections[i]; clearTimeout(this._readT); if (this.isOpen()) this.setHash?.(this._hashFor(s.id)); // a last scroll after closing must not rewrite the address
     if (s.kind === "being") this._readT = setTimeout(() => { if (this.read.has(s.id)) return; this.read.add(s.id); try { localStorage.setItem(STORE, JSON.stringify([...this.read])); } catch {} this.sections[0].node.querySelectorAll(".ln-names button")[i - 1]?.classList.add("read"); this.onRead?.(s.id); }, 1500); // stayed long enough to read
   }
   _said(s) { return s?.kind === "being" ? `${this.nameOf(s.id)}. ${this.graph.about(this.graph.get(s.id))}` : null; }

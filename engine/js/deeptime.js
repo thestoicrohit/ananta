@@ -4,6 +4,8 @@
 // and the avatāras placed at their epoch. Scrubbing drives the cosmos view via onEpoch;
 // clicking a descent flies to it via onPick.
 
+import { devaName } from "./translit.js";
+
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 const fmt = (n) => n.toLocaleString("en-US");
 
@@ -43,6 +45,10 @@ export class DeepTime {
     if (this.handlers.onClose) this.handlers.onClose();
   }
 
+  // the panel in the reader's language; called again when the language changes
+  relabel() { this._build(); const t = this.t; this._epochId = null; this._quiet = true; this.setTime(t, true); this._quiet = false; }
+  _n(n) { return this.graph.hindi ? devaName(n) : n.name; }
+
   _segAt(t) {
     for (const s of this.segs) if (t < s.start + s.dur) return s;
     return this.segs[this.segs.length - 1];
@@ -54,7 +60,7 @@ export class DeepTime {
     if (force || seg.y.id !== this._epochId) {
       this._epochId = seg.y.id;
       this._renderReadout(seg);
-      if (this.handlers.onEpoch) this.handlers.onEpoch(seg.y.id);
+      if (!this._quiet && this.handlers.onEpoch) this.handlers.onEpoch(seg.y.id);
       [...this.track.querySelectorAll(".dt-seg")].forEach((el) =>
         el.classList.toggle("on", el.dataset.id === seg.y.id));
     }
@@ -103,7 +109,7 @@ export class DeepTime {
     this.playBtn = el("button", "dt-play", "►");
     this.playBtn.onclick = () => this.play();
     ctrl.appendChild(this.playBtn);
-    ctrl.appendChild(el("div", "dt-title", "Deep Time — one Mahāyuga (4,320,000 years)"));
+    ctrl.appendChild(el("div", "dt-title", this.graph.hindi ? "एक महायुग: 43,20,000 वर्ष" : "Deep Time — one Mahāyuga (4,320,000 years)"));
     const x = el("button", "dt-close", "✕");
     x.onclick = () => this.close();
     ctrl.appendChild(x);
@@ -117,7 +123,7 @@ export class DeepTime {
       s.dataset.id = seg.y.id;
       s.style.flex = String(seg.dur);
       s.style.setProperty("--legs", String(seg.legs));
-      s.appendChild(el("div", "dt-seg-name", seg.y.name));
+      s.appendChild(el("div", "dt-seg-name", this._n(seg.y).split(" ")[0]));
       s.appendChild(el("div", "dt-seg-legs", "◆".repeat(seg.legs) + "◇".repeat(4 - seg.legs)));
       s.onclick = (e) => { e.stopPropagation(); this.jumpToSeg(seg); };
       this.track.appendChild(s);
@@ -127,9 +133,9 @@ export class DeepTime {
         const frac = (seg.start + ((i + 1) / (seg.avatars.length + 1)) * seg.dur) / this.total;
         const m = el("button", "dt-marker");
         m.style.left = (frac * 100) + "%";
-        m.title = av.name;
+        m.title = this._n(av);
         m.appendChild(el("span", "dt-marker-dot"));
-        m.appendChild(el("span", "dt-marker-label", av.name));
+        m.appendChild(el("span", "dt-marker-label", this._n(av)));
         m.onclick = (e) => { e.stopPropagation(); this.setTime(frac * this.total); if (this.handlers.onPick) this.handlers.onPick(av.id); };
         this.track.appendChild(m);
         this._markers.push({ el: m, frac });
@@ -150,26 +156,27 @@ export class DeepTime {
     };
     let dragging = false;
     this.track.addEventListener("pointerdown", (e) => { dragging = true; setFromX(e.clientX); });
-    window.addEventListener("pointermove", (e) => { if (dragging) setFromX(e.clientX); });
-    window.addEventListener("pointerup", () => { dragging = false; });
+    this._off?.abort(); this._off = new AbortController(); const once = { signal: this._off.signal }; // a redraw replaces the old listeners
+    window.addEventListener("pointermove", (e) => { if (dragging) setFromX(e.clientX); }, once);
+    window.addEventListener("pointerup", () => { dragging = false; }, once);
   }
 
   _renderReadout(seg) {
     const y = seg.y;
     this.readout.innerHTML = "";
     const head = el("div", "dt-r-head");
-    head.appendChild(el("span", "dt-r-name", y.name));
-    head.appendChild(el("span", "dt-r-legs", `dharma on ${seg.legs} ${seg.legs === 1 ? "leg" : "legs"}`));
+    head.appendChild(el("span", "dt-r-name", this._n(y)));
+    head.appendChild(el("span", "dt-r-legs", this.graph.hindi ? `धर्म ${seg.legs} ${seg.legs === 1 ? "चरण" : "चरणों"} पर` : `dharma on ${seg.legs} ${seg.legs === 1 ? "leg" : "legs"}`));
     this.readout.appendChild(head);
 
-    this.readout.appendChild(el("div", "dt-r-dur", `${fmt(seg.dur)} human years`));
-    if (y.description) this.readout.appendChild(el("div", "dt-r-desc", y.description));
+    this.readout.appendChild(el("div", "dt-r-dur", this.graph.hindi ? `${seg.dur.toLocaleString("hi-IN-u-nu-latn")} मानव वर्ष` : `${fmt(seg.dur)} human years`));
+    if (y.description) this.readout.appendChild(el("div", "dt-r-desc", this.graph.about(y)));
 
     if (seg.avatars.length) {
       const row = el("div", "dt-r-row");
-      row.appendChild(el("span", "dt-r-label", "Descends as"));
+      row.appendChild(el("span", "dt-r-label", this.graph.hindi ? "अवतार" : "Descends as"));
       for (const av of seg.avatars) {
-        const c = el("button", "dt-chip dt-chip-av", av.name);
+        const c = el("button", "dt-chip dt-chip-av", this._n(av));
         c.onclick = () => this.handlers.onPick && this.handlers.onPick(av.id);
         row.appendChild(c);
       }
@@ -177,9 +184,9 @@ export class DeepTime {
     }
     if (seg.figures.length) {
       const row = el("div", "dt-r-row");
-      row.appendChild(el("span", "dt-r-label", "Sages & teachers"));
+      row.appendChild(el("span", "dt-r-label", this.graph.hindi ? "ऋषि और गुरु" : "Sages & teachers"));
       for (const f of seg.figures.slice(0, 8)) {
-        const c = el("button", "dt-chip", f.name);
+        const c = el("button", "dt-chip", this._n(f));
         c.onclick = () => this.handlers.onPick && this.handlers.onPick(f.id);
         row.appendChild(c);
       }

@@ -7,7 +7,7 @@
 // =====================================================================================
 import { skyAt, lunarMonth, sacredYear, moonSVG, newMoonBefore, NAKSHATRA_IDS } from "./sky.js";
 import { toast } from "./welcome.js";
-import { devaName } from "./translit.js";
+import { devaName, toDevanagari, dateLoc } from "./translit.js";
 import { installMansions, moonSid } from "./mansions.js";
 import { installPanchanga, panchangaToday } from "./panchanga.js";
 
@@ -16,11 +16,17 @@ const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCa
 const TITHI = ["Pratipadā", "Dvitīyā", "Tṛtīyā", "Caturthī", "Pañcamī", "Ṣaṣṭhī", "Saptamī", "Aṣṭamī",
   "Navamī", "Daśamī", "Ekādaśī", "Dvādaśī", "Trayodaśī", "Caturdaśī"];
 export const tithiName = (t) => t === 15 ? "Śukla Pūrṇimā" : t === 30 ? "Kṛṣṇa Amāvasyā" : `${t <= 15 ? "Śukla" : "Kṛṣṇa"} ${TITHI[(t - 1) % 15]}`;
-const fmtDay = (d) => d.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
-const fmtLong = (d) => d.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+const MONTH_HI = ["चैत्र", "वैशाख", "ज्येष्ठ", "आषाढ़", "श्रावण", "भाद्रपद", "आश्विन", "कार्तिक", "मार्गशीर्ष", "पौष", "माघ", "फाल्गुन"];
+const TITHI_HI = ["प्रतिपदा", "द्वितीया", "तृतीया", "चतुर्थी", "पंचमी", "षष्ठी", "सप्तमी", "अष्टमी", "नवमी", "दशमी", "एकादशी", "द्वादशी", "त्रयोदशी", "चतुर्दशी"];
+const monthName = (m) => (hindi() ? (m.adhika ? "अधिक " : "") + MONTH_HI[m.index] : (m.adhika ? "Adhika " : "") + m.name);
+const beingName = (n) => (hindi() ? devaName(n) : n.name);
+const tithiHi = (t) => (t === 15 ? "पूर्णिमा" : t === 30 ? "अमावस्या" : `${t <= 15 ? "शुक्ल" : "कृष्ण"} ${TITHI_HI[(t - 1) % 15]}`);
+const hindi = () => typeof document !== "undefined" && document.documentElement.lang.startsWith("hi"), loc = dateLoc;
+const fmtDay = (d) => d.toLocaleDateString(loc(), { weekday: "short", day: "numeric", month: "short" });
+const fmtLong = (d) => d.toLocaleDateString(loc(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 const startOfDay = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); return x; };
 export const daysUntil = (d, now = new Date()) => Math.round((startOfDay(d) - startOfDay(now)) / DAY);
-export const whenWords = (n) => n === 0 ? "today" : n === 1 ? "tomorrow" : n < 0 ? `${-n} days ago` : `in ${n} days`;
+export const whenWords = (n) => hindi() ? (n === 0 ? "आज" : n === 1 ? "कल" : n < 0 ? `${-n} दिन पहले` : `${n} दिन में`) : n === 0 ? "today" : n === 1 ? "tomorrow" : n < 0 ? `${-n} days ago` : `in ${n} days`;
 
 function h(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 const SVGNS = "http://www.w3.org/2000/svg";
@@ -59,7 +65,8 @@ export function observances(festivals, MONTHS) {
 }
 
 export class SacredYear {
-  constructor(graph, { onOpenBeing, onStory, onPlace, setHash, onClose, colorOf } = {}) {
+  constructor(graph, { onOpenBeing, onStory, onPlace, setHash, onClose, colorOf, cards } = {}) {
+    this.cards = cards;
     this.graph = graph; this.onOpenBeing = onOpenBeing; this.onStory = onStory; this.onPlace = onPlace; this.setHash = setHash; this.onClose = onClose;
     this.colorOf = colorOf || (() => "#e8c07d");
     this.festivals = (graph.festivals?.festivals || []).filter((f) => f.nodes?.some((id) => graph.get(id)));
@@ -117,13 +124,13 @@ export class SacredYear {
     root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "The Sacred Year");
     const head = h("header", "yr-head");
     const titles = h("div", "yr-titles");
-    titles.append(h("div", "yr-kicker", "Ānanta · Utsava-cakra"), h("h2", "yr-title", "The Sacred Year"));
+    titles.append((this.kickEl = h("div", "yr-kicker")), (this.titleEl = h("h2", "yr-title")));
     this.subEl = h("div", "yr-sub"); titles.appendChild(this.subEl);
     // two faces of the sky: the festivals of the year, and the Moon's twenty-seven mansions
     const seg = h("div", "yr-seg"); seg.setAttribute("role", "tablist");
-    this._segBtns = [["year", "🪔 Festivals"], ["today", "☀ Today"], ["mansions", "☾ 27 Mansions"]].map(([m, label]) => {
+    this._segBtns = [["birth", "Birth star"], ["today", "Today"], ["year", "Festivals"], ["mansions", "27 Mansions"]].map(([m, label]) => {
       const b = h("button", "yr-seg-b" + (m === "year" ? " on" : ""), label); b.dataset.mode = m; b.setAttribute("role", "tab");
-      b.onclick = () => (m === "year" ? this.open() : m === "today" ? this.openToday() : this.openMansions());
+      b.onclick = () => (m === "birth" ? this.openBirth() : m === "year" ? this.open() : m === "today" ? this.openToday() : this.openMansions());
       seg.appendChild(b); return b;
     });
     titles.appendChild(seg);
@@ -131,10 +138,7 @@ export class SacredYear {
     const cal = h("button", "yr-cal", "📅 Add to my calendar");
     cal.title = "Download the coming year's festivals as a calendar file (.ics) — opens in Google, Apple or Outlook calendars";
     cal.onclick = () => this.downloadICS();
-    const me = h("button", "yr-cal yr-me", "✦ Your birth star");
-    me.title = "Find the nakṣatra, tithi and lunar month you were born under — worked out on this device";
-    me.onclick = () => this.openBirth();
-    head.append(titles, me, cal, x);
+    head.append(titles, cal, x);
     const body = h("div", "yr-body");
     this.wheelWrap = h("div", "yr-wheel");
     this.side = h("div", "yr-side");
@@ -178,7 +182,8 @@ export class SacredYear {
   }
   _setMode(mode) { // which face is showing: the year, one day, or the mansions
     this.mode = mode;
-    this.root.classList.toggle("mansions", mode === "mansions"); this.root.classList.toggle("today", mode === "today");
+    this.root.classList.toggle("mansions", mode === "mansions"); this.root.classList.toggle("today", mode === "today"); this.root.classList.toggle("birth", mode === "birth");
+    this.kickEl.textContent = mode === "birth" ? "Janma-nakṣatra" : "Utsava-cakra"; this.titleEl.textContent = mode === "birth" ? "Your birth star" : "The Sacred Year";
     this._segBtns?.forEach((b) => { const on = b.dataset.mode === mode; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
   }
   close() {
@@ -188,9 +193,10 @@ export class SacredYear {
     this.onClose?.();
   }
   _key(e) {
+    if (document.getElementById("share-modal")?.classList.contains("open")) return; // a card is open on top: its own keys come first
     if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); this.close(); return; }
     if (e.key === "ArrowRight" || e.key === "ArrowDown" || e.key === "ArrowLeft" || e.key === "ArrowUp") {
-      if (e.target?.closest?.(".yr-born, .pn-date, .pn-place")) return; // typing a date, choosing a place
+      if (e.target?.closest?.(".yr-born, .yr-fam-add, .pn-date, .pn-place")) return; // typing a date, choosing a place
       if (this.mode === "today") {
         e.preventDefault(); e.stopImmediatePropagation();
         this._shiftDay(e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : -1); return;
@@ -212,15 +218,23 @@ export class SacredYear {
   _render(evs) {
     const now = new Date(), sky = skyAt(now), mon = lunarMonth(now);
     const nk = this.graph.get(sky.nakshatra);
-    this.subEl.textContent = `Today · ${mon.adhika ? "Adhika " : ""}${mon.name} ${sky.paksha} ${sky.tithi} · Moon in ${nk ? nk.name : sky.nakshatra}`;
+    this.subEl.textContent = hindi() ? `आज · ${monthName(mon)} ${tithiHi(sky.tithiIndex)} · चंद्र ${nk ? devaName(nk) : ""} में` : `Today · ${monthName(mon)} ${sky.paksha} ${sky.tithi} · Moon in ${nk ? nk.name : sky.nakshatra}`;
     this._drawWheel(this.events(), now, sky, mon);
     this._drawList(evs);
   }
 
   // ---- the year as a calendar file: all-day events, one per festival day ----
   downloadICS() {
-    const evs = this.shown();
-    const esc = (t) => String(t).replace(/\\/g, "\\\\").replace(/([,;])/g, "\\$1").replace(/\n/g, "\\n");
+    const evs = this.shown(), base = location.href.split("#")[0];
+    this._ics(evs.map((e) => {
+      const lunar = e.month ? `${e.month.name} ${tithiName(e.fest.tithi)}` : `${RASHI[e.fest.solar]} Saṅkrānti — the Sun enters ${RASHI[e.fest.solar]}`;
+      return { id: e.fest.id, date: e.date, title: `${OBS_ICON[e.fest.kind] || "🪔"} ${e.fest.name}`, desc: `${lunar}.\n${e.fest.why}${e.fest.note ? "\n" + e.fest.note : ""}\nComputed by Ānanta; regional calendars can differ by a day.\n${base}#/year/${e.fest.id}` };
+    }), "ananta-sacred-year", "The Sacred Year", "Hindu festivals on their true lunar days, computed from the Sun and Moon");
+    toast(`${evs.length} festival days saved — open the file to add them to your calendar`);
+  }
+  // all-day events, as any calendar can read them
+  _ics(rows, file, name, about) {
+    const esc = (t) => String(t).replace(/\\/g, "\\\\").replace(/([,;])/g, "\\$1").replace(/\r?\n/g, "\\n");
     const ymd = (d) => `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}`;
     const enc = new TextEncoder();
     const fold75 = (line) => { // RFC 5545: at most 75 octets a line, never splitting a character
@@ -233,21 +247,16 @@ export class SacredYear {
       out.push(cur); return out.join("\r\n");
     };
     const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
-    const base = location.href.split("#")[0];
-    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ananta Sanatana Cosmos//Sacred Year//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-      "X-WR-CALNAME:Ānanta · The Sacred Year", "X-WR-CALDESC:" + esc("Hindu festivals on their true lunar days, computed from the Sun and Moon")];
-    for (const e of evs) {
-      const d = new Date(e.date); const n = new Date(d.getTime() + DAY);
-      const lunar = e.month ? `${e.month.name} ${tithiName(e.fest.tithi)}` : `${RASHI[e.fest.solar]} Saṅkrānti — the Sun enters ${RASHI[e.fest.solar]}`;
-      const desc = `${lunar}.\n${e.fest.why}${e.fest.note ? "\n" + e.fest.note : ""}\nComputed by Ānanta; regional calendars can differ by a day.\n${base}#/year/${e.fest.id}`;
-      lines.push("BEGIN:VEVENT", `UID:${e.fest.id}-${ymd(d)}@ananta-cosmos`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${ymd(d)}`, `DTEND;VALUE=DATE:${ymd(n)}`,
-        `SUMMARY:${OBS_ICON[e.fest.kind] || "🪔"} ${esc(e.fest.name)}`, `DESCRIPTION:${esc(desc)}`, "TRANSP:TRANSPARENT", "END:VEVENT");
+    const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ananta Sanatana Cosmos//Sacred Year//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Ānanta · " + esc(name), "X-WR-CALDESC:" + esc(about)];
+    for (const r of rows) {
+      const d = new Date(r.date), n = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+      lines.push("BEGIN:VEVENT", `UID:${r.id}-${ymd(d)}@ananta-cosmos`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${ymd(d)}`, `DTEND;VALUE=DATE:${ymd(n)}`,
+        `SUMMARY:${esc(r.title)}`, `DESCRIPTION:${esc(r.desc)}`, "TRANSP:TRANSPARENT", "END:VEVENT");
     }
     lines.push("END:VCALENDAR");
     const blob = new Blob([lines.map(fold75).join("\r\n") + "\r\n"], { type: "text/calendar;charset=utf-8" });
-    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ananta-sacred-year.ics";
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file + ".ics";
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-    toast(`${evs.length} festival days saved — open the file to add them to your calendar`);
   }
 
   // ---- the wheel: a year from today, clockwise from the top ----
@@ -273,7 +282,7 @@ export class SacredYear {
       const arc = s("path", { d: `M ${x1} ${y1} A ${R} ${R} 0 ${large} 1 ${x2} ${y2}`, class: "yr-arc" + (i % 2 ? " alt" : "") + (mo.adhika ? " adhika" : ""), fill: "none" });
       const hit = s("path", { d: arc.getAttribute("d"), class: "yr-arc-hit", fill: "none" });
       hit.addEventListener("click", () => this._toMonth(mo.start));
-      hit.appendChild(s("title")).textContent = `${mo.adhika ? "Adhika " : ""}${mo.name} — show its festivals`;
+      hit.appendChild(s("title")).textContent = hindi() ? `${monthName(mo)} के उत्सव देखें` : `${monthName(mo)} — show its festivals`;
       svg.append(arc, hit);
       const [tx1, ty1] = pt(a, R - 10), [tx2, ty2] = pt(a, R + 10);
       svg.appendChild(s("line", { x1: tx1, y1: ty1, x2: tx2, y2: ty2, class: "yr-tick" }));
@@ -285,7 +294,7 @@ export class SacredYear {
         const deg = (ang(mid) * 180) / Math.PI + 90;
         const flip = deg > 90 && deg < 270;
         const t = s("text", { x: lx, y: ly, class: "yr-mon", transform: `rotate(${flip ? deg + 180 : deg} ${lx} ${ly})` });
-        t.textContent = (mo.adhika ? "Adhika " : "") + mo.name;
+        t.textContent = monthName(mo);
         svg.appendChild(t);
       }
     });
@@ -323,14 +332,14 @@ export class SacredYear {
     // today: a needle at the top, and the moon at the hub
     const [nx, ny] = pt(t0, R + 86);
     svg.appendChild(s("line", { x1: C, y1: C - R + 64, x2: nx, y2: ny, class: "yr-needle" }));
-    const tt = s("text", { x: C, y: C - R - 92, class: "yr-today" }); tt.textContent = "TODAY"; svg.appendChild(tt);
+    const tt = s("text", { x: C, y: C - R - 92, class: "yr-today" }); tt.textContent = hindi() ? "आज" : "TODAY"; svg.appendChild(tt);
     const hub = s("g", { class: "yr-hub" });
     const fo = s("foreignObject", { x: C - 120, y: C - 92, width: 240, height: 184 });
     const div = document.createElement("div"); div.className = "yr-hub-in";
     div.innerHTML = moonSVG(sky, 64);
-    div.append(h("b", "yr-hub-m", `${mon.adhika ? "Adhika " : ""}${mon.name}`), h("span", "yr-hub-t", `${sky.paksha} ${sky.tithi}`));
+    div.append(h("b", "yr-hub-m", monthName(mon)), h("span", "yr-hub-t", hindi() ? tithiHi(sky.tithiIndex) : `${sky.paksha} ${sky.tithi}`));
     const n = this.next();
-    if (n) { const nb = h("button", "yr-hub-next", `${n.fest.name.split(" · ")[0]} · ${whenWords(daysUntil(n.date))}`); nb.onclick = () => this._select(n, true); div.appendChild(nb); }
+    if (n) { const nb = h("button", "yr-hub-next", `${this._fx(n.fest, "name").split(" · ")[0]} · ${whenWords(daysUntil(n.date))}`); nb.onclick = () => this._select(n, true); div.appendChild(nb); }
     fo.appendChild(div); hub.appendChild(fo); svg.appendChild(hub);
     this.wheelWrap.innerHTML = ""; this.wheelWrap.appendChild(svg);
   }
@@ -339,7 +348,7 @@ export class SacredYear {
     if (!e) { this.tip.classList.remove("on"); return; }
     const r = g.getBoundingClientRect();
     this.tip.innerHTML = "";
-    this.tip.append(h("b", null, e.fest.name), h("span", null, `${fmtDay(e.date)} · ${whenWords(daysUntil(e.date))}`));
+    this.tip.append(h("b", null, this._fx(e.fest, "name")), h("span", null, `${fmtDay(e.date)} · ${whenWords(daysUntil(e.date))}`));
     this.tip.style.left = `${r.left + r.width / 2}px`; this.tip.style.top = `${r.top - 8}px`;
     this.tip.classList.add("on");
   }
@@ -351,11 +360,11 @@ export class SacredYear {
     let curMonth = null;
     for (const e of evs) {
       const gm = e.month || lunarMonth(e.date); // solar festivals are listed under the lunar month they fall in
-      if (gm.start !== curMonth) { curMonth = gm.start; const mh = h("div", "yr-mhead", (gm.adhika ? "Adhika " : "") + gm.name); mh.dataset.start = gm.start; this.list.appendChild(mh); }
+      if (gm.start !== curMonth) { curMonth = gm.start; const mh = h("div", "yr-mhead", monthName(gm)); mh.dataset.start = gm.start; this.list.appendChild(mh); }
       const row = h("button", "yr-row" + (e.fest.kind ? " obs" : ""));
       const d = daysUntil(e.date);
-      const date = h("span", "yr-row-d"); date.append(h("b", null, String(e.date.getDate())), h("i", null, e.date.toLocaleDateString(undefined, { month: "short" })));
-      const mid = h("span", "yr-row-m"); mid.append(h("b", null, e.fest.name), h("i", null, `${e.date.toLocaleDateString(undefined, { weekday: "long" })} · ${whenWords(d)}`));
+      const date = h("span", "yr-row-d"); date.append(h("b", null, String(e.date.getDate())), h("i", null, e.date.toLocaleDateString(loc(), { month: "short" })));
+      const mid = h("span", "yr-row-m"); mid.append(h("b", null, this._fx(e.fest, "name")), h("i", null, `${e.date.toLocaleDateString(loc(), { weekday: "long" })} · ${whenWords(d)}`));
       const dot = h("span", "yr-row-dot"); dot.style.background = this.colorOf(e.fest.nodes[0]);
       if (e.fest.kind) { dot.textContent = OBS_ICON[e.fest.kind]; dot.classList.add("ico"); }
       row.append(dot, date, mid);
@@ -374,15 +383,55 @@ export class SacredYear {
     mh.classList.remove("flash"); void mh.offsetWidth; mh.classList.add("flash");
   }
 
+  // a festival's words in the reader's language; the plain fasts and moons are named by rule
+  _fx(f, k) {
+    const said = this.graph.fest(f, k); if (!hindi() || said !== f[k] || !f.kind) return said;
+    if (k === "name") return toDevanagari(f.name);
+    if (k === "why") return { ekadashi: "विष्णु के लिए एकादशी का व्रत, जो सूर्योदय से अगली सुबह के पारण तक रखा जाता है।", purnima: "पूर्णिमा: अनेक घरों में व्रत और सत्यनारायण पूजा का दिन।", amavasya: "अमावस्या: पितरों के लिए जल और तिल अर्पित करने का दिन।" }[f.kind] || said;
+    return said;
+  }
+
+  // ---- family birthdays: kept on this device, each on the day the lunar calendar brings it round ----
+  family() { try { const l = JSON.parse(localStorage.getItem("ananta.family") || "[]"); return Array.isArray(l) ? l.filter((p) => p && p.n && /^\d{4}-\d\d-\d\d$/.test(p.d)) : []; } catch { return []; } }
+  _keepFamily(l) { try { localStorage.setItem("ananta.family", JSON.stringify(l)); return true; } catch { toast(hindi() ? "यह ब्राउज़र सहेजने नहीं दे रहा" : "This browser would not let it be saved"); return false; } }
+  // the coming lunar birthdays of one person, within so many days
+  _lunarBirthdays(p, days = 400) {
+    const [y, m, d] = p.d.split("-").map(Number), [hh, mm] = (p.t || "12:00").split(":").map(Number), born = new Date(y, m - 1, d, hh, mm || 0), sky = skyAt(born), mon = lunarMonth(born), today = startOfDay(new Date());
+    const key = [p.d, p.t, days, +today].join(), memo = (this._bdMemo ||= new Map());
+    if (!memo.has(key)) memo.set(key, { sky, mon, dates: sacredYear([{ id: "janma-tithi", name: "", month: mon.index, tithi: sky.tithiIndex, nodes: [] }], today, days).map((e) => e.date).filter((x) => daysUntil(x) >= 0) });
+    return memo.get(key);
+  }
+  familySoon(within = 1) { return this.family().map((p) => ({ p, date: this._lunarBirthdays(p).dates[0] })).filter((x) => x.date && daysUntil(x.date) <= within); }
+  _drawFamily() {
+    const box = this.famEl; if (!box) return; const T = (en, hi) => (hindi() ? hi : en), list = this.family(); box.replaceChildren(); box.hidden = !list.length; if (!list.length) return;
+    box.append(h("h3", "yr-fam-h", T("Family birthdays", "परिवार के जन्मदिन")), h("p", "yr-born-note", T("By the lunar calendar, so the date moves each year. Kept only on this device.", "चंद्र पंचांग के अनुसार, इसलिए तारीख हर वर्ष बदलती है। केवल इसी उपकरण पर सहेजे गए।")));
+    const rows = list.map((p) => ({ p, ...this._lunarBirthdays(p) })).sort((a, b) => (a.dates[0] || Infinity) - (b.dates[0] || Infinity));
+    for (const { p, sky, mon, dates } of rows) {
+      const nak = this.graph.get(sky.nakshatra), row = h("div", "yr-fam-row"), b = h("button", "yr-fam-who"), x = h("button", "yr-fam-x", "✕"), dd = dates[0] ? daysUntil(dates[0]) : null;
+      b.append(h("b", null, p.n), h("span", null, `${nak ? (hindi() ? devaName(nak) : nak.name) : ""} · ${hindi() ? `${MONTH_HI[mon.index]} ${tithiHi(sky.tithiIndex)}` : `${mon.name} ${tithiName(sky.tithiIndex)}`}`), h("em", dd != null && dd <= 7 ? "soon" : "", dates[0] ? `${fmtDay(dates[0])} · ${whenWords(dd)}` : ""));
+      b.setAttribute("aria-label", T(`Show ${p.n}'s birth sky`, `${p.n} का जन्म-आकाश देखें`)); b.onclick = () => { this._showPerson?.(p); this.side.scrollTo({ top: 0, behavior: "smooth" }); };
+      x.setAttribute("aria-label", T(`Remove ${p.n}`, `${p.n} को हटाएँ`));
+      x.onclick = () => { const was = this.family(); this._keepFamily(was.filter((q) => !(q.n === p.n && q.d === p.d))); this._drawFamily(); this._undo(T(`${p.n} removed`, `${p.n} हटाया गया`), () => { this._keepFamily(was); this._drawFamily(); }); };
+      const c = h("button", "yr-fam-x", "✉"); c.setAttribute("aria-label", T(`A birthday card for ${p.n}`, `${p.n} के लिए जन्मदिन का कार्ड`)); c.title = c.getAttribute("aria-label");
+      c.onclick = () => this.cards?.openBirthday({ name: p.n, date: dates[0] ? fmtLong(dates[0]) : "", star: nak, lunar: hindi() ? `${MONTH_HI[mon.index]} ${tithiHi(sky.tithiIndex)}` : `${mon.name} ${tithiName(sky.tithiIndex)}`, link: location.href.split("#")[0] });
+      row.append(b, ...(this.cards ? [c] : []), x); box.append(row);
+    }
+    const cal = h("button", "yr-cal yr-fam-cal", T("Add them to my calendar", "मेरे कैलेंडर में जोड़ें"));
+    cal.onclick = () => {
+      const out = this.family().flatMap((p, i) => { const { sky, mon, dates } = this._lunarBirthdays(p, 1120); return dates.map((date) => ({ id: `family-${i}-${p.d}`, date, title: `🎂 ${p.n}: ${T("lunar birthday", "तिथि-जन्मदिन")}`, desc: `${hindi() ? `${MONTH_HI[mon.index]} ${tithiHi(sky.tithiIndex)}` : `${mon.name} ${tithiName(sky.tithiIndex)}`}. ${T("Computed by Ānanta; regional calendars can differ by a day.", "गणना: Ānanta; क्षेत्रीय पंचांगों में एक दिन का अंतर हो सकता है।")}` })); });
+      this._ics(out, "ananta-family-birthdays", T("Family birthdays", "परिवार के जन्मदिन"), T("Lunar birthdays for the next three years", "अगले तीन वर्षों के तिथि-जन्मदिन")); toast(T("Three years of birthdays saved. Open the file to add them to your calendar.", "तीन वर्षों के जन्मदिन सहेजे गए। कैलेंडर में जोड़ने के लिए फ़ाइल खोलें।"));
+    };
+    box.append(cal);
+  }
+  _undo(text, back) { const bar = h("div", "yr-undo", text), b = h("button", null, hindi() ? "वापस लाएँ" : "Undo"); this.root.querySelector(".yr-undo")?.remove(); b.onclick = () => { back(); bar.remove(); }; bar.append(b); bar.setAttribute("role", "status"); this.root.append(bar); setTimeout(() => bar.remove(), 7000); }
+
   // ---- your birth star: the sky of a birthday, worked out here and never sent anywhere ----
   openBirth() {
     if (!this.isOpen()) this.open();
-    this.cur = null;
+    this._setMode("birth"); this.cur = null; this._natal(new Date());
     for (const [, g] of this.dots || []) g.classList.remove("on");
     for (const [, r] of this.rows || []) r.classList.remove("on");
     const hero = this.hero; hero.innerHTML = "";
-    hero.appendChild(h("div", "yr-when", "Janma-nakṣatra"));
-    hero.appendChild(h("h3", "yr-name", "Your birth star"));
     hero.appendChild(h("p", "yr-why", "The Moon's mansion, the tithi and the lunar month of the day you were born — the star a family remembers, and the lunar birthday it keeps."));
     const form = h("form", "yr-born");
     const dl = h("label", null, "Date of birth"); const di = h("input"); di.type = "date"; di.required = true;
@@ -390,11 +439,12 @@ export class SacredYear {
     const tl = h("label", null, "Time (optional)"); const ti = h("input"); ti.type = "time"; tl.appendChild(ti);
     const keep = h("label", "yr-born-keep"); const kc = h("input"); kc.type = "checkbox";
     keep.append(kc, document.createTextNode(" Remember on this device"));
-    const go = h("button", "yr-play", "✦ Read my sky"); go.type = "submit";
+    const go = h("button", "yr-play", "Read my sky"); go.type = "submit";
     form.append(dl, tl, keep, go);
     hero.appendChild(form);
     hero.appendChild(h("p", "yr-born-note", "Worked out in your browser — nothing is sent anywhere. Without a time the Moon is read at noon; it changes mansion about once a day."));
-    const out = h("div", "yr-born-out"); hero.appendChild(out);
+    const out = h("div", "yr-born-out"); hero.appendChild(out); this.famEl = h("section", "yr-fam"); hero.appendChild(this.famEl); this._drawFamily();
+    this._showPerson = (p) => { di.value = p.d; ti.value = p.t || ""; this._readBirth(p.d, p.t, out, p.n); };
     let saved = null; try { saved = JSON.parse(localStorage.getItem("ananta.birth") || "null"); } catch {}
     if (saved?.d) { di.value = saved.d; ti.value = saved.t || ""; kc.checked = true; }
     form.onsubmit = (ev) => {
@@ -411,8 +461,33 @@ export class SacredYear {
     this.setHash?.("year/me");
   }
   // your signs: the Moon's and the Sun's by the Indian zodiac, the Sun's by the Western one, and the day's own graha
+  // the birth sky: twelve signs round the edge, the twenty-seven mansions within, and the Sun and Moon where they stood
+  _natal(when, mine) {
+    const hi = document.documentElement.lang.startsWith("hi"), sky = skyAt(when), nak = this.graph.get(sky.nakshatra), C = 300, svg = s("svg", { viewBox: "0 0 600 600", class: "yr-svg nt", role: "img" });
+    const at = (deg, r) => { const a = ((180 - deg) * Math.PI) / 180; return [C + r * Math.cos(a), C + r * Math.sin(a)]; }, ring = (r, cls) => svg.append(s("circle", { cx: C, cy: C, r, class: cls }));
+    const put = (deg, r, cls, text) => { const [x, y] = at(deg, r), t = s("text", { x, y, class: cls, "text-anchor": "middle", "dominant-baseline": "central" }); t.textContent = text; svg.append(t); return t; };
+    const wedge = (a, b, r0, r1) => { const [p, q, u, v] = [at(a, r1), at(b, r1), at(b, r0), at(a, r0)].map((c) => c.map((n) => n.toFixed(1)).join(" ")); return `M${p}A${r1} ${r1} 0 0 0 ${q}L${u}A${r0} ${r0} 0 0 1 ${v}Z`; };
+    const moon = moonSid(when), sun = ((sky.sunSid % 360) + 360) % 360, mi = Math.floor(moon / 30), si = Math.floor(sun / 30), ni = NAKSHATRA_IDS.indexOf(sky.nakshatra), step = 360 / 27;
+    for (let i = 0; i < 12; i++) {
+      svg.append(s("path", { d: wedge(i * 30 + 0.5, i * 30 + 29.5, 222, 286), class: "nt-sign" + (i === mi ? " moon" : i === si ? " sun" : "") }));
+      put(i * 30 + 15, 254, "nt-name" + (i === mi || i === si ? " on" : ""), hi ? RASHI_HI[i] : RASHI[i]);
+    }
+    for (let i = 0; i < 27; i++) {
+      const p = s("path", { d: wedge(i * step + 0.5, (i + 1) * step - 0.5, 188, 212), class: "nt-nak" + (i === ni ? " on" : "") }), o = this.graph.get(NAKSHATRA_IDS[i]), t = s("title"); t.textContent = o ? (hi ? devaName(o) : o.name) : ""; p.append(t); svg.append(p);
+    }
+    ring(150, "nt-orbit");
+    const body = (deg, cls, label) => { const [x, y] = at(deg, 150), [a, b] = at(deg, 186); svg.append(s("line", { x1: x, y1: y, x2: a, y2: b, class: "nt-ray " + cls })); const g = s("g", { transform: `translate(${x} ${y})`, class: "nt-body " + cls }); g.append(s("circle", { r: 24, class: "halo" }), s("circle", { r: 12 })); svg.append(g); return [x, y, label]; };
+    const close = Math.abs(((moon - sun + 540) % 360) - 180) < 16; // near a new moon the two stand together
+    for (const [deg, cls, label, r] of [[sun, "sun", hi ? "सूर्य" : "Sun", close ? 92 : 112], [moon, "moon", hi ? "चंद्र" : "Moon", 116]]) { body(deg, cls); put(close && cls === "moon" ? deg + 16 : deg, r, "nt-lab", label); }
+    const mid = (y, cls, text) => { const t = s("text", { x: C, y, class: cls, "text-anchor": "middle" }); t.textContent = text; svg.append(t); return t; }, nm = nak ? (hi ? devaName(nak) : nak.name) : "";
+    mid(C - 32, "nt-k", mine ? (hi ? "आपका जन्म-नक्षत्र" : "Born under") : (hi ? "अभी चंद्रमा" : "The Moon now")); const big = mid(C + 12, "nt-star", nm); if (nm.length > 11) big.setAttribute("style", `font-size:${Math.max(17, 340 / nm.length)}px`);
+    mid(C + 46, "nt-k", hi ? `चंद्र राशि ${RASHI_HI[mi]}` : `Moon in ${RASHI[mi]}`);
+    svg.setAttribute("aria-label", `${mine ? "The sky of your birth" : "The sky now"}: Moon in ${nak?.name}, ${RASHI[mi]}; Sun in ${RASHI[si]}`);
+    this.wheelWrap.replaceChildren(svg);
+    this.subEl.textContent = mine ? (hi ? "आपके जन्म के समय का आकाश" : "The sky at the hour of your birth") : (hi ? "अभी का आकाश · अपनी जन्म तिथि भरें" : "The sky right now · enter your date of birth to see your own");
+  }
   _signs(born, timed, sky) {
-    const hi = document.documentElement.lang === "hi", T = (en, h2) => (hi ? h2 : en), box = h("div", "yr-signs"), name = (i) => (hi ? RASHI_HI[i] : RASHI[i]), sign = (x) => Math.floor((((x % 360) + 360) % 360) / 30);
+    const hi = document.documentElement.lang.startsWith("hi"), T = (en, h2) => (hi ? h2 : en), box = h("div", "yr-signs"), name = (i) => (hi ? RASHI_HI[i] : RASHI[i]), sign = (x) => Math.floor((((x % 360) + 360) % 360) / 30);
     const day = [0, 24 * 36e5 - 6e4].map((ms) => new Date(startOfDay(born).getTime() + ms)), both = (fn) => (timed ? [fn(born)] : [...new Set(day.map(fn))]); // without a time, a sign that changed that day is given as either
     const cell = (label, ids, text, sub, lords) => {
       const c = h("div", "yr-sign"); c.append(h("span", "yr-sign-k", label), h("b", null, ids.map(text).join(T(" or ", " या ")))); if (sub) c.append(h("em", null, sub));
@@ -426,12 +501,15 @@ export class SacredYear {
     cell(T("Day of the week", "जन्म का वार"), [0], () => born.toLocaleDateString(hi ? "hi" : undefined, { weekday: "long" }), "", [DAY_LORD[wd]]);
     const wrap = h("div"); wrap.append(box, h("p", "yr-born-note", (timed ? "" : T("Add your birth time for a surer Moon sign. ", "चंद्र राशि ठीक जानने के लिए जन्म का समय भी भरें। ")) + T("The Indian and Western zodiacs start from different points, so the two Sun signs often differ. Times are read in this device's time zone.", "भारतीय और पश्चिमी राशिचक्र अलग-अलग बिंदु से शुरू होते हैं, इसलिए दोनों सूर्य राशियाँ अक्सर अलग होती हैं। समय इस उपकरण के समय क्षेत्र में पढ़ा जाता है।"))); return wrap;
   }
-  _readBirth(dStr, tStr, out) {
+  _readBirth(dStr, tStr, out, who) {
     out.innerHTML = "";
     const [y, mo, da] = dStr.split("-").map(Number);
     const [hh, mm] = (tStr || "12:00").split(":").map(Number);
     const born = new Date(y, mo - 1, da, hh, mm || 0);
     if (isNaN(born)) return;
+    this._natal(born, true);
+    const hi = document.documentElement.lang.startsWith("hi"), T = (en, h2) => (hi ? h2 : en), nm = (n) => (hi ? devaName(n) : n.name), long = (d) => (hi ? d.toLocaleDateString("hi", { weekday: "long", day: "numeric", month: "long", year: "numeric" }) : fmtLong(d));
+    const when = (n) => (hi ? (n === 0 ? "आज" : n === 1 ? "कल" : `${n} दिन में`) : whenWords(n));
     const sky = skyAt(born), mon = lunarMonth(born);
     const nak = this.graph.get(sky.nakshatra);
     const nb = nak ? this.graph.neighbors(nak.id) : [];
@@ -441,37 +519,37 @@ export class SacredYear {
     const common = (n) => this.graph.neighbors(n.id).filter((x) => nakSet.has(x.node.id)).length > 3;
     const kin = [...new Set(nb.filter((x) => x.edge.relation !== "presided_by" && x.edge.relation !== "born_under").map((x) => x.node))].filter((n) => !lords.includes(n) && !nakSet.has(n.id) && !common(n)).slice(0, 4);
     const star = h("div", "yr-born-star");
-    star.append(h("span", "yr-born-k", "Born under"), h("b", null, nak ? nak.name : sky.nakshatra));
-    if (lords.length) star.appendChild(h("span", "yr-born-lord", "ruled by " + lords.map((n) => n.name.replace(/^The /, "the ")).join(" & ")));
+    star.append(h("span", "yr-born-k", T("Born under", "जन्म-नक्षत्र")), h("b", null, nak ? nm(nak) : sky.nakshatra));
+    if (lords.length) star.appendChild(h("span", "yr-born-lord", T("ruled by ", "स्वामी: ") + lords.map((n) => nm(n).replace(/^The /, "the ")).join(T(" & ", " व "))));
     out.appendChild(star);
     if (nak?.description) out.appendChild(h("p", "yr-why", this.graph.about(nak)));
-    const tname = tithiName(sky.tithiIndex);
-    out.appendChild(h("div", "yr-date", `${fmtLong(born)} · ${mon.adhika ? "Adhika " : ""}${mon.name} ${tname}`));
+    const tname = hi ? tithiHi(sky.tithiIndex) : tithiName(sky.tithiIndex), month = hi ? MONTH_HI[mon.index] : mon.name;
+    out.appendChild(h("div", "yr-date", `${long(born)} · ${mon.adhika ? T("Adhika ", "अधिक ") : ""}${month} ${tname}`));
     out.appendChild(this._signs(born, !!tStr, sky));
     const facts = h("ul", "yr-born-facts");
     // the lunar birthday: the same tithi in the same lunar month, as the calendar keeps it
     const mine = { id: "janma-tithi", name: "Your lunar birthday", month: mon.index, tithi: sky.tithiIndex, nodes: [] };
     const nextBd = sacredYear([mine], startOfDay(new Date()), 400).find((e) => daysUntil(e.date) >= 0);
-    if (nextBd) facts.appendChild(h("li", null, `Your lunar birthday — ${mon.name} ${tname} — falls on ${fmtLong(nextBd.date)}, ${whenWords(daysUntil(nextBd.date))}.`));
+    if (nextBd) facts.appendChild(h("li", null, T(`Your lunar birthday — ${month} ${tname} — falls on ${long(nextBd.date)}, ${when(daysUntil(nextBd.date))}.`, `आपका तिथि-जन्मदिन — ${month} ${tname} — ${long(nextBd.date)} को है (${when(daysUntil(nextBd.date))})।`)));
     // the Moon comes back to your mansion every ~27⅓ days
     const t0 = startOfDay(new Date());
     for (let i = 0; i < 30; i++) {
       const d = new Date(t0.getTime() + i * DAY + 6 * 36e5);
       if (skyAt(d).nakshatra === sky.nakshatra) {
-        facts.appendChild(h("li", null, `The Moon is back in ${nak ? nak.name : "your star"} ${whenWords(i)} (${fmtDay(d)}) — your monthly janma-nakṣatra day.`));
+        facts.appendChild(h("li", null, T(`The Moon is back in ${nak ? nak.name : "your star"} ${when(i)} (${fmtDay(d)}) — your monthly janma-nakṣatra day.`, `चंद्रमा ${nak ? nm(nak) : "आपके नक्षत्र"} में फिर ${when(i)} आएगा (${d.toLocaleDateString("hi", { day: "numeric", month: "long" })}) — आपका मासिक जन्म-नक्षत्र दिवस।`)));
         break;
       }
     }
     const fellows = nb.filter((x) => x.edge.relation === "born_under" && x.dir === "in").map((x) => x.node);
-    if (fellows.length) facts.appendChild(h("li", "yr-born-twin", `Also born under ${nak.name}: ${fellows.map((n) => n.name).join(", ")}.`));
+    if (fellows.length) facts.appendChild(h("li", "yr-born-twin", T(`Also born under ${nak.name}: ${fellows.map(nm).join(", ")}.`, `इसी नक्षत्र में जन्मे: ${fellows.map(nm).join(", ")}।`)));
     const twin = mon.adhika ? [] : this.festivals.filter((f) => f.month === mon.index && f.tithi === sky.tithiIndex);
-    if (twin.length) facts.appendChild(h("li", "yr-born-twin", `You share your lunar birthday with ${twin.map((f) => f.name.split(" · ")[0]).join(" and ")}.`));
-    if (sky.observance) facts.appendChild(h("li", null, `The day itself was ${sky.observance.split(" — ")[0]}.`));
-    if (mon.adhika) facts.appendChild(h("li", null, `You were born in an adhika (extra) month, which returns only every few years; most families keep the birthday in the regular ${mon.name}.`));
+    if (twin.length) facts.appendChild(h("li", "yr-born-twin", T(`You share your lunar birthday with ${twin.map((f) => f.name.split(" · ")[0]).join(" and ")}.`, `आपका तिथि-जन्मदिन इस पर्व के दिन पड़ता है: ${twin.map((f) => f.name.split(" · ")[0]).join(", ")}।`)));
+    if (sky.observance) facts.appendChild(h("li", null, T(`The day itself was ${sky.observance.split(" — ")[0]}.`, `वह दिन स्वयं ${{ "Pūrṇimā": "पूर्णिमा", "Amāvasyā": "अमावस्या", "Ekādaśī": "एकादशी" }[sky.observance.split(" — ")[0]] || sky.observance.split(" — ")[0]} था।`)));
+    if (mon.adhika) facts.appendChild(h("li", null, T(`You were born in an adhika (extra) month, which returns only every few years; most families keep the birthday in the regular ${mon.name}.`, `आपका जन्म अधिक मास में हुआ, जो कुछ वर्षों में एक बार आता है; अधिकतर परिवार सामान्य ${month} में जन्मदिन मनाते हैं।`)));
     out.appendChild(facts);
     const chips = h("div", "yr-chips");
     for (const n of [...new Set([nak, ...lords, ...fellows, ...kin])].filter(Boolean)) {
-      const c = h("button", "yr-chip", n.name);
+      const c = h("button", "yr-chip", nm(n));
       c.style.setProperty("--c", this.colorOf(n.id));
       c.title = `Open ${n.name} on the map`;
       c.onclick = () => { this.close(); this.onOpenBeing?.(n.id); };
@@ -483,6 +561,13 @@ export class SacredYear {
       const b = h("button", "yr-share", `🪔 Open ${twin[0].name.split(" · ")[0]}`);
       b.onclick = () => this._select(twinEv, true);
       out.appendChild(b);
+    }
+    if (who) this.subEl.textContent = T(`The sky when ${who} was born`, `${who} के जन्म के समय का आकाश`);
+    else {
+      const add = h("form", "yr-fam-add"), nameIn = h("input"), ok = h("button", "yr-cal", T("Save to family birthdays", "परिवार के जन्मदिन में सहेजें"));
+      nameIn.type = "text"; nameIn.maxLength = 40; nameIn.required = true; nameIn.placeholder = T("Whose birthday is this?", "यह किसका जन्मदिन है?"); nameIn.setAttribute("aria-label", nameIn.placeholder); nameIn.autocomplete = "off"; ok.type = "submit";
+      add.onsubmit = (ev) => { ev.preventDefault(); const n = nameIn.value.trim(); if (!n) return; const rest = this.family().filter((p) => !(p.n === n && p.d === dStr)); if (!this._keepFamily([...rest, { n, d: dStr, t: tStr || "" }])) return; nameIn.value = ""; this._drawFamily(); toast(T(`${n} saved. Add another by changing the date above.`, `${n} सहेजा गया। ऊपर तारीख बदलकर और जोड़ें।`)); this.famEl.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+      add.append(nameIn, ok); out.appendChild(add);
     }
     out.scrollIntoView?.({ block: "nearest", behavior: "smooth" });
   }
@@ -503,15 +588,15 @@ export class SacredYear {
       const img = h("img"); img.alt = pic.name; img.loading = "lazy"; img.src = "../" + pic.media.image;
       fig.appendChild(img); hero.appendChild(fig);
     }
-    hero.appendChild(h("div", "yr-when" + (d === 0 ? " now" : ""), d === 0 ? "Today" : `${whenWords(d)[0].toUpperCase()}${whenWords(d).slice(1)}`));
-    hero.appendChild(h("h3", "yr-name", e.fest.name));
-    const lunar = e.month ? `${e.month.name} ${tithiName(e.fest.tithi)}` : `The Sun enters ${RASHI[e.fest.solar]}`;
+    hero.appendChild(h("div", "yr-when" + (d === 0 ? " now" : ""), d === 0 ? (hindi() ? "आज" : "Today") : `${whenWords(d)[0].toUpperCase()}${whenWords(d).slice(1)}`));
+    hero.appendChild(h("h3", "yr-name", this._fx(e.fest, "name")));
+    const lunar = e.month ? (hindi() ? `${MONTH_HI[e.month.index]} ${tithiHi(e.fest.tithi)}` : `${e.month.name} ${tithiName(e.fest.tithi)}`) : (hindi() ? `सूर्य का ${RASHI_HI[e.fest.solar]} राशि में प्रवेश` : `The Sun enters ${RASHI[e.fest.solar]}`);
     hero.appendChild(h("div", "yr-date", `${fmtLong(e.date)} · ${lunar}`));
-    hero.appendChild(h("p", "yr-why", e.fest.why));
-    if (e.fest.note) hero.appendChild(h("p", "yr-note", e.fest.note));
+    hero.appendChild(h("p", "yr-why", this._fx(e.fest, "why")));
+    if (e.fest.note) hero.appendChild(h("p", "yr-note", this._fx(e.fest, "note")));
     const chips = h("div", "yr-chips");
     for (const n of beings) {
-      const c = h("button", "yr-chip", n.name);
+      const c = h("button", "yr-chip", beingName(n));
       c.style.setProperty("--c", this.colorOf(n.id));
       c.title = `Open ${n.name} on the map`;
       c.onclick = () => { this.close(); this.onOpenBeing?.(n.id); };
@@ -521,9 +606,9 @@ export class SacredYear {
     const where = (e.fest.places || []).map((id) => this.graph.get(id)).filter(Boolean);
     if (where.length && this.onPlace) {
       const wr = h("div", "yr-where");
-      wr.appendChild(h("span", "yr-where-k", "Kept above all at"));
+      wr.appendChild(h("span", "yr-where-k", hindi() ? "विशेष रूप से यहाँ" : "Kept above all at"));
       for (const pl of where) {
-        const b = h("button", "yr-where-b", "📍 " + pl.name);
+        const b = h("button", "yr-where-b", "📍 " + beingName(pl));
         b.title = `See ${pl.name} in the Sacred Atlas`;
         b.onclick = () => { this.close(); this.onPlace(pl.id); };
         wr.appendChild(b);
@@ -538,13 +623,8 @@ export class SacredYear {
       play.onclick = () => { this.close(); this.onStory(tale.id); };
       acts.appendChild(play);
     }
-    const share = h("button", "yr-share", "↗ Share this day");
-    share.onclick = () => {
-      const url = location.href.split("#")[0] + "#/year/" + e.fest.id;
-      const text = `${e.fest.name} — ${fmtLong(e.date)}`;
-      if (navigator.share && matchMedia("(pointer: coarse)").matches) navigator.share({ title: e.fest.name, text, url }).catch(() => {});
-      else navigator.clipboard?.writeText(`${text}\n${url}`).then(() => toast("Link copied — " + e.fest.name.split(" · ")[0]), () => toast(url));
-    };
+    const share = h("button", "yr-share", "🪔 Send a card");
+    share.onclick = () => this.cards?.openFestival({ id: e.fest.id, kind: e.fest.kind, name: this._fx(e.fest, "name").split(" · ")[0], why: this._fx(e.fest, "why"), date: fmtLong(e.date), lunar, nodes: e.fest.nodes, link: location.href.split("#")[0] + "#/year/" + e.fest.id });
     acts.appendChild(share); hero.appendChild(acts);
     if (scroll) this.rows?.get(e.fest.id)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
     this.setHash?.("year/" + e.fest.id);

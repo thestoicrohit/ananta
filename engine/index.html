@@ -23,9 +23,65 @@
   <link rel="apple-touch-icon" href="icon.svg" />
   <link rel="stylesheet" href="css/app.css" />
   <link rel="stylesheet" href="css/glass.css" />
+  <!-- the import map must stay above the module hints: some browsers ignore it otherwise -->
   <script type="importmap">
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js" } }
   </script>
+  <!-- everything the first screen needs, named here so the browser asks for it all at once; a new engine file belongs in this list -->
+  <link rel="modulepreload" href="js/app.js" />
+  <link rel="modulepreload" href="js/icons.js" />
+  <link rel="modulepreload" href="js/thumb.js" />
+  <link rel="modulepreload" href="js/data.js" />
+  <link rel="modulepreload" href="js/cosmos.js" />
+  <link rel="modulepreload" href="js/ui.js" />
+  <link rel="modulepreload" href="js/intro.js" />
+  <link rel="modulepreload" href="js/ask.js" />
+  <link rel="modulepreload" href="js/deeptime.js" />
+  <link rel="modulepreload" href="js/journey.js" />
+  <link rel="modulepreload" href="js/ambient.js" />
+  <link rel="modulepreload" href="js/voice.js" />
+  <link rel="modulepreload" href="js/story.js" />
+  <link rel="modulepreload" href="js/pathfinder.js" />
+  <link rel="modulepreload" href="js/quiz.js" />
+  <link rel="modulepreload" href="js/preview.js" />
+  <link rel="modulepreload" href="js/lifeline.js" />
+  <link rel="modulepreload" href="js/compare.js" />
+  <link rel="modulepreload" href="js/chronicle.js" />
+  <link rel="modulepreload" href="js/atlas.js" />
+  <link rel="modulepreload" href="js/pilgrim.js" />
+  <link rel="modulepreload" href="js/picfit.js" />
+  <link rel="modulepreload" href="js/focus.js" />
+  <link rel="modulepreload" href="js/gallery.js" />
+  <link rel="modulepreload" href="js/year.js" />
+  <link rel="modulepreload" href="js/skyview.js" />
+  <link rel="modulepreload" href="js/worlds.js" />
+  <link rel="modulepreload" href="js/heavens.js" />
+  <link rel="modulepreload" href="js/travel.js" />
+  <link rel="modulepreload" href="js/kin.js" />
+  <link rel="modulepreload" href="js/learn.js" />
+  <link rel="modulepreload" href="js/epic.js" />
+  <link rel="modulepreload" href="js/battle.js" />
+  <link rel="modulepreload" href="js/palette.js" />
+  <link rel="modulepreload" href="js/sky.js" />
+  <link rel="modulepreload" href="js/script.js" />
+  <link rel="modulepreload" href="js/translit.js" />
+  <link rel="modulepreload" href="js/cards.js" />
+  <link rel="modulepreload" href="js/welcome.js" />
+  <link rel="modulepreload" href="js/hinglish.js" />
+  <link rel="modulepreload" href="js/look.js" />
+  <link rel="modulepreload" href="js/figures.js" />
+  <link rel="modulepreload" href="js/skyids.js" />
+  <link rel="modulepreload" href="js/hindiask.js" />
+  <link rel="modulepreload" href="js/mansions.js" />
+  <link rel="modulepreload" href="js/panchanga.js" />
+  <link rel="modulepreload" href="js/ephem.js" />
+  <link rel="modulepreload" href="js/skyair.js" />
+  <link rel="modulepreload" href="js/skymap.js" />
+  <link rel="preload" as="fetch" crossorigin href="../data/edges/edges.json" />
+  <link rel="preload" as="fetch" crossorigin href="../data/media.json" />
+  <link rel="preload" as="fetch" crossorigin href="../data/names-hi.json" />
+  <link rel="preload" as="fetch" crossorigin href="../data/tours.json" />
+  <link rel="preload" as="fetch" crossorigin href="../data/lives.json" />
 </head>
 <body class="intro-active">
   <canvas id="stage"></canvas>

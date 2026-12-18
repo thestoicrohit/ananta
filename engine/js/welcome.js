@@ -1,8 +1,8 @@
 // welcome.js — first-run experience & "reactions": the guided walkthrough, the labelled
 // tool bar, the viewer's saved constellation, and share-a-being cards. Zero deps.
 
-import { TYPE_COLOR, typeLabel } from "./ui.js";
-import { toDevanagari } from "./translit.js";
+import { TYPE_COLOR, typeLabel, decodeEnt } from "./ui.js";
+import { toDevanagari, devaName } from "./translit.js";
 
 const LS = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -139,9 +139,9 @@ export class Onboarding {
       body: "The small map shows every universe and where you are. Click a galaxy on it to fly there." });
     s.push({ target: () => document.getElementById("search"), title: "Find any being",
       body: "Search by name — Narasiṁha, Bhāgavata, Kurukṣetra…" + (touch ? "" : " Press / from anywhere.") });
-    s.push({ target: () => document.querySelector(".tg-play"), title: "Not sure where to begin?",
+    s.push({ target: () => document.querySelector(small ? ".tool-more" : ".tg-learn"), title: "Not sure where to begin?",
       body: "Stories holds guided journeys — “Who is who?” meets the seven great names in about two minutes. Trace shows how any two beings are connected; Quiz tests what you remember." });
-    s.push({ target: () => document.querySelector(".tool-saved"), title: "Save & share",
+    s.push({ target: () => document.querySelector(small ? ".tool-more" : ".tool-saved"), title: "Save & share",
       body: "On any card, ☆ Save adds it to your own constellation; ↗ Share sends a link or a picture card. Reopen this guide any time from “? Guide”." });
     return s;
   }
@@ -248,7 +248,7 @@ export class Onboarding {
 // ======================================================================================
 // Share — a picture card + deep-link for any single being
 // ======================================================================================
-function loadImg(src) {
+export function loadImg(src) {
   return new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
 }
 function wrap(g, text, maxW, maxLines) {
@@ -266,7 +266,7 @@ function wrap(g, text, maxW, maxLines) {
   }
   return lines;
 }
-function rr(g, x, y, w, hh, r) {
+export function rr(g, x, y, w, hh, r) {
   g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + hh, r); g.arcTo(x + w, y + hh, x, y + hh, r);
   g.arcTo(x, y + hh, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath();
 }
@@ -276,6 +276,7 @@ export class Sharer {
 
   async cardFor(id) {
     const n = this.graph.get(id); if (!n) return null;
+    const hi = this.graph.hindi, name = hi ? devaName(n) : n.name, epis = hi ? this.graph.epi(n) : n.epithets || [];
     const W = 1200, H = 630;
     const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const g = cv.getContext("2d");
@@ -298,7 +299,7 @@ export class Sharer {
     let img = null, credit = "";
     if (n.media?.image && !n.media.related) {
       img = await loadImg("../" + n.media.image);
-      if (img) credit = [n.media.artist, n.media.license].filter(Boolean).join(" · ");
+      if (img) credit = [decodeEnt(n.media.artist), n.media.license].filter(Boolean).join(" · ");
     }
     if (!img) {
       const fig = this.ui._emblem(n);
@@ -329,22 +330,22 @@ export class Sharer {
     g.fillStyle = "#78d2d7"; g.font = "600 17px system-ui, sans-serif";
     g.fillText(typeLabel(n.type).toUpperCase().split("").join(" "), tx, 108);
     g.fillStyle = "#f1d9a0"; g.font = "600 58px Georgia, serif";
-    const nameLines = wrap(g, n.name, tw, 2);
+    const nameLines = wrap(g, name, tw, 2);
     let y = 172;
     for (const l of nameLines) { g.fillText(l, tx, y); y += 62; }
-    const deva = toDevanagari(n.name);
-    if (deva && deva !== n.name) {
+    const deva = devaName(n), under = hi && deva === name && !document.body.classList.contains("script-hing") ? n.name : deva;
+    if (under && under !== n.name || hi) {
       g.fillStyle = accent; g.font = "30px 'Nirmala UI', 'Noto Sans Devanagari', Mangal, serif";
-      g.fillText(deva, tx, y - 10); y += 34;
+      g.keepScript = true; g.fillText(under, tx, y - 10); g.keepScript = false; y += 34;
     }
-    if (n.epithets?.length) {
+    if (epis.length) {
       g.fillStyle = "#c9d3d6"; g.font = "italic 22px Georgia, serif";
-      for (const l of wrap(g, n.epithets.slice(0, 3).join(" · "), tw, 2)) { g.fillText(l, tx, y); y += 30; }
+      for (const l of wrap(g, epis.slice(0, 3).join(" · "), tw, 2)) { g.fillText(l, tx, y); y += 30; }
     }
     y += 12;
     g.fillStyle = "#dfe6e8"; g.font = "20px Georgia, serif";
     const room = Math.max(2, Math.floor((520 - y) / 29));
-    for (const l of wrap(g, n.description || "", tw, Math.min(room, 7))) { g.fillText(l, tx, y); y += 29; }
+    for (const l of wrap(g, this.graph.about(n), tw, Math.min(room, 7))) { g.fillText(l, tx, y); y += 29; }
     // brand footer
     g.fillStyle = "rgba(232,192,125,0.25)"; g.fillRect(tx, 548, tw, 1);
     g.fillStyle = "#e8c07d"; g.font = "600 24px Georgia, serif"; g.fillText("Ānanta", tx, 584);
@@ -396,12 +397,12 @@ export class Sharer {
   }
 }
 
-function copyText(text, btn, inp) {
+export function copyText(text, btn, inp) {
   const ok = () => { const o = btn.textContent; btn.textContent = "Copied ✓"; setTimeout(() => (btn.textContent = o), 1600); };
   if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(ok, () => { inp?.select(); document.execCommand?.("copy"); ok(); });
   else { inp?.select(); document.execCommand?.("copy"); ok(); }
 }
-function download(blob, name) {
+export function download(blob, name) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a"); a.href = url; a.download = name;
   document.body.appendChild(a); a.click(); a.remove();
@@ -434,7 +435,7 @@ export function shareModal(title) {
 }
 export function closeShareModal() { closeShare(); }
 function closeShare() {
-  const m = document.getElementById("share-modal"); if (!m) return;
+  const m = document.getElementById("share-modal"); if (!m?.classList.contains("open")) return;
   m.classList.remove("open");
   if (m._prevFocus?.focus) m._prevFocus.focus();
 }
@@ -620,7 +621,7 @@ export function showShortcuts() {
   const rows = [
     ["Ctrl K", "Go anywhere — any view, being or festival"], ["/", "Search"], ["Esc", "Step back / close"], ["← ↑ → ↓", "Travel"], ["+  −", "Zoom"],
     ["R", "Surprise me — a random being"], ["S", "Save the open being"], ["Z", "Zen — hide all controls"],
-    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["B", "Learn who is who, family by family"], ["W", "The Fourteen Worlds — climb them, one by one"], ["K", "The Book of Stars — constellations, comets, meteors"], ["[ ]", "Before and after: the universe, or the being whose card is open"], ["G", "Show me around this universe"], ["U", "All the universes"], ["M", "The Sacred Atlas — the cosmos on the land"], ["P", "The Pilgrim's Path — puṇya, quests, the daily riddle"], ["A", "The Gallery — every cited artwork, whole"], ["L", "The Living Sky — the real stars and planets above you now"], ["Y", "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions"], ["Space  ← →", "In a story: pause, step back, step on (Esc ends it)"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
+    ["T", "Timeline — history / a being's life"], ["H", "The Chronicle — the cosmos as one scroll"], ["B", "Learn who is who, family by family"], ["I", "The two epics, scene by scene"], ["W", "The Fourteen Worlds — climb them, one by one"], ["K", "The Book of Stars — constellations, comets, meteors"], ["[ ]", "Before and after: the universe, or the being whose card is open"], ["G", "Show me around this universe"], ["U", "All the universes"], ["M", "The Sacred Atlas — the cosmos on the land"], ["P", "The Pilgrim's Path — puṇya, quests, the daily riddle"], ["A", "The Gallery — every cited artwork, whole"], ["L", "The Living Sky — the real stars and planets above you now"], ["Y", "The Sacred Year — festivals on their true days; its ☾ tab, the 27 mansions"], ["Space  ← →", "In a story: pause, step back, step on (Esc ends it)"], ["[  ]", "Earlier / later moment"], ["C", "Compare two beings"], ["D", "देवनागरी ⇄ Roman"],
     ["G", "Guided tour"], ["?", "This sheet"],
   ];
   const list = h("div", "keys");

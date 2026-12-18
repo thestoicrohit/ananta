@@ -1,0 +1,300 @@
+# bala | The Book of Childhood | बालकाण्ड | A childless king, four sons, and a bow no one could lift. | एक निःसंतान राजा, चार पुत्र, और एक धनुष जिसे कोई उठा न सका।
+
+@ verse | - | valmiki,narada,brahma | Ram:Bala.1-2
+P valmiki
+T The first verse | पहला श्लोक
+E Vālmīki asks Nārada whether any man alive is wholly good, and is told of Rāma. Soon after, he sees a hunter kill one of a pair of mating birds, and his grief comes out as verse. Brahmā asks him to tell Rāma's whole story in that metre.
+H वाल्मीकि नारद से पूछते हैं कि क्या संसार में कोई पूर्ण गुणवान पुरुष है, और राम का नाम सुनते हैं। कुछ ही देर बाद एक शिकारी प्रेम में मग्न पक्षियों के जोड़े में से एक को मार देता है, और मुनि का शोक श्लोक बनकर निकलता है। ब्रह्मा कहते हैं कि इसी छंद में राम की पूरी कथा कहो।
+
+@ rite | ayodhya | dasharatha,rishyasringa,vasishtha,kaushalya,kaikeyi,sumitra | Ram:Bala.14-16
+T The king who had no son | राजा जिसका कोई पुत्र न था
+E Daśaratha rules Ayodhyā well and has everything but an heir. Ṛṣyaśṛṅga conducts a rite for sons, and a being rises from the fire with a bowl of sacred food. The king divides it among his three queens.
+H दशरथ अयोध्या पर अच्छा राज करते हैं और उनके पास उत्तराधिकारी को छोड़ सब कुछ है। ऋष्यशृंग पुत्र के लिए यज्ञ कराते हैं और अग्नि से एक दिव्य पुरुष खीर का पात्र लेकर प्रकट होता है। राजा उसे तीनों रानियों में बाँट देते हैं।
+
+@ birth | ayodhya | rama,bharata,lakshmana,shatrughna,kaushalya,kaikeyi,sumitra,dasharatha | Ram:Bala.18
+T Four brothers | चार भाई
+E Rāma is born to Kausalyā, Bharata to Kaikeyī, and the twins Lakṣmaṇa and Śatrughna to Sumitrā. From the cradle Lakṣmaṇa will not sleep without Rāma, and Śatrughna keeps as close to Bharata.
+H कौशल्या से राम, कैकेयी से भरत, और सुमित्रा से लक्ष्मण और शत्रुघ्न जन्म लेते हैं। बचपन से ही लक्ष्मण राम के बिना नहीं सोते, और शत्रुघ्न भरत के उतने ही निकट रहते हैं।
+
+@ asked | ayodhya | vishvamitra,rama,lakshmana,dasharatha,vasishtha | Ram:Bala.19-22
+T The sage at the gate | द्वार पर आए मुनि
+E Viśvāmitra comes to court and asks for one thing: Rāma, to guard his sacrifice from rākṣasas. Daśaratha begs him to take an army instead. Vasiṣṭha persuades the king, and the two brothers walk out of the city behind the sage.
+H विश्वामित्र दरबार में आकर एक ही वस्तु माँगते हैं: राम, जो राक्षसों से उनके यज्ञ की रक्षा करें। दशरथ विनती करते हैं कि सेना ले जाइए। वसिष्ठ राजा को मनाते हैं और दोनों भाई मुनि के पीछे नगर से निकल पड़ते हैं।
+
+@ tataka | siddhashrama | rama,lakshmana,tataka,maricha,vishvamitra | Ram:Bala.26;Ram:Bala.30
+T Tāṭakā, and the guarded fire | ताटका, और यज्ञ की रक्षा
+E Rāma kills Tāṭakā, who had emptied a whole forest, and receives the divine weapons. For six days and nights the brothers guard the sacrifice. Subāhu falls, and Mārīca is flung a hundred leagues into the sea, alive and afraid.
+H राम ताटका का वध करते हैं, जिसने पूरा वन उजाड़ दिया था, और दिव्य अस्त्र पाते हैं। छह दिन और छह रात दोनों भाई यज्ञ की रक्षा करते हैं। सुबाहु मारा जाता है और मारीच सौ योजन दूर समुद्र में जा गिरता है, जीवित पर भयभीत।
+
+@ ahalya | mithila | ahalya,rama,gautama,vishvamitra | Ram:Bala.48-49
+P ahalya-redemption
+T Ahalyā is seen again | अहल्या फिर दिखाई देती हैं
+E In a deserted hermitage Ahalyā has lived for ages on air alone, lying in ashes, unseen by anyone, under her husband Gautama's curse. When Rāma steps in, the curse ends. The brothers touch her feet, and Gautama returns to her.
+H एक सूने आश्रम में अहल्या अपने पति गौतम के शाप से युगों से केवल वायु पर, राख में पड़ी, सबसे अदृश्य रह रही हैं। राम के प्रवेश करते ही शाप समाप्त होता है। दोनों भाई उनके चरण छूते हैं और गौतम लौट आते हैं।
+N In many later tellings she has been turned to stone. Vālmīki does not say so. | बाद की अनेक कथाओं में वे पत्थर बन गई थीं। वाल्मीकि ऐसा नहीं कहते।
+
+@ bow | mithila | rama,janaka,sita,shiva,lakshmana,vishvamitra | Ram:Bala.66-67
+T The bow breaks | धनुष टूटता है
+E Janaka found Sītā in a furrow while ploughing, and will give her only to the man who can string Śiva's bow. It comes in an iron chest on eight wheels, drawn by hundreds of men. Rāma lifts it, bends it, and it snaps with a sound like a mountain splitting.
+H जनक को सीता हल चलाते समय खेत की रेखा में मिली थीं, और वे उन्हें उसी को देंगे जो शिव के धनुष पर डोरी चढ़ा दे। धनुष आठ पहियों वाली लोहे की पेटी में आता है, जिसे सैकड़ों लोग खींचते हैं। राम उसे उठाते हैं, झुकाते हैं, और वह पर्वत फटने जैसी ध्वनि से टूट जाता है।
+
+@ wedding | mithila | rama,sita,lakshmana,urmila,bharata,mandavi,shatrughna,shrutakirti,janaka,dasharatha | Ram:Bala.73
+T Four weddings in one day | एक दिन में चार विवाह
+E Sītā weds Rāma, and her sister and cousins wed his brothers: Ūrmilā and Lakṣmaṇa, Māṇḍavī and Bharata, Śrutakīrti and Śatrughna. "She will walk with you as your shadow," Janaka tells Rāma.
+H सीता का विवाह राम से होता है, और उनकी बहन तथा चचेरी बहनों का राम के भाइयों से: उर्मिला और लक्ष्मण, मांडवी और भरत, श्रुतकीर्ति और शत्रुघ्न। जनक राम से कहते हैं, "यह छाया की तरह सदा तुम्हारे साथ चलेगी।"
+
+@ parashurama | - | parashurama,rama,dasharatha | Ram:Bala.74-76
+T The other Rāma | दूसरे राम
+E On the road home the sky darkens and Paraśurāma bars the way, axe on his shoulder, with Viṣṇu's own bow. "Bend this one." Rāma does, easily. The old warrior knows then whom he has met, and goes back to his mountain.
+H घर लौटते समय आकाश काला पड़ जाता है और कंधे पर फरसा लिए परशुराम विष्णु का धनुष लेकर मार्ग रोकते हैं। "इसे झुकाकर दिखाओ।" राम सहज ही झुका देते हैं। वृद्ध योद्धा समझ जाते हैं कि सामने कौन है, और अपने पर्वत लौट जाते हैं।
+
+# ayodhya | The Book of Ayodhyā | अयोध्याकाण्ड | One promise, kept, empties a city of its joy. | एक निभाया हुआ वचन पूरे नगर का आनंद ले जाता है।
+
+@ boons | ayodhya | kaikeyi,dasharatha,manthara,rama,bharata | Ram:Ayodhya.7-11
+T Two old promises | दो पुराने वचन
+E The city is being decorated to crown Rāma. Mantharā works on her mistress Kaikeyī through the afternoon, and by night the queen claims two boons the king owes her: Bharata on the throne, and Rāma in the forest for fourteen years.
+H राम के राजतिलक के लिए नगर सज रहा है। मंथरा दोपहर भर अपनी रानी कैकेयी को भड़काती है, और रात तक रानी राजा से अपने दो वरदान माँग लेती है: भरत को सिंहासन, और राम को चौदह वर्ष का वन।
+
+@ leaving | ayodhya | rama,sita,lakshmana,kaushalya,sumitra,dasharatha,sumantra | Ram:Ayodhya.19;Ram:Ayodhya.30;Ram:Ayodhya.40
+T He goes the same day | वे उसी दिन चल देते हैं
+E Rāma hears it without a change of face and prepares to leave. Sītā will not stay behind: where he is, she says, is her heaven. Lakṣmaṇa takes up his bow. Sumantra drives them out, and the people run after the chariot weeping.
+H राम यह सुनते हैं और उनके मुख का भाव तक नहीं बदलता। सीता पीछे रहने को तैयार नहीं: जहाँ राम हैं, वहीं उनका स्वर्ग है। लक्ष्मण धनुष उठा लेते हैं। सुमंत्र रथ हाँकते हैं और प्रजा रोती हुई पीछे दौड़ती है।
+
+@ guha | shringavera | guha,rama,sita,lakshmana,sumantra | Ram:Ayodhya.50-52
+T The boatman's friend | केवट का मित्र
+E On the Gaṅgā the forest chief Guha offers his whole country. Rāma accepts only fodder for the horses and sleeps on grass while Guha and Lakṣmaṇa keep watch. In the morning he mats his hair like an ascetic, sends Sumantra back, and crosses the river.
+H गंगा तट पर निषादराज गुह अपना सारा राज्य अर्पित करते हैं। राम केवल घोड़ों के लिए चारा लेते हैं और घास पर सोते हैं, जबकि गुह और लक्ष्मण पहरा देते हैं। सवेरे वे तपस्वियों जैसी जटा बनाते हैं, सुमंत्र को लौटाते हैं और नदी पार करते हैं।
+
+@ prayaga | prayaga | bharadvaja,rama,sita,lakshmana | Ram:Ayodhya.54-55
+T Where two rivers meet | जहाँ दो नदियाँ मिलती हैं
+E At the meeting of the Gaṅgā and the Yamunā, the sage Bharadvāja would gladly keep them. Rāma fears the city is too near, so the sage points the way to Citrakūṭa, and they cross the Yamunā on a raft they build themselves.
+H गंगा और यमुना के संगम पर भरद्वाज मुनि उन्हें रखना चाहते हैं। राम को लगता है कि नगर बहुत पास है, इसलिए मुनि चित्रकूट का मार्ग बताते हैं, और वे अपने बनाए बेड़े से यमुना पार करते हैं।
+
+@ death | ayodhya | dasharatha,kaushalya,sumantra | Ram:Ayodhya.63-64
+T The king remembers | राजा को याद आता है
+E The chariot comes home empty. Daśaratha remembers a night long ago when he shot at a sound in the dark and killed a blind couple's only son. They had cursed him to die of the same grief. He dies that night calling Rāma's name.
+H रथ खाली लौट आता है। दशरथ को वर्षों पुरानी वह रात याद आती है जब अँधेरे में ध्वनि पर बाण चलाकर उन्होंने अंधे दंपति के इकलौते पुत्र को मार दिया था। उन्होंने शाप दिया था कि राजा भी पुत्र-शोक में मरेंगे। उसी रात राम का नाम लेते हुए वे प्राण त्याग देते हैं।
+
+@ sandals | chitrakuta | bharata,rama,sita,lakshmana,shatrughna,vasishtha,kaushalya | Ram:Ayodhya.99-112
+T A throne no one will take | सिंहासन जिसे कोई नहीं लेता
+E Bharata comes home to a crown he never wanted, and takes the whole court to the forest to beg Rāma to return. Each brother insists the kingdom is the other's. At last Bharata asks for Rāma's sandals, and carries them away on his head.
+H भरत घर लौटते हैं तो ऐसा मुकुट मिलता है जो उन्होंने कभी नहीं चाहा। वे पूरे दरबार के साथ वन जाकर राम से लौटने की विनती करते हैं। दोनों भाई राज्य एक-दूसरे का बताते हैं। अंत में भरत राम की पादुकाएँ माँगते हैं और उन्हें सिर पर रखकर ले जाते हैं।
+
+@ nandigrama | nandigrama | bharata,shatrughna,rama | Ram:Ayodhya.115
+T Fourteen years beside a pair of sandals | पादुकाओं के पास चौदह वर्ष
+E Bharata will not live in Ayodhyā. At Nandigrāma he sets the sandals on the throne, wears bark and matted hair, and reports every matter of state to them. If Rāma is a day late, he has sworn to enter the fire.
+H भरत अयोध्या में नहीं रहते। नंदीग्राम में वे पादुकाओं को सिंहासन पर रखते हैं, वल्कल और जटा धारण करते हैं, और राज्य का हर काम उन्हें निवेदन करते हैं। उनका प्रण है कि राम एक दिन भी देर से आए तो वे अग्नि में प्रवेश कर लेंगे।
+
+@ anasuya | chitrakuta | anasuya,atri,sita,rama,lakshmana | Ram:Ayodhya.117-119
+T Anasūyā's gift | अनसूया का उपहार
+E Before the deep forest they stay a night with the old sage Atri. His wife Anasūyā sits with Sītā, asks to hear the story of her wedding, and gives her garlands and ornaments that will never fade.
+H घने वन में जाने से पहले वे वृद्ध मुनि अत्रि के यहाँ एक रात ठहरते हैं। उनकी पत्नी अनसूया सीता को पास बिठाकर उनके विवाह की कथा सुनती हैं और कभी न मुरझाने वाली माला और आभूषण देती हैं।
+
+# aranya | The Book of the Forest | अरण्यकाण्ड | Ten quiet years, one golden deer, and everything is lost. | दस शांत वर्ष, एक सोने का मृग, और सब कुछ खो जाता है।
+
+@ viradha | dandaka | viradha,rama,lakshmana,sita | Ram:Aranya.2-4
+T The first shadow | पहली छाया
+E Barely inside Daṇḍaka, the giant Virādha snatches Sītā up. No weapon can kill him, so the brothers break his arms and bury him alive, and he is freed: he had been a gandharva under a curse.
+H दंडक में प्रवेश करते ही विराध नाम का विशाल राक्षस सीता को उठा लेता है। कोई अस्त्र उसे मार नहीं सकता, इसलिए दोनों भाई उसकी भुजाएँ तोड़कर उसे गड्ढे में दबा देते हैं, और वह मुक्त हो जाता है: वह शापित गंधर्व था।
+
+@ agastya | dandaka | rama,sita,lakshmana,agastya | Ram:Aranya.11-12
+T Ten years among the hermits | मुनियों के बीच दस वर्ष
+E For ten years they move from hermitage to hermitage, and Rāma promises the sages safety. Agastya gives him Viṣṇu's bow, a quiver that never empties and a sword, and names the place to build a home: Pañcavaṭī.
+H दस वर्ष वे एक आश्रम से दूसरे आश्रम जाते रहते हैं, और राम मुनियों को रक्षा का वचन देते हैं। अगस्त्य उन्हें विष्णु का धनुष, कभी खाली न होने वाला तरकश और तलवार देते हैं, और घर बनाने का स्थान बताते हैं: पंचवटी।
+
+@ jatayu | panchavati | jatayu,rama,sita,lakshmana,dasharatha | Ram:Aranya.14-15
+T An old friend of their father | पिता के पुराने मित्र
+E On the way they meet a huge vulture and take him for an enemy. He is Jaṭāyu, their father's friend, and he offers to watch over Sītā when the brothers are away. Lakṣmaṇa builds a hut of leaves near the Godāvarī.
+H मार्ग में एक विशाल गिद्ध मिलता है जिसे वे शत्रु समझ बैठते हैं। वह उनके पिता का मित्र जटायु है, और वचन देता है कि भाइयों के न रहने पर सीता की रक्षा करेगा। लक्ष्मण गोदावरी के पास पर्णकुटी बनाते हैं।
+
+@ surpanakha | panchavati | surpanakha,rama,lakshmana,sita | Ram:Aranya.17-18
+T Śūrpaṇakhā | शूर्पणखा
+E Rāvaṇa's sister sees Rāma and wants him. The brothers tease her, sending her from one to the other, until she rushes at Sītā. Lakṣmaṇa cuts off her nose and ears. The war has begun, though no one there knows it.
+H रावण की बहन राम को देखकर उन पर मोहित हो जाती है। दोनों भाई हँसी में उसे एक-दूसरे के पास भेजते हैं, तब वह सीता पर झपटती है। लक्ष्मण उसके नाक-कान काट देते हैं। युद्ध शुरू हो चुका है, यद्यपि वहाँ कोई यह नहीं जानता।
+
+@ khara | panchavati | rama,khara,dushana,trishira,surpanakha | Ram:Aranya.22-30
+T One against fourteen thousand | चौदह हज़ार के सामने एक
+E Her brother Khara comes with fourteen thousand. Rāma sends Sītā and Lakṣmaṇa to a cave and stands alone. In little more than an hour Dūṣaṇa, Triśiras and at last Khara lie dead, and the forest is quiet again.
+H उसका भाई खर चौदह हज़ार की सेना लेकर आता है। राम सीता और लक्ष्मण को गुफा में भेजकर अकेले खड़े होते हैं। थोड़े ही समय में दूषण, त्रिशिरा और अंत में खर मारे जाते हैं, और वन फिर शांत हो जाता है।
+
+@ deer | panchavati | maricha,ravana,sita,rama,lakshmana | Ram:Aranya.35-45
+T The golden deer | सोने का मृग
+E Rāvaṇa forces Mārīca to help him. Mārīca would rather die by Rāma's hand than Rāvaṇa's, and walks past the hut as a deer of gold and jewels. Sītā longs for it. Dying far off, he cries out in Rāma's voice, and Sītā sends Lakṣmaṇa away with bitter words.
+H रावण मारीच को विवश करता है। मारीच सोचता है कि रावण से मरने से अच्छा राम के हाथों मरना है, और सोने और रत्नों का मृग बनकर कुटिया के सामने से निकलता है। सीता उसे चाहती हैं। दूर मरते हुए वह राम की आवाज़ में पुकारता है, और सीता कठोर वचन कहकर लक्ष्मण को भेज देती हैं।
+
+@ abduction | panchavati | ravana,sita | Ram:Aranya.46-49
+T The beggar at the door | द्वार पर भिक्षु
+E A holy beggar comes to the hut, and Sītā receives him as a guest should be received. Then he tells her his name. Rāvaṇa seizes her and rises in his chariot, while she calls to the trees, the river and the deer to tell Rāma.
+H एक साधु भिक्षु कुटिया पर आता है और सीता अतिथि की तरह उसका सत्कार करती हैं। फिर वह अपना नाम बताता है। रावण उन्हें पकड़कर रथ में उड़ जाता है, और वे वृक्षों, नदी और मृगों से पुकारती हैं कि राम को बता देना।
+N The line Lakṣmaṇa draws on the ground, the Lakṣmaṇa-rekhā, comes from later tellings. It is not in Vālmīki. | लक्ष्मण-रेखा बाद की कथाओं से आती है। वह वाल्मीकि रामायण में नहीं है।
+
+@ jatayufall | dandaka | jatayu,ravana,sita | Ram:Aranya.50-51
+T The old bird fights | वृद्ध पक्षी का युद्ध
+E Jaṭāyu is sixty thousand years old, and he attacks anyway. He breaks Rāvaṇa's bow and chariot and kills his mules before Rāvaṇa cuts off his wings. He holds on to life until Rāma comes, and tells him which way she was taken.
+H जटायु साठ हज़ार वर्ष के हैं, फिर भी आक्रमण करते हैं। वे रावण का धनुष और रथ तोड़ देते हैं, फिर रावण उनके पंख काट देता है। वे राम के आने तक प्राण रोके रखते हैं और बताते हैं कि सीता को किस ओर ले जाया गया।
+
+@ jewels | kishkindha | sita,ravana,sugriva,hanuman | Ram:Aranya.54
+T A bundle falls from the sky | आकाश से गिरी पोटली
+E Far below, Sītā sees five monkeys sitting on a mountain top. She ties her ornaments in her yellow silk and lets them fall. Rāvaṇa, in his hurry, does not notice. They will be the first sign of her that Rāma finds.
+H नीचे सीता को एक पर्वत-शिखर पर बैठे पाँच वानर दिखते हैं। वे अपने आभूषण पीले रेशमी वस्त्र में बाँधकर गिरा देती हैं। जल्दी में रावण देख नहीं पाता। राम को उनका पहला चिह्न यही मिलेगा।
+
+@ kabandha | dandaka | kabandha,rama,lakshmana | Ram:Aranya.69-73
+T The headless one shows the way | धड़ ने मार्ग बताया
+E Mad with grief, Rāma searches the forest, asking every tree. Kabandha, a headless giant with a mouth in his belly, catches both brothers in his long arms. They cut them off and burn his body, and the shining being who rises tells them to find Sugrīva.
+H शोक में व्याकुल राम वन में हर वृक्ष से पूछते हैं। पेट में मुख वाला सिर-विहीन राक्षस कबंध अपनी लंबी भुजाओं में दोनों भाइयों को पकड़ लेता है। वे भुजाएँ काटकर उसका दाह करते हैं, और अग्नि से उठा दिव्य पुरुष उन्हें सुग्रीव को खोजने को कहता है।
+
+@ shabari | kishkindha | shabari,rama,lakshmana | Ram:Aranya.74
+T The woman who waited | जिसने प्रतीक्षा की
+E By Lake Pampā lives Śabarī, very old, the last of her teachers' hermitage. They had told her Rāma would come. She has gathered wild fruit for him all this time. Having seen him, she gives up her body in the fire and goes to where they are.
+H पंपा सरोवर के पास अति वृद्धा शबरी अपने गुरुओं के आश्रम में अकेली रहती हैं। उन्होंने कहा था कि राम आएँगे। तब से वे उनके लिए वन के फल जुटाती रही हैं। राम के दर्शन करके वे अग्नि में देह त्यागकर अपने गुरुओं के लोक चली जाती हैं।
+N That she tasted each berry first, to be sure it was sweet, is told in later devotion, not in Vālmīki. | हर बेर चखकर देने की बात बाद की भक्ति-कथाओं में है, वाल्मीकि में नहीं।
+
+# kishkindha | The Book of Kiṣkindhā | किष्किन्धाकाण्ड | Two exiles make a promise beside a fire. | दो निर्वासित अग्नि के सामने वचन देते हैं।
+
+@ hanuman | kishkindha | hanuman,rama,lakshmana,sugriva | Ram:Kish.2-4
+T A beggar who speaks too well | भिक्षु जो बहुत सुंदर बोलता है
+E Sugrīva sees two armed men coming and panics. His minister Hanumān goes down dressed as a wandering monk. Rāma listens and whispers to Lakṣmaṇa that no one could speak like this without knowing the Vedas. Hanumān lifts them both onto his shoulders.
+H दो शस्त्रधारी पुरुषों को आते देख सुग्रीव घबरा जाते हैं। उनके मंत्री हनुमान भिक्षु बनकर नीचे आते हैं। राम सुनकर लक्ष्मण से कहते हैं कि वेदों को जाने बिना कोई ऐसा नहीं बोल सकता। हनुमान दोनों को कंधों पर उठा लेते हैं।
+
+@ alliance | kishkindha | sugriva,rama,hanuman,lakshmana,sita | Ram:Kish.5-7
+T Friends before the fire | अग्नि के सामने मित्र
+E Sugrīva too has lost his wife and his kingdom, to his brother Vālī. He and Rāma walk round a fire and swear friendship. He brings out a bundle of jewels. Rāma cannot see them for tears. Lakṣmaṇa knows only the anklets, for he had bowed to her feet every day.
+H सुग्रीव ने भी अपनी पत्नी और राज्य खोया है, अपने ही भाई वाली के हाथों। वे और राम अग्नि की परिक्रमा कर मित्रता की शपथ लेते हैं। सुग्रीव आभूषणों की पोटली लाते हैं। आँसुओं से राम देख नहीं पाते। लक्ष्मण केवल नूपुर पहचानते हैं, क्योंकि वे नित्य उनके चरणों में प्रणाम करते थे।
+
+@ vali | kishkindha | vali,rama,sugriva,tara-kishkindha,angada | Ram:Kish.12;Ram:Kish.16-18
+T An arrow from behind a tree | वृक्ष की ओट से बाण
+E Rāma proves his arm by sending one arrow through seven sāla trees. Then, while the brothers wrestle, he shoots Vālī from hiding. Dying, Vālī asks what dharma that was, and the two argue it out. He gives his son Aṅgada into Sugrīva's care.
+H राम एक ही बाण से सात साल वृक्ष भेदकर अपना बल दिखाते हैं। फिर जब दोनों भाई लड़ रहे होते हैं, वे छिपकर वाली पर बाण चलाते हैं। मरते हुए वाली पूछता है कि यह कैसा धर्म है, और दोनों में इस पर लंबी बात होती है। वह अपने पुत्र अंगद को सुग्रीव को सौंप देता है।
+
+@ rains | kishkindha | rama,lakshmana,sugriva,tara-kishkindha,hanuman | Ram:Kish.28;Ram:Kish.30-33
+T The long rains | लंबी वर्षा
+E The rains stop all travel. Rāma waits in a cave, watching the clouds. When the sky clears, Sugrīva is still lost in wine and comfort, until Lakṣmaṇa storms into the city, and wise Tārā talks his anger down.
+H वर्षा से सारी यात्राएँ रुक जाती हैं। राम गुफा में बादलों को देखते हुए प्रतीक्षा करते हैं। आकाश खुलने पर भी सुग्रीव भोग में डूबे हैं, तब क्रुद्ध लक्ष्मण नगर में आते हैं और बुद्धिमती तारा उनका क्रोध शांत करती हैं।
+
+@ search | kishkindha | sugriva,hanuman,angada,jambavan,rama | Ram:Kish.40-44
+T To the four ends of the earth | पृथ्वी के चारों छोर तक
+E Sugrīva names every mountain and sea of the world and sends his armies in all four directions, with one month to return. Rāma gives his ring to one of them only: Hanumān, going south.
+H सुग्रीव संसार के सब पर्वतों और समुद्रों के नाम गिनाकर चारों दिशाओं में सेनाएँ भेजते हैं, एक महीने की अवधि देकर। राम अपनी अँगूठी केवल एक को देते हैं: दक्षिण जाने वाले हनुमान को।
+
+@ sampati | southshore | sampati,angada,hanuman,jambavan,jatayu,svayamprabha | Ram:Kish.50-52;Ram:Kish.56-59
+T The vulture who could see | जो देख सकता था वह गिद्ध
+E The month runs out in Svayamprabhā's enchanted cave. On the southern shore the searchers sit down to die. Old Sampāti, wings burned off long ago, hears them speak of Jaṭāyu, his brother. He looks across a hundred leagues of sea, and sees her.
+H स्वयंप्रभा की मायावी गुफा में महीना बीत जाता है। दक्षिण तट पर खोजी दल मरने के लिए बैठ जाता है। वृद्ध संपाति, जिनके पंख बहुत पहले जल चुके हैं, अपने भाई जटायु का नाम सुनते हैं। वे सौ योजन समुद्र के पार देखते हैं, और सीता उन्हें दिख जाती हैं।
+
+# sundara | The Beautiful Book | सुन्दरकाण्ड | One messenger crosses the sea alone. | एक दूत अकेला समुद्र पार करता है।
+
+@ leap | southshore | hanuman,jambavan,mainaka,surasa,simhika-sea | Ram:Kish.66-67;Ram:Sundara.1
+T The leap | छलाँग
+E Jāmbavān reminds Hanumān of what he is: the Wind's own son, who once leapt at the sun. He grows until the mountain cracks beneath him, and jumps. A mountain offers him rest, Surasā tests his wit, and Siṁhikā, who catches shadows, dies.
+H जांबवान हनुमान को याद दिलाते हैं कि वे कौन हैं: वायु के पुत्र, जो बचपन में सूर्य की ओर उछले थे। वे इतना बढ़ते हैं कि पर्वत दरकने लगता है, और छलाँग लगाते हैं। मैनाक विश्राम देता है, सुरसा बुद्धि परखती है, और छाया पकड़ने वाली सिंहिका मारी जाती है।
+
+@ lankini | lanka | hanuman,lankini,ravana,mandodari | Ram:Sundara.3-11
+T A city asleep | सोया हुआ नगर
+E Small as a cat, Hanumān slips past the guardian of the gate, whom he fells with one blow. He searches golden Laṅkā by moonlight, room by room, through Rāvaṇa's sleeping palace. He sees Mandodarī and for one glad moment thinks he has found Sītā.
+H बिल्ली जितने छोटे बनकर हनुमान नगर की रक्षिका को एक ही प्रहार में गिराकर भीतर जाते हैं। चाँदनी में वे सोने की लंका का एक-एक कक्ष खोजते हैं। मंदोदरी को देखकर क्षण भर उन्हें लगता है कि सीता मिल गईं।
+
+@ ashoka | lanka | hanuman,sita,ravana,trijata | Ram:Sundara.15-27
+T In the grove of aśoka trees | अशोक वाटिका में
+E Under a tree sits a thin woman in one worn yellow garment. Rāvaṇa comes to plead and threaten, and gives her two months. She sets a blade of grass between them and answers him without fear. Old Trijaṭā tells the guards she has dreamed of Rāma's victory.
+H एक वृक्ष के नीचे पुराने पीले वस्त्र में एक दुबली स्त्री बैठी है। रावण आकर मनाता और धमकाता है, और दो महीने का समय देता है। वे बीच में एक तिनका रखकर निर्भय उत्तर देती हैं। वृद्धा त्रिजटा पहरेदारिनों को बताती है कि उसने राम की विजय का स्वप्न देखा है।
+
+@ ring | lanka | hanuman,sita,rama | Ram:Sundara.31-40
+T The ring | अँगूठी
+E How to speak to her without frightening her? From the branches Hanumān softly tells Rāma's story. He gives her the ring. She will not be carried home on his back, for Rāma himself must come. She unties the jewel from her hair and sends it to him.
+H उन्हें डराए बिना बात कैसे की जाए? शाखाओं के बीच से हनुमान धीरे-धीरे राम की कथा सुनाते हैं। वे अँगूठी देते हैं। सीता उनकी पीठ पर बैठकर लौटना नहीं चाहतीं, क्योंकि राम को स्वयं आना चाहिए। वे अपने केशों की चूड़ामणि खोलकर राम के लिए भेजती हैं।
+
+@ burning | lanka | hanuman,ravana,indrajit,aksha-kumara,vibhishana | Ram:Sundara.41-54
+T Laṅkā burns | लंका जलती है
+E He wrecks the grove, kills prince Akṣa, and lets Indrajit bind him so that he may see Rāvaṇa. Vibhīṣaṇa argues that an envoy must not be killed. They light his tail instead. He leaps from roof to roof, and the golden city burns.
+H वे वाटिका उजाड़ते हैं, राजकुमार अक्ष को मारते हैं, और रावण को देखने के लिए इंद्रजित के बंधन में आ जाते हैं। विभीषण कहते हैं कि दूत को मारना उचित नहीं। तब उनकी पूँछ में आग लगाई जाती है। वे छत से छत पर कूदते हैं और सोने की नगरी जल उठती है।
+
+@ seen | kishkindha | hanuman,rama,sugriva,angada,dadhimukha | Ram:Sundara.57;Ram:Sundara.61-66
+T "Seen is Sītā" | "देखी गईं सीता"
+E The searchers come home so happy that they raid the king's own honey grove, and Sugrīva understands at once. Hanumān bows and begins with the word Rāma most needs: seen. Rāma holds her jewel to his heart and weeps.
+H खोजी दल इतना प्रसन्न लौटता है कि राजा के ही मधुवन पर टूट पड़ता है, और सुग्रीव तुरंत समझ जाते हैं। हनुमान प्रणाम करके उसी शब्द से आरंभ करते हैं जिसकी राम को सबसे अधिक आवश्यकता है: देखी। राम चूड़ामणि को हृदय से लगाकर रोते हैं।
+
+# yuddha | The Book of War | युद्धकाण्ड | A bridge of stones, and a king who will not give back what he took. | पत्थरों का पुल, और एक राजा जो ली हुई वस्तु लौटाना नहीं चाहता।
+
+@ vibhishana | rameshwaram | vibhishana,rama,sugriva,hanuman,ravana | Ram:Yuddha.16-19
+T The brother who crossed over | जो भाई इस पार आया
+E Vibhīṣaṇa begs Rāvaṇa to return Sītā and is insulted before the court. He crosses the sea and asks Rāma for refuge. Most say: do not trust him. "Whoever comes to me even once, saying I am yours, I give him safety from all beings," says Rāma. "That is my vow."
+H विभीषण रावण से सीता को लौटाने की विनती करते हैं और सभा में अपमानित होते हैं। वे समुद्र पार कर राम की शरण माँगते हैं। अधिकतर कहते हैं कि विश्वास मत कीजिए। राम कहते हैं, "जो एक बार भी मेरी शरण में आकर कहे कि मैं आपका हूँ, उसे मैं सब प्राणियों से अभय देता हूँ। यही मेरा व्रत है।"
+
+@ bridge | rameshwaram | nala-vanara,rama,sugriva,hanuman,lakshmana | Ram:Yuddha.21-22
+P setu-bandha
+T The bridge | सेतु
+E Three nights Rāma asks the ocean for a way. Then he takes up his bow, and the Ocean rises in person and names Nala, the divine builder's son. In five days the vānaras lay rocks and trees across a hundred leagues of water, and the army walks over.
+H तीन रात राम समुद्र से मार्ग माँगते हैं। फिर वे धनुष उठाते हैं, और समुद्र स्वयं प्रकट होकर विश्वकर्मा के पुत्र नल का नाम बताता है। पाँच दिन में वानर सौ योजन जल पर शिला और वृक्ष बिछा देते हैं, और सेना पार उतर जाती है।
+
+@ envoy | lanka | angada,ravana,rama | Ram:Yuddha.41
+T One last chance | अंतिम अवसर
+E With the city surrounded, Rāma still sends Vālī's son with an offer: give her back and live. Rāvaṇa orders him seized. Aṅgada leaps away with four rākṣasas hanging from his arms, and kicks the top off the palace as he goes.
+H नगर घिर चुका है, फिर भी राम वाली के पुत्र को प्रस्ताव लेकर भेजते हैं: सीता को लौटा दो और जियो। रावण उसे पकड़ने की आज्ञा देता है। अंगद बाँहों से लटके चार राक्षसों समेत उछल जाते हैं और जाते-जाते महल का शिखर गिरा देते हैं।
+
+@ serpents | lanka | indrajit,rama,lakshmana,garuda,sita | Ram:Yuddha.44-50
+T The arrows that were snakes | बाण जो सर्प थे
+E Fighting unseen, Rāvaṇa's son Indrajit binds both brothers in serpent-arrows. Sītā is flown over the field to see them lying there. Then a wind comes across the sea: Garuḍa. The snakes flee, and the brothers rise stronger than before.
+H अदृश्य होकर लड़ता रावण का पुत्र इंद्रजित दोनों भाइयों को सर्प-बाणों से बाँध देता है। सीता को विमान से उनका यह हाल दिखाया जाता है। तभी समुद्र पार से तेज़ वायु आती है: गरुड़। सर्प भाग जाते हैं और दोनों भाई पहले से अधिक बलवान होकर उठते हैं।
+
+@ kumbhakarna | lanka | kumbhakarna,ravana,rama,sugriva | Ram:Yuddha.60-67
+T Waking the giant | सोते दैत्य को जगाना
+E It takes drums, elephants and mountains of food to wake Kumbhakarṇa. He tells his brother plainly that he was wrong, and goes out to fight for him all the same. The vānaras scatter like leaves. Rāma brings him down limb by limb.
+H कुंभकर्ण को जगाने में नगाड़े, हाथी और भोजन के पहाड़ लगते हैं। वह भाई से साफ कहता है कि तुमने गलत किया, और फिर भी उसी के लिए लड़ने जाता है। वानर पत्तों की तरह बिखर जाते हैं। राम एक-एक अंग काटकर उसे गिराते हैं।
+
+@ herbs | lanka | hanuman,jambavan,rama,lakshmana,sushena | Ram:Yuddha.74;Ram:Yuddha.102
+P sanjivani-parvata
+T The man who carried a mountain | जो पर्वत उठा लाए
+E Indrajit's great weapon lays the army low. Jāmbavān asks only whether Hanumān lives, for then all are alive. Hanumān flies to the Himālaya, cannot tell the herbs apart, and brings the whole peak. When Rāvaṇa's spear fells Lakṣmaṇa, he does it again.
+H इंद्रजित का महान अस्त्र पूरी सेना को गिरा देता है। जांबवान केवल यह पूछते हैं कि हनुमान जीवित हैं या नहीं, क्योंकि तब सब जीवित हैं। हनुमान हिमालय जाते हैं, औषधि पहचान नहीं पाते, और पूरा शिखर उठा लाते हैं। जब रावण की शक्ति लक्ष्मण को गिराती है, वे फिर यही करते हैं।
+
+@ indrajit | lanka | lakshmana,indrajit,vibhishana,hanuman | Ram:Yuddha.84-90
+T The end of Indrajit | इंद्रजित का अंत
+E Indrajit cannot be beaten once his secret rite is finished. Vibhīṣaṇa leads Lakṣmaṇa to the grove before it is. They fight three days and nights. Lakṣmaṇa swears by Rāma's truthfulness, and lets the arrow go.
+H गुप्त यज्ञ पूरा हो जाए तो इंद्रजित को कोई नहीं हरा सकता। विभीषण उससे पहले ही लक्ष्मण को वहाँ ले जाते हैं। तीन दिन और तीन रात युद्ध होता है। लक्ष्मण राम के सत्य की शपथ लेकर बाण छोड़ते हैं।
+
+@ ravana | lanka | rama,ravana,matali,indra,agastya,mandodari,vibhishana | Ram:Yuddha.103-112
+T Rāvaṇa falls | रावण का वध
+E Indra sends his own chariot, so that Rāma need not fight on foot. Each head he cuts away grows again. At last, with the arrow Brahmā made, he strikes the heart. Vibhīṣaṇa weeps, and Rāma says: enmity ends with death. Give him the rites he is owed.
+H इंद्र अपना रथ भेजते हैं ताकि राम को पैदल न लड़ना पड़े। हर कटा सिर फिर उग आता है। अंत में ब्रह्मा के बनाए बाण से वे हृदय भेद देते हैं। विभीषण रोते हैं और राम कहते हैं: वैर मृत्यु के साथ समाप्त होता है। इनका विधिवत संस्कार करो।
+
+@ fire | lanka | sita,rama,agni,lakshmana,brahma | Ram:Yuddha.116-120
+T The hardest words | सबसे कठोर वचन
+E Sītā comes to Rāma, and he speaks to her coldly before everyone: he fought for his honour, and she is free to go. She asks Lakṣmaṇa to build a fire and walks into it. Agni himself carries her out unburned. Rāma says he never doubted her; the world had to see.
+H सीता राम के पास आती हैं, और वे सबके सामने कठोर वचन कहते हैं: मैंने अपने सम्मान के लिए युद्ध किया, तुम जहाँ चाहो जा सकती हो। वे लक्ष्मण से चिता बनवाकर उसमें प्रवेश कर जाती हैं। अग्निदेव स्वयं उन्हें सुरक्षित बाहर लाते हैं। राम कहते हैं कि उन्हें कभी संदेह नहीं था, संसार को दिखाना आवश्यक था।
+
+@ home | ayodhya | rama,sita,lakshmana,bharata,shatrughna,hanuman,sugriva,vibhishana,kaushalya | Ram:Yuddha.123-130
+T Home | घर
+E The flower-chariot Puṣpaka carries them north over every place they suffered, and Rāma points them out to Sītā one by one. Hanumān runs ahead to Bharata, who has counted the days. The sandals go back on Rāma's feet, and Rāma is crowned.
+H पुष्पक विमान उन्हें उत्तर ले चलता है, उन सब स्थानों के ऊपर से जहाँ उन्होंने दुख सहे, और राम सीता को एक-एक स्थान दिखाते हैं। हनुमान पहले जाकर भरत को समाचार देते हैं, जिन्होंने एक-एक दिन गिना है। पादुकाएँ फिर राम के चरणों में आती हैं और उनका राजतिलक होता है।
+
+# uttara | The Last Book | उत्तरकाण्ड | What it cost to be a perfect king. | आदर्श राजा होने का मूल्य।
+
+@ rumour | ayodhya | rama,sita,lakshmana,valmiki | Ram:Uttara.43-48
+T What people say | लोग क्या कहते हैं
+E Rāma asks what is said in the streets, and hears that the people still talk about Sītā. She is carrying his child. He orders Lakṣmaṇa to leave her in the forest, and cannot look up as he says it. Lakṣmaṇa tells her only when they have crossed the Gaṅgā.
+H राम पूछते हैं कि नगर में क्या चर्चा है, और सुनते हैं कि लोग अब भी सीता के विषय में बातें करते हैं। वे गर्भवती हैं। राम लक्ष्मण को उन्हें वन में छोड़ आने की आज्ञा देते हैं और कहते समय आँख नहीं उठा पाते। गंगा पार करके ही लक्ष्मण सीता को बताते हैं।
+
+@ twins | valmiki-ashrama | lava,kusha,sita,valmiki | Ram:Uttara.49;Ram:Uttara.66
+T Two boys in the hermitage | आश्रम में दो बालक
+E Vālmīki finds her weeping and gives her shelter among the hermit women. Her sons Kuśa and Lava are born there. He teaches them to sing, and the first song he gives them is their own father's story.
+H वाल्मीकि उन्हें रोते हुए पाते हैं और आश्रम की स्त्रियों के बीच शरण देते हैं। वहीं उनके पुत्र कुश और लव जन्म लेते हैं। मुनि उन्हें गाना सिखाते हैं, और पहला गीत जो वे देते हैं वह उनके अपने पिता की कथा है।
+
+@ song | naimisharanya | lava,kusha,rama,valmiki | Ram:Uttara.91-94
+T The king hears his own story | राजा अपनी ही कथा सुनते हैं
+E At Rāma's horse sacrifice in the Naimiṣa forest, a golden image of Sītā sits in the wife's place. Two young singers begin the Rāmāyaṇa. Day after day Rāma listens, and slowly understands whose sons they are.
+H नैमिषारण्य में राम के अश्वमेध यज्ञ में पत्नी के स्थान पर सीता की स्वर्ण-प्रतिमा है। दो बालक रामायण गाना आरंभ करते हैं। राम दिन पर दिन सुनते हैं और धीरे-धीरे समझते हैं कि ये किसके पुत्र हैं।
+
+@ earth | naimisharanya | sita,rama,prithvi,valmiki,lava,kusha | Ram:Uttara.95-98
+T The Earth takes her daughter | धरती अपनी पुत्री को ले लेती है
+E Vālmīki brings her, and Rāma asks once more for an oath before the people. Sītā folds her hands: "If I have thought of no one but Rāma, let the Earth open for me." A throne rises. Her mother takes her by the arms, and they are gone.
+H वाल्मीकि उन्हें लाते हैं और राम एक बार फिर सबके सामने शपथ चाहते हैं। सीता हाथ जोड़ती हैं: "यदि मैंने राम के सिवा किसी का चिंतन नहीं किया, तो धरती मुझे स्थान दे।" एक सिंहासन उठता है। माता उन्हें बाँहों में लेती हैं और वे चली जाती हैं।
+
+@ lakshmanaend | ayodhya | lakshmana,rama,durvasa | Ram:Uttara.103-106
+T The last order | अंतिम आज्ञा
+E Time itself comes to speak with Rāma in private: whoever interrupts must die. Durvāsas arrives and threatens to curse the whole kingdom unless he is announced. Lakṣmaṇa chooses to be the one who suffers. He goes in, and then walks down to the Sarayū.
+H काल स्वयं राम से एकांत में मिलने आता है: जो बीच में आएगा उसे मरना होगा। तभी दुर्वासा आकर धमकाते हैं कि सूचना न दी तो पूरे राज्य को शाप देंगे। लक्ष्मण स्वयं दंड लेना चुनते हैं। वे भीतर जाते हैं, और फिर सरयू की ओर चल देते हैं।
+
+@ sarayu | ayodhya | rama,bharata,shatrughna,hanuman,sugriva,vibhishana,vishnu | Ram:Uttara.107-110
+T Into the river | नदी में प्रवेश
+E Rāma sets his sons on two thrones and walks to the Sarayū, and the whole city walks with him. He enters the water and is Viṣṇu again. Hanumān stays behind by his own wish, for as long as this story is told anywhere on earth.
+H राम अपने पुत्रों को दो राज्य देकर सरयू की ओर चलते हैं और पूरा नगर उनके साथ चलता है। जल में प्रवेश कर वे फिर विष्णु हो जाते हैं। हनुमान अपनी इच्छा से यहीं रहते हैं, जब तक धरती पर कहीं भी यह कथा कही जाती है।

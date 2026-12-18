@@ -3,7 +3,7 @@
 // aloud if narration is on. Tours come from data/tours.json; any node can also be told as its
 // own auto-tour (the node + its most important threads). Turns the atlas into a pilgrimage.
 
-import { toDevanagari } from "./translit.js";
+import { devaName } from "./translit.js";
 
 export class Story {
   constructor(graph, engine, ui, voice, handlers = {}) {
@@ -53,8 +53,8 @@ export class Story {
       const at = prog[tour.id] || {}, it = cel("button", "story-ch-item" + (at.done ? " done" : ""));
       it.appendChild(cel("span", "story-ch-ico", tour.icon || "✧"));
       const tx = cel("span", "story-ch-tx");
-      tx.appendChild(cel("span", "story-ch-name", tour.title));
-      tx.appendChild(cel("span", "story-ch-sub", tour.subtitle || ""));
+      tx.appendChild(cel("span", "story-ch-name", this.graph.tour(tour, "title")));
+      tx.appendChild(cel("span", "story-ch-sub", this.graph.tour(tour, "subtitle")));
       const left = !at.done && at.at > 0 && at.at < tour.nodes.length;
       tx.appendChild(cel("span", "story-ch-meta", `${tour.nodes.length} stops · about ${this._minutes(tour)} min${at.done ? " · ✓ walked" : left ? ` · resume at stop ${at.at + 1}` : ""}`));
       it.appendChild(tx);
@@ -64,7 +64,7 @@ export class Story {
     const groups = (this.graph.tourGroups || []).map(([k, name]) => [name, tours.filter((t) => t.group === k)]);
     const rest = tours.filter((t) => !(this.graph.tourGroups || []).some(([k]) => k === t.group));
     if (rest.length) groups.push(["More", rest]);
-    for (const [name, ts] of groups) if (ts.length) { list.appendChild(cel("h3", "story-ch-group", name)); ts.forEach((t) => list.appendChild(item(t))); }
+    for (const [name, ts] of groups) if (ts.length) { list.appendChild(cel("h3", "story-ch-group", this.graph.tourGroup(name))); ts.forEach((t) => list.appendChild(item(t))); }
     card.appendChild(list);
     m.appendChild(card);
     m.classList.add("open");
@@ -73,7 +73,7 @@ export class Story {
   // ---------- tour sources ----------
   playTour(tour, at = 0) {
     const stations = tour.nodes.map((id) => this.graph.get(id)).filter(Boolean);
-    this._start({ id: tour.id, title: tour.title, subtitle: tour.subtitle, icon: tour.icon, lines: tour.lines || {} }, stations, at);
+    this._start({ id: tour.id, title: this.graph.tour(tour, "title"), subtitle: this.graph.tour(tour, "subtitle"), icon: tour.icon, lines: tour.lines || {} }, stations, at);
   }
   playId(id) { const t = (this.graph.tours || []).find((x) => x.id === id); if (t) this.playTour(t); else this.openChooser(); }
   // how far each journey has been walked — on this device only
@@ -151,7 +151,7 @@ export class Story {
     p.querySelector("#sp-play").onclick = () => this._togglePlay();
     const prog = p.querySelector("#sp-progress");
     this.stations.forEach((_, k) => {
-      const d = cel("button", "sp-dot");
+      const d = cel("button", "sp-dot"); d.setAttribute("aria-label", `${k + 1} / ${this.stations.length}`);
       d.onclick = () => this._goto(k);
       prog.appendChild(d);
     });
@@ -171,9 +171,9 @@ export class Story {
     const p = document.getElementById("story-player"); if (!p) return;
     p.querySelector("#sp-count").textContent = (k + 1) + " / " + this.stations.length;
     p.querySelector("#sp-name").textContent = n.name;
-    p.querySelector("#sp-deva").textContent = toDevanagari(n.name);
+    p.querySelector("#sp-deva").textContent = devaName(n);
     const about = this.graph.about(n) || (n.epithets && n.epithets.join(" · ")) || "";
-    const line = (!this.graph.hindi && this.meta.lines?.[n.id]) || "", text = (line ? line + " " : "") + about; // read aloud together, shown apart
+    const line = this.graph.tourLine(this.meta, n.id), text = (line ? line + " " : "") + about; // read aloud together, shown apart
     this._mark(k, false);
     p.classList.remove("ended"); p.querySelector("#sp-end").replaceChildren();
     p.querySelector("#sp-line").textContent = line;
@@ -233,7 +233,7 @@ export class Story {
     p.querySelector("#sp-text").textContent = walked === all.length ? "You have walked every journey." : `${walked} of ${all.length} journeys walked.`;
     const end = p.querySelector("#sp-end");
     const go = (txt, cls, fn) => { const b = cel("button", "sp-go " + cls, txt); b.onclick = fn; end.appendChild(b); };
-    if (next) go(`${next.icon} Next: ${next.title}`, "main", () => this.playTour(next));
+    if (next) go(`${next.icon} ${this.graph.hindi ? "आगे" : "Next"}: ${this.graph.tour(next, "title")}`, "main", () => this.playTour(next));
     go("All journeys", "", () => { this.cancel(); this.openChooser(); });
     const here = this.stations[this.stations.length - 1];
     go(`Stay with ${here.name}`, "", () => { this.cancel(); this.engine.locate(here.id); });

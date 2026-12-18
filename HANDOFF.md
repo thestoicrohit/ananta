@@ -1,5 +1,33 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **2026-12-19 · The two epics, told whole** (`#/epic`, key **I**, rail "Epics", every being's card, Ctrl K, Ask)
+> - **The words**: `tools/epics-src/ramayana.txt` (7 books, 56 scenes) and `mahabharata.txt` (16 parts, 64 scenes), English and Hindi side by side; the format is explained at the top of
+>   `tools/build-epics.mjs`. Edit there, then `node tools/build-epics.mjs` writes `data/epics.json` + `data/epics-hi.json`. Hinglish is made from the Hindi by itself.
+> - **Sources**: most citations and the striking details were checked against Ganguli (Mahābhārata) and Griffith (Rāmāyaṇa 1 to 6). **Uttarakāṇḍa chapter numbers were not checked**: Griffith stops at book 6.
+> - **The pictures**: `assets/epic/<epic>-<scene>.webp`, listed with painter, licence and page in `tools/epics-src/art.json`. Each was looked at and shows that very scene. Scenes without one show a being of the scene.
+>   Mostly the National Museum, the Razmnama (Akbar's Mahābhārata), Guler, Kangra, Mewar, and Raja Ravi Varma. 82 of 120 scenes so far; Image credits lists them, and the Gallery has an "Epic scenes" wall (`gallery._addScenes`, small copies in `assets/thumb/epic`).
+> - **`epic.js`** (`Epic` extends `Chronicle`): the column tells, the canvas draws: land, rivers, the road so far, who is there. `_look` shows a painting large. `answer()` serves Ask ("what happened on day 13 of the war?", Hindi and Hinglish too).
+> - **`battle.js`**: the eighteen days. The arrays are drawn after the *names* in Ganguli, not from any plan; where the text names none it says so. 350 to 550 dots stand for 7 to 11 akṣauhiṇīs.
+> - Not used on purpose: a watermarked copy, black-and-white photographs, a book cover, and a gory night-raid folio. Scenes still showing a portrait: run the builder and look for `pic` in epics.json.
+> - `node tools/epic-test.mjs` = 8th check (scenes, Hindi, people, places, days, questions). `tools/screen-audit.js` covers the new screens.
+> - What's New 2026-12-19a, `sw.js` v38. Not tried on a real phone; the Hindi not read by a Hindi speaker.
+>
+> **2026-12-18 · Cards to send, and a glitch hunt**
+> - `cards.js` (`Cards`): tall picture cards (1080x1350 JPEG, painted on this device) for Today, a festival and a family birthday, in three languages. Opened from `panchanga.js`, `year.js`. Days of remembrance carry no good wishes. The visitor's place is never written on a card.
+> - `tools/screen-audit.js`: in the browser console `await import('../tools/screen-audit.js')`, then `auditAll()` (covered, cut off or tiny controls on every screen) and `monkey(20)` (random taps and keys; restores localStorage).
+> - `focus.js`: small windows (quiz, trace, codex, verse) are named dialogs that own Esc and the keys; map letters rest under a full view. `dateLoc()` in `translit.js` gives every date its language.
+> - Form controls now inherit the site font (they were Arial). An open answer is told again when the language changes. Learn no longer rewrites the address after closing. Quiz marks the right answer by id, so it works in Hindi.
+> - Every picture looked at again on contact sheets. 754 own pictures. Replaced: brahma, samudra-manthan, jayadeva, surdas, mahakaleshwar, kamakhya, shibi, dakshineswar, sundarar; mandhata trimmed. Taken out as wrong (they now borrow a labelled picture): aryaman, pulaha, mahar-loka, gautama, kumbha, ayus, nagnajiti, kalpa, dyaus, namuchi. A file name that matches proves nothing: always look.
+> - The "Revealed" note shows one at a time, over the open sky on wide screens and not at all below 1000px; the star note sits low there. Neither covers the card any more.
+> - `index.html` names every first-load module and the main data files (modulepreload / preload), so they start together instead of in seven steps. `validate.mjs` warns when a new engine file is missing from the list. The import map must stay above it.
+> - Also checked at 320, 820 and 1100 px wide: Ask stays in its box, the key hides under an answer, the worlds button keeps to the screen.
+> - `ask-test.mjs` has no pass or fail: give it questions and read the answers. `sw.js` v37, What's New 2026-12-18s.
+>
+> **2026-12-18 · The polish** — one palette (midnight indigo, temple gold, moonstone, ivory) as tokens at the top of `app.css`: use `--ink…--ink-4`, `--gold…`, `--teal`, `--surface`, `--btn-gold`, never new hexes; smallest text 12px; serif headings everywhere.
+> `icons.js` draws every tool and sorts the rail (`dressToolbar`: For you / Learn / Explore). Phones: six tools + one travel bar; timeline strip, signposts and filters hidden there (all under More). `insetsFn` measures `.utility` on phones.
+> Universe names: `_drawDomainLabels` places all of them in three passes (no overlaps); galaxies stand further apart. Birth star is a page of its own (`year.js` mode `birth`, `_natal` draws the sky of that hour).
+> `script.js`: relation words in Hindi (`inHindi`). Every Hindi value must be UNIQUE, or switching back to English picks the wrong phrase. `sw.js` v34, What's New 2026-12-18o.
+>
 > **2026-12-18 · Birth star on the right bar** — `.tool-birth` opens `year.openBirth()` (`#/year/me`); `year._signs` adds Moon sign, Sun sign (sidereal, Lahiri),
 > Western Sun sign and weekday, each with its graha. Without a time, a sign that changed that day shows as "X or Y". `sw.js` v33, What's New 2026-12-18n.
 > If localhost shows an old build, check that the dev server is running: the service worker quietly serves its offline copy.
@@ -993,3 +1021,22 @@ Totals progression: W5 end **551/630/90** → W14 **732/971/105**.
 >   cosmos.js: `DOMAIN_COLOR`, `DOMAIN_LABEL`, `DOMAIN_SUN` (chosen centres: rama, arjuna, indra, diti, nagas, navagraha, vyasa, prithvi), `ISLAND_ANGLE`
 >   (order + bearing, searched offline for the tightest cluster; each galaxy slides outward until it has clear sky). `stars` is one flat ring in true order.
 >   Universe names are placed in screen space without collisions; beings are named only once you zoom in, hover, or a timeline moment lights them.
+- **The whole site in Hindi, and Hinglish as a third language (2026-12-18; sw v36).** `ananta.script` = latin | deva | hing; language menu in app.js (`openLang`), D goes round.
+  - Hinglish is Hindi underneath: hinglish.js spells the Hindi in Roman letters by rule, data/hinglish.json holds exceptions (`words`), whole labels (`labels`) and names that are also plain words (`lower`).
+    So anything added in Hindi appears in Hinglish with no extra work. Canvas text goes through a wrapped fillText in script.js.
+  - script.js `say()`: HI dict, then data/ui-hi.json (`phrases`, thread `notes`, `patterns` tried in order: `$1` raw, `{1}` translated, `{,1}` a list, `{@1}` key "@Sun"; `loci` = chapter names in citations),
+    then node names, citations and " · " lists. New English text in the UI needs a line in ui-hi.json, else it stays English. Originals are kept per text node (SWAP), so English comes back exactly.
+  - data/lives-hi.json: 434 timeline events, 8 ages, 11 journeys' spoken lines, 75 tellings. `graph.telling/tourLine`; `ev.en` keeps the English for search.
+  - All 1,823 epithets are done. All of it is machine-made and NOT read by a Hindi speaker.
+  - Still English on purpose: most constellation names (Latin), art credits, AM/PM, key names.
+- **Ask and search in Hindi and Hinglish (2026-12-18; sw v36).** hindiask.js turns the question into an English one (`toEnglish`), which ask.js answers as before; the answer notes "Read as …".
+  - It matches in foldText spelling. Names come from node names, aliases and devaName, also without a final a (Ram). Kinds of question are the word lists in `IS`; add a word there and a line to tools/hindi-ask-test.mjs (7th check).
+  - foldText now sounds out Devanagari (`soundOut`, rules only, no word list), so every search finds Hindi names. palette.js does the same.
+  - voice.js reads long text a few sentences at a time (it used to stop at 600 characters). Hindi needs a Hindi voice on the device; not heard on a real one yet. Nor has the microphone been tried in Hindi.
+- **Views redrawn, family birthdays, more Hindi (2026-12-18; sw v35).** Sits on top of the polish release; both may still be uncommitted.
+  - Network (`_layoutNetwork`): neighbours grouped by relation (`_netGroups` labels), several rings when there are many. `_netOf` keeps the picture after the card closes.
+    Opening it with nobody selected goes to the last visited being, else Viṣṇu. It used to draw a leftover layout.
+  - By age (`_layoutTimeline`): four columns only, best connected first. Beings of no single age (about 750) are left out on purpose. `.deeptime` counts in `insetsFn`.
+  - Family birthdays (year.js `family()`, `_lunarBirthdays`, `_drawFamily`, `_ics`): localStorage `ananta.family` = [{n,d,t}], this device only. Undo on remove, .ics for three years,
+    and `festGreet` mentions a birthday today or tomorrow before any festival.
+  - data/short-hi.json: Hindi for festivals, journeys and epithets. `graph.epi/fest/tour/tourGroup` read it and fall back to English.

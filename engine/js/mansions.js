@@ -4,6 +4,7 @@
 // and where the Moon and the Sun stand right now. A second face of the Sacred Year
 // (#/year/mansions[/<id>]); every fact on it comes from the cited graph.
 // =====================================================================================
+import { dateLoc } from "./translit.js";
 import { skyAt, NAKSHATRA_IDS } from "./sky.js";
 
 const SVGNS = "http://www.w3.org/2000/svg";
@@ -11,7 +12,7 @@ const SEG = 360 / 27;
 const norm = (a) => ((a % 360) + 360) % 360;
 function h(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 function s(tag, attrs = {}) { const e = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); return e; }
-const fmtWhen = (d) => d.toLocaleString(undefined, { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+const fmtWhen = (d) => d.toLocaleString(dateLoc(), { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 
 // the Moon's sidereal longitude now
 export function moonSid(date = new Date()) {
@@ -135,7 +136,7 @@ export function installMansions(SacredYear) {
     const now = new Date(), inNow = Math.floor(moonSid(now) / SEG) === i;
     if (inNow) {
       const out = nextCrossing(now, (d) => Math.floor(moonSid(d) / SEG) !== i);
-      facts.appendChild(h("li", "yr-born-twin", `The Moon is here now${out ? ` — until ${fmtWhen(out)}` : ""}.`));
+      facts.appendChild(h("li", "yr-born-twin", out ? `The Moon is here now — until ${fmtWhen(out)}.` : "The Moon is here now."));
     } else {
       const inn = nextCrossing(now, (d) => Math.floor(moonSid(d) / SEG) === i);
       if (inn) facts.appendChild(h("li", null, `The Moon next enters it ${fmtWhen(inn)}.`));

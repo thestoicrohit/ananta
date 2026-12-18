@@ -1,5 +1,7 @@
 // data.js — loads the JSON graph, builds indexes. The engine never hard-codes content.
 // Content authors edit data/*.json; this module only reads it.
+import { soundOut } from "./hinglish.js";
+import { devaName } from "./translit.js";
 
 const NODE_FILES = [
   "cosmology", "deities", "devas", "avatars", "characters",
@@ -109,15 +111,26 @@ export async function loadGraph() {
   try { graph.geo = await fetchJson(`${DATA_BASE}/geo.json`); } catch { graph.geo = null; } // the Sacred Atlas (optional)
   try { graph.festivals = await fetchJson(`${DATA_BASE}/festivals.json`); } catch { graph.festivals = null; } // the Sacred Year (optional)
   // Hindi descriptions are fetched only when a reader turns Hindi on
-  graph.hindi = false; let hiDoc = null;
+  graph.hindi = false; let hiDoc = null, short = null, livesHi = null;
   graph.universesHi = universesHi;
   graph.setHindi = async (on) => {
-    if (on && !hiDoc) { try { hiDoc = (await fetchJson(`${DATA_BASE}/hi.json`)).nodes || {}; } catch { on = false; } }
+    if (on && !hiDoc) { try { short = await fetchJson(`${DATA_BASE}/short-hi.json`); } catch {} try { hiDoc = (await fetchJson(`${DATA_BASE}/hi.json`)).nodes || {}; } catch { on = false; } try { livesHi = await fetchJson(`${DATA_BASE}/lives-hi.json`); } catch {} }
     graph.hindi = on;
+    if (graph.lives) { // the timeline is read in many places, so its words change at the source; `en` keeps the original, for searching
+      for (const ev of graph.lives.events) { const hi = on && (livesHi?.events[ev.id] || (ev.derived && hiDoc?.[ev.story] && [nodes.get(ev.story).nameHi || ev.en[0], hiDoc[ev.story].split("।")[0] + "।"])); [ev.title, ev.summary] = hi || ev.en; }
+      for (const e of graph.lives.eras) [e.name, e.blurb] = (on && livesHi?.eras[e.id]) || e.en;
+    }
   };
   graph.inHindi = (n) => !!(graph.hindi && hiDoc?.[n.id]);
+  // a being's taglines, a festival's or a journey's few words: in Hindi where we have them, else as written
+  graph.epi = (n) => { const all = n.epithets || [], hi = graph.hindi && short ? all.map((e) => short.epithets[e]).filter(Boolean) : []; return hi.length ? hi : all; };
+  graph.fest = (f, k) => (graph.hindi && short?.festivals[f.id]?.[["name", "why", "note"].indexOf(k)]) || f[k];
+  graph.tour = (t, k) => (graph.hindi && short?.tours[t.id]?.[k === "title" ? 0 : 1]) || t[k] || "";
+  graph.telling = (n, i) => (graph.hindi && livesHi?.tellings?.[n.id]?.[i]) || n.tellings[i].summary || "";
+  graph.tourLine = (t, id) => (graph.hindi && livesHi?.lines[t.id]?.[id]) || t.lines?.[id] || "";
+  graph.tourGroup = (name) => (graph.hindi && short?.groups[name]) || name;
   graph.about = (n) => (graph.hindi && hiDoc?.[n.id]) || n.description || "";
-  try { if (localStorage.getItem("ananta.script") === "deva") await graph.setHindi(true); } catch {}
+  try { if (["deva", "hing"].includes(localStorage.getItem("ananta.script"))) { document.documentElement.lang = localStorage.getItem("ananta.script") === "hing" ? "hi-Latn" : "hi"; await graph.setHindi(true); } } catch {} // the language is known before anything is drawn
   return graph;
 }
 
@@ -285,6 +298,7 @@ export class Graph {
   _buildSearchIndex() {
     this._search = this.all().map((n) => {
       const names = [n.name, ...(n.aliases || [])].filter(Boolean);
+      names.push(devaName(n)); // राम finds Rāma, and so does Ram
       const hay = [...names, ...(n.epithets || [])].join(" ");
       return {
         id: n.id, name: n.name, type: n.type,
@@ -344,7 +358,7 @@ export class Graph {
 
 // fold a string for matching: no diacritics, lower case, common transliteration variants merged
 export function foldText(s) {
-  return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+  return (/[\u0900-\u097F]/.test(s || "") ? soundOut(s) : s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
     .replace(/[^a-z0-9\s\-()]/g, "")
     .replace(/sh/g, "s").replace(/ch/g, "c").replace(/w/g, "v").replace(/ee/g, "i").replace(/oo/g, "u")
     .replace(/([a-z])\1+/g, "$1").replace(/\s+/g, " ").trim();
@@ -377,7 +391,7 @@ export { FORWARD_LABEL, INVERSE_LABEL };
 // ---------------------------------------------------------------------------------------------
 const PERSON = new Set(["deity", "avatar", "character", "figure"]);
 function buildLives(doc, nodes, edges) {
-  const eras = (doc.eras || []).map((e, i) => ({ ...e, index: i }));
+  const eras = (doc.eras || []).map((e, i) => ({ ...e, index: i, en: [e.name, e.blurb] }));
   const eraIx = new Map(eras.map((e) => [e.id, e.index]));
   const events = [];
   const covered = new Set();
@@ -407,6 +421,7 @@ function buildLives(doc, nodes, edges) {
     events.push({ id: "story:" + sid, era: at[0], at: at[1], t: eraIx.get(at[0]) + at[1] / 100,
       title: st.name, summary: first, who, story: sid, sources: src, derived: true, tag: st.tellings?.[0]?.tag });
   }
+  for (const ev of events) ev.en = [ev.title, ev.summary];
   events.sort((a, b) => a.t - b.t);
   const byPerson = new Map();
   for (const ev of events) for (const id of ev.who) {

@@ -12,7 +12,7 @@ const TRADITION_LABEL = {
 const TAG_LABEL = { puranic: "Purāṇic", folk: "Folk", regional: "Regional" };
 
 // Wikimedia artist strings arrive HTML-encoded (&amp;, &#39; …); decode for clean display.
-function decodeEnt(s) {
+export function decodeEnt(s) {
   if (!s) return s;
   return s.replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
     .replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, " ").trim();
@@ -359,10 +359,11 @@ export class UI {
     const kicker = el("div", "kicker", typeLabel(n.type));
     p.appendChild(kicker);
 
-    p.appendChild(el("h1", "node-name", n.name));
-    const deva = devaName(n);
-    if (deva && deva !== n.name) p.appendChild(el("div", "node-deva", deva));
-    if (n.epithets?.length) p.appendChild(el("div", "epithets", n.epithets.join(" · ")));
+    // the heading is in the reader's language, with the other script beneath it
+    const deva = devaName(n), hi = this.graph.hindi && deva, under = hi && !document.body.classList.contains("script-hing") ? n.name : deva;
+    p.appendChild(el("h1", "node-name", hi ? deva : n.name));
+    if (deva && deva !== n.name) p.appendChild(el("div", "node-deva", under));
+    if (n.epithets?.length) p.appendChild(el("div", "epithets", this.graph.epi(n).join(" · ")));
 
     // quick actions: hear it read aloud, or watch its story unfold
     const acts = el("div", "node-acts");
@@ -427,7 +428,7 @@ export class UI {
       const fr = el("div", "card-fest");
       for (const e of fests) {
         const d = Math.round((new Date(e.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-        const b = el("button", null, `🪔 ${e.fest.name.split(" · ")[0]} · ${d === 0 ? "today" : e.date.toLocaleDateString(undefined, { day: "numeric", month: "short" })}`);
+        const b = el("button", null, `🪔 ${this.graph.fest(e.fest, "name").split(" · ")[0]} · ${d === 0 ? (this.graph.hindi ? "आज" : "today") : e.date.toLocaleDateString(this.graph.hindi ? "hi" : undefined, { day: "numeric", month: "short" })}`);
         b.title = `${e.fest.name} — ${d === 0 ? "today" : "in " + d + " days"}. Open the Sacred Year`;
         b.onclick = () => this.yearFn.open(e.fest.id);
         fr.appendChild(b);
@@ -485,17 +486,19 @@ export class UI {
     if (fam) p.appendChild(fam);
     const mom = this._moments(n);
     if (mom) p.appendChild(mom);
+    const scenes = this.epicFn?.cardRow(id);
+    if (scenes) p.appendChild(scenes);
 
     // parallel tellings
     if (n.tellings?.length) {
       const tbox = this._fold(p, `Parallel tellings (${n.tellings.length})`, n.tellings.length <= 3);
-      for (const tel of n.tellings) {
+      for (const [i, tel] of n.tellings.entries()) {
         const card = el("div", "telling");
         const head = el("div", "telling-head");
         head.appendChild(el("span", "telling-label", tel.label || "Account"));
         if (tel.tag) head.appendChild(el("span", `tag tag-${tel.tag}`, TAG_LABEL[tel.tag] || tel.tag));
         card.appendChild(head);
-        card.appendChild(el("p", "telling-sum", tel.summary || ""));
+        card.appendChild(el("p", "telling-sum", this.graph.telling(n, i)));
         if (tel.sources?.length) card.appendChild(this._citeRow(tel.sources, tel.verify));
         tbox.appendChild(card);
       }
@@ -611,7 +614,7 @@ export class UI {
     box.appendChild(el("div", "dyk-k", "Did you know?"));
     const line = el("p", "dyk-line");
     const link = (node) => { const x = el("button", "dyk-name", node.name); x.onclick = () => this.handlers.onNavigate(node.id); return x; };
-    line.append(a.id === n.id ? el("b", null, a.name) : link(a), ` ${VERB[e.relation]} `, b.id === n.id ? el("b", null, b.name) : link(b), ".");
+    line.append(a.id === n.id ? el("b", null, a.name) : link(a), ` ${(this.graph.hindi && { appears_in: "यहाँ आते हैं:", slays: "इन्हें मारते हैं:", serves: "इनकी सेवा करते हैं:", critiques: "इसका खंडन करता है:" }[e.relation]) || VERB[e.relation]} `, b.id === n.id ? el("b", null, b.name) : link(b), ".");
     box.appendChild(line);
     if (e.note) box.appendChild(el("p", "dyk-note", e.note));
     return box;
@@ -844,7 +847,7 @@ export class UI {
       const voice = this.voiceFn && this.voiceFn();
       if (voice && voice.supported) {
         const sp = el("button", "vh-listen", "🔊 Listen");
-        sp.onclick = () => voice.speak((v.translation || v.iast || ""), { force: true });
+        sp.onclick = () => voice.speak((this.graph.hindi && v.hindi) || v.translation || v.iast || "", { force: true });
         foot.appendChild(sp);
       }
       const nodeId = v.node && this.graph.get(v.node) ? v.node : this.graph.resolveCitation(cite).nodeId;
@@ -891,7 +894,12 @@ export class UI {
     card.appendChild(el("div", "credits-intro",
       "Every photograph and painting is drawn from Wikimedia Commons under public-domain, CC0, or Creative Commons Attribution (CC BY / CC BY-SA) terms, credited to its author with a link to the source. Nodes without cited artwork show a generated emblem."));
 
-    const list = el("div", "credits-list");
+    const list = el("div", "credits-list"), scenes = this.epicFn?.pictures?.() || [];
+    if (scenes.length) top.firstChild.textContent = `Image credits · ${credited.length + scenes.length}`;
+    for (const s of scenes) { // the paintings of the two epics, scene by scene
+      const row = el("div", "credit-row"), name = el("button", "credit-name", s.title), a = el("a", "credit-src", [s.img.artist, s.img.license].filter(Boolean).join(" · ") + " ↗");
+      name.onclick = () => { this.closeCredits(); this.epicFn.open(s.epic, s.id); }; a.href = s.img.source; a.target = "_blank"; a.rel = "noopener noreferrer"; row.append(name, a); list.appendChild(row);
+    }
     for (const n of credited) {
       const row = el("div", "credit-row");
       const name = el("button", "credit-name", n.name || n.id);
@@ -952,8 +960,9 @@ export class UI {
     const terms = fq.split(/\s+/);
     const scored = [];
     for (const ev of L.events) {
-      if (!ev._f) { ev._ft = foldText(ev.title); ev._f = ev._ft + " " + foldText(ev.summary || ""); }
-      if (!terms.every((t) => ev._f.includes(t))) continue;
+      if (!ev._f) { ev._ft = foldText(ev.en[0]); ev._f = ev._ft + " " + foldText(ev.en[1] || ""); }
+      const hi = this.graph.hindi && ev.title !== ev.en[0] ? (ev._fh ||= foldText(ev.title)) : "";
+      if (!terms.every((t) => ev._f.includes(t)) && !(hi && terms.every((t) => hi.includes(t)))) continue;
       scored.push({ ev, s: terms.every((t) => ev._ft.includes(t)) ? 2 : 1 });
     }
     return scored.sort((a, b) => b.s - a.s).slice(0, 5).map((x) => x.ev);

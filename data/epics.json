@@ -1,0 +1,2893 @@
+{
+ "about": "The two epics told scene by scene, for engine/js/epic.js. Built by tools/build-epics.mjs from tools/epics-src; edit there. Mahābhārata sections follow the numbering of K. M. Ganguli's translation, Rāmāyaṇa cantos that of R. T. H. Griffith's for the first six books; other editions differ by a few.",
+ "spots": {
+  "siddhashrama": {
+   "lat": 25.57,
+   "lon": 83.98,
+   "name": "Siddhāśrama"
+  },
+  "shringavera": {
+   "lat": 25.58,
+   "lon": 81.62,
+   "name": "Śṛṅgaverapura"
+  },
+  "nandigrama": {
+   "lat": 26.62,
+   "lon": 82.2,
+   "name": "Nandigrāma"
+  },
+  "southshore": {
+   "lat": 8.39,
+   "lon": 77.5,
+   "name": "Mahendra, the southern shore"
+  },
+  "valmiki-ashrama": {
+   "lat": 26.61,
+   "lon": 80.27,
+   "name": "Vālmīki's hermitage"
+  },
+  "varanavata": {
+   "lat": 29.11,
+   "lon": 77.43,
+   "name": "Vāraṇāvata"
+  },
+  "kampilya": {
+   "lat": 27.61,
+   "lon": 79.28,
+   "name": "Kāmpilya"
+  },
+  "girivraja": {
+   "lat": 25.03,
+   "lon": 85.42,
+   "name": "Girivraja"
+  },
+  "kamyaka": {
+   "lat": 29.75,
+   "lon": 76.3,
+   "name": "The Kāmyaka forest"
+  },
+  "dvaitavana": {
+   "lat": 29.4,
+   "lon": 77,
+   "name": "The Dvaita forest"
+  },
+  "viratanagara": {
+   "lat": 27.42,
+   "lon": 76.18,
+   "name": "Virāṭa's city"
+  },
+  "prabhasa": {
+   "lat": 20.89,
+   "lon": 70.4,
+   "name": "Prabhāsa"
+  }
+ },
+ "epics": {
+  "ramayana": {
+   "title": "The Rāmāyaṇa",
+   "node": "ramayana",
+   "books": [
+    {
+     "id": "bala",
+     "name": "The Book of Childhood",
+     "blurb": "A childless king, four sons, and a bow no one could lift.",
+     "scenes": [
+      {
+       "id": "verse",
+       "who": [
+        "valmiki",
+        "narada",
+        "brahma"
+       ],
+       "sources": [
+        "Ram:Bala.1-2"
+       ],
+       "title": "The first verse",
+       "text": "Vālmīki asks Nārada whether any man alive is wholly good, and is told of Rāma. Soon after, he sees a hunter kill one of a pair of mating birds, and his grief comes out as verse. Brahmā asks him to tell Rāma's whole story in that metre.",
+       "img": {
+        "image": "assets/epic/ramayana-verse.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Valmiki_Sees_the_Hunter_Killing_a_Pair_of_Kraunch_birds.jpg"
+       }
+      },
+      {
+       "id": "rite",
+       "who": [
+        "dasharatha",
+        "rishyasringa",
+        "vasishtha",
+        "kaushalya",
+        "kaikeyi",
+        "sumitra"
+       ],
+       "sources": [
+        "Ram:Bala.14-16"
+       ],
+       "at": "ayodhya",
+       "title": "The king who had no son",
+       "text": "Daśaratha rules Ayodhyā well and has everything but an heir. Ṛṣyaśṛṅga conducts a rite for sons, and a being rises from the fire with a bowl of sacred food. The king divides it among his three queens.",
+       "img": {
+        "image": "assets/epic/ramayana-rite.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Agnipurusa_give_food_to_dasratha.jpg"
+       }
+      },
+      {
+       "id": "birth",
+       "who": [
+        "rama",
+        "bharata",
+        "lakshmana",
+        "shatrughna",
+        "kaushalya",
+        "kaikeyi",
+        "sumitra",
+        "dasharatha"
+       ],
+       "sources": [
+        "Ram:Bala.18"
+       ],
+       "at": "ayodhya",
+       "title": "Four brothers",
+       "text": "Rāma is born to Kausalyā, Bharata to Kaikeyī, and the twins Lakṣmaṇa and Śatrughna to Sumitrā. From the cradle Lakṣmaṇa will not sleep without Rāma, and Śatrughna keeps as close to Bharata.",
+       "img": {
+        "image": "assets/epic/ramayana-birth.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ayodhya_celebrates_the_birth_of_Rama_and_his_brothers.jpg"
+       }
+      },
+      {
+       "id": "asked",
+       "who": [
+        "vishvamitra",
+        "rama",
+        "lakshmana",
+        "dasharatha",
+        "vasishtha"
+       ],
+       "sources": [
+        "Ram:Bala.19-22"
+       ],
+       "at": "ayodhya",
+       "title": "The sage at the gate",
+       "text": "Viśvāmitra comes to court and asks for one thing: Rāma, to guard his sacrifice from rākṣasas. Daśaratha begs him to take an army instead. Vasiṣṭha persuades the king, and the two brothers walk out of the city behind the sage.",
+       "img": {
+        "image": "assets/epic/ramayana-asked.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Vishvamitra_Dasharatha_Rama_Lakshmana.jpg"
+       }
+      },
+      {
+       "id": "tataka",
+       "who": [
+        "rama",
+        "lakshmana",
+        "tataka",
+        "maricha",
+        "vishvamitra"
+       ],
+       "sources": [
+        "Ram:Bala.26",
+        "Ram:Bala.30"
+       ],
+       "at": "siddhashrama",
+       "title": "Tāṭakā, and the guarded fire",
+       "text": "Rāma kills Tāṭakā, who had emptied a whole forest, and receives the divine weapons. For six days and nights the brothers guard the sacrifice. Subāhu falls, and Mārīca is flung a hundred leagues into the sea, alive and afraid.",
+       "img": {
+        "image": "assets/epic/ramayana-tataka.webp",
+        "artist": "Mushfiq, Freer Ramayana",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Laksmana_attack_Tataka.jpg"
+       }
+      },
+      {
+       "id": "ahalya",
+       "who": [
+        "ahalya",
+        "rama",
+        "gautama",
+        "vishvamitra"
+       ],
+       "sources": [
+        "Ram:Bala.48-49"
+       ],
+       "at": "mithila",
+       "pic": "ahalya-redemption",
+       "title": "Ahalyā is seen again",
+       "text": "In a deserted hermitage Ahalyā has lived for ages on air alone, lying in ashes, unseen by anyone, under her husband Gautama's curse. When Rāma steps in, the curse ends. The brothers touch her feet, and Gautama returns to her.",
+       "note": "In many later tellings she has been turned to stone. Vālmīki does not say so."
+      },
+      {
+       "id": "bow",
+       "who": [
+        "rama",
+        "janaka",
+        "sita",
+        "shiva",
+        "lakshmana",
+        "vishvamitra"
+       ],
+       "sources": [
+        "Ram:Bala.66-67"
+       ],
+       "at": "mithila",
+       "title": "The bow breaks",
+       "text": "Janaka found Sītā in a furrow while ploughing, and will give her only to the man who can string Śiva's bow. It comes in an iron chest on eight wheels, drawn by hundreds of men. Rāma lifts it, bends it, and it snaps with a sound like a mountain splitting.",
+       "img": {
+        "image": "assets/epic/ramayana-bow.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Rama-breaking-bow.jpg"
+       }
+      },
+      {
+       "id": "wedding",
+       "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "urmila",
+        "bharata",
+        "mandavi",
+        "shatrughna",
+        "shrutakirti",
+        "janaka",
+        "dasharatha"
+       ],
+       "sources": [
+        "Ram:Bala.73"
+       ],
+       "at": "mithila",
+       "title": "Four weddings in one day",
+       "text": "Sītā weds Rāma, and her sister and cousins wed his brothers: Ūrmilā and Lakṣmaṇa, Māṇḍavī and Bharata, Śrutakīrti and Śatrughna. \"She will walk with you as your shadow,\" Janaka tells Rāma.",
+       "img": {
+        "image": "assets/epic/ramayana-wedding.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_marriage_ceremony_of_Rama_and_Sita.jpg"
+       }
+      },
+      {
+       "id": "parashurama",
+       "who": [
+        "parashurama",
+        "rama",
+        "dasharatha"
+       ],
+       "sources": [
+        "Ram:Bala.74-76"
+       ],
+       "title": "The other Rāma",
+       "text": "On the road home the sky darkens and Paraśurāma bars the way, axe on his shoulder, with Viṣṇu's own bow. \"Bend this one.\" Rāma does, easily. The old warrior knows then whom he has met, and goes back to his mountain.",
+       "img": {
+        "image": "assets/epic/ramayana-parashurama.webp",
+        "artist": "Manohar of Mewar",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Meeting_of_Rama_and_Parashurama,_from_the_Mewar_Ramayana.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ayodhya",
+     "name": "The Book of Ayodhyā",
+     "blurb": "One promise, kept, empties a city of its joy.",
+     "scenes": [
+      {
+       "id": "boons",
+       "who": [
+        "kaikeyi",
+        "dasharatha",
+        "manthara",
+        "rama",
+        "bharata"
+       ],
+       "sources": [
+        "Ram:Ayodhya.7-11"
+       ],
+       "at": "ayodhya",
+       "title": "Two old promises",
+       "text": "The city is being decorated to crown Rāma. Mantharā works on her mistress Kaikeyī through the afternoon, and by night the queen claims two boons the king owes her: Bharata on the throne, and Rāma in the forest for fourteen years.",
+       "img": {
+        "image": "assets/epic/ramayana-boons.webp",
+        "artist": "Ravi Varma Press",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Kaikeyi_vilap.jpg"
+       }
+      },
+      {
+       "id": "leaving",
+       "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "kaushalya",
+        "sumitra",
+        "dasharatha",
+        "sumantra"
+       ],
+       "sources": [
+        "Ram:Ayodhya.19",
+        "Ram:Ayodhya.30",
+        "Ram:Ayodhya.40"
+       ],
+       "at": "ayodhya",
+       "title": "He goes the same day",
+       "text": "Rāma hears it without a change of face and prepares to leave. Sītā will not stay behind: where he is, she says, is her heaven. Lakṣmaṇa takes up his bow. Sumantra drives them out, and the people run after the chariot weeping.",
+       "img": {
+        "image": "assets/epic/ramayana-leaving.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita_and_Lakshmana_leaving_the_palace_of_Ayodhya_for_exile.jpg"
+       }
+      },
+      {
+       "id": "guha",
+       "who": [
+        "guha",
+        "rama",
+        "sita",
+        "lakshmana",
+        "sumantra"
+       ],
+       "sources": [
+        "Ram:Ayodhya.50-52"
+       ],
+       "at": "shringavera",
+       "title": "The boatman's friend",
+       "text": "On the Gaṅgā the forest chief Guha offers his whole country. Rāma accepts only fodder for the horses and sleeps on grass while Guha and Lakṣmaṇa keep watch. In the morning he mats his hair like an ascetic, sends Sumantra back, and crosses the river.",
+       "img": {
+        "image": "assets/epic/ramayana-guha.webp",
+        "artist": "Painter from the First Generation after Nainsukh",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita_and_Lakshmana_Cross_the_Ganga,_Folio_from_a_Ramayana_series.jpg"
+       }
+      },
+      {
+       "id": "prayaga",
+       "who": [
+        "bharadvaja",
+        "rama",
+        "sita",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Ayodhya.54-55"
+       ],
+       "at": "prayaga",
+       "title": "Where two rivers meet",
+       "text": "At the meeting of the Gaṅgā and the Yamunā, the sage Bharadvāja would gladly keep them. Rāma fears the city is too near, so the sage points the way to Citrakūṭa, and they cross the Yamunā on a raft they build themselves.",
+       "img": {
+        "image": "assets/epic/ramayana-prayaga.webp",
+        "artist": "Kangra workshop",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita,_and_Lakshmana_at_the_Hermitage_of_Bharadvaja_Page_from_a_dispersed_Ramayana_(Story_of_King_Rama),_ca._1780.jpg"
+       }
+      },
+      {
+       "id": "death",
+       "who": [
+        "dasharatha",
+        "kaushalya",
+        "sumantra"
+       ],
+       "sources": [
+        "Ram:Ayodhya.63-64"
+       ],
+       "at": "ayodhya",
+       "title": "The king remembers",
+       "text": "The chariot comes home empty. Daśaratha remembers a night long ago when he shot at a sound in the dark and killed a blind couple's only son. They had cursed him to die of the same grief. He dies that night calling Rāma's name.",
+       "img": {
+        "image": "assets/epic/ramayana-death.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Death_of_King_Dasharatha.jpg"
+       }
+      },
+      {
+       "id": "sandals",
+       "who": [
+        "bharata",
+        "rama",
+        "sita",
+        "lakshmana",
+        "shatrughna",
+        "vasishtha",
+        "kaushalya"
+       ],
+       "sources": [
+        "Ram:Ayodhya.99-112"
+       ],
+       "at": "chitrakuta",
+       "title": "A throne no one will take",
+       "text": "Bharata comes home to a crown he never wanted, and takes the whole court to the forest to beg Rāma to return. Each brother insists the kingdom is the other's. At last Bharata asks for Rāma's sandals, and carries them away on his head.",
+       "img": {
+        "image": "assets/epic/ramayana-sandals.webp",
+        "artist": "Guman, probably",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bharata_meets_Rama_in_Chitrakoot.jpg"
+       }
+      },
+      {
+       "id": "nandigrama",
+       "who": [
+        "bharata",
+        "shatrughna",
+        "rama"
+       ],
+       "sources": [
+        "Ram:Ayodhya.115"
+       ],
+       "at": "nandigrama",
+       "title": "Fourteen years beside a pair of sandals",
+       "text": "Bharata will not live in Ayodhyā. At Nandigrāma he sets the sandals on the throne, wears bark and matted hair, and reports every matter of state to them. If Rāma is a day late, he has sworn to enter the fire.",
+       "img": {
+        "image": "assets/epic/ramayana-nandigrama.webp",
+        "artist": "Guman",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bharata_returning_to_Ayodhya_with_Rama%27s_padukas_-_sandals.jpg"
+       }
+      },
+      {
+       "id": "anasuya",
+       "who": [
+        "anasuya",
+        "atri",
+        "sita",
+        "rama",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Ayodhya.117-119"
+       ],
+       "at": "chitrakuta",
+       "title": "Anasūyā's gift",
+       "text": "Before the deep forest they stay a night with the old sage Atri. His wife Anasūyā sits with Sītā, asks to hear the story of her wedding, and gives her garlands and ornaments that will never fade.",
+       "img": {
+        "image": "assets/epic/ramayana-anasuya.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Sage_Atri_and_his_wife_Anusuya_welcoming_Rama_Sita_and_Lakshmana_in_their_hermitage.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "aranya",
+     "name": "The Book of the Forest",
+     "blurb": "Ten quiet years, one golden deer, and everything is lost.",
+     "scenes": [
+      {
+       "id": "viradha",
+       "who": [
+        "viradha",
+        "rama",
+        "lakshmana",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Aranya.2-4"
+       ],
+       "at": "dandaka",
+       "title": "The first shadow",
+       "text": "Barely inside Daṇḍaka, the giant Virādha snatches Sītā up. No weapon can kill him, so the brothers break his arms and bury him alive, and he is freed: he had been a gandharva under a curse.",
+       "img": {
+        "image": "assets/epic/ramayana-viradha.webp",
+        "artist": "Photo: SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Destruction_of_Demon,_Viradha,_and_ascent_of_Sage_Sharabhanga_to_heaven,_Kangra_School_of_Art,_circa_1780_CE,_CSMVS,_Mumbai.jpg"
+       }
+      },
+      {
+       "id": "agastya",
+       "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "agastya"
+       ],
+       "sources": [
+        "Ram:Aranya.11-12"
+       ],
+       "at": "dandaka",
+       "title": "Ten years among the hermits",
+       "text": "For ten years they move from hermitage to hermitage, and Rāma promises the sages safety. Agastya gives him Viṣṇu's bow, a quiver that never empties and a sword, and names the place to build a home: Pañcavaṭī.",
+       "img": {
+        "image": "assets/epic/ramayana-agastya.webp",
+        "artist": "Master of the first generation after Nainsukh",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_ascetics_ask_Rama_for_protection..jpg"
+       }
+      },
+      {
+       "id": "jatayu",
+       "who": [
+        "jatayu",
+        "rama",
+        "sita",
+        "lakshmana",
+        "dasharatha"
+       ],
+       "sources": [
+        "Ram:Aranya.14-15"
+       ],
+       "at": "panchavati",
+       "title": "An old friend of their father",
+       "text": "On the way they meet a huge vulture and take him for an enemy. He is Jaṭāyu, their father's friend, and he offers to watch over Sītā when the brothers are away. Lakṣmaṇa builds a hut of leaves near the Godāvarī.",
+       "img": {
+        "image": "assets/epic/ramayana-jatayu.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Panchavati_-_Lakshmana_preparing_food_and_Sita_making_a_garland_of_flowers.jpg"
+       }
+      },
+      {
+       "id": "surpanakha",
+       "who": [
+        "surpanakha",
+        "rama",
+        "lakshmana",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Aranya.17-18"
+       ],
+       "at": "panchavati",
+       "title": "Śūrpaṇakhā",
+       "text": "Rāvaṇa's sister sees Rāma and wants him. The brothers tease her, sending her from one to the other, until she rushes at Sītā. Lakṣmaṇa cuts off her nose and ears. The war has begun, though no one there knows it.",
+       "img": {
+        "image": "assets/epic/ramayana-surpanakha.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Lakshmana_cuts_the_nose_of_Surpanakha.jpg"
+       }
+      },
+      {
+       "id": "khara",
+       "who": [
+        "rama",
+        "khara",
+        "dushana",
+        "trishira",
+        "surpanakha"
+       ],
+       "sources": [
+        "Ram:Aranya.22-30"
+       ],
+       "at": "panchavati",
+       "title": "One against fourteen thousand",
+       "text": "Her brother Khara comes with fourteen thousand. Rāma sends Sītā and Lakṣmaṇa to a cave and stands alone. In little more than an hour Dūṣaṇa, Triśiras and at last Khara lie dead, and the forest is quiet again.",
+       "img": {
+        "image": "assets/epic/ramayana-khara.webp",
+        "artist": "Unknown painter, Shangri",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Rama_piercing_the_Ravana%27s_neck_with_his_arrows-20131006.jpg"
+       }
+      },
+      {
+       "id": "deer",
+       "who": [
+        "maricha",
+        "ravana",
+        "sita",
+        "rama",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Aranya.35-45"
+       ],
+       "at": "panchavati",
+       "title": "The golden deer",
+       "text": "Rāvaṇa forces Mārīca to help him. Mārīca would rather die by Rāma's hand than Rāvaṇa's, and walks past the hut as a deer of gold and jewels. Sītā longs for it. Dying far off, he cries out in Rāma's voice, and Sītā sends Lakṣmaṇa away with bitter words.",
+       "pic": "maricha"
+      },
+      {
+       "id": "abduction",
+       "who": [
+        "ravana",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Aranya.46-49"
+       ],
+       "at": "panchavati",
+       "title": "The beggar at the door",
+       "text": "A holy beggar comes to the hut, and Sītā receives him as a guest should be received. Then he tells her his name. Rāvaṇa seizes her and rises in his chariot, while she calls to the trees, the river and the deer to tell Rāma.",
+       "note": "The line Lakṣmaṇa draws on the ground, the Lakṣmaṇa-rekhā, comes from later tellings. It is not in Vālmīki.",
+       "img": {
+        "image": "assets/epic/ramayana-abduction.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ravana_comes_in_disguise_with_a_begging_bowl_to_abduct_Sita.jpg"
+       }
+      },
+      {
+       "id": "jatayufall",
+       "who": [
+        "jatayu",
+        "ravana",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Aranya.50-51"
+       ],
+       "at": "dandaka",
+       "title": "The old bird fights",
+       "text": "Jaṭāyu is sixty thousand years old, and he attacks anyway. He breaks Rāvaṇa's bow and chariot and kills his mules before Rāvaṇa cuts off his wings. He holds on to life until Rāma comes, and tells him which way she was taken.",
+       "img": {
+        "image": "assets/epic/ramayana-jatayufall.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Ravana_Sita_Jathayu.jpg"
+       }
+      },
+      {
+       "id": "jewels",
+       "who": [
+        "sita",
+        "ravana",
+        "sugriva",
+        "hanuman"
+       ],
+       "sources": [
+        "Ram:Aranya.54"
+       ],
+       "at": "kishkindha",
+       "title": "A bundle falls from the sky",
+       "text": "Far below, Sītā sees five monkeys sitting on a mountain top. She ties her ornaments in her yellow silk and lets them fall. Rāvaṇa, in his hurry, does not notice. They will be the first sign of her that Rāma finds.",
+       "img": {
+        "image": "assets/epic/ramayana-jewels.webp",
+        "artist": "Balasaheb Pant Pratinidhi",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:When_Ravana_carried_Sita_first_on_his_shoulders_and_then_in_the_chariot,_she_threw_some_of_her_jewels_towards_the_monkeys.jpg"
+       }
+      },
+      {
+       "id": "kabandha",
+       "who": [
+        "kabandha",
+        "rama",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Aranya.69-73"
+       ],
+       "at": "dandaka",
+       "title": "The headless one shows the way",
+       "text": "Mad with grief, Rāma searches the forest, asking every tree. Kabandha, a headless giant with a mouth in his belly, catches both brothers in his long arms. They cut them off and burn his body, and the shining being who rises tells them to find Sugrīva.",
+       "img": {
+        "image": "assets/epic/ramayana-kabandha.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_attacks_Kabandha.jpg"
+       }
+      },
+      {
+       "id": "shabari",
+       "who": [
+        "shabari",
+        "rama",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Aranya.74"
+       ],
+       "at": "kishkindha",
+       "title": "The woman who waited",
+       "text": "By Lake Pampā lives Śabarī, very old, the last of her teachers' hermitage. They had told her Rāma would come. She has gathered wild fruit for him all this time. Having seen him, she gives up her body in the fire and goes to where they are.",
+       "note": "That she tasted each berry first, to be sure it was sweet, is told in later devotion, not in Vālmīki.",
+       "img": {
+        "image": "assets/epic/ramayana-shabari.webp",
+        "artist": "Balasaheb Pant Pratinidhi",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Shabari%27s_Hospitality.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "kishkindha",
+     "name": "The Book of Kiṣkindhā",
+     "blurb": "Two exiles make a promise beside a fire.",
+     "scenes": [
+      {
+       "id": "hanuman",
+       "who": [
+        "hanuman",
+        "rama",
+        "lakshmana",
+        "sugriva"
+       ],
+       "sources": [
+        "Ram:Kish.2-4"
+       ],
+       "at": "kishkindha",
+       "title": "A beggar who speaks too well",
+       "text": "Sugrīva sees two armed men coming and panics. His minister Hanumān goes down dressed as a wandering monk. Rāma listens and whispers to Lakṣmaṇa that no one could speak like this without knowing the Vedas. Hanumān lifts them both onto his shoulders.",
+       "img": {
+        "image": "assets/epic/ramayana-hanuman.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:R%C4%81ma_and_Lak%E1%B9%A3ma%E1%B9%87a_meeting_Hanum%C4%81n_at_Rishyamukha.jpg"
+       }
+      },
+      {
+       "id": "alliance",
+       "who": [
+        "sugriva",
+        "rama",
+        "hanuman",
+        "lakshmana",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Kish.5-7"
+       ],
+       "at": "kishkindha",
+       "title": "Friends before the fire",
+       "text": "Sugrīva too has lost his wife and his kingdom, to his brother Vālī. He and Rāma walk round a fire and swear friendship. He brings out a bundle of jewels. Rāma cannot see them for tears. Lakṣmaṇa knows only the anklets, for he had bowed to her feet every day.",
+       "img": {
+        "image": "assets/epic/ramayana-alliance.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Lakshmana_Meet_Sugriva_at_Matanga%E2%80%99s_Hermitage.jpg"
+       }
+      },
+      {
+       "id": "vali",
+       "who": [
+        "vali",
+        "rama",
+        "sugriva",
+        "tara-kishkindha",
+        "angada"
+       ],
+       "sources": [
+        "Ram:Kish.12",
+        "Ram:Kish.16-18"
+       ],
+       "at": "kishkindha",
+       "title": "An arrow from behind a tree",
+       "text": "Rāma proves his arm by sending one arrow through seven sāla trees. Then, while the brothers wrestle, he shoots Vālī from hiding. Dying, Vālī asks what dharma that was, and the two argue it out. He gives his son Aṅgada into Sugrīva's care.",
+       "img": {
+        "image": "assets/epic/ramayana-vali.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_Kills_Vali,_Folio_from_the_%27Impey%27_Ramayana_(Adventures_of_Rama)_LACMA_M.72.88.3.jpg"
+       }
+      },
+      {
+       "id": "rains",
+       "who": [
+        "rama",
+        "lakshmana",
+        "sugriva",
+        "tara-kishkindha",
+        "hanuman"
+       ],
+       "sources": [
+        "Ram:Kish.28",
+        "Ram:Kish.30-33"
+       ],
+       "at": "kishkindha",
+       "title": "The long rains",
+       "text": "The rains stop all travel. Rāma waits in a cave, watching the clouds. When the sky clears, Sugrīva is still lost in wine and comfort, until Lakṣmaṇa storms into the city, and wise Tārā talks his anger down.",
+       "img": {
+        "image": "assets/epic/ramayana-rains.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_is_shown_with_his_brother_at_the_summit_of_Mount_Pavarasana.jpg"
+       }
+      },
+      {
+       "id": "search",
+       "who": [
+        "sugriva",
+        "hanuman",
+        "angada",
+        "jambavan",
+        "rama"
+       ],
+       "sources": [
+        "Ram:Kish.40-44"
+       ],
+       "at": "kishkindha",
+       "title": "To the four ends of the earth",
+       "text": "Sugrīva names every mountain and sea of the world and sends his armies in all four directions, with one month to return. Rāma gives his ring to one of them only: Hanumān, going south.",
+       "img": {
+        "image": "assets/epic/ramayana-search.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Monkeys_and_Bears_Investigate_the_Rikshabila_Cave,_Folio_from_the_%27Shangri%27_Ramayana_(Adventures_of_Rama)_LACMA_M.74.5.11.jpg"
+       }
+      },
+      {
+       "id": "sampati",
+       "who": [
+        "sampati",
+        "angada",
+        "hanuman",
+        "jambavan",
+        "jatayu",
+        "svayamprabha"
+       ],
+       "sources": [
+        "Ram:Kish.50-52",
+        "Ram:Kish.56-59"
+       ],
+       "at": "southshore",
+       "title": "The vulture who could see",
+       "text": "The month runs out in Svayamprabhā's enchanted cave. On the southern shore the searchers sit down to die. Old Sampāti, wings burned off long ago, hears them speak of Jaṭāyu, his brother. He looks across a hundred leagues of sea, and sees her.",
+       "img": {
+        "image": "assets/epic/ramayana-sampati.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanuman_with_Jambavan_and_Angada_Meet_Sampati,_the_Elder_Brother_of_Jatayu_-_1700-1800.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sundara",
+     "name": "The Beautiful Book",
+     "blurb": "One messenger crosses the sea alone.",
+     "scenes": [
+      {
+       "id": "leap",
+       "who": [
+        "hanuman",
+        "jambavan",
+        "mainaka",
+        "surasa",
+        "simhika-sea"
+       ],
+       "sources": [
+        "Ram:Kish.66-67",
+        "Ram:Sundara.1"
+       ],
+       "at": "southshore",
+       "title": "The leap",
+       "text": "Jāmbavān reminds Hanumān of what he is: the Wind's own son, who once leapt at the sun. He grows until the mountain cracks beneath him, and jumps. A mountain offers him rest, Surasā tests his wit, and Siṁhikā, who catches shadows, dies.",
+       "img": {
+        "image": "assets/epic/ramayana-leap.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanuman%27s_visit_to_Lanka.jpg"
+       }
+      },
+      {
+       "id": "lankini",
+       "who": [
+        "hanuman",
+        "lankini",
+        "ravana",
+        "mandodari"
+       ],
+       "sources": [
+        "Ram:Sundara.3-11"
+       ],
+       "at": "lanka",
+       "title": "A city asleep",
+       "text": "Small as a cat, Hanumān slips past the guardian of the gate, whom he fells with one blow. He searches golden Laṅkā by moonlight, room by room, through Rāvaṇa's sleeping palace. He sees Mandodarī and for one glad moment thinks he has found Sītā.",
+       "img": {
+        "image": "assets/epic/ramayana-lankini.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_golden_abode_of_King_Ravana_India.jpg"
+       }
+      },
+      {
+       "id": "ashoka",
+       "who": [
+        "hanuman",
+        "sita",
+        "ravana",
+        "trijata"
+       ],
+       "sources": [
+        "Ram:Sundara.15-27"
+       ],
+       "at": "lanka",
+       "title": "In the grove of aśoka trees",
+       "text": "Under a tree sits a thin woman in one worn yellow garment. Rāvaṇa comes to plead and threaten, and gives her two months. She sets a blade of grass between them and answers him without fear. Old Trijaṭā tells the guards she has dreamed of Rāma's victory.",
+       "img": {
+        "image": "assets/epic/ramayana-ashoka.webp",
+        "artist": "Manaku",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sita_in_the_Garden_of_Lanka.jpg"
+       }
+      },
+      {
+       "id": "ring",
+       "who": [
+        "hanuman",
+        "sita",
+        "rama"
+       ],
+       "sources": [
+        "Ram:Sundara.31-40"
+       ],
+       "at": "lanka",
+       "title": "The ring",
+       "text": "How to speak to her without frightening her? From the branches Hanumān softly tells Rāma's story. He gives her the ring. She will not be carried home on his back, for Rāma himself must come. She unties the jewel from her hair and sends it to him.",
+       "img": {
+        "image": "assets/epic/ramayana-ring.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Sita_accepting_a_jewel_from_Hanumana_sent_by_Rama,_1800s.jpg"
+       }
+      },
+      {
+       "id": "burning",
+       "who": [
+        "hanuman",
+        "ravana",
+        "indrajit",
+        "aksha-kumara",
+        "vibhishana"
+       ],
+       "sources": [
+        "Ram:Sundara.41-54"
+       ],
+       "at": "lanka",
+       "title": "Laṅkā burns",
+       "text": "He wrecks the grove, kills prince Akṣa, and lets Indrajit bind him so that he may see Rāvaṇa. Vibhīṣaṇa argues that an envoy must not be killed. They light his tail instead. He leaps from roof to roof, and the golden city burns.",
+       "img": {
+        "image": "assets/epic/ramayana-burning.webp",
+        "artist": "Unknown painter, bazaar print",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanuman_then_allows_himself_to_be_captured_by_Ravana,_who_sets_his_tail_on_fire;_bazaar_art,_c.1910%27s.jpg"
+       }
+      },
+      {
+       "id": "seen",
+       "who": [
+        "hanuman",
+        "rama",
+        "sugriva",
+        "angada",
+        "dadhimukha"
+       ],
+       "sources": [
+        "Ram:Sundara.57",
+        "Ram:Sundara.61-66"
+       ],
+       "at": "kishkindha",
+       "title": "\"Seen is Sītā\"",
+       "text": "The searchers come home so happy that they raid the king's own honey grove, and Sugrīva understands at once. Hanumān bows and begins with the word Rāma most needs: seen. Rāma holds her jewel to his heart and weeps.",
+       "img": {
+        "image": "assets/epic/ramayana-seen.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Monkeys_plunder_the_Honey_Grove_on_Hanuman%27s_return_from_Lanka..jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "yuddha",
+     "name": "The Book of War",
+     "blurb": "A bridge of stones, and a king who will not give back what he took.",
+     "scenes": [
+      {
+       "id": "vibhishana",
+       "who": [
+        "vibhishana",
+        "rama",
+        "sugriva",
+        "hanuman",
+        "ravana"
+       ],
+       "sources": [
+        "Ram:Yuddha.16-19"
+       ],
+       "at": "rameshwaram",
+       "title": "The brother who crossed over",
+       "text": "Vibhīṣaṇa begs Rāvaṇa to return Sītā and is insulted before the court. He crosses the sea and asks Rāma for refuge. Most say: do not trust him. \"Whoever comes to me even once, saying I am yours, I give him safety from all beings,\" says Rāma. \"That is my vow.\"",
+       "img": {
+        "image": "assets/epic/ramayana-vibhishana.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Vibhisana_meet_Rama.jpg"
+       }
+      },
+      {
+       "id": "bridge",
+       "who": [
+        "nala-vanara",
+        "rama",
+        "sugriva",
+        "hanuman",
+        "lakshmana"
+       ],
+       "sources": [
+        "Ram:Yuddha.21-22"
+       ],
+       "at": "rameshwaram",
+       "title": "The bridge",
+       "text": "Three nights Rāma asks the ocean for a way. Then he takes up his bow, and the Ocean rises in person and names Nala, the divine builder's son. In five days the vānaras lay rocks and trees across a hundred leagues of water, and the army walks over.",
+       "img": {
+        "image": "assets/epic/ramayana-bridge.webp",
+        "artist": "Balasaheb Pant Pratinidhi",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Building_a_Bridge_to_Sri_Lanka.jpg"
+       }
+      },
+      {
+       "id": "envoy",
+       "who": [
+        "angada",
+        "ravana",
+        "rama"
+       ],
+       "sources": [
+        "Ram:Yuddha.41"
+       ],
+       "at": "lanka",
+       "title": "One last chance",
+       "text": "With the city surrounded, Rāma still sends Vālī's son with an offer: give her back and live. Rāvaṇa orders him seized. Aṅgada leaps away with four rākṣasas hanging from his arms, and kicks the top off the palace as he goes.",
+       "img": {
+        "image": "assets/epic/ramayana-envoy.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama%27s_Messenger_Angad_at_the_Court_of_Ravana.jpg"
+       }
+      },
+      {
+       "id": "serpents",
+       "who": [
+        "indrajit",
+        "rama",
+        "lakshmana",
+        "garuda",
+        "sita"
+       ],
+       "sources": [
+        "Ram:Yuddha.44-50"
+       ],
+       "at": "lanka",
+       "title": "The arrows that were snakes",
+       "text": "Fighting unseen, Rāvaṇa's son Indrajit binds both brothers in serpent-arrows. Sītā is flown over the field to see them lying there. Then a wind comes across the sea: Garuḍa. The snakes flee, and the brothers rise stronger than before.",
+       "img": {
+        "image": "assets/epic/ramayana-serpents.webp",
+        "artist": "Unknown painter, Chamba",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Lakshmana_in_the_grip_of_serpent%27s_coil.jpg"
+       }
+      },
+      {
+       "id": "kumbhakarna",
+       "who": [
+        "kumbhakarna",
+        "ravana",
+        "rama",
+        "sugriva"
+       ],
+       "sources": [
+        "Ram:Yuddha.60-67"
+       ],
+       "at": "lanka",
+       "title": "Waking the giant",
+       "text": "It takes drums, elephants and mountains of food to wake Kumbhakarṇa. He tells his brother plainly that he was wrong, and goes out to fight for him all the same. The vānaras scatter like leaves. Rāma brings him down limb by limb.",
+       "img": {
+        "image": "assets/epic/ramayana-kumbhakarna.webp",
+        "artist": "Balasaheb Pant Pratinidhi",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Kumbhakarna_in_war.jpg"
+       }
+      },
+      {
+       "id": "herbs",
+       "who": [
+        "hanuman",
+        "jambavan",
+        "rama",
+        "lakshmana",
+        "sushena"
+       ],
+       "sources": [
+        "Ram:Yuddha.74",
+        "Ram:Yuddha.102"
+       ],
+       "at": "lanka",
+       "title": "The man who carried a mountain",
+       "text": "Indrajit's great weapon lays the army low. Jāmbavān asks only whether Hanumān lives, for then all are alive. Hanumān flies to the Himālaya, cannot tell the herbs apart, and brings the whole peak. When Rāvaṇa's spear fells Lakṣmaṇa, he does it again.",
+       "img": {
+        "image": "assets/epic/ramayana-herbs.webp",
+        "artist": "Balasaheb Pant Pratinidhi",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Hanuman_returns_with_sanjeevani_mountain_for_laxmana%27s_life.jpg"
+       }
+      },
+      {
+       "id": "indrajit",
+       "who": [
+        "lakshmana",
+        "indrajit",
+        "vibhishana",
+        "hanuman"
+       ],
+       "sources": [
+        "Ram:Yuddha.84-90"
+       ],
+       "at": "lanka",
+       "title": "The end of Indrajit",
+       "text": "Indrajit cannot be beaten once his secret rite is finished. Vibhīṣaṇa leads Lakṣmaṇa to the grove before it is. They fight three days and nights. Lakṣmaṇa swears by Rāma's truthfulness, and lets the arrow go.",
+       "img": {
+        "image": "assets/epic/ramayana-indrajit.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Indrajit_worships_Devi_before_battle_Lakshmana_kills_him_on_the_battle_field.jpg"
+       }
+      },
+      {
+       "id": "ravana",
+       "who": [
+        "rama",
+        "ravana",
+        "matali",
+        "indra",
+        "agastya",
+        "mandodari",
+        "vibhishana"
+       ],
+       "sources": [
+        "Ram:Yuddha.103-112"
+       ],
+       "at": "lanka",
+       "title": "Rāvaṇa falls",
+       "text": "Indra sends his own chariot, so that Rāma need not fight on foot. Each head he cuts away grows again. At last, with the arrow Brahmā made, he strikes the heart. Vibhīṣaṇa weeps, and Rāma says: enmity ends with death. Give him the rites he is owed.",
+       "img": {
+        "image": "assets/epic/ramayana-ravana.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_death_of_Ravana.jpg"
+       }
+      },
+      {
+       "id": "fire",
+       "who": [
+        "sita",
+        "rama",
+        "agni",
+        "lakshmana",
+        "brahma"
+       ],
+       "sources": [
+        "Ram:Yuddha.116-120"
+       ],
+       "at": "lanka",
+       "title": "The hardest words",
+       "text": "Sītā comes to Rāma, and he speaks to her coldly before everyone: he fought for his honour, and she is free to go. She asks Lakṣmaṇa to build a fire and walks into it. Agni himself carries her out unburned. Rāma says he never doubted her; the world had to see.",
+       "img": {
+        "image": "assets/epic/ramayana-fire.webp",
+        "artist": "Mukund and Banwari, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Sita_test_fires.png"
+       }
+      },
+      {
+       "id": "home",
+       "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "bharata",
+        "shatrughna",
+        "hanuman",
+        "sugriva",
+        "vibhishana",
+        "kaushalya"
+       ],
+       "sources": [
+        "Ram:Yuddha.123-130"
+       ],
+       "at": "ayodhya",
+       "title": "Home",
+       "text": "The flower-chariot Puṣpaka carries them north over every place they suffered, and Rāma points them out to Sītā one by one. Hanumān runs ahead to Bharata, who has counted the days. The sandals go back on Rāma's feet, and Rāma is crowned.",
+       "img": {
+        "image": "assets/epic/ramayana-home.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Sita,_with_Lakshmana_returning_to_Ayodhya.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "uttara",
+     "name": "The Last Book",
+     "blurb": "What it cost to be a perfect king.",
+     "scenes": [
+      {
+       "id": "rumour",
+       "who": [
+        "rama",
+        "sita",
+        "lakshmana",
+        "valmiki"
+       ],
+       "sources": [
+        "Ram:Uttara.43-48"
+       ],
+       "at": "ayodhya",
+       "title": "What people say",
+       "text": "Rāma asks what is said in the streets, and hears that the people still talk about Sītā. She is carrying his child. He orders Lakṣmaṇa to leave her in the forest, and cannot look up as he says it. Lakṣmaṇa tells her only when they have crossed the Gaṅgā.",
+       "pic": "rama"
+      },
+      {
+       "id": "twins",
+       "who": [
+        "lava",
+        "kusha",
+        "sita",
+        "valmiki"
+       ],
+       "sources": [
+        "Ram:Uttara.49",
+        "Ram:Uttara.66"
+       ],
+       "at": "valmiki-ashrama",
+       "title": "Two boys in the hermitage",
+       "text": "Vālmīki finds her weeping and gives her shelter among the hermit women. Her sons Kuśa and Lava are born there. He teaches them to sing, and the first song he gives them is their own father's story.",
+       "img": {
+        "image": "assets/epic/ramayana-twins.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Sita,_Lava,_and_Kusha_in_the_hermitage_of_Valmiki.jpg"
+       }
+      },
+      {
+       "id": "song",
+       "who": [
+        "lava",
+        "kusha",
+        "rama",
+        "valmiki"
+       ],
+       "sources": [
+        "Ram:Uttara.91-94"
+       ],
+       "at": "naimisharanya",
+       "title": "The king hears his own story",
+       "text": "At Rāma's horse sacrifice in the Naimiṣa forest, a golden image of Sītā sits in the wife's place. Two young singers begin the Rāmāyaṇa. Day after day Rāma listens, and slowly understands whose sons they are.",
+       "img": {
+        "image": "assets/epic/ramayana-song.webp",
+        "artist": "Govardhan, Freer Ramayana",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Kusa_and_Lava_chant_the_poem_before_Rama.jpg"
+       }
+      },
+      {
+       "id": "earth",
+       "who": [
+        "sita",
+        "rama",
+        "prithvi",
+        "valmiki",
+        "lava",
+        "kusha"
+       ],
+       "sources": [
+        "Ram:Uttara.95-98"
+       ],
+       "at": "naimisharanya",
+       "title": "The Earth takes her daughter",
+       "text": "Vālmīki brings her, and Rāma asks once more for an oath before the people. Sītā folds her hands: \"If I have thought of no one but Rāma, let the Earth open for me.\" A throne rises. Her mother takes her by the arms, and they are gone.",
+       "img": {
+        "image": "assets/epic/ramayana-earth.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sita_taken_by_Goddess_Earth.jpg"
+       }
+      },
+      {
+       "id": "lakshmanaend",
+       "who": [
+        "lakshmana",
+        "rama",
+        "durvasa"
+       ],
+       "sources": [
+        "Ram:Uttara.103-106"
+       ],
+       "at": "ayodhya",
+       "title": "The last order",
+       "text": "Time itself comes to speak with Rāma in private: whoever interrupts must die. Durvāsas arrives and threatens to curse the whole kingdom unless he is announced. Lakṣmaṇa chooses to be the one who suffers. He goes in, and then walks down to the Sarayū.",
+       "pic": "lakshmana"
+      },
+      {
+       "id": "sarayu",
+       "who": [
+        "rama",
+        "bharata",
+        "shatrughna",
+        "hanuman",
+        "sugriva",
+        "vibhishana",
+        "vishnu"
+       ],
+       "sources": [
+        "Ram:Uttara.107-110"
+       ],
+       "at": "ayodhya",
+       "title": "Into the river",
+       "text": "Rāma sets his sons on two thrones and walks to the Sarayū, and the whole city walks with him. He enters the water and is Viṣṇu again. Hanumān stays behind by his own wish, for as long as this story is told anywhere on earth.",
+       "img": {
+        "image": "assets/epic/ramayana-sarayu.webp",
+        "artist": "Unknown painter, Mewar",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ascent_of_Rama,_From_the_Mewar_Ramayana.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "mahabharata": {
+   "title": "The Mahābhārata",
+   "node": "mahabharata",
+   "books": [
+    {
+     "id": "adi",
+     "name": "The Beginning",
+     "blurb": "A vow, a blind king, and cousins who grow up as enemies.",
+     "scenes": [
+      {
+       "id": "scribe",
+       "who": [
+        "vyasa",
+        "ganesha"
+       ],
+       "sources": [
+        "MBh:Adi.1"
+       ],
+       "title": "The poet and the scribe",
+       "text": "Vyāsa has the whole poem in his mind and needs someone to write it. Gaṇeśa agrees, if the telling never pauses. Vyāsa agrees, if Gaṇeśa writes nothing he does not understand. Whenever the poet needs a moment, he makes a verse knotty.",
+       "note": "The scholars' critical edition leaves this scene out as a later addition.",
+       "pic": "vyasa"
+      },
+      {
+       "id": "vow",
+       "who": [
+        "bhishma",
+        "shantanu",
+        "satyavati",
+        "ganga"
+       ],
+       "sources": [
+        "MBh:Adi.97-100"
+       ],
+       "at": "hastinapura",
+       "title": "The terrible vow",
+       "text": "King Śantanu, left by the river goddess Gaṅgā, loves Satyavatī. Her father will give her only if her sons rule. So the crown prince Devavrata gives up the throne, and then marriage itself, for life. The gods rain flowers and name him Bhīṣma, the terrible.",
+       "img": {
+        "image": "assets/epic/mahabharata-vow.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bheeshma_oath_by_RRV.jpg"
+       }
+      },
+      {
+       "id": "amba",
+       "who": [
+        "amba",
+        "bhishma",
+        "ambika",
+        "ambalika",
+        "vichitravirya",
+        "parashurama"
+       ],
+       "sources": [
+        "MBh:Adi.102",
+        "MBh:Udyoga.176-190"
+       ],
+       "at": "varanasi",
+       "title": "A woman no one will take back",
+       "text": "Bhīṣma carries off three princesses of Kāśī as brides for his brother. Ambā already loves another, who now refuses her, and Bhīṣma cannot marry. Even Paraśurāma cannot defeat him for her. She burns herself alive to be reborn as the one who will kill him.",
+       "img": {
+        "image": "assets/epic/mahabharata-amba.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhishma_and_parashurama_fight_for_Amba.jpg"
+       }
+      },
+      {
+       "id": "niyoga",
+       "who": [
+        "vyasa",
+        "satyavati",
+        "dhritarashtra",
+        "pandu",
+        "vidura",
+        "ambika",
+        "ambalika"
+       ],
+       "sources": [
+        "MBh:Adi.105-106"
+       ],
+       "at": "hastinapura",
+       "title": "Three sons of Vyāsa",
+       "text": "The young king dies childless, so Satyavatī calls her first son, Vyāsa. One widow shuts her eyes at his wild looks, and her son Dhṛtarāṣṭra is born blind. The other turns pale, and bears pale Pāṇḍu. A maid is not afraid, and bears wise Vidura.",
+       "pic": "satyavati"
+      },
+      {
+       "id": "karnaborn",
+       "who": [
+        "karna",
+        "kunti",
+        "surya",
+        "adhiratha",
+        "durvasa"
+       ],
+       "sources": [
+        "MBh:Adi.67",
+        "MBh:Adi.111"
+       ],
+       "title": "The child on the river",
+       "text": "The girl Kuntī has a mantra that calls any god. Curious, she tries it on the Sun, and bears a son who is born wearing golden armour. Unmarried and frightened, she sets him on the river. A charioteer finds him and raises him as Karṇa.",
+       "pic": "karna"
+      },
+      {
+       "id": "births",
+       "who": [
+        "gandhari",
+        "dhritarashtra",
+        "duryodhana",
+        "pandu",
+        "kunti",
+        "madri",
+        "yudhishthira",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva"
+       ],
+       "sources": [
+        "MBh:Adi.110",
+        "MBh:Adi.115",
+        "MBh:Adi.123-125"
+       ],
+       "at": "hastinapura",
+       "title": "Five brothers and a hundred",
+       "text": "Gāndhārī ties a cloth over her eyes for life, to share her blind husband's dark, and bears a hundred sons. Pāṇḍu, cursed to die if he touches a wife, lives in the hills, and the gods father five sons for him: Yudhiṣṭhira, Bhīma, Arjuna, and the twins.",
+       "img": {
+        "image": "assets/epic/mahabharata-births.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandu%27s_journey_from_the_hunt_to_his_death.jpg"
+       }
+      },
+      {
+       "id": "poison",
+       "who": [
+        "bhima",
+        "duryodhana",
+        "vasuki",
+        "vidura"
+       ],
+       "sources": [
+        "MBh:Adi.128-129"
+       ],
+       "at": "hastinapura",
+       "title": "Poison at a picnic",
+       "text": "Pāṇḍu dies and his family comes to court. Bhīma, too strong, beats his cousins at every game. Duryodhana feeds him poison and rolls him into the river. The snakes below bite him, one venom cures the other, and he comes home stronger.",
+       "pic": "bhima"
+      },
+      {
+       "id": "drona",
+       "who": [
+        "drona",
+        "arjuna",
+        "bhishma",
+        "duryodhana",
+        "ashwatthama",
+        "kripa"
+       ],
+       "sources": [
+        "MBh:Adi.131-135"
+       ],
+       "at": "hastinapura",
+       "title": "What do you see?",
+       "text": "Droṇa, poor and insulted by his old friend King Drupada, is hired to teach all the princes. He sets a wooden bird in a tree and asks each what he sees. The tree, they say, the leaves, my brothers. Arjuna sees only the eye of the bird.",
+       "pic": "drona"
+      },
+      {
+       "id": "ekalavya",
+       "who": [
+        "ekalavya",
+        "drona",
+        "arjuna"
+       ],
+       "sources": [
+        "MBh:Adi.134"
+       ],
+       "title": "The price of a thumb",
+       "text": "Turned away for his birth, the forest boy Ekalavya makes a clay image of Droṇa and teaches himself before it, until he shoots better than Arjuna. Droṇa asks for a teacher's fee: the right thumb. Ekalavya cuts it off, smiling.",
+       "pic": "ekalavya"
+      },
+      {
+       "id": "tournament",
+       "who": [
+        "karna",
+        "arjuna",
+        "duryodhana",
+        "kunti",
+        "adhiratha",
+        "kripa"
+       ],
+       "sources": [
+        "MBh:Adi.136-139"
+       ],
+       "at": "hastinapura",
+       "title": "The stranger in the arena",
+       "text": "Arjuna is dazzling the crowd when a stranger in golden armour matches every feat. Asked for his family, Karṇa hangs his head. Duryodhana makes him a king on the spot and wins a friend for life. Among the ladies, Kuntī has fainted.",
+       "pic": "arjuna"
+      },
+      {
+       "id": "lac",
+       "who": [
+        "yudhishthira",
+        "bhima",
+        "kunti",
+        "vidura",
+        "duryodhana",
+        "arjuna"
+       ],
+       "sources": [
+        "MBh:Adi.143-150"
+       ],
+       "at": "varanavata",
+       "title": "The house that was meant to burn",
+       "text": "Duryodhana sends the five and their mother to a fine new house made of lac and oil. Vidura warns them in a riddle. They dig a tunnel, light the fire themselves one night, and vanish into the forest, while the city mourns them as dead.",
+       "img": {
+        "image": "assets/epic/mahabharata-lac.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandavas_save_from_lakshagriha_and_Bhima_kill_hidimb_demon.jpg"
+       }
+      },
+      {
+       "id": "hidimba",
+       "who": [
+        "bhima",
+        "hidimbi",
+        "hidimba",
+        "ghatotkacha",
+        "bakasura",
+        "kunti"
+       ],
+       "sources": [
+        "MBh:Adi.154-157",
+        "MBh:Adi.159-166"
+       ],
+       "title": "Bhīma in the forest",
+       "text": "Bhīma carries his tired family through the night. A rākṣasa comes to eat them; his sister Hiḍimbā falls in love instead. Their son is Ghaṭotkaca, who will come whenever he is thought of. In a village nearby Bhīma goes with a cartload of food to Baka, and eats it in front of him.",
+       "pic": "hidimbi"
+      },
+      {
+       "id": "svayamvara",
+       "who": [
+        "draupadi",
+        "arjuna",
+        "drupada",
+        "karna",
+        "krishna",
+        "dhrishtadyumna",
+        "kunti"
+       ],
+       "sources": [
+        "MBh:Adi.187-194"
+       ],
+       "at": "kampilya",
+       "title": "The bride born from fire",
+       "text": "Draupadī and her brother rose full-grown from Drupada's sacrificial fire. Of all the kings, only a brahmin in the crowd can string the bow and hit the target: Arjuna in disguise. \"Share whatever you have brought,\" calls Kuntī without looking, and so Draupadī marries all five.",
+       "img": {
+        "image": "assets/epic/mahabharata-svayamvara.webp",
+        "artist": "Daswant and Kesho, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Arjun_hits_the_target.jpg"
+       }
+      },
+      {
+       "id": "subhadra",
+       "who": [
+        "arjuna",
+        "subhadra",
+        "krishna",
+        "balarama",
+        "ulupi",
+        "chitrangada-queen",
+        "abhimanyu"
+       ],
+       "sources": [
+        "MBh:Adi.215-223"
+       ],
+       "at": "dvaraka",
+       "title": "Arjuna's years away",
+       "text": "Arjuna breaks a rule between the brothers to help a brahmin, and goes away for years. He weds the nāga Ulūpī and Citrāṅgadā of Maṇipūra. In Dvārakā, with Kṛṣṇa's quiet blessing, he drives off with Kṛṣṇa's sister Subhadrā. Abhimanyu is their son.",
+       "img": {
+        "image": "assets/epic/mahabharata-subhadra.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Arjuna_and_Subhadra.jpg"
+       }
+      },
+      {
+       "id": "khandava",
+       "who": [
+        "arjuna",
+        "krishna",
+        "agni",
+        "indra",
+        "mayasura",
+        "takshaka",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Adi.209",
+        "MBh:Adi.224-236"
+       ],
+       "at": "indraprastha",
+       "title": "A city out of a wilderness",
+       "text": "Given the barren half of the kingdom, the brothers raise Indraprastha on it. Agni, the fire god, asks Arjuna and Kṛṣṇa to let him eat the Khāṇḍava forest, and gives Arjuna the bow Gāṇḍīva. The asura Maya, spared from the flames, promises to build them a hall.",
+       "img": {
+        "image": "assets/epic/mahabharata-khandava.webp",
+        "artist": "Dhanu, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:DHANU_pandavas_burn_khandava_forest_but_srnagaraka_birds_survive.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sabha",
+     "name": "The Hall",
+     "blurb": "A palace of illusions, and a pair of loaded dice.",
+     "scenes": [
+      {
+       "id": "jarasandha",
+       "who": [
+        "bhima",
+        "jarasandha",
+        "krishna",
+        "arjuna"
+       ],
+       "sources": [
+        "MBh:Sabha.20-24"
+       ],
+       "at": "girivraja",
+       "title": "The man in two halves",
+       "text": "Yudhiṣṭhira cannot be emperor while Jarāsandha holds scores of kings in prison. Kṛṣṇa, Bhīma and Arjuna enter his city dressed as brahmins. Bhīma wrestles him for days and finally tears him apart, for he was born in two halves and joined.",
+       "pic": "jarasandha"
+      },
+      {
+       "id": "rajasuya",
+       "who": [
+        "yudhishthira",
+        "krishna",
+        "shishupala",
+        "bhishma",
+        "duryodhana",
+        "mayasura"
+       ],
+       "sources": [
+        "MBh:Sabha.36-46"
+       ],
+       "at": "indraprastha",
+       "title": "The hundred and first insult",
+       "text": "At the imperial rite the first honour goes to Kṛṣṇa. Śiśupāla rages, until his pardoned insults pass a hundred and the discus flies. Duryodhana, a guest in Maya's hall, takes crystal for water and water for floor. He falls in, and hears them laugh.",
+       "note": "In the text it is Bhīma, Arjuna, the twins and the servants who laugh. Draupadī's taunt belongs to later tellings.",
+       "img": {
+        "image": "assets/epic/mahabharata-rajasuya.webp",
+        "artist": "Lakshmidasa, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:KALAMIDASA_yudhisthira_discussion_with_Vyasa_,_Dhaumya_and_his_brother_for_rajasuya_yagna.jpg"
+       }
+      },
+      {
+       "id": "dice",
+       "who": [
+        "yudhishthira",
+        "shakuni",
+        "duryodhana",
+        "dhritarashtra",
+        "vidura",
+        "bhishma"
+       ],
+       "sources": [
+        "MBh:Sabha.58-64"
+       ],
+       "at": "hastinapura",
+       "pic": "game-of-dice",
+       "title": "The game",
+       "text": "Śakuni throws for Duryodhana, and Yudhiṣṭhira cannot stop. Jewels, horses, the kingdom: lost. Then Nakula, Sahadeva, Arjuna, Bhīma, himself. Then Draupadī. \"Lost,\" says Śakuni each time. The old men of the court look at the floor."
+      },
+      {
+       "id": "question",
+       "who": [
+        "draupadi",
+        "dushasana",
+        "duryodhana",
+        "karna",
+        "bhima",
+        "vikarna",
+        "bhishma",
+        "vidura",
+        "gandhari"
+       ],
+       "sources": [
+        "MBh:Sabha.66-71"
+       ],
+       "at": "hastinapura",
+       "title": "The question no one answers",
+       "text": "Duḥśāsana drags Draupadī in by the hair. If a man has lost himself, she asks, can he still stake his wife? Only young Vikarṇa says she is right. They pull at her one garment, and cloth comes without end. Bhīma swears to drink Duḥśāsana's blood.",
+       "img": {
+        "image": "assets/epic/mahabharata-question.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Draupadi_humiliated_RRV.jpg"
+       }
+      },
+      {
+       "id": "exile",
+       "who": [
+        "yudhishthira",
+        "draupadi",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva",
+        "kunti",
+        "shakuni"
+       ],
+       "sources": [
+        "MBh:Sabha.74-78"
+       ],
+       "at": "hastinapura",
+       "title": "Twelve years and one",
+       "text": "Frightened by omens, Dhṛtarāṣṭra gives everything back. They are called to one more throw, and lose again: twelve years in the forest, and a thirteenth in hiding. If they are found out, it all begins again. Draupadī leaves with her hair unbound.",
+       "img": {
+        "image": "assets/epic/mahabharata-exile.webp",
+        "artist": "Sravana, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:SRAVANA_yudhisthira_and_draupadi_give_away_their_possessions_to_Brahmana.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "vana",
+     "name": "The Forest",
+     "blurb": "Twelve years of hunger, stories and gods in disguise.",
+     "scenes": [
+      {
+       "id": "vessel",
+       "who": [
+        "yudhishthira",
+        "draupadi",
+        "surya",
+        "dhaumya",
+        "kirmira",
+        "krishna"
+       ],
+       "sources": [
+        "MBh:Vana.3",
+        "MBh:Vana.11-12"
+       ],
+       "at": "kamyaka",
+       "title": "The pot that never empties",
+       "text": "Hundreds of brahmins follow them, and there is no food. The Sun gives Yudhiṣṭhira a copper vessel that will not run out each day until Draupadī has eaten. When Kṛṣṇa visits, she tells him everything. \"You will see them weep,\" he promises.",
+       "pic": "yudhishthira"
+      },
+      {
+       "id": "kirata",
+       "who": [
+        "arjuna",
+        "kirata",
+        "shiva",
+        "indra",
+        "matali"
+       ],
+       "sources": [
+        "MBh:Vana.38-47"
+       ],
+       "at": "himavan",
+       "pic": "kiratarjuniya",
+       "title": "The hunter on the mountain",
+       "text": "Arjuna goes alone to the Himālaya for weapons. He and a wild hunter shoot the same boar, quarrel and fight until Arjuna drops. He lays a garland on a clay image of Śiva, and sees it on the hunter's head. Śiva gives him his own weapon, and Indra sends a chariot from heaven."
+      },
+      {
+       "id": "hanumanbhima",
+       "who": [
+        "bhima",
+        "hanuman",
+        "draupadi"
+       ],
+       "sources": [
+        "MBh:Vana.145-150"
+       ],
+       "at": "badrinath",
+       "title": "An old monkey's tail",
+       "text": "Looking for a flower Draupadī loved, Bhīma finds an old monkey lying across the path. \"Just move my tail.\" He cannot, with both hands. It is Hanumān, his elder brother, son of the same Wind. He promises to sit on Arjuna's banner in the war.",
+       "img": {
+        "image": "assets/epic/mahabharata-hanumanbhima.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_Tries_to_Lift_Hanuman%27s_Tail.jpg"
+       }
+      },
+      {
+       "id": "chitrasena",
+       "who": [
+        "duryodhana",
+        "chitrasena",
+        "arjuna",
+        "yudhishthira",
+        "karna"
+       ],
+       "sources": [
+        "MBh:Vana.239-245"
+       ],
+       "at": "dvaitavana",
+       "title": "Saved by the men he came to mock",
+       "text": "Duryodhana camps nearby in splendour to gloat, quarrels with the gandharvas over a lake, and is carried off in chains. \"Against others we are a hundred and five,\" says Yudhiṣṭhira, and sends his brothers to free him. Nothing ever shames Duryodhana more.",
+       "pic": "duryodhana"
+      },
+      {
+       "id": "jayadratha",
+       "who": [
+        "draupadi",
+        "jayadratha",
+        "bhima",
+        "arjuna",
+        "yudhishthira",
+        "shiva"
+       ],
+       "sources": [
+        "MBh:Vana.262-270"
+       ],
+       "at": "kamyaka",
+       "title": "Jayadratha's shame",
+       "text": "Jayadratha finds Draupadī alone and drags her into his chariot. The brothers catch him, shave his head in tufts, and let him live, for he is their cousin's husband. He prays to Śiva, and wins one thing: for a single day he will hold back four of them.",
+       "img": {
+        "image": "assets/epic/mahabharata-jayadratha.webp",
+        "artist": "Ravi Varma Press",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Jaydrath_abduct_Draupadi.jpg"
+       }
+      },
+      {
+       "id": "armour",
+       "who": [
+        "karna",
+        "indra",
+        "surya"
+       ],
+       "sources": [
+        "MBh:Vana.299-308"
+       ],
+       "title": "The armour cut away",
+       "text": "The Sun warns Karṇa in a dream: Indra will come as a beggar for your armour. Do not give it. \"I have never refused anyone,\" says Karṇa. He cuts the golden skin from his own body, and the shamed god gives him a spear that can kill once.",
+       "pic": "karna"
+      },
+      {
+       "id": "yaksha",
+       "who": [
+        "yudhishthira",
+        "yama",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva"
+       ],
+       "sources": [
+        "MBh:Vana.310-312"
+       ],
+       "at": "dvaitavana",
+       "title": "The questions at the lake",
+       "text": "Four brothers drink without answering the voice by the lake, and fall dead. Yudhiṣṭhira answers. What is the greatest wonder? \"Every day people die, and those who remain think they will live for ever.\" Offered one brother's life, he chooses Nakula, so that each mother keeps a son.",
+       "pic": "yama"
+      }
+     ]
+    },
+    {
+     "id": "virata",
+     "name": "The Year in Hiding",
+     "blurb": "A king as a gambler, a warrior as a dancing teacher.",
+     "scenes": [
+      {
+       "id": "disguise",
+       "who": [
+        "yudhishthira",
+        "bhima",
+        "arjuna",
+        "nakula",
+        "sahadeva",
+        "draupadi",
+        "virata",
+        "sudeshna"
+       ],
+       "sources": [
+        "MBh:Virata.7-12"
+       ],
+       "at": "viratanagara",
+       "title": "Six servants arrive",
+       "text": "They hide their weapons in a tree and come one by one to King Virāṭa: Yudhiṣṭhira to play dice, Bhīma to cook, Nakula for the horses, Sahadeva for the cows, Draupadī to dress the queen's hair, and Arjuna, in bangles, to teach the princess to dance.",
+       "img": {
+        "image": "assets/epic/mahabharata-disguise.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sairandhri_(1891).jpg"
+       }
+      },
+      {
+       "id": "kichaka",
+       "who": [
+        "kichaka",
+        "draupadi",
+        "bhima",
+        "sudeshna"
+       ],
+       "sources": [
+        "MBh:Virata.14-24"
+       ],
+       "at": "viratanagara",
+       "title": "The dark dancing-hall",
+       "text": "The queen's brother Kīcaka hunts Draupadī, and kicks her before the whole court. No one moves. That night she wakes Bhīma in the kitchen. Kīcaka comes to the dancing-hall expecting her, reaches out in the dark, and touches Bhīma.",
+       "img": {
+        "image": "assets/epic/mahabharata-kichaka.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Keechaka_and_Sairandhri,_1890.jpg"
+       }
+      },
+      {
+       "id": "uttara",
+       "who": [
+        "arjuna",
+        "uttara-prince",
+        "bhishma",
+        "drona",
+        "karna",
+        "duryodhana",
+        "uttaraa",
+        "abhimanyu"
+       ],
+       "sources": [
+        "MBh:Virata.35-72"
+       ],
+       "at": "viratanagara",
+       "title": "The dancing teacher goes to war",
+       "text": "The Kauravas raid the cattle, and only boastful Prince Uttara is home. He sees the enemy and runs. His driver, the dancing teacher, catches him, takes Gāṇḍīva from the tree and defeats them all alone. The year is over. The princess marries Arjuna's son Abhimanyu.",
+       "pic": "arjuna"
+      }
+     ]
+    },
+    {
+     "id": "udyoga",
+     "name": "The Effort for Peace",
+     "blurb": "Five villages would have been enough.",
+     "scenes": [
+      {
+       "id": "choice",
+       "who": [
+        "krishna",
+        "arjuna",
+        "duryodhana",
+        "balarama"
+       ],
+       "sources": [
+        "MBh:Udyoga.7"
+       ],
+       "at": "dvaraka",
+       "title": "An army, or one unarmed man",
+       "text": "Both cousins come for Kṛṣṇa's help and find him asleep. He wakes and sees Arjuna first. One may have his great army, the other himself, weaponless. Arjuna chooses Kṛṣṇa. Duryodhana goes home delighted with the army.",
+       "pic": "krishna"
+      },
+      {
+       "id": "embassy",
+       "who": [
+        "krishna",
+        "duryodhana",
+        "dhritarashtra",
+        "vidura",
+        "gandhari",
+        "bhishma",
+        "drona"
+       ],
+       "sources": [
+        "MBh:Udyoga.31",
+        "MBh:Udyoga.94-95",
+        "MBh:Udyoga.127-131"
+       ],
+       "at": "hastinapura",
+       "title": "Not a needle's point of land",
+       "text": "The brothers ask for only five villages. Kṛṣṇa goes himself to plead for peace. \"Not as much land as a needle's point,\" says Duryodhana, and tries to seize the envoy. Kṛṣṇa laughs and shows the hall who he is. Most cannot bear to look.",
+       "img": {
+        "image": "assets/epic/mahabharata-embassy.webp",
+        "artist": "Raja Ravi Varma",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_as_Envoy,_by_Raja_Ravi_Varma.jpg"
+       }
+      },
+      {
+       "id": "karnatruth",
+       "who": [
+        "karna",
+        "krishna",
+        "kunti",
+        "surya"
+       ],
+       "sources": [
+        "MBh:Udyoga.140-146"
+       ],
+       "at": "hastinapura",
+       "title": "Karṇa learns his mother's name",
+       "text": "Kṛṣṇa tells Karṇa the truth: you are the eldest, and the kingdom is yours. Karṇa will not leave the friend who stood by him. Kuntī comes to the river to beg. He promises her this much: whatever happens, she will still have five sons.",
+       "pic": "kunti"
+      }
+     ]
+    },
+    {
+     "id": "bhishma",
+     "name": "The Book of Bhīṣma",
+     "blurb": "Ten days under an old man no one can defeat.",
+     "scenes": [
+      {
+       "id": "gita",
+       "who": [
+        "krishna",
+        "arjuna",
+        "sanjaya",
+        "dhritarashtra"
+       ],
+       "sources": [
+        "MBh:Bhishma.25-42",
+        "BG:1",
+        "BG:2",
+        "BG:11"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 0,
+        "k": "-",
+        "p": "-",
+        "lead": "bhishma"
+       },
+       "pic": "gita-upadesha",
+       "title": "Arjuna puts down his bow",
+       "text": "Between the armies Arjuna sees his teachers, uncles and cousins, and his bow slips from his hand. Kṛṣṇa, his driver, speaks to him of duty, of the self that is never killed, of acting without grasping at the fruit, and shows him all the worlds in one body. Arjuna stands up."
+      },
+      {
+       "id": "day1",
+       "who": [
+        "bhishma",
+        "yudhishthira",
+        "abhimanyu",
+        "shalya",
+        "uttara-prince",
+        "yuyutsu",
+        "drona"
+       ],
+       "sources": [
+        "MBh:Bhishma.19",
+        "MBh:Bhishma.43-49"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 1,
+        "k": "-",
+        "p": "vajra",
+        "lead": "bhishma"
+       },
+       "title": "Day 1. Blessings first",
+       "text": "Yudhiṣṭhira takes off his armour and walks across alone, to touch the feet of the elders he must fight. Yuyutsu leaves his hundred brothers and crosses to him. By evening young Uttara is dead under Śalya's spear, and the Pāṇḍavas have lost the day.",
+       "img": {
+        "image": "assets/epic/mahabharata-day1.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_leads_pandavas_in_first_day_battle.jpg"
+       }
+      },
+      {
+       "id": "day2",
+       "who": [
+        "arjuna",
+        "bhishma",
+        "bhima",
+        "drona",
+        "dhrishtadyumna"
+       ],
+       "sources": [
+        "MBh:Bhishma.50-55"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 2,
+        "k": "-",
+        "p": "krauncha",
+        "lead": "bhishma"
+       },
+       "title": "Day 2. The heron",
+       "text": "The Pāṇḍavas form the great bird Krauñca. Arjuna and Bhīṣma fight so evenly that the gods gather to watch. Bhīma, alone among the elephants, destroys the Kaliṅga army and its king.",
+       "img": {
+        "image": "assets/epic/mahabharata-day2.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_kill_kalinga_prince_on_elephant.jpg"
+       }
+      },
+      {
+       "id": "day3",
+       "who": [
+        "krishna",
+        "arjuna",
+        "bhishma",
+        "duryodhana",
+        "bhima"
+       ],
+       "sources": [
+        "MBh:Bhishma.56-59"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 3,
+        "k": "garuda",
+        "p": "halfmoon",
+        "lead": "bhishma"
+       },
+       "title": "Day 3. Kṛṣṇa breaks his word",
+       "text": "Garuḍa meets the half-moon. Bhīṣma is destroying everything, and Arjuna cannot bring himself to fight him hard. Kṛṣṇa, who swore not to fight, leaps down with his discus. Bhīṣma folds his hands: come, kill me. Arjuna holds Kṛṣṇa back by both arms.",
+       "pic": "bhishma"
+      },
+      {
+       "id": "day4",
+       "who": [
+        "bhima",
+        "ghatotkacha",
+        "bhagadatta",
+        "duryodhana",
+        "bhishma"
+       ],
+       "sources": [
+        "MBh:Bhishma.60-64"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 4,
+        "k": "-",
+        "p": "halfmoon",
+        "lead": "bhishma"
+       },
+       "title": "Day 4. The first of the hundred",
+       "text": "The half-moon is drawn up once more. Bhīma kills eight of Duryodhana's brothers, the first of the hundred to fall. Bhagadatta's elephant strikes him down, and his son Ghaṭotkaca comes roaring to cover him.",
+       "pic": "bhima"
+      },
+      {
+       "id": "day5",
+       "who": [
+        "bhurishravas",
+        "satyaki",
+        "bhishma",
+        "bhima",
+        "shikhandi",
+        "arjuna"
+       ],
+       "sources": [
+        "MBh:Bhishma.69-74"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 5,
+        "k": "makara",
+        "p": "shyena",
+        "lead": "bhishma"
+       },
+       "title": "Day 5. The sea-beast and the hawk",
+       "text": "Bhīma is the beak of the hawk and drives straight into the mouth of the makara. Bhūriśravas kills all ten of Sātyaki's sons, one after another. Sātyaki will not forget it.",
+       "img": {
+        "image": "assets/epic/mahabharata-day5.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Drona_attack_on_satyaki_at_fifth_day_battle.jpg"
+       }
+      },
+      {
+       "id": "day6",
+       "who": [
+        "bhima",
+        "dhrishtadyumna",
+        "drona",
+        "duryodhana",
+        "bhishma"
+       ],
+       "sources": [
+        "MBh:Bhishma.75-79"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 6,
+        "k": "krauncha",
+        "p": "makara",
+        "lead": "bhishma"
+       },
+       "title": "Day 6. Bhīma on foot",
+       "text": "The shapes are exchanged: the makara is now the Pāṇḍavas', the crane the Kauravas'. Bhīma leaves his chariot and walks into the enemy with his mace. Dhṛṣṭadyumna finds the empty chariot, weeps, and follows the path of broken elephants to him.",
+       "pic": "dhrishtadyumna"
+      },
+      {
+       "id": "day7",
+       "who": [
+        "bhishma",
+        "drona",
+        "virata",
+        "iravan",
+        "ghatotkacha",
+        "bhagadatta",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Bhishma.82-87"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 7,
+        "k": "mandala",
+        "p": "vajra",
+        "lead": "bhishma"
+       },
+       "title": "Day 7. The circle and the thunderbolt",
+       "text": "Bhīṣma draws his men into a great ring, and the thunderbolt is driven against it. Droṇa kills Virāṭa's son Śaṅkha before his father's eyes. At night men on both sides listen to music, and for an hour no one speaks of war.",
+       "pic": "drona"
+      },
+      {
+       "id": "day8",
+       "who": [
+        "iravan",
+        "alambusha",
+        "arjuna",
+        "ghatotkacha",
+        "bhima",
+        "duryodhana"
+       ],
+       "sources": [
+        "MBh:Bhishma.88-97"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 8,
+        "k": "ocean",
+        "p": "shringataka",
+        "lead": "bhishma"
+       },
+       "title": "Day 8. Arjuna's son Irāvān",
+       "text": "One army rolls like an ocean, and the other sets horns against it. Irāvān, Arjuna's son by the nāga Ulūpī, dies under the rākṣasa Alambuṣa's sword. Ghaṭotkaca cries out so loudly that the earth shakes. Arjuna hears of it only in the evening.",
+       "pic": "iravan"
+      },
+      {
+       "id": "day9",
+       "who": [
+        "bhishma",
+        "krishna",
+        "arjuna",
+        "yudhishthira",
+        "shikhandi"
+       ],
+       "sources": [
+        "MBh:Bhishma.100-108"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 9,
+        "k": "sarvatobhadra",
+        "p": "-",
+        "lead": "bhishma"
+       },
+       "title": "Day 9. \"How can we kill you?\"",
+       "text": "Behind the array that is safe on every side, Bhīṣma cannot be stopped. Kṛṣṇa runs at him again, a whip in his hand. That night the brothers go to the old man's tent and ask him how he can be killed. He tells them: put Śikhaṇḍin in front.",
+       "pic": "krishna"
+      },
+      {
+       "id": "day10",
+       "who": [
+        "bhishma",
+        "shikhandi",
+        "arjuna",
+        "amba",
+        "karna",
+        "duryodhana"
+       ],
+       "sources": [
+        "MBh:Bhishma.109-124"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 10,
+        "k": "-",
+        "p": "-",
+        "lead": "bhishma"
+       },
+       "title": "Day 10. The bed of arrows",
+       "text": "Śikhaṇḍin, who was once Ambā, leads. Bhīṣma lowers his bow. Arjuna's arrows cover him until, falling, his body does not touch the ground. Arjuna makes him a pillow of three arrows and brings water out of the earth. He will choose his own hour to die.",
+       "img": {
+        "image": "assets/epic/mahabharata-day10.webp",
+        "artist": "Painter of the court of Akbar, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Razmnama_Bhishma.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "drona",
+     "name": "The Book of Droṇa",
+     "blurb": "The rules of war are broken, one by one.",
+     "scenes": [
+      {
+       "id": "day11",
+       "who": [
+        "drona",
+        "karna",
+        "yudhishthira",
+        "arjuna",
+        "duryodhana",
+        "abhimanyu"
+       ],
+       "sources": [
+        "MBh:Drona.7",
+        "MBh:Drona.12-16"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 11,
+        "k": "shakata",
+        "p": "krauncha",
+        "lead": "drona"
+       },
+       "title": "Day 11. Take Yudhiṣṭhira alive",
+       "text": "Droṇa commands, and Karṇa, who had stayed away while Bhīṣma led, enters the war. The plan is to capture Yudhiṣṭhira and make him gamble again. Droṇa almost has him when Arjuna comes, and it grows dark.",
+       "pic": "karna"
+      },
+      {
+       "id": "day12",
+       "who": [
+        "bhagadatta",
+        "arjuna",
+        "krishna",
+        "susharman",
+        "drona",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Drona.17-32"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 12,
+        "k": "garuda",
+        "p": "halfmoon",
+        "lead": "drona"
+       },
+       "title": "Day 12. The elephant king",
+       "text": "Suśarman and his brothers swear to die or kill Arjuna, and draw him far away. Old Bhagadatta on his elephant breaks through everyone left. He throws Viṣṇu's own weapon at Arjuna. Kṛṣṇa takes it on his chest, where it becomes a garland, and Arjuna shoots.",
+       "pic": "bhagadatta"
+      },
+      {
+       "id": "day13",
+       "who": [
+        "abhimanyu",
+        "jayadratha",
+        "drona",
+        "karna",
+        "duryodhana",
+        "kripa",
+        "ashwatthama",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Drona.32-49"
+       ],
+       "at": "kurukshetra",
+       "pic": "abhimanyu-chakravyuha",
+       "day": {
+        "n": 13,
+        "k": "chakra",
+        "p": "-",
+        "lead": "drona"
+       },
+       "title": "Day 13. The boy in the wheel",
+       "text": "Arjuna is drawn away again, and Droṇa forms the wheel. Abhimanyu, barely grown, knows how to break in but not how to come out. He goes. Jayadratha's one day has come, and he shuts the gap behind him. Six great warriors surround one boy with a chariot wheel in his hands."
+      },
+      {
+       "id": "day14",
+       "who": [
+        "arjuna",
+        "jayadratha",
+        "krishna",
+        "satyaki",
+        "bhurishravas",
+        "drona",
+        "bhima"
+       ],
+       "sources": [
+        "MBh:Drona.73",
+        "MBh:Drona.85-146"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 14,
+        "k": "chakrashakata",
+        "p": "-",
+        "lead": "drona"
+       },
+       "title": "Day 14. Before the sun goes down",
+       "text": "Arjuna has sworn: Jayadratha dies before sunset, or I walk into fire. Droṇa hides him behind a cart, a lotus and a needle, miles deep. Arjuna cuts through all of it. Kṛṣṇa darkens the sky, Jayadratha lifts his head to look, and the arrow is already flying.",
+       "pic": "arjuna"
+      },
+      {
+       "id": "night14",
+       "who": [
+        "ghatotkacha",
+        "karna",
+        "alayudha",
+        "bhima",
+        "krishna",
+        "duryodhana"
+       ],
+       "sources": [
+        "MBh:Drona.153-180"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 14,
+        "k": "-",
+        "p": "-",
+        "lead": "drona",
+        "night": true
+       },
+       "title": "Night 14. The giant falls",
+       "text": "For the first time the fighting does not stop at dark. By torchlight Ghaṭotkaca, strongest at night, is destroying the army. Karṇa has one spear, saved for Arjuna. He has to use it. Ghaṭotkaca makes himself enormous and falls on the enemy. Everyone weeps but Kṛṣṇa.",
+       "img": {
+        "image": "assets/epic/mahabharata-night14.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Kamal_Title_Karna_Attacks_Ghatotkacha_(text,_recto;_painting,_verso),_folio_from_a_Razmnama_(Book_of_War)_series.jpg"
+       }
+      },
+      {
+       "id": "day15",
+       "who": [
+        "drona",
+        "yudhishthira",
+        "bhima",
+        "dhrishtadyumna",
+        "ashwatthama",
+        "drupada",
+        "virata"
+       ],
+       "sources": [
+        "MBh:Drona.187-202"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 15,
+        "k": "-",
+        "p": "-",
+        "lead": "drona"
+       },
+       "title": "Day 15. Half a truth",
+       "text": "Droṇa kills both old kings, Drupada and Virāṭa. Bhīma kills an elephant named Aśvatthāmā and shouts that Aśvatthāmā is dead. Droṇa asks the one man who never lies. Yudhiṣṭhira says yes, and murmurs: the elephant. Droṇa lays down his weapons, and Dhṛṣṭadyumna cuts off his head.",
+       "img": {
+        "image": "assets/epic/mahabharata-day15.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Death_of_Drona.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "karna",
+     "name": "The Book of Karṇa",
+     "blurb": "Two brothers, and only one of them knows.",
+     "scenes": [
+      {
+       "id": "day16",
+       "who": [
+        "karna",
+        "arjuna",
+        "nakula",
+        "ashwatthama",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Karna.11",
+        "MBh:Karna.24"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 16,
+        "k": "makara",
+        "p": "halfmoon",
+        "lead": "karna"
+       },
+       "title": "Day 16. Nakula is let go",
+       "text": "Karṇa commands at last. He beats Nakula, hooks his bow round his neck, and sends him back alive. He has not forgotten his promise to Kuntī. Nakula never learns why.",
+       "pic": "nakula"
+      },
+      {
+       "id": "day17",
+       "who": [
+        "karna",
+        "arjuna",
+        "krishna",
+        "shalya",
+        "bhima",
+        "dushasana",
+        "vrishasena",
+        "ashvasena"
+       ],
+       "sources": [
+        "MBh:Karna.46",
+        "MBh:Karna.83",
+        "MBh:Karna.89-91"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 17,
+        "k": "brihaspati",
+        "p": "-",
+        "lead": "karna"
+       },
+       "title": "Day 17. The wheel sinks",
+       "text": "Bhīma keeps his oath on Duḥśāsana. Then Karṇa and Arjuna meet. Karṇa's chariot wheel sinks into the earth, and he asks for a fair pause while he frees it. \"Where was fairness when Draupadī was in the hall?\" says Kṛṣṇa. Arjuna shoots.",
+       "img": {
+        "image": "assets/epic/mahabharata-day17.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Arjuna_slays_Karna.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "shalya",
+     "name": "The Last Day",
+     "blurb": "One king left, at the bottom of a lake.",
+     "scenes": [
+      {
+       "id": "day18",
+       "who": [
+        "shalya",
+        "yudhishthira",
+        "shakuni",
+        "sahadeva",
+        "duryodhana",
+        "bhima",
+        "balarama",
+        "krishna"
+       ],
+       "sources": [
+        "MBh:Shalya.8",
+        "MBh:Shalya.17",
+        "MBh:Shalya.28",
+        "MBh:Shalya.30-32",
+        "MBh:Shalya.57-58"
+       ],
+       "at": "kurukshetra",
+       "day": {
+        "n": 18,
+        "k": "sarvatobhadra",
+        "p": "three",
+        "lead": "shalya"
+       },
+       "title": "Day 18. The mace duel",
+       "text": "Gentle Yudhiṣṭhira kills Śalya, and Sahadeva kills Śakuni. Of eleven armies four men are left. Duryodhana hides in a lake, then comes out to fight Bhīma with the mace. He is winning. Bhīma strikes him on the thighs, below the belt, as he swore in the dice hall.",
+       "img": {
+        "image": "assets/epic/mahabharata-day18.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Duel_between_Duryodhan_and_Bhima._Illustrated_folio_from_Razmnama_(Persian_translation_of_Mahabharata)._1598_A.D.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sauptika",
+     "name": "The Night Raid",
+     "blurb": "The war is over. The killing is not.",
+     "scenes": [
+      {
+       "id": "raid",
+       "who": [
+        "ashwatthama",
+        "kripa",
+        "kritavarma",
+        "dhrishtadyumna",
+        "upapandavas",
+        "shikhandi",
+        "draupadi",
+        "duryodhana"
+       ],
+       "sources": [
+        "MBh:Sauptika.1",
+        "MBh:Sauptika.8-9"
+       ],
+       "at": "kurukshetra",
+       "title": "The owl and the crows",
+       "text": "Aśvatthāmā, sleepless, watches an owl kill sleeping crows, and understands what he can do. He goes into the camp in the dark. Dhṛṣṭadyumna, Śikhaṇḍin and all five of Draupadī's sons die in their sleep. Duryodhana hears the news, and dies content.",
+       "pic": "ashwatthama"
+      },
+      {
+       "id": "weapon",
+       "who": [
+        "ashwatthama",
+        "arjuna",
+        "krishna",
+        "vyasa",
+        "uttaraa",
+        "parikshit",
+        "draupadi"
+       ],
+       "sources": [
+        "MBh:Sauptika.13-16"
+       ],
+       "title": "The weapon that could not be called back",
+       "text": "Hunted down, Aśvatthāmā turns a blade of grass into a weapon that could end the world. Arjuna answers it, and the sages stand between. Arjuna can call his back. Aśvatthāmā cannot, and sends it into the wombs of the Pāṇḍava women. Kṛṣṇa promises that the last child will live.",
+       "img": {
+        "image": "assets/epic/mahabharata-weapon.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_and_aswathama,_razmnama._1598_mughal.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "stri",
+     "name": "The Women",
+     "blurb": "Those who are left walk among the dead.",
+     "scenes": [
+      {
+       "id": "women",
+       "who": [
+        "gandhari",
+        "krishna",
+        "dhritarashtra",
+        "kunti",
+        "draupadi",
+        "karna",
+        "yudhishthira",
+        "bhima"
+       ],
+       "sources": [
+        "MBh:Stri.12",
+        "MBh:Stri.16-27"
+       ],
+       "at": "kurukshetra",
+       "title": "Gāndhārī takes in the field",
+       "text": "The blind king crushes an iron Bhīma in his arms. Gāndhārī, given sight of the whole field, finds her hundred sons one by one. You could have stopped this, she tells Kṛṣṇa: your own people will end like mine. He smiles and accepts it. At the river Kuntī finally says whose son Karṇa was.",
+       "img": {
+        "image": "assets/epic/mahabharata-women.webp",
+        "artist": "Photo: SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandavas_and_Draupadi_visiting_Gandhari,_Illustration_to_Razmnamah,_1598_CE,_Mughal_School_of_Art,_Baroda_Museum_and_Picture_Gallery,_Vadodara,_Gujarat.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "shanti",
+     "name": "Peace and Teaching",
+     "blurb": "A dying man teaches a king who does not want to rule.",
+     "scenes": [
+      {
+       "id": "teaching",
+       "who": [
+        "bhishma",
+        "yudhishthira",
+        "krishna",
+        "vyasa"
+       ],
+       "sources": [
+        "MBh:Shanti.45-56",
+        "MBh:Anushasana.167-168"
+       ],
+       "at": "kurukshetra",
+       "title": "What the old man knew",
+       "text": "Yudhiṣṭhira has won, and wants only to leave for the forest. From his bed of arrows Bhīṣma teaches him: how to rule, how to live in hard times, how to be free. When the sun turns north, the old man looks at Kṛṣṇa, gathers his breath, and lets go.",
+       "img": {
+        "image": "assets/epic/mahabharata-teaching.webp",
+        "artist": "Photo: SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhishma_Pitamah,_lying_on_a_bed_of_arrows,_Razmnama_Illustration,_circa_1598_CE,_CSMVS,_Mumbai.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ashvamedhika",
+     "name": "The Horse",
+     "blurb": "A horse wanders, and a small animal laughs at a great king.",
+     "scenes": [
+      {
+       "id": "horse",
+       "who": [
+        "arjuna",
+        "babhruvahana",
+        "ulupi",
+        "chitrangada-queen",
+        "parikshit",
+        "krishna",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Ashvamedhika.66-70",
+        "MBh:Ashvamedhika.79-81"
+       ],
+       "at": "hastinapura",
+       "title": "Killed by his son, and woken",
+       "text": "Parīkṣit is born dead, and Kṛṣṇa gives him life by the truth he has kept. Arjuna follows the sacrificial horse across the land. In Maṇipūra his own son Babhruvāhana kills him in battle, and Ulūpī brings a jewel from the nāga world to wake him.",
+       "img": {
+        "image": "assets/epic/mahabharata-horse.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Babruvahana_meets_his_father_Arjuna.jpg"
+       }
+      },
+      {
+       "id": "mongoose",
+       "who": [
+        "golden-mongoose",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Ashvamedhika.90"
+       ],
+       "at": "hastinapura",
+       "title": "The mongoose laughs",
+       "text": "At the end of the great sacrifice comes a mongoose, half of it gold. Once, it says, a starving family gave a guest their last handful of flour, and half of me turned to gold where I rolled in the crumbs. I have rolled here too. Nothing has changed.",
+       "img": {
+        "image": "assets/epic/mahabharata-mongoose.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ashwamedha_yagna_of_yudhisthira.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "ashramavasika",
+     "name": "The Elders Leave",
+     "blurb": "The last of the old generation goes into the trees.",
+     "scenes": [
+      {
+       "id": "elders",
+       "who": [
+        "dhritarashtra",
+        "gandhari",
+        "kunti",
+        "vidura",
+        "sanjaya",
+        "vyasa",
+        "yudhishthira"
+       ],
+       "sources": [
+        "MBh:Ashramavasika.15-16",
+        "MBh:Ashramavasika.31-33",
+        "MBh:Ashramavasika.37"
+       ],
+       "at": "haridwar",
+       "title": "One night with the dead",
+       "text": "After fifteen years the old king goes to the forest, and Kuntī goes with the couple whose sons killed hers. One night Vyāsa calls the dead out of the Gaṅgā, and until dawn enemies embrace. Later a forest fire comes. The three do not run.",
+       "pic": "dhritarashtra"
+      }
+     ]
+    },
+    {
+     "id": "mausala",
+     "name": "The Clubs",
+     "blurb": "A joke, a curse, and a city under the sea.",
+     "scenes": [
+      {
+       "id": "clubs",
+       "who": [
+        "krishna",
+        "balarama",
+        "samba",
+        "satyaki",
+        "kritavarma",
+        "jara",
+        "ananta-shesha"
+       ],
+       "sources": [
+        "MBh:Mausala.1-4"
+       ],
+       "at": "prabhasa",
+       "title": "The end of Kṛṣṇa's people",
+       "text": "The boys of Dvārakā mock some sages, and are cursed to die by an iron club. They grind it to dust and throw it in the sea, and it grows back as reeds. At Prabhāsa, drunk, they kill each other with them. Balarāma leaves as a white serpent. A hunter takes Kṛṣṇa's foot for a deer.",
+       "pic": "krishna"
+      },
+      {
+       "id": "sea",
+       "who": [
+        "arjuna",
+        "krishna"
+       ],
+       "sources": [
+        "MBh:Mausala.7"
+       ],
+       "at": "dvaraka",
+       "title": "The sea takes Dvārakā",
+       "text": "Arjuna leads the widows and children out, and the sea comes in behind them, street by street. Bandits attack on the road. He reaches for Gāṇḍīva and can barely string it. The weapons do not come when he calls.",
+       "pic": "arjuna"
+      }
+     ]
+    },
+    {
+     "id": "svarga",
+     "name": "The Last Journey",
+     "blurb": "Five brothers, a woman and a dog walk north.",
+     "scenes": [
+      {
+       "id": "climb",
+       "who": [
+        "yudhishthira",
+        "draupadi",
+        "sahadeva",
+        "nakula",
+        "arjuna",
+        "bhima",
+        "dharma-dog",
+        "indra"
+       ],
+       "sources": [
+        "MBh:Mahaprasthanika.1-3"
+       ],
+       "at": "himavan",
+       "title": "The dog at heaven's gate",
+       "text": "They crown Parīkṣit and climb towards Meru. Draupadī falls, then Sahadeva, Nakula, Arjuna and Bhīma. Yudhiṣṭhira walks on with a stray dog. Indra offers him heaven, without the dog. He will not leave one who trusted him. The dog is Dharma, his father.",
+       "img": {
+        "image": "assets/epic/mahabharata-climb.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:End_of_pandavas_and_Draupadi.jpg"
+       }
+      },
+      {
+       "id": "heaven",
+       "who": [
+        "yudhishthira",
+        "duryodhana",
+        "karna",
+        "bhima",
+        "arjuna",
+        "draupadi",
+        "krishna",
+        "indra",
+        "yama"
+       ],
+       "sources": [
+        "MBh:Svargarohana.1-5"
+       ],
+       "at": "svarga",
+       "title": "Where his brothers are",
+       "text": "In heaven he finds Duryodhana on a throne, and his own family nowhere. He is led down a dark road to voices crying in pain. They are his brothers. \"Then I will stay here,\" he says. And the darkness lifts: it was the last test, and the last lie.",
+       "img": {
+        "image": "assets/epic/mahabharata-heaven.webp",
+        "artist": "Mukund, Razmnama",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja_Yudhishtira_Surveys_Hell_in_Search_of_his_Brothers.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -8,6 +8,7 @@
 // orientation only; "traditional" sites are marked as identifications, not certainties.
 // =====================================================================================
 
+import { dateLoc } from "./translit.js";
 import { setThumb } from "./thumb.js";
 const LAT0 = 22, K = 10, COS = Math.cos((LAT0 * Math.PI) / 180);
 const proj = (lat, lon) => [(lon - 60) * COS * K, (38 - lat) * K];
@@ -496,7 +497,7 @@ export class Atlas {
     } else if (this.ui._emblem) { const e = this.ui._emblem(n); e.classList.add("at-pic"); side.appendChild(e); }
     const kick = isRiver ? "River" : [CAT[p.cat].label, KIND_NOTE[p.g.kind]].filter(Boolean).join(" · ");
     side.append(h("div", "at-kicker", kick), h("h2", "at-title at-title-sm", n.name));
-    if (n.epithets?.length) side.appendChild(h("div", "at-epi", n.epithets.slice(0, 2).join(" · ")));
+    if (n.epithets?.length) side.appendChild(h("div", "at-epi", this.graph.epi(n).slice(0, 2).join(" · ")));
     side.appendChild(h("p", "at-text", this.graph.about(n)));
     if (p?.g.note) side.appendChild(h("p", "at-geo-note", "📍 " + p.g.note));
     if (n.sources?.length && this.ui._citeRow) { const c = this.ui._citeRow(n.sources.slice(0, 4), n.verify); c.classList.add("at-cites"); side.appendChild(c); }
@@ -512,7 +513,7 @@ export class Atlas {
       const fr = h("div", "at-chips at-fests");
       for (const e of fests) {
         const d = Math.round((new Date(e.date).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-        const b = h("button", "at-chip", `🪔 ${e.fest.name.split(" · ")[0]} · ${d === 0 ? "today" : d === 1 ? "tomorrow" : e.date.toLocaleDateString(undefined, { day: "numeric", month: "short" })}`);
+        const b = h("button", "at-chip", `🪔 ${e.fest.name.split(" · ")[0]} · ${d === 0 ? "today" : d === 1 ? "tomorrow" : e.date.toLocaleDateString(dateLoc(), { day: "numeric", month: "short" })}`);
         b.title = `${e.fest.name} — open the Sacred Year`;
         b.onclick = () => { this.close(); this.yearFn.open(e.fest.id); };
         fr.appendChild(b);

@@ -416,6 +416,7 @@ export class Journey {
     t.appendChild(elx("div", "jt-title", title));
     if (main) t.appendChild(elx("div", "jt-main", main));
     if (sub) t.appendChild(elx("div", "jt-sub", sub));
+    this._toastHost.querySelectorAll(".jtoast-" + kind).forEach((x) => x.remove()); // one of a kind at a time
     this._toastHost.appendChild(t);
     requestAnimationFrame(() => t.classList.add("in"));
     setTimeout(() => { t.classList.remove("in"); setTimeout(() => t.remove(), 400); }, 4200);

@@ -23,9 +23,9 @@
       "image": "assets/art/lakshmi.jpg"
     },
     "brahma": {
-      "artist": "anonymous",
-      "file": "Unidentified - Brahma - 2021.340 - Metropolitan Museum of Art.jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/156784157",
+      "artist": "Unknown Indian artist, 19th century (Wellcome Collection)",
+      "file": "Hindu God Brahma.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/169877545",
       "license": "Public domain",
       "image": "assets/art/brahma.jpg"
     },
@@ -582,13 +582,6 @@
       "license": "Public domain",
       "image": "assets/art/mitra.jpg"
     },
-    "aryaman": {
-      "artist": "DaBoyzMate",
-      "file": "Aryaman Pachori.png",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149718831",
-      "license": "CC0",
-      "image": "assets/art/aryaman.png"
-    },
     "pushan": {
       "artist": "Unknown author",
       "file": "Surya, 11th century.jpg",
@@ -967,13 +960,6 @@
       "license": "Public domain",
       "image": "assets/art/syamantaka.jpg"
     },
-    "shibi": {
-      "artist": "Towermega",
-      "file": "Guangzhou Metro Shibi Station.JPG",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15093503",
-      "license": "Public domain",
-      "image": "assets/art/shibi.jpg"
-    },
     "kacha-devayani": {
       "artist": "Anonymous",
       "file": "Kacha_and_Shukra.png",
@@ -1008,13 +994,6 @@
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28435600",
       "license": "Public domain",
       "image": "assets/art/narada.jpg"
-    },
-    "pulaha": {
-      "artist": "Thamblyok",
-      "file": "Close wing basking position of Neope pulaha (Moore, 1858) - Veined Labyrinth WLB IMG 8863.jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/148068122",
-      "license": "CC0",
-      "image": "assets/art/pulaha.jpg"
     },
     "bhrigu": {
       "artist": "Ranjit Studios",
@@ -1066,11 +1045,11 @@
       "image": "assets/art/andal.jpg"
     },
     "jayadeva": {
-      "artist": "Nancystodd",
-      "file": "Icon-religion.svg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/108649282",
+      "artist": "Manaku",
+      "file": "Delhi-National Museum-Jayadeva worshipping Radha and Krishna-20131006.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29280142",
       "license": "Public domain",
-      "image": "assets/art/jayadeva.png"
+      "image": "assets/art/jayadeva.jpg"
     },
     "tulsidas": {
       "artist": "Unknown author",
@@ -1080,9 +1059,9 @@
       "image": "assets/art/tulsidas.jpg"
     },
     "surdas": {
-      "artist": "Swami Nigamananda and Durga Charan Mohanty.",
-      "file": "Thakur_nigamananda(bw).jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15700969",
+      "artist": "India Post, Government of India",
+      "file": "Surdas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/78752548",
       "license": "Public domain",
       "image": "assets/art/surdas.jpg"
     },
@@ -1179,8 +1158,8 @@
     },
     "dakshineswar": {
       "artist": "Ravi Dwivedi",
-      "file": "Inside the Dakshineswar temple complex, North 24 Parganas district, India.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Inside_the_Dakshineswar_temple_complex,_North_24_Parganas_district,_India.jpg",
+      "file": "Dakshineswar Kali Temple, North 24 Parganas district, India.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/117074014",
       "license": "CC BY-SA 4.0",
       "image": "assets/art/dakshineswar.jpg"
     },
@@ -1288,13 +1267,6 @@
       "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99610584",
       "license": "CC0",
       "image": "assets/art/kanyakumari.jpg"
-    },
-    "dyaus": {
-      "artist": "Pruth tells Truth",
-      "file": "Reincarnated Dyaus (Jupiter) with Prithvi (Earth).jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/164430638",
-      "license": "CC0",
-      "image": "assets/art/dyaus.jpg"
     },
     "bhasmasura": {
       "artist": "Raja Ravi Varma",
@@ -1542,11 +1514,11 @@
       "image": "assets/art/chyavana.jpg"
     },
     "sundarar": {
-      "artist": "MaduraiSelvam",
-      "file": "Sundarar Tholar Sathiram.png",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/187579795",
-      "license": "CC0",
-      "image": "assets/art/sundarar.png"
+      "artist": "Ssriram mt",
+      "file": "Sundarar with Paravai.JPG",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/37450798",
+      "license": "CC BY-SA 3.0",
+      "image": "assets/art/sundarar.jpg"
     },
     "narsinh-mehta": {
       "artist": "Sagar Movi-tone",
@@ -1626,9 +1598,9 @@
       "image": "assets/art/devasena.jpg"
     },
     "samudra-manthan": {
-      "artist": "Unknown (1801)",
-      "file": "1801 sketch of Samudra Manthan with Vishnu avatar Kurma supporting the cosmos at Madurai Shaiva Meenakshi temple 04.jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64245733",
+      "artist": "Unknown artist, Mandi (The Metropolitan Museum of Art)",
+      "file": "Anonymous - The Churning of the Ocean of Milk - 1977.443.2 - Metropolitan Museum of Art.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/85069760",
       "license": "Public domain",
       "image": "assets/art/samudra-manthan.jpg"
     },
@@ -1689,10 +1661,10 @@
       "image": "assets/art/mallikarjuna.jpg"
     },
     "mahakaleshwar": {
-      "artist": "Unknown",
-      "file": "Mahakaleshwar Ujjain.jpeg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53322960",
-      "license": "Public domain",
+      "artist": "Imakanksha",
+      "file": "Mahakaleshwar Temple in Ujjain.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/174701753",
+      "license": "CC BY-SA 4.0",
       "image": "assets/art/mahakaleshwar.jpg"
     },
     "kedarnath": {
@@ -1786,13 +1758,6 @@
       "license": "Public domain",
       "image": "assets/art/nirukta.jpg"
     },
-    "kalpa": {
-      "artist": "anonymous",
-      "file": "Unknown artist - Kalpa-sutra Manuscript with 24 Miniatures, Manuscript page - 1932.119.36 - Cleveland Museum of Art.jpg",
-      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/128211728",
-      "license": "Public domain",
-      "image": "assets/art/kalpa.jpg"
-    },
     "anala": {
       "artist": "Unknown artist",
       "file": "Agni_18th_century_miniature.jpg",
@@ -1813,13 +1778,6 @@
       "source": "https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Durga_in_Combat_with_the_Bull%2C_Mahishasura_-_69.428_-_Detroit_Institute_of_Arts.jpg",
       "license": "Public domain",
       "image": "assets/art/mahishasura.jpg"
-    },
-    "namuchi": {
-      "artist": "Unknown author",
-      "file": "Namuchi.webp",
-      "source": "https://commons.wikimedia.org/wiki/File:Namuchi.webp",
-      "license": "CC BY 3.0",
-      "image": "assets/art/namuchi.jpg"
     },
     "mahabali": {
       "artist": "Unknown author",
@@ -2129,13 +2087,6 @@
       "license": "Public domain",
       "image": "assets/art/vasishtha.jpg"
     },
-    "gautama": {
-      "artist": "พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0) ผู้สร้างส",
-      "file": "Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
-      "license": "CC BY-SA 3.0",
-      "image": "assets/art/gautama.jpg"
-    },
     "kashyapa": {
       "artist": "Srikar Kashyap",
       "file": "Kashyapa_muni_statue_in_Andhra_Pradesh.JPG",
@@ -2346,13 +2297,6 @@
       "license": "Public domain",
       "image": "assets/art/kalindi.jpg"
     },
-    "nagnajiti": {
-      "artist": "Unknown author",
-      "file": "Rigveda_MS2097.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
-      "license": "Public domain",
-      "image": "assets/art/nagnajiti.jpg"
-    },
     "lakshmana-queen": {
       "artist": "sowrirajan s",
       "file": "Lakshmana_at_Srivaikundam.jpg",
@@ -2423,20 +2367,6 @@
       "license": "CC BY 2.0",
       "image": "assets/art/malyavan.jpg"
     },
-    "kumbha": {
-      "artist": "Fowler&fowler «Talk» 14:07, 15 May 2011 (UTC) Uploaded by Fowler&fowler at en.wikipedia",
-      "file": "GangaTerracottaAhichchhatra.JPG",
-      "source": "https://commons.wikimedia.org/wiki/File:GangaTerracottaAhichchhatra.JPG",
-      "license": "Public domain",
-      "image": "assets/art/kumbha.jpg"
-    },
-    "mahar-loka": {
-      "artist": "M. V. Dhurandhar",
-      "file": "Mahar.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Mahar.jpg",
-      "license": "Public domain",
-      "image": "assets/art/mahar-loka.jpg"
-    },
     "talatala": {
       "artist": "Unknown author",
       "file": "Patala_Shesha.jpg",
@@ -2464,13 +2394,6 @@
       "source": "https://commons.wikimedia.org/wiki/File:Patala_Shesha.jpg",
       "license": "Public domain",
       "image": "assets/art/patala.jpg"
-    },
-    "ayus": {
-      "artist": "Unknown author",
-      "file": "The_Humiliation_of_Draupadi.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Humiliation_of_Draupadi.jpg",
-      "license": "Public domain",
-      "image": "assets/art/ayus.jpg"
     },
     "vasuki": {
       "artist": "Foliate08",
@@ -3236,10 +3159,10 @@
       "image": "assets/art/pandharpur.jpg"
     },
     "kamakhya": {
-      "artist": "Unknown",
-      "file": "Kamakhya_yoni.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Kamakhya_yoni.jpg",
-      "license": "CC0",
+      "artist": "JyotiPN",
+      "file": "The Kamakhya Temple, Guwahati, Assam.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/177822391",
+      "license": "CC BY-SA 4.0",
       "image": "assets/art/kamakhya.jpg"
     },
     "naimisharanya": {
@@ -4881,7 +4804,7 @@
       "image": "assets/art/tulasi.jpg"
     },
     "manibhadra": {
-      "artist": "Statue: Biswarup Ganguly\n\nBackground: Gary Todd",
+      "artist": "Statue: Biswarup Ganguly. Background: Gary Todd",
       "file": "Yaksha Manibhadra - Parkham Mathura circa 150 BCE.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Yaksha_Manibhadra_-_Parkham_Mathura_circa_150_BCE.jpg",
       "license": "CC BY 3.0",
@@ -5348,6 +5271,13 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sri_Ma_Sarada_Devi.jpg",
       "license": "CC BY-SA 2.5",
       "image": "assets/art/sarada-devi.jpg"
+    },
+    "shibi": {
+      "artist": "Marie-Lan Nguyen",
+      "file": "Sibi Jataka BM OA 1912.12-21.1 n01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/23063369",
+      "license": "Public domain",
+      "image": "assets/art/shibi.jpg"
     }
   }
 }

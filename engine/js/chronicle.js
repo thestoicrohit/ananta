@@ -340,6 +340,11 @@ export class Chronicle {
     this.onSubject?.(this.subject);
   }
 
+  relang() { // told again in the new language, at the same moment
+    if (!this.root) return; const at = this.sections[this.active]?.ev?.id, open = this.isOpen();
+    if (!open) return this._teardown(); this._builtKey = null; this.open(at, this.subject);
+  }
+
   close() {
     if (!this.isOpen()) return;
     this.stop();

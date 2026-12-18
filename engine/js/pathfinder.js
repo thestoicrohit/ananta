@@ -3,6 +3,8 @@
 // undirected BFS over the authored graph — no invented links, every step is a real edge.
 
 import { FORWARD_LABEL, INVERSE_LABEL } from "./data.js";
+import { devaName } from "./translit.js";
+import { inHinglish } from "./script.js";
 
 export class Pathfinder {
   constructor(graph, handlers = {}) {
@@ -28,7 +30,7 @@ export class Pathfinder {
       m.addEventListener("click", (e) => { if (e.target === m) m.classList.remove("open"); });
       document.body.appendChild(m);
     }
-    m.innerHTML = "";
+    m.innerHTML = ""; this.from = this.to = null; this.field = {}; // a fresh pair each time
     const card = pel("div", "trace-card");
     const top = pel("div", "trace-top");
     top.appendChild(pel("div", "trace-title", "Trace a thread"));
@@ -58,7 +60,8 @@ export class Pathfinder {
     const wrap = pel("div", "trace-pick");
     const input = pel("input", "trace-input");
     input.placeholder = placeholder; input.autocomplete = "off";
-    const drop = pel("div", "trace-drop");
+    const drop = pel("div", "trace-drop"); this.field[which] = input; input.setAttribute("aria-label", placeholder);
+    input.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); drop.classList.remove("open"); this._run(); } });
     input.addEventListener("input", () => {
       const q = input.value.trim();
       drop.innerHTML = "";
@@ -67,7 +70,7 @@ export class Pathfinder {
       const res = this.graph.search(q).slice(0, 6);
       for (const r of res) {
         const opt = pel("button", "trace-opt", r.node.name);
-        opt.onclick = () => { this[which] = r.node.id; input.value = r.node.name; drop.classList.remove("open"); };
+        opt.onclick = () => { this[which] = r.node.id; input.value = this.graph.hindi ? inHinglish(devaName(r.node)) : r.node.name; drop.classList.remove("open"); };
         drop.appendChild(opt);
       }
       drop.classList.toggle("open", !!res.length);
@@ -79,6 +82,10 @@ export class Pathfinder {
 
   _run() {
     this._result.innerHTML = "";
+    for (const w of ["from", "to"]) if (!this[w]) { // a name typed but not chosen from the list: the best match stands for it
+      const q = this.field[w]?.value.trim(), n = q && q.length > 1 ? this.graph.search(q)[0]?.node : null;
+      if (n) { this[w] = n.id; this.field[w].value = this.graph.hindi ? inHinglish(devaName(n)) : n.name; }
+    }
     if (!this.from || !this.to) { this._result.appendChild(pel("div", "trace-msg", "Pick a being for both ends from the suggestions.")); return; }
     if (this.from === this.to) { this._result.appendChild(pel("div", "trace-msg", "Those are the same being — pick two different ones.")); return; }
     const chain = this._bfs(this.from, this.to);

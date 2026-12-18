@@ -1,0 +1,379 @@
+# adi | The Beginning | आदिपर्व | A vow, a blind king, and cousins who grow up as enemies. | एक प्रतिज्ञा, एक नेत्रहीन राजा, और शत्रु बनकर बड़े होते चचेरे भाई।
+
+@ scribe | - | vyasa,ganesha | MBh:Adi.1
+T The poet and the scribe | कवि और लेखक
+E Vyāsa has the whole poem in his mind and needs someone to write it. Gaṇeśa agrees, if the telling never pauses. Vyāsa agrees, if Gaṇeśa writes nothing he does not understand. Whenever the poet needs a moment, he makes a verse knotty.
+H व्यास के मन में पूरा काव्य है और उन्हें लिखने वाला चाहिए। गणेश मान जाते हैं, यदि कथा कहीं न रुके। व्यास मान जाते हैं, यदि गणेश बिना समझे कुछ न लिखें। जब भी कवि को क्षण भर चाहिए होता है, वे एक कठिन श्लोक रच देते हैं।
+N The scholars' critical edition leaves this scene out as a later addition. | विद्वानों के समीक्षित संस्करण में यह प्रसंग बाद का मानकर छोड़ा गया है।
+
+@ vow | hastinapura | bhishma,shantanu,satyavati,ganga | MBh:Adi.97-100
+T The terrible vow | भीष्म प्रतिज्ञा
+E King Śantanu, left by the river goddess Gaṅgā, loves Satyavatī. Her father will give her only if her sons rule. So the crown prince Devavrata gives up the throne, and then marriage itself, for life. The gods rain flowers and name him Bhīṣma, the terrible.
+H गंगा के चले जाने के बाद राजा शांतनु सत्यवती से प्रेम करते हैं। उनके पिता की शर्त है कि राज्य उन्हीं के पुत्रों को मिले। इसलिए युवराज देवव्रत सिंहासन छोड़ देते हैं, और फिर जीवन भर विवाह भी। देवता पुष्प बरसाकर उन्हें भीष्म कहते हैं।
+
+@ amba | varanasi | amba,bhishma,ambika,ambalika,vichitravirya,parashurama | MBh:Adi.102;MBh:Udyoga.176-190
+P amba-shikhandi
+T A woman no one will take back | जिसे किसी ने नहीं अपनाया
+E Bhīṣma carries off three princesses of Kāśī as brides for his brother. Ambā already loves another, who now refuses her, and Bhīṣma cannot marry. Even Paraśurāma cannot defeat him for her. She burns herself alive to be reborn as the one who will kill him.
+H भीष्म अपने भाई के लिए काशी की तीन राजकुमारियों को हर लाते हैं। अंबा किसी और से प्रेम करती हैं, जो अब उन्हें अस्वीकार कर देता है, और भीष्म विवाह कर नहीं सकते। परशुराम भी भीष्म को हरा नहीं पाते। वे अग्नि में प्रवेश करती हैं ताकि उसी रूप में जन्म लें जो भीष्म का अंत करे।
+
+@ niyoga | hastinapura | vyasa,satyavati,dhritarashtra,pandu,vidura,ambika,ambalika | MBh:Adi.105-106
+T Three sons of Vyāsa | व्यास के तीन पुत्र
+E The young king dies childless, so Satyavatī calls her first son, Vyāsa. One widow shuts her eyes at his wild looks, and her son Dhṛtarāṣṭra is born blind. The other turns pale, and bears pale Pāṇḍu. A maid is not afraid, and bears wise Vidura.
+H युवा राजा निःसंतान मर जाते हैं, तब सत्यवती अपने पहले पुत्र व्यास को बुलाती हैं। एक रानी उनका रूप देखकर आँखें मूँद लेती है, और उसका पुत्र धृतराष्ट्र नेत्रहीन जन्मता है। दूसरी पीली पड़ जाती है और पांडु को जन्म देती है। दासी नहीं डरती और बुद्धिमान विदुर को जन्म देती है।
+
+@ karnaborn | - | karna,kunti,surya,adhiratha,durvasa | MBh:Adi.67;MBh:Adi.111
+T The child on the river | नदी में बहता शिशु
+E The girl Kuntī has a mantra that calls any god. Curious, she tries it on the Sun, and bears a son who is born wearing golden armour. Unmarried and frightened, she sets him on the river. A charioteer finds him and raises him as Karṇa.
+H बालिका कुंती के पास एक मंत्र है जो किसी भी देवता को बुला सकता है। कौतूहल में वे सूर्य को बुलाती हैं, और स्वर्ण-कवच पहने पुत्र का जन्म होता है। अविवाहित और भयभीत, वे उसे नदी में बहा देती हैं। एक सारथी उसे पाकर कर्ण नाम से पालता है।
+
+@ births | hastinapura | gandhari,dhritarashtra,duryodhana,pandu,kunti,madri,yudhishthira,bhima,arjuna,nakula,sahadeva | MBh:Adi.110;MBh:Adi.115;MBh:Adi.123-125
+T Five brothers and a hundred | पाँच भाई और सौ भाई
+E Gāndhārī ties a cloth over her eyes for life, to share her blind husband's dark, and bears a hundred sons. Pāṇḍu, cursed to die if he touches a wife, lives in the hills, and the gods father five sons for him: Yudhiṣṭhira, Bhīma, Arjuna, and the twins.
+H गांधारी अपने नेत्रहीन पति का अंधकार बाँटने के लिए जीवन भर आँखों पर पट्टी बाँध लेती हैं, और सौ पुत्रों को जन्म देती हैं। पांडु को शाप है कि पत्नी को छूते ही मर जाएँगे। वे पर्वतों में रहते हैं, और देवताओं से उन्हें पाँच पुत्र मिलते हैं: युधिष्ठिर, भीम, अर्जुन और जुड़वाँ नकुल-सहदेव।
+
+@ poison | hastinapura | bhima,duryodhana,vasuki,vidura | MBh:Adi.128-129
+T Poison at a picnic | वन-भोज में विष
+E Pāṇḍu dies and his family comes to court. Bhīma, too strong, beats his cousins at every game. Duryodhana feeds him poison and rolls him into the river. The snakes below bite him, one venom cures the other, and he comes home stronger.
+H पांडु की मृत्यु के बाद परिवार दरबार में आता है। अति बलवान भीम हर खेल में चचेरे भाइयों को हराते हैं। दुर्योधन उन्हें विष खिलाकर नदी में लुढ़का देता है। नीचे नाग उन्हें डसते हैं, एक विष दूसरे को काट देता है, और वे और बलवान होकर लौटते हैं।
+
+@ drona | hastinapura | drona,arjuna,bhishma,duryodhana,ashwatthama,kripa | MBh:Adi.131-135
+T What do you see? | क्या दिखाई देता है?
+E Droṇa, poor and insulted by his old friend King Drupada, is hired to teach all the princes. He sets a wooden bird in a tree and asks each what he sees. The tree, they say, the leaves, my brothers. Arjuna sees only the eye of the bird.
+H अपने पुराने मित्र राजा द्रुपद से अपमानित, निर्धन द्रोण सब राजकुमारों के गुरु बनते हैं। वे वृक्ष पर लकड़ी का पक्षी रखकर हर एक से पूछते हैं कि क्या दिखता है। वृक्ष, पत्ते, भाई, सब कहते हैं। अर्जुन को केवल पक्षी की आँख दिखती है।
+
+@ ekalavya | - | ekalavya,drona,arjuna | MBh:Adi.134
+T The price of a thumb | अँगूठे का मूल्य
+E Turned away for his birth, the forest boy Ekalavya makes a clay image of Droṇa and teaches himself before it, until he shoots better than Arjuna. Droṇa asks for a teacher's fee: the right thumb. Ekalavya cuts it off, smiling.
+H जन्म के कारण लौटाया गया वनवासी बालक एकलव्य द्रोण की मिट्टी की मूर्ति बनाकर उसके सामने स्वयं सीखता है, और अर्जुन से भी अच्छा धनुर्धर बन जाता है। द्रोण गुरुदक्षिणा माँगते हैं: दाहिना अँगूठा। एकलव्य मुस्कुराकर काट देता है।
+
+@ tournament | hastinapura | karna,arjuna,duryodhana,kunti,adhiratha,kripa | MBh:Adi.136-139
+T The stranger in the arena | अखाड़े में अनजान योद्धा
+E Arjuna is dazzling the crowd when a stranger in golden armour matches every feat. Asked for his family, Karṇa hangs his head. Duryodhana makes him a king on the spot and wins a friend for life. Among the ladies, Kuntī has fainted.
+H अर्जुन सबको चकित कर रहे होते हैं कि स्वर्ण-कवच वाला एक अनजान योद्धा वैसा ही सब कर दिखाता है। कुल पूछने पर कर्ण सिर झुका लेते हैं। दुर्योधन उन्हें वहीं राजा बना देता है और जीवन भर का मित्र पाता है। स्त्रियों के बीच कुंती मूर्छित हो चुकी हैं।
+
+@ lac | varanavata | yudhishthira,bhima,kunti,vidura,duryodhana,arjuna | MBh:Adi.143-150
+T The house that was meant to burn | जलने के लिए बना घर
+E Duryodhana sends the five and their mother to a fine new house made of lac and oil. Vidura warns them in a riddle. They dig a tunnel, light the fire themselves one night, and vanish into the forest, while the city mourns them as dead.
+H दुर्योधन पाँचों भाइयों और माता को लाख और तेल से बने सुंदर नए घर में भेजता है। विदुर पहेली में चेतावनी देते हैं। वे सुरंग खोदते हैं, एक रात स्वयं आग लगाकर वन में निकल जाते हैं, और नगर उन्हें मृत मानकर शोक करता है।
+
+@ hidimba | - | bhima,hidimbi,hidimba,ghatotkacha,bakasura,kunti | MBh:Adi.154-157;MBh:Adi.159-166
+T Bhīma in the forest | वन में भीम
+E Bhīma carries his tired family through the night. A rākṣasa comes to eat them; his sister Hiḍimbā falls in love instead. Their son is Ghaṭotkaca, who will come whenever he is thought of. In a village nearby Bhīma goes with a cartload of food to Baka, and eats it in front of him.
+H भीम थके हुए परिवार को उठाकर रात भर चलते हैं। एक राक्षस उन्हें खाने आता है, पर उसकी बहन हिडिंबा भीम से प्रेम कर बैठती है। उनका पुत्र घटोत्कच है, जो याद करते ही आ जाएगा। पास के गाँव में भीम भोजन की गाड़ी लेकर बकासुर के पास जाते हैं और उसी के सामने सब खा जाते हैं।
+
+@ svayamvara | kampilya | draupadi,arjuna,drupada,karna,krishna,dhrishtadyumna,kunti | MBh:Adi.187-194
+T The bride born from fire | अग्नि से जन्मी वधू
+E Draupadī and her brother rose full-grown from Drupada's sacrificial fire. Of all the kings, only a brahmin in the crowd can string the bow and hit the target: Arjuna in disguise. "Share whatever you have brought," calls Kuntī without looking, and so Draupadī marries all five.
+H द्रौपदी और उनके भाई द्रुपद के यज्ञ की अग्नि से युवा रूप में प्रकट हुए थे। सब राजाओं के बीच केवल भीड़ में बैठा एक ब्राह्मण धनुष चढ़ाकर लक्ष्य भेदता है: वेश बदले हुए अर्जुन। "जो लाए हो, बाँट लो," कुंती बिना देखे कहती हैं, और द्रौपदी पाँचों की पत्नी बनती हैं।
+
+@ subhadra | dvaraka | arjuna,subhadra,krishna,balarama,ulupi,chitrangada-queen,abhimanyu | MBh:Adi.215-223
+T Arjuna's years away | अर्जुन का वनवास
+E Arjuna breaks a rule between the brothers to help a brahmin, and goes away for years. He weds the nāga Ulūpī and Citrāṅgadā of Maṇipūra. In Dvārakā, with Kṛṣṇa's quiet blessing, he drives off with Kṛṣṇa's sister Subhadrā. Abhimanyu is their son.
+H एक ब्राह्मण की सहायता में अर्जुन भाइयों के बीच का नियम तोड़ते हैं और वर्षों के लिए चले जाते हैं। वे नागकन्या उलूपी और मणिपुर की चित्रांगदा से विवाह करते हैं। द्वारका में कृष्ण की मौन सहमति से वे उनकी बहन सुभद्रा को रथ में ले जाते हैं। अभिमन्यु उन्हीं के पुत्र हैं।
+
+@ khandava | indraprastha | arjuna,krishna,agni,indra,mayasura,takshaka,yudhishthira | MBh:Adi.209;MBh:Adi.224-236
+T A city out of a wilderness | उजाड़ में बसा नगर
+E Given the barren half of the kingdom, the brothers raise Indraprastha on it. Agni, the fire god, asks Arjuna and Kṛṣṇa to let him eat the Khāṇḍava forest, and gives Arjuna the bow Gāṇḍīva. The asura Maya, spared from the flames, promises to build them a hall.
+H राज्य का बंजर भाग पाकर भाई वहाँ इंद्रप्रस्थ बसाते हैं। अग्निदेव अर्जुन और कृष्ण से खांडव वन खाने में सहायता माँगते हैं और अर्जुन को गांडीव धनुष देते हैं। आग से बचाया गया मय दानव उनके लिए एक सभा बनाने का वचन देता है।
+
+# sabha | The Hall | सभापर्व | A palace of illusions, and a pair of loaded dice. | माया का महल, और कपट के पासे।
+
+@ jarasandha | girivraja | bhima,jarasandha,krishna,arjuna | MBh:Sabha.20-24
+T The man in two halves | दो टुकड़ों वाला राजा
+E Yudhiṣṭhira cannot be emperor while Jarāsandha holds scores of kings in prison. Kṛṣṇa, Bhīma and Arjuna enter his city dressed as brahmins. Bhīma wrestles him for days and finally tears him apart, for he was born in two halves and joined.
+H जब तक जरासंध ने अनेक राजाओं को बंदी बना रखा है, युधिष्ठिर सम्राट नहीं हो सकते। कृष्ण, भीम और अर्जुन ब्राह्मण वेश में उसके नगर जाते हैं। भीम कई दिन मल्लयुद्ध करके उसे चीर देते हैं, क्योंकि वह दो टुकड़ों में जन्मा और जोड़ा गया था।
+
+@ rajasuya | indraprastha | yudhishthira,krishna,shishupala,bhishma,duryodhana,mayasura | MBh:Sabha.36-46
+T The hundred and first insult | एक सौ एकवाँ अपराध
+E At the imperial rite the first honour goes to Kṛṣṇa. Śiśupāla rages, until his pardoned insults pass a hundred and the discus flies. Duryodhana, a guest in Maya's hall, takes crystal for water and water for floor. He falls in, and hears them laugh.
+H राजसूय यज्ञ में पहला सम्मान कृष्ण को मिलता है। शिशुपाल अपमान करता जाता है, जब तक क्षमा किए सौ अपराध पूरे नहीं हो जाते और सुदर्शन चक्र चल पड़ता है। मय की सभा में अतिथि दुर्योधन स्फटिक को जल और जल को धरती समझता है। वह गिर पड़ता है और हँसी सुनता है।
+N In the text it is Bhīma, Arjuna, the twins and the servants who laugh. Draupadī's taunt belongs to later tellings. | मूल ग्रंथ में भीम, अर्जुन, नकुल-सहदेव और सेवक हँसते हैं। द्रौपदी का ताना बाद की कथाओं का है।
+
+@ dice | hastinapura | yudhishthira,shakuni,duryodhana,dhritarashtra,vidura,bhishma | MBh:Sabha.58-64
+P game-of-dice
+T The game | जुआ
+E Śakuni throws for Duryodhana, and Yudhiṣṭhira cannot stop. Jewels, horses, the kingdom: lost. Then Nakula, Sahadeva, Arjuna, Bhīma, himself. Then Draupadī. "Lost," says Śakuni each time. The old men of the court look at the floor.
+H दुर्योधन की ओर से शकुनि पासे फेंकता है, और युधिष्ठिर रुक नहीं पाते। रत्न, घोड़े, राज्य: सब हार गए। फिर नकुल, सहदेव, अर्जुन, भीम, और स्वयं। फिर द्रौपदी। हर बार शकुनि कहता है, "जीत लिया।" सभा के वृद्ध सिर झुकाए रहते हैं।
+
+@ question | hastinapura | draupadi,dushasana,duryodhana,karna,bhima,vikarna,bhishma,vidura,gandhari | MBh:Sabha.66-71
+P draupadi-vastraharana
+T The question no one answers | प्रश्न जिसका उत्तर किसी ने न दिया
+E Duḥśāsana drags Draupadī in by the hair. If a man has lost himself, she asks, can he still stake his wife? Only young Vikarṇa says she is right. They pull at her one garment, and cloth comes without end. Bhīma swears to drink Duḥśāsana's blood.
+H दुःशासन द्रौपदी को केश पकड़कर घसीट लाता है। वे पूछती हैं: जो स्वयं को हार चुका, क्या वह पत्नी को दाँव पर लगा सकता है? केवल युवा विकर्ण कहता है कि वे सही हैं। उनका वस्त्र खींचा जाता है और कपड़ा समाप्त ही नहीं होता। भीम दुःशासन का रक्त पीने की शपथ लेते हैं।
+
+@ exile | hastinapura | yudhishthira,draupadi,bhima,arjuna,nakula,sahadeva,kunti,shakuni | MBh:Sabha.74-78
+T Twelve years and one | बारह वर्ष और एक
+E Frightened by omens, Dhṛtarāṣṭra gives everything back. They are called to one more throw, and lose again: twelve years in the forest, and a thirteenth in hiding. If they are found out, it all begins again. Draupadī leaves with her hair unbound.
+H अपशकुनों से डरकर धृतराष्ट्र सब लौटा देते हैं। उन्हें एक और दाँव के लिए बुलाया जाता है और वे फिर हारते हैं: बारह वर्ष वन में, और तेरहवाँ छिपकर। पहचाने गए तो सब फिर से। द्रौपदी खुले केशों में निकलती हैं।
+
+# vana | The Forest | वनपर्व | Twelve years of hunger, stories and gods in disguise. | बारह वर्ष की भूख, कथाएँ और वेश बदले देवता।
+
+@ vessel | kamyaka | yudhishthira,draupadi,surya,dhaumya,kirmira,krishna | MBh:Vana.3;MBh:Vana.11-12
+T The pot that never empties | कभी न खाली होने वाला पात्र
+E Hundreds of brahmins follow them, and there is no food. The Sun gives Yudhiṣṭhira a copper vessel that will not run out each day until Draupadī has eaten. When Kṛṣṇa visits, she tells him everything. "You will see them weep," he promises.
+H सैकड़ों ब्राह्मण साथ चलते हैं और भोजन नहीं है। सूर्य युधिष्ठिर को ताँबे का पात्र देते हैं जो प्रतिदिन द्रौपदी के भोजन करने तक खाली नहीं होता। कृष्ण मिलने आते हैं तो वे सब कह डालती हैं। "तुम उन्हें रोते देखोगी," वे वचन देते हैं।
+
+@ kirata | himavan | arjuna,kirata,shiva,indra,matali | MBh:Vana.38-47
+P kiratarjuniya
+T The hunter on the mountain | पर्वत पर शिकारी
+E Arjuna goes alone to the Himālaya for weapons. He and a wild hunter shoot the same boar, quarrel and fight until Arjuna drops. He lays a garland on a clay image of Śiva, and sees it on the hunter's head. Śiva gives him his own weapon, and Indra sends a chariot from heaven.
+H अस्त्रों के लिए अर्जुन अकेले हिमालय जाते हैं। वे और एक किरात एक ही वराह पर बाण चलाते हैं, झगड़ते हैं और लड़ते हैं, जब तक अर्जुन गिर नहीं जाते। वे मिट्टी की शिवमूर्ति पर माला चढ़ाते हैं और वही माला किरात के सिर पर देखते हैं। शिव अपना अस्त्र देते हैं और इंद्र स्वर्ग से रथ भेजते हैं।
+
+@ hanumanbhima | badrinath | bhima,hanuman,draupadi | MBh:Vana.145-150
+T An old monkey's tail | वृद्ध वानर की पूँछ
+E Looking for a flower Draupadī loved, Bhīma finds an old monkey lying across the path. "Just move my tail." He cannot, with both hands. It is Hanumān, his elder brother, son of the same Wind. He promises to sit on Arjuna's banner in the war.
+H द्रौपदी के प्रिय पुष्प की खोज में भीम को मार्ग में लेटा एक वृद्ध वानर मिलता है। "बस मेरी पूँछ हटा दो।" दोनों हाथों से भी वे नहीं हटा पाते। वे हनुमान हैं, उसी वायु के पुत्र, उनके बड़े भाई। वे युद्ध में अर्जुन की ध्वजा पर बैठने का वचन देते हैं।
+
+@ chitrasena | dvaitavana | duryodhana,chitrasena,arjuna,yudhishthira,karna | MBh:Vana.239-245
+T Saved by the men he came to mock | जिन पर हँसने आया, उन्हीं ने बचाया
+E Duryodhana camps nearby in splendour to gloat, quarrels with the gandharvas over a lake, and is carried off in chains. "Against others we are a hundred and five," says Yudhiṣṭhira, and sends his brothers to free him. Nothing ever shames Duryodhana more.
+H दुर्योधन अपना वैभव दिखाने पास ही डेरा डालता है, सरोवर को लेकर गंधर्वों से झगड़ता है, और बाँधकर ले जाया जाता है। युधिष्ठिर कहते हैं, "दूसरों के सामने हम एक सौ पाँच हैं," और भाइयों को उसे छुड़ाने भेजते हैं। दुर्योधन को इससे बड़ी लज्जा कभी नहीं हुई।
+
+@ jayadratha | kamyaka | draupadi,jayadratha,bhima,arjuna,yudhishthira,shiva | MBh:Vana.262-270
+T Jayadratha's shame | जयद्रथ की लज्जा
+E Jayadratha finds Draupadī alone and drags her into his chariot. The brothers catch him, shave his head in tufts, and let him live, for he is their cousin's husband. He prays to Śiva, and wins one thing: for a single day he will hold back four of them.
+H जयद्रथ द्रौपदी को अकेली पाकर रथ में खींच ले जाता है। भाई उसे पकड़कर उसका सिर मूँड़ते हैं और जीवित छोड़ देते हैं, क्योंकि वह उनकी बहन का पति है। वह शिव की तपस्या कर एक ही वरदान पाता है: एक दिन वह उनमें से चार को रोक सकेगा।
+
+@ armour | - | karna,indra,surya | MBh:Vana.299-308
+T The armour cut away | कवच का दान
+E The Sun warns Karṇa in a dream: Indra will come as a beggar for your armour. Do not give it. "I have never refused anyone," says Karṇa. He cuts the golden skin from his own body, and the shamed god gives him a spear that can kill once.
+H सूर्य स्वप्न में कर्ण को चेताते हैं: इंद्र भिक्षुक बनकर तुम्हारा कवच माँगेंगे, मत देना। कर्ण कहते हैं, "मैंने कभी किसी को मना नहीं किया।" वे अपने शरीर से स्वर्ण-कवच काटकर दे देते हैं, और लज्जित देवता उन्हें एक बार मारने वाली शक्ति देते हैं।
+
+@ yaksha | dvaitavana | yudhishthira,yama,bhima,arjuna,nakula,sahadeva | MBh:Vana.310-312
+T The questions at the lake | सरोवर पर प्रश्न
+E Four brothers drink without answering the voice by the lake, and fall dead. Yudhiṣṭhira answers. What is the greatest wonder? "Every day people die, and those who remain think they will live for ever." Offered one brother's life, he chooses Nakula, so that each mother keeps a son.
+H चार भाई सरोवर की आवाज़ को उत्तर दिए बिना जल पीते हैं और गिर जाते हैं। युधिष्ठिर उत्तर देते हैं। सबसे बड़ा आश्चर्य क्या है? "प्रतिदिन लोग मरते हैं, और जो बचे हैं वे सोचते हैं कि सदा जीवित रहेंगे।" एक भाई का जीवन चुनने को कहा जाता है तो वे नकुल को चुनते हैं, ताकि दोनों माताओं का एक-एक पुत्र रहे।
+
+# virata | The Year in Hiding | विराटपर्व | A king as a gambler, a warrior as a dancing teacher. | राजा जुआरी बनकर, योद्धा नृत्य-गुरु बनकर।
+
+@ disguise | viratanagara | yudhishthira,bhima,arjuna,nakula,sahadeva,draupadi,virata,sudeshna | MBh:Virata.7-12
+T Six servants arrive | छह सेवक आते हैं
+E They hide their weapons in a tree and come one by one to King Virāṭa: Yudhiṣṭhira to play dice, Bhīma to cook, Nakula for the horses, Sahadeva for the cows, Draupadī to dress the queen's hair, and Arjuna, in bangles, to teach the princess to dance.
+H वे अपने शस्त्र एक वृक्ष में छिपाकर एक-एक कर राजा विराट के यहाँ आते हैं: युधिष्ठिर पासा खेलने, भीम रसोई के लिए, नकुल घोड़ों के लिए, सहदेव गायों के लिए, द्रौपदी रानी के केश सजाने, और चूड़ियाँ पहने अर्जुन राजकुमारी को नृत्य सिखाने।
+
+@ kichaka | viratanagara | kichaka,draupadi,bhima,sudeshna | MBh:Virata.14-24
+T The dark dancing-hall | अँधेरी नृत्यशाला
+E The queen's brother Kīcaka hunts Draupadī, and kicks her before the whole court. No one moves. That night she wakes Bhīma in the kitchen. Kīcaka comes to the dancing-hall expecting her, reaches out in the dark, and touches Bhīma.
+H रानी का भाई कीचक द्रौपदी के पीछे पड़ जाता है और भरी सभा में उन्हें लात मारता है। कोई नहीं हिलता। उसी रात वे रसोई में भीम को जगाती हैं। कीचक उनकी आशा में नृत्यशाला आता है, अँधेरे में हाथ बढ़ाता है, और भीम को छूता है।
+
+@ uttara | viratanagara | arjuna,uttara-prince,bhishma,drona,karna,duryodhana,uttaraa,abhimanyu | MBh:Virata.35-72
+T The dancing teacher goes to war | नृत्य-गुरु युद्ध में
+E The Kauravas raid the cattle, and only boastful Prince Uttara is home. He sees the enemy and runs. His driver, the dancing teacher, catches him, takes Gāṇḍīva from the tree and defeats them all alone. The year is over. The princess marries Arjuna's son Abhimanyu.
+H कौरव गायें लूटने आते हैं और घर में केवल डींग हाँकने वाला राजकुमार उत्तर है। शत्रु को देखकर वह भागता है। उसका सारथी, नृत्य-गुरु, उसे पकड़ता है, वृक्ष से गांडीव उतारता है और अकेला सबको हरा देता है। वर्ष पूरा हो चुका है। राजकुमारी का विवाह अर्जुन के पुत्र अभिमन्यु से होता है।
+
+# udyoga | The Effort for Peace | उद्योगपर्व | Five villages would have been enough. | पाँच गाँव भी पर्याप्त होते।
+
+@ choice | dvaraka | krishna,arjuna,duryodhana,balarama | MBh:Udyoga.7
+T An army, or one unarmed man | सेना, या एक निहत्था साथी
+E Both cousins come for Kṛṣṇa's help and find him asleep. He wakes and sees Arjuna first. One may have his great army, the other himself, weaponless. Arjuna chooses Kṛṣṇa. Duryodhana goes home delighted with the army.
+H दोनों चचेरे भाई कृष्ण की सहायता माँगने आते हैं और उन्हें सोया पाते हैं। जागकर वे पहले अर्जुन को देखते हैं। एक को उनकी विशाल सेना मिलेगी, दूसरे को स्वयं वे, निहत्थे। अर्जुन कृष्ण को चुनते हैं। दुर्योधन सेना पाकर प्रसन्न लौटता है।
+
+@ embassy | hastinapura | krishna,duryodhana,dhritarashtra,vidura,gandhari,bhishma,drona | MBh:Udyoga.31;MBh:Udyoga.94-95;MBh:Udyoga.127-131
+T Not a needle's point of land | सुई की नोक भर भूमि नहीं
+E The brothers ask for only five villages. Kṛṣṇa goes himself to plead for peace. "Not as much land as a needle's point," says Duryodhana, and tries to seize the envoy. Kṛṣṇa laughs and shows the hall who he is. Most cannot bear to look.
+H भाई केवल पाँच गाँव माँगते हैं। शांति के लिए कृष्ण स्वयं जाते हैं। दुर्योधन कहता है, "सुई की नोक भर भूमि भी नहीं," और दूत को पकड़ने की चेष्टा करता है। कृष्ण हँसकर सभा को अपना विराट रूप दिखाते हैं। अधिकतर लोग देख भी नहीं पाते।
+
+@ karnatruth | hastinapura | karna,krishna,kunti,surya | MBh:Udyoga.140-146
+T Karṇa learns his mother's name | कर्ण को माता का नाम पता चलता है
+E Kṛṣṇa tells Karṇa the truth: you are the eldest, and the kingdom is yours. Karṇa will not leave the friend who stood by him. Kuntī comes to the river to beg. He promises her this much: whatever happens, she will still have five sons.
+H कृष्ण कर्ण को सत्य बताते हैं: तुम सबसे बड़े हो, राज्य तुम्हारा है। कर्ण उस मित्र को नहीं छोड़ते जिसने साथ दिया था। कुंती नदी तट पर विनती करने आती हैं। वे इतना वचन देते हैं: कुछ भी हो, उनके पाँच पुत्र जीवित रहेंगे।
+
+# bhishma | The Book of Bhīṣma | भीष्मपर्व | Ten days under an old man no one can defeat. | दस दिन, उस वृद्ध के नेतृत्व में जिसे कोई हरा नहीं सकता।
+
+@ gita | kurukshetra | krishna,arjuna,sanjaya,dhritarashtra | MBh:Bhishma.25-42;BG:1;BG:2;BG:11
+D 0 | - | - | bhishma
+P gita-upadesha
+T Arjuna puts down his bow | अर्जुन धनुष रख देते हैं
+E Between the armies Arjuna sees his teachers, uncles and cousins, and his bow slips from his hand. Kṛṣṇa, his driver, speaks to him of duty, of the self that is never killed, of acting without grasping at the fruit, and shows him all the worlds in one body. Arjuna stands up.
+H दोनों सेनाओं के बीच अर्जुन अपने गुरु, चाचा और भाइयों को देखते हैं और धनुष हाथ से छूट जाता है। सारथी कृष्ण उन्हें कर्तव्य, कभी न मरने वाली आत्मा, और फल की आसक्ति बिना कर्म के विषय में बताते हैं, और एक ही देह में सारे लोक दिखाते हैं। अर्जुन उठ खड़े होते हैं।
+
+@ day1 | kurukshetra | bhishma,yudhishthira,abhimanyu,shalya,uttara-prince,yuyutsu,drona | MBh:Bhishma.19;MBh:Bhishma.43-49
+D 1 | - | vajra | bhishma
+T Day 1. Blessings first | पहला दिन। पहले आशीर्वाद
+E Yudhiṣṭhira takes off his armour and walks across alone, to touch the feet of the elders he must fight. Yuyutsu leaves his hundred brothers and crosses to him. By evening young Uttara is dead under Śalya's spear, and the Pāṇḍavas have lost the day.
+H युधिष्ठिर कवच उतारकर अकेले उस पार जाते हैं और जिन बड़ों से लड़ना है उनके चरण छूते हैं। युयुत्सु अपने सौ भाइयों को छोड़कर इस ओर आ जाता है। साँझ तक शल्य की शक्ति से युवा उत्तर मारा जाता है और पहला दिन पांडव हार जाते हैं।
+
+@ day2 | kurukshetra | arjuna,bhishma,bhima,drona,dhrishtadyumna | MBh:Bhishma.50-55
+D 2 | - | krauncha | bhishma
+T Day 2. The heron | दूसरा दिन। क्रौंच
+E The Pāṇḍavas form the great bird Krauñca. Arjuna and Bhīṣma fight so evenly that the gods gather to watch. Bhīma, alone among the elephants, destroys the Kaliṅga army and its king.
+H पांडव क्रौंच पक्षी का व्यूह बनाते हैं। अर्जुन और भीष्म इतनी बराबरी से लड़ते हैं कि देवता देखने आ जाते हैं। हाथियों के बीच अकेले भीम कलिंग की सेना और उसके राजा का नाश कर देते हैं।
+
+@ day3 | kurukshetra | krishna,arjuna,bhishma,duryodhana,bhima | MBh:Bhishma.56-59
+D 3 | garuda | halfmoon | bhishma
+T Day 3. Kṛṣṇa breaks his word | तीसरा दिन। कृष्ण प्रण तोड़ते हैं
+E Garuḍa meets the half-moon. Bhīṣma is destroying everything, and Arjuna cannot bring himself to fight him hard. Kṛṣṇa, who swore not to fight, leaps down with his discus. Bhīṣma folds his hands: come, kill me. Arjuna holds Kṛṣṇa back by both arms.
+H गरुड़ व्यूह के सामने अर्धचंद्र। भीष्म सब नष्ट कर रहे हैं और अर्जुन मन से लड़ नहीं पाते। युद्ध न करने का प्रण लेने वाले कृष्ण चक्र लेकर रथ से कूद पड़ते हैं। भीष्म हाथ जोड़ते हैं: आइए, मुझे मारिए। अर्जुन दोनों बाँहों से कृष्ण को रोक लेते हैं।
+
+@ day4 | kurukshetra | bhima,ghatotkacha,bhagadatta,duryodhana,bhishma | MBh:Bhishma.60-64
+D 4 | - | halfmoon | bhishma
+T Day 4. The first of the hundred | चौथा दिन। सौ में से पहले
+E The half-moon is drawn up once more. Bhīma kills eight of Duryodhana's brothers, the first of the hundred to fall. Bhagadatta's elephant strikes him down, and his son Ghaṭotkaca comes roaring to cover him.
+H अर्धचंद्र फिर बनाया जाता है। भीम दुर्योधन के आठ भाइयों को मार देते हैं, सौ में से गिरने वाले पहले। भगदत्त का हाथी उन्हें घायल करता है, और उनका पुत्र घटोत्कच गरजता हुआ रक्षा को आता है।
+
+@ day5 | kurukshetra | bhurishravas,satyaki,bhishma,bhima,shikhandi,arjuna | MBh:Bhishma.69-74
+D 5 | makara | shyena | bhishma
+T Day 5. The sea-beast and the hawk | पाँचवाँ दिन। मकर और श्येन
+E Bhīma is the beak of the hawk and drives straight into the mouth of the makara. Bhūriśravas kills all ten of Sātyaki's sons, one after another. Sātyaki will not forget it.
+H भीम श्येन व्यूह की चोंच हैं और सीधे मकर के मुख में घुस जाते हैं। भूरिश्रवा सात्यकि के दसों पुत्रों को एक के बाद एक मार देता है। सात्यकि इसे नहीं भूलेंगे।
+
+@ day6 | kurukshetra | bhima,dhrishtadyumna,drona,duryodhana,bhishma | MBh:Bhishma.75-79
+D 6 | krauncha | makara | bhishma
+T Day 6. Bhīma on foot | छठा दिन। पैदल भीम
+E The shapes are exchanged: the makara is now the Pāṇḍavas', the crane the Kauravas'. Bhīma leaves his chariot and walks into the enemy with his mace. Dhṛṣṭadyumna finds the empty chariot, weeps, and follows the path of broken elephants to him.
+H व्यूह बदल जाते हैं: अब मकर पांडवों का है और क्रौंच कौरवों का। भीम रथ छोड़कर गदा लिए शत्रुओं में पैदल घुस जाते हैं। धृष्टद्युम्न खाली रथ देखकर रो पड़ते हैं और टूटे हाथियों के मार्ग से उन तक पहुँचते हैं।
+
+@ day7 | kurukshetra | bhishma,drona,virata,iravan,ghatotkacha,bhagadatta,yudhishthira | MBh:Bhishma.82-87
+D 7 | mandala | vajra | bhishma
+T Day 7. The circle and the thunderbolt | सातवाँ दिन। मंडल और वज्र
+E Bhīṣma draws his men into a great ring, and the thunderbolt is driven against it. Droṇa kills Virāṭa's son Śaṅkha before his father's eyes. At night men on both sides listen to music, and for an hour no one speaks of war.
+H भीष्म अपनी सेना को विशाल मंडल में सजाते हैं और उस पर वज्र चलाया जाता है। द्रोण विराट के पुत्र शंख को पिता की आँखों के सामने मार देते हैं। रात को दोनों ओर के योद्धा संगीत सुनते हैं और घड़ी भर कोई युद्ध की बात नहीं करता।
+
+@ day8 | kurukshetra | iravan,alambusha,arjuna,ghatotkacha,bhima,duryodhana | MBh:Bhishma.88-97
+D 8 | ocean | shringataka | bhishma
+T Day 8. Arjuna's son Irāvān | आठवाँ दिन। अर्जुन-पुत्र इरावान
+E One army rolls like an ocean, and the other sets horns against it. Irāvān, Arjuna's son by the nāga Ulūpī, dies under the rākṣasa Alambuṣa's sword. Ghaṭotkaca cries out so loudly that the earth shakes. Arjuna hears of it only in the evening.
+H एक सेना समुद्र की तरह उमड़ती है, दूसरी उसके सामने सींग तान देती है। नागकन्या उलूपी से जन्मे अर्जुन के पुत्र इरावान राक्षस अलंबुष की तलवार से मारे जाते हैं। घटोत्कच इतनी ज़ोर से चीखता है कि धरती काँप उठती है। अर्जुन को साँझ को पता चलता है।
+
+@ day9 | kurukshetra | bhishma,krishna,arjuna,yudhishthira,shikhandi | MBh:Bhishma.100-108
+D 9 | sarvatobhadra | - | bhishma
+T Day 9. "How can we kill you?" | नौवाँ दिन। "आपको कैसे मारें?"
+E Behind the array that is safe on every side, Bhīṣma cannot be stopped. Kṛṣṇa runs at him again, a whip in his hand. That night the brothers go to the old man's tent and ask him how he can be killed. He tells them: put Śikhaṇḍin in front.
+H हर ओर से सुरक्षित सर्वतोभद्र व्यूह के पीछे भीष्म को रोकना असंभव है। कृष्ण हाथ में चाबुक लिए फिर उन पर दौड़ते हैं। उस रात भाई वृद्ध के शिविर में जाकर पूछते हैं कि उन्हें कैसे मारा जाए। वे बता देते हैं: शिखंडी को आगे रखो।
+
+@ day10 | kurukshetra | bhishma,shikhandi,arjuna,amba,karna,duryodhana | MBh:Bhishma.109-124
+D 10 | - | - | bhishma
+T Day 10. The bed of arrows | दसवाँ दिन। शरशय्या
+E Śikhaṇḍin, who was once Ambā, leads. Bhīṣma lowers his bow. Arjuna's arrows cover him until, falling, his body does not touch the ground. Arjuna makes him a pillow of three arrows and brings water out of the earth. He will choose his own hour to die.
+H शिखंडी, जो कभी अंबा थे, सबसे आगे हैं। भीष्म धनुष झुका देते हैं। अर्जुन के बाण उन्हें ऐसे ढक लेते हैं कि गिरने पर भी शरीर धरती को नहीं छूता। अर्जुन तीन बाणों का तकिया बनाते हैं और धरती से जल निकालते हैं। वे अपनी मृत्यु का समय स्वयं चुनेंगे।
+
+# drona | The Book of Droṇa | द्रोणपर्व | The rules of war are broken, one by one. | युद्ध के नियम एक-एक कर टूटते हैं।
+
+@ day11 | kurukshetra | drona,karna,yudhishthira,arjuna,duryodhana,abhimanyu | MBh:Drona.7;MBh:Drona.12-16
+D 11 | shakata | krauncha | drona
+T Day 11. Take Yudhiṣṭhira alive | ग्यारहवाँ दिन। युधिष्ठिर को जीवित पकड़ो
+E Droṇa commands, and Karṇa, who had stayed away while Bhīṣma led, enters the war. The plan is to capture Yudhiṣṭhira and make him gamble again. Droṇa almost has him when Arjuna comes, and it grows dark.
+H अब द्रोण सेनापति हैं, और भीष्म के रहते अलग रहे कर्ण युद्ध में उतरते हैं। योजना है कि युधिष्ठिर को पकड़कर फिर जुआ खिलाया जाए। द्रोण उन्हें लगभग पकड़ लेते हैं, तभी अर्जुन आ जाते हैं और साँझ हो जाती है।
+
+@ day12 | kurukshetra | bhagadatta,arjuna,krishna,susharman,drona,yudhishthira | MBh:Drona.17-32
+D 12 | garuda | halfmoon | drona
+T Day 12. The elephant king | बारहवाँ दिन। हाथी वाला राजा
+E Suśarman and his brothers swear to die or kill Arjuna, and draw him far away. Old Bhagadatta on his elephant breaks through everyone left. He throws Viṣṇu's own weapon at Arjuna. Kṛṣṇa takes it on his chest, where it becomes a garland, and Arjuna shoots.
+H सुशर्मा और उसके भाई शपथ लेते हैं कि मरेंगे या अर्जुन को मारेंगे, और उन्हें दूर खींच ले जाते हैं। वृद्ध भगदत्त अपने हाथी पर सबको रौंदता जाता है। वह अर्जुन पर वैष्णव अस्त्र चलाता है। कृष्ण उसे अपनी छाती पर लेते हैं, जहाँ वह माला बन जाता है, और अर्जुन बाण चलाते हैं।
+
+@ day13 | kurukshetra | abhimanyu,jayadratha,drona,karna,duryodhana,kripa,ashwatthama,yudhishthira | MBh:Drona.32-49
+P abhimanyu-chakravyuha
+D 13 | chakra | - | drona
+T Day 13. The boy in the wheel | तेरहवाँ दिन। चक्रव्यूह में बालक
+E Arjuna is drawn away again, and Droṇa forms the wheel. Abhimanyu, barely grown, knows how to break in but not how to come out. He goes. Jayadratha's one day has come, and he shuts the gap behind him. Six great warriors surround one boy with a chariot wheel in his hands.
+H अर्जुन फिर दूर हैं और द्रोण चक्रव्यूह रचते हैं। किशोर अभिमन्यु भीतर जाना जानते हैं, निकलना नहीं। वे जाते हैं। जयद्रथ का वह एक दिन आ गया है, और वह पीछे का मार्ग रोक देता है। छह महारथी उस बालक को घेर लेते हैं जिसके हाथ में केवल रथ का पहिया बचा है।
+
+@ day14 | kurukshetra | arjuna,jayadratha,krishna,satyaki,bhurishravas,drona,bhima | MBh:Drona.73;MBh:Drona.85-146
+D 14 | chakrashakata | - | drona
+T Day 14. Before the sun goes down | चौदहवाँ दिन। सूर्यास्त से पहले
+E Arjuna has sworn: Jayadratha dies before sunset, or I walk into fire. Droṇa hides him behind a cart, a lotus and a needle, miles deep. Arjuna cuts through all of it. Kṛṣṇa darkens the sky, Jayadratha lifts his head to look, and the arrow is already flying.
+H अर्जुन की शपथ है: सूर्यास्त से पहले जयद्रथ मरेगा, नहीं तो मैं अग्नि में प्रवेश करूँगा। द्रोण उसे शकट, पद्म और सूची व्यूह के पीछे मीलों भीतर छिपाते हैं। अर्जुन सब चीरते चले जाते हैं। कृष्ण आकाश को अंधकार से ढक देते हैं, जयद्रथ देखने को सिर उठाता है, और बाण चल चुका होता है।
+
+@ night14 | kurukshetra | ghatotkacha,karna,alayudha,bhima,krishna,duryodhana | MBh:Drona.153-180
+D 14 | - | - | drona | night
+T Night 14. The giant falls | चौदहवीं रात। महाकाय का अंत
+E For the first time the fighting does not stop at dark. By torchlight Ghaṭotkaca, strongest at night, is destroying the army. Karṇa has one spear, saved for Arjuna. He has to use it. Ghaṭotkaca makes himself enormous and falls on the enemy. Everyone weeps but Kṛṣṇa.
+H पहली बार अंधेरा होने पर भी युद्ध नहीं रुकता। मशालों के प्रकाश में रात में सबसे बलवान घटोत्कच सेना का नाश कर रहा है। कर्ण के पास अर्जुन के लिए बचाई एक ही शक्ति है। उन्हें वही चलानी पड़ती है। घटोत्कच विशाल रूप लेकर शत्रुओं पर गिरता है। कृष्ण को छोड़ सब रोते हैं।
+
+@ day15 | kurukshetra | drona,yudhishthira,bhima,dhrishtadyumna,ashwatthama,drupada,virata | MBh:Drona.187-202
+D 15 | - | - | drona
+T Day 15. Half a truth | पंद्रहवाँ दिन। आधा सत्य
+E Droṇa kills both old kings, Drupada and Virāṭa. Bhīma kills an elephant named Aśvatthāmā and shouts that Aśvatthāmā is dead. Droṇa asks the one man who never lies. Yudhiṣṭhira says yes, and murmurs: the elephant. Droṇa lays down his weapons, and Dhṛṣṭadyumna cuts off his head.
+H द्रोण दोनों वृद्ध राजाओं, द्रुपद और विराट, को मार देते हैं। भीम अश्वत्थामा नाम के हाथी को मारकर चिल्लाते हैं कि अश्वत्थामा मारा गया। द्रोण उससे पूछते हैं जो कभी झूठ नहीं बोलता। युधिष्ठिर हाँ कहते हैं, और धीमे से: हाथी। द्रोण शस्त्र रख देते हैं और धृष्टद्युम्न उनका सिर काट देते हैं।
+
+# karna | The Book of Karṇa | कर्णपर्व | Two brothers, and only one of them knows. | दो भाई, और केवल एक को सत्य पता है।
+
+@ day16 | kurukshetra | karna,arjuna,nakula,ashwatthama,yudhishthira | MBh:Karna.11;MBh:Karna.24
+D 16 | makara | halfmoon | karna
+T Day 16. Nakula is let go | सोलहवाँ दिन। नकुल को छोड़ दिया
+E Karṇa commands at last. He beats Nakula, hooks his bow round his neck, and sends him back alive. He has not forgotten his promise to Kuntī. Nakula never learns why.
+H अंततः कर्ण सेनापति हैं। वे नकुल को हराते हैं, धनुष उनके गले में डालते हैं और जीवित लौटा देते हैं। कुंती को दिया वचन वे नहीं भूले। नकुल को कभी कारण पता नहीं चलता।
+
+@ day17 | kurukshetra | karna,arjuna,krishna,shalya,bhima,dushasana,vrishasena,ashvasena | MBh:Karna.46;MBh:Karna.83;MBh:Karna.89-91
+D 17 | brihaspati | - | karna
+T Day 17. The wheel sinks | सत्रहवाँ दिन। पहिया धँसता है
+E Bhīma keeps his oath on Duḥśāsana. Then Karṇa and Arjuna meet. Karṇa's chariot wheel sinks into the earth, and he asks for a fair pause while he frees it. "Where was fairness when Draupadī was in the hall?" says Kṛṣṇa. Arjuna shoots.
+H भीम दुःशासन पर अपनी शपथ पूरी करते हैं। फिर कर्ण और अर्जुन आमने-सामने होते हैं। कर्ण के रथ का पहिया धरती में धँस जाता है और वे उसे निकालने तक धर्म के नाम पर रुकने को कहते हैं। कृष्ण कहते हैं, "जब द्रौपदी सभा में थीं, तब धर्म कहाँ था?" अर्जुन बाण चला देते हैं।
+
+# shalya | The Last Day | शल्यपर्व | One king left, at the bottom of a lake. | एक राजा शेष, सरोवर के तल में।
+
+@ day18 | kurukshetra | shalya,yudhishthira,shakuni,sahadeva,duryodhana,bhima,balarama,krishna | MBh:Shalya.8;MBh:Shalya.17;MBh:Shalya.28;MBh:Shalya.30-32;MBh:Shalya.57-58
+D 18 | sarvatobhadra | three | shalya
+T Day 18. The mace duel | अठारहवाँ दिन। गदायुद्ध
+E Gentle Yudhiṣṭhira kills Śalya, and Sahadeva kills Śakuni. Of eleven armies four men are left. Duryodhana hides in a lake, then comes out to fight Bhīma with the mace. He is winning. Bhīma strikes him on the thighs, below the belt, as he swore in the dice hall.
+H शांत युधिष्ठिर शल्य को मारते हैं और सहदेव शकुनि को। ग्यारह अक्षौहिणी में से चार योद्धा बचते हैं। दुर्योधन सरोवर में छिपता है, फिर निकलकर भीम से गदायुद्ध करता है। वह जीत रहा है। भीम नियम तोड़कर जाँघों पर प्रहार करते हैं, जैसी शपथ उन्होंने द्यूतसभा में ली थी।
+
+# sauptika | The Night Raid | सौप्तिकपर्व | The war is over. The killing is not. | युद्ध समाप्त है, संहार नहीं।
+
+@ raid | kurukshetra | ashwatthama,kripa,kritavarma,dhrishtadyumna,upapandavas,shikhandi,draupadi,duryodhana | MBh:Sauptika.1;MBh:Sauptika.8-9
+T The owl and the crows | उल्लू और कौवे
+E Aśvatthāmā, sleepless, watches an owl kill sleeping crows, and understands what he can do. He goes into the camp in the dark. Dhṛṣṭadyumna, Śikhaṇḍin and all five of Draupadī's sons die in their sleep. Duryodhana hears the news, and dies content.
+H जागता हुआ अश्वत्थामा एक उल्लू को सोए कौवों का संहार करते देखता है और समझ जाता है कि क्या कर सकता है। वह अँधेरे में शिविर में घुसता है। धृष्टद्युम्न, शिखंडी और द्रौपदी के पाँचों पुत्र नींद में मारे जाते हैं। दुर्योधन यह सुनकर संतोष से प्राण छोड़ता है।
+
+@ weapon | - | ashwatthama,arjuna,krishna,vyasa,uttaraa,parikshit,draupadi | MBh:Sauptika.13-16
+T The weapon that could not be called back | अस्त्र जो लौटाया न जा सका
+E Hunted down, Aśvatthāmā turns a blade of grass into a weapon that could end the world. Arjuna answers it, and the sages stand between. Arjuna can call his back. Aśvatthāmā cannot, and sends it into the wombs of the Pāṇḍava women. Kṛṣṇa promises that the last child will live.
+H पीछा किए जाने पर अश्वत्थामा एक तिनके को ऐसा अस्त्र बना देता है जो संसार मिटा सकता है। अर्जुन भी उत्तर में अस्त्र चलाते हैं और ऋषि बीच में आ खड़े होते हैं। अर्जुन अपना लौटा लेते हैं। अश्वत्थामा नहीं लौटा पाता और उसे पांडव स्त्रियों के गर्भ पर छोड़ देता है। कृष्ण वचन देते हैं कि अंतिम शिशु जीवित रहेगा।
+
+# stri | The Women | स्त्रीपर्व | Those who are left walk among the dead. | जो बचे हैं, वे मृतकों के बीच चलते हैं।
+
+@ women | kurukshetra | gandhari,krishna,dhritarashtra,kunti,draupadi,karna,yudhishthira,bhima | MBh:Stri.12;MBh:Stri.16-27
+T Gāndhārī takes in the field | गांधारी रणभूमि देखती हैं
+E The blind king crushes an iron Bhīma in his arms. Gāndhārī, given sight of the whole field, finds her hundred sons one by one. You could have stopped this, she tells Kṛṣṇa: your own people will end like mine. He smiles and accepts it. At the river Kuntī finally says whose son Karṇa was.
+H नेत्रहीन राजा अपनी बाँहों में लोहे के भीम को चूर कर देते हैं। गांधारी को पूरी रणभूमि देखने की दृष्टि मिलती है और वे अपने सौ पुत्रों को एक-एक कर पाती हैं। वे कृष्ण से कहती हैं: तुम इसे रोक सकते थे, तुम्हारा कुल भी मेरे कुल की तरह नष्ट होगा। वे मुस्कुराकर स्वीकार करते हैं। नदी पर कुंती अंततः बताती हैं कि कर्ण किसके पुत्र थे।
+
+# shanti | Peace and Teaching | शान्ति और अनुशासन पर्व | A dying man teaches a king who does not want to rule. | एक मरणासन्न वृद्ध उस राजा को सिखाता है जो राज नहीं चाहता।
+
+@ teaching | kurukshetra | bhishma,yudhishthira,krishna,vyasa | MBh:Shanti.45-56;MBh:Anushasana.167-168
+T What the old man knew | वृद्ध का ज्ञान
+E Yudhiṣṭhira has won, and wants only to leave for the forest. From his bed of arrows Bhīṣma teaches him: how to rule, how to live in hard times, how to be free. When the sun turns north, the old man looks at Kṛṣṇa, gathers his breath, and lets go.
+H युधिष्ठिर जीत चुके हैं और केवल वन जाना चाहते हैं। शरशय्या से भीष्म उन्हें सिखाते हैं: राज कैसे करें, कठिन समय में कैसे जिएँ, मुक्त कैसे हों। सूर्य के उत्तर की ओर मुड़ने पर वृद्ध कृष्ण को देखते हैं, प्राण समेटते हैं, और देह छोड़ देते हैं।
+
+# ashvamedhika | The Horse | आश्वमेधिकपर्व | A horse wanders, and a small animal laughs at a great king. | एक घोड़ा विचरता है, और एक छोटा जीव महान राजा पर हँसता है।
+
+@ horse | hastinapura | arjuna,babhruvahana,ulupi,chitrangada-queen,parikshit,krishna,yudhishthira | MBh:Ashvamedhika.66-70;MBh:Ashvamedhika.79-81
+T Killed by his son, and woken | पुत्र के हाथों मृत्यु, और फिर जीवन
+E Parīkṣit is born dead, and Kṛṣṇa gives him life by the truth he has kept. Arjuna follows the sacrificial horse across the land. In Maṇipūra his own son Babhruvāhana kills him in battle, and Ulūpī brings a jewel from the nāga world to wake him.
+H परीक्षित मृत जन्मते हैं और कृष्ण अपने सत्य के बल से उन्हें जीवन देते हैं। अर्जुन यज्ञ के घोड़े के पीछे देश भर में जाते हैं। मणिपुर में उनका अपना पुत्र बभ्रुवाहन युद्ध में उन्हें मार देता है, और उलूपी नागलोक से मणि लाकर उन्हें जगाती हैं।
+
+@ mongoose | hastinapura | golden-mongoose,yudhishthira | MBh:Ashvamedhika.90
+T The mongoose laughs | नेवला हँसता है
+E At the end of the great sacrifice comes a mongoose, half of it gold. Once, it says, a starving family gave a guest their last handful of flour, and half of me turned to gold where I rolled in the crumbs. I have rolled here too. Nothing has changed.
+H महान यज्ञ के अंत में एक नेवला आता है, जिसका आधा शरीर सोने का है। वह कहता है: एक बार भूखे परिवार ने अतिथि को अपना अंतिम मुट्ठी भर सत्तू दे दिया था, और वहाँ लोटने से मेरा आधा शरीर सोने का हो गया। मैं यहाँ भी लोटा हूँ। कुछ नहीं बदला।
+
+# ashramavasika | The Elders Leave | आश्रमवासिकपर्व | The last of the old generation goes into the trees. | पुरानी पीढ़ी के अंतिम लोग वन में चले जाते हैं।
+
+@ elders | haridwar | dhritarashtra,gandhari,kunti,vidura,sanjaya,vyasa,yudhishthira | MBh:Ashramavasika.15-16;MBh:Ashramavasika.31-33;MBh:Ashramavasika.37
+T One night with the dead | मृतकों के साथ एक रात
+E After fifteen years the old king goes to the forest, and Kuntī goes with the couple whose sons killed hers. One night Vyāsa calls the dead out of the Gaṅgā, and until dawn enemies embrace. Later a forest fire comes. The three do not run.
+H पंद्रह वर्ष बाद वृद्ध राजा वन जाते हैं, और कुंती भी उन्हीं के साथ जाती हैं। एक रात व्यास गंगा से मृतकों को बुलाते हैं, और भोर तक शत्रु एक-दूसरे को गले लगाते हैं। बाद में वन में आग लगती है। वे तीनों भागते नहीं।
+
+# mausala | The Clubs | मौसलपर्व | A joke, a curse, and a city under the sea. | एक उपहास, एक शाप, और समुद्र में डूबा नगर।
+
+@ clubs | prabhasa | krishna,balarama,samba,satyaki,kritavarma,jara,ananta-shesha | MBh:Mausala.1-4
+T The end of Kṛṣṇa's people | कृष्ण के कुल का अंत
+E The boys of Dvārakā mock some sages, and are cursed to die by an iron club. They grind it to dust and throw it in the sea, and it grows back as reeds. At Prabhāsa, drunk, they kill each other with them. Balarāma leaves as a white serpent. A hunter takes Kṛṣṇa's foot for a deer.
+H द्वारका के युवक ऋषियों का उपहास करते हैं और शाप पाते हैं कि लोहे के मूसल से मरेंगे। वे उसे पीसकर समुद्र में डाल देते हैं, और वह सरकंडे बनकर उगता है। प्रभास में मदिरा पीकर वे उन्हीं से एक-दूसरे को मार देते हैं। बलराम श्वेत सर्प बनकर जाते हैं। एक शिकारी कृष्ण के चरण को मृग समझ लेता है।
+
+@ sea | dvaraka | arjuna,krishna | MBh:Mausala.7
+T The sea takes Dvārakā | द्वारका समुद्र में
+E Arjuna leads the widows and children out, and the sea comes in behind them, street by street. Bandits attack on the road. He reaches for Gāṇḍīva and can barely string it. The weapons do not come when he calls.
+H अर्जुन विधवाओं और बच्चों को लेकर निकलते हैं और पीछे समुद्र गली-गली भरता आता है। मार्ग में लुटेरे आक्रमण करते हैं। वे गांडीव उठाते हैं और कठिनाई से डोरी चढ़ा पाते हैं। बुलाने पर भी अस्त्र नहीं आते।
+
+# svarga | The Last Journey | महाप्रस्थान और स्वर्गारोहण पर्व | Five brothers, a woman and a dog walk north. | पाँच भाई, एक स्त्री और एक कुत्ता उत्तर की ओर चलते हैं।
+
+@ climb | himavan | yudhishthira,draupadi,sahadeva,nakula,arjuna,bhima,dharma-dog,indra | MBh:Mahaprasthanika.1-3
+T The dog at heaven's gate | स्वर्ग के द्वार पर कुत्ता
+E They crown Parīkṣit and climb towards Meru. Draupadī falls, then Sahadeva, Nakula, Arjuna and Bhīma. Yudhiṣṭhira walks on with a stray dog. Indra offers him heaven, without the dog. He will not leave one who trusted him. The dog is Dharma, his father.
+H वे परीक्षित का राजतिलक कर मेरु की ओर चढ़ते हैं। द्रौपदी गिरती हैं, फिर सहदेव, नकुल, अर्जुन और भीम। युधिष्ठिर एक कुत्ते के साथ चलते रहते हैं। इंद्र उन्हें स्वर्ग ले जाना चाहते हैं, कुत्ते के बिना। वे उसे नहीं छोड़ते जिसने उन पर विश्वास किया। वह कुत्ता धर्म हैं, उनके पिता।
+
+@ heaven | svarga | yudhishthira,duryodhana,karna,bhima,arjuna,draupadi,krishna,indra,yama | MBh:Svargarohana.1-5
+T Where his brothers are | जहाँ उनके भाई हैं
+E In heaven he finds Duryodhana on a throne, and his own family nowhere. He is led down a dark road to voices crying in pain. They are his brothers. "Then I will stay here," he says. And the darkness lifts: it was the last test, and the last lie.
+H स्वर्ग में उन्हें सिंहासन पर दुर्योधन मिलता है, और अपना परिवार कहीं नहीं। उन्हें अँधेरे मार्ग से नीचे ले जाया जाता है जहाँ पीड़ा की आवाज़ें हैं। वे उनके भाई हैं। "तो मैं यहीं रहूँगा," वे कहते हैं। और अंधकार हट जाता है: वह अंतिम परीक्षा थी, और अंतिम माया।

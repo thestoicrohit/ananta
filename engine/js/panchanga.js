@@ -5,6 +5,7 @@
 // in the browser; a place is remembered on the device only, and a location is never sent.
 // Checked against published New Delhi values by tools/panchanga-test.mjs.
 // =====================================================================================
+import { devaName, toDevanagari, dateLoc } from "./translit.js";
 import { skyAt, lunarMonth, moonSVG, NAKSHATRA_IDS } from "./sky.js";
 
 const MIN = 6e4, HOUR = 36e5, DAY = 864e5, RAD = Math.PI / 180;
@@ -115,7 +116,7 @@ function todayAt(place) {
 export function panchangaToday() { const place = savedPlace(); return { place, p: panchanga(...todayAt(place), place), time: clock(place) }; }
 function clock(place) {
   const zone = typeof place.offset === "function" ? {} : { timeZone: "Asia/Kolkata" };
-  const t = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit", ...zone }), w = new Intl.DateTimeFormat(undefined, { weekday: "short", ...zone });
+  const t = new Intl.DateTimeFormat(dateLoc(), { hour: "numeric", minute: "2-digit", ...zone }), w = new Intl.DateTimeFormat(dateLoc(), { weekday: "short", ...zone });
   return (ms, ref) => (ms == null ? "—" : t.format(ms) + (ref != null && w.format(ms) !== w.format(ref) ? ", " + w.format(ms) : ""));
 }
 
@@ -208,9 +209,9 @@ export function installPanchanga(SacredYear) {
     sel.onchange = () => this._setPlace(sel.value);
     bar.appendChild(sel); hero.appendChild(bar);
 
-    hero.appendChild(h("div", "yr-when", p.isToday ? "Today" : date.toLocaleDateString(undefined, { weekday: "long", timeZone: "UTC" })));
-    hero.appendChild(h("h3", "yr-name", date.toLocaleDateString(undefined, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })));
-    hero.appendChild(h("div", "yr-date", `${p.month.adhika ? "Adhika " : ""}${p.month.name} ${tithiWord(p.tithi[0].n)} · Vikrama ${p.vikrama} · Śaka ${p.saka}`));
+    hero.appendChild(h("div", "yr-when", p.isToday ? "Today" : date.toLocaleDateString(dateLoc(), { weekday: "long", timeZone: "UTC" })));
+    hero.appendChild(h("h3", "yr-name", date.toLocaleDateString(dateLoc(), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })));
+    hero.appendChild(h("div", "yr-date", g.hindi ? `${p.month.adhika ? "अधिक " : ""}${toDevanagari(p.month.name)} ${toDevanagari(tithiWord(p.tithi[0].n))} · विक्रम ${p.vikrama} · शक ${p.saka}` : `${p.month.adhika ? "Adhika " : ""}${p.month.name} ${tithiWord(p.tithi[0].n)} · Vikrama ${p.vikrama} · Śaka ${p.saka}`));
 
     // festivals kept on this day
     const same = (e) => e.date.getFullYear() === p.y && e.date.getMonth() === p.m && e.date.getDate() === p.d;
@@ -229,6 +230,17 @@ export function installPanchanga(SacredYear) {
       q.appendChild(h("blockquote", null, (g.hindi && v.hindi) || v.translation));
       const b = h("button", "pn-link", v.ref + " ↗"); b.title = "Read it with its transliteration and note"; b.onclick = () => this.onVerse?.(cite); q.appendChild(b);
       hero.appendChild(q);
+    }
+    if (this.cards) { // the day as a picture, to send
+      const b = h("button", "yr-share pn-card", "✉ Send today's card"); if (!p.isToday) b.textContent = "✉ Send this day's card";
+      b.onclick = () => {
+        const hi = g.hindi, nm = (n) => (n ? (hi ? devaName(n) : n.name) : ""), v = pickV?.[1];
+        this.cards.openDay({ date: date.toLocaleDateString(dateLoc(), { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }), tithi: hi ? toDevanagari(tithiWord(p.tithi[0].n)) : tithiWord(p.tithi[0].n),
+          month: hi ? `${toDevanagari(p.month.name)} · विक्रम ${p.vikrama}` : `${p.month.name} · Vikrama ${p.vikrama}`, nakshatra: nm(g.get(NAKSHATRA_IDS[p.nakshatra[0].n])), lord,
+          sunrise: p.polar ? "" : time(p.sunrise), sunset: p.polar ? "" : time(p.sunset), place: this.place.id === "me" ? "" : hi ? this.hindiOf?.(this.place.name) || this.place.name : this.place.name, // where you are is never written on a card
+          fests: fests.map((e) => ({ name: this._fx(e.fest, "name").split(" · ")[0], nodes: e.fest.nodes })), verse: v && { dev: v.devanagari, text: (hi && v.hindi) || v.translation, ref: hi ? this.hindiOf?.(v.ref) || v.ref : v.ref, node: v.node }, link: location.href.split("#")[0] + "#/year/today" });
+      };
+      hero.appendChild(b);
     }
     // the five limbs
     const dl = h("dl", "pn-limbs");

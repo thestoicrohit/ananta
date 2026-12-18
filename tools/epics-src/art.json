@@ -1,0 +1,494 @@
+{
+ "ramayana/verse": {
+  "image": "assets/epic/ramayana-verse.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Valmiki_Sees_the_Hunter_Killing_a_Pair_of_Kraunch_birds.jpg"
+ },
+ "ramayana/rite": {
+  "image": "assets/epic/ramayana-rite.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Agnipurusa_give_food_to_dasratha.jpg"
+ },
+ "ramayana/birth": {
+  "image": "assets/epic/ramayana-birth.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ayodhya_celebrates_the_birth_of_Rama_and_his_brothers.jpg"
+ },
+ "ramayana/asked": {
+  "image": "assets/epic/ramayana-asked.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vishvamitra_Dasharatha_Rama_Lakshmana.jpg"
+ },
+ "ramayana/tataka": {
+  "image": "assets/epic/ramayana-tataka.webp",
+  "artist": "Mushfiq, Freer Ramayana",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Laksmana_attack_Tataka.jpg"
+ },
+ "ramayana/bow": {
+  "image": "assets/epic/ramayana-bow.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Rama-breaking-bow.jpg"
+ },
+ "ramayana/wedding": {
+  "image": "assets/epic/ramayana-wedding.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_marriage_ceremony_of_Rama_and_Sita.jpg"
+ },
+ "ramayana/parashurama": {
+  "image": "assets/epic/ramayana-parashurama.webp",
+  "artist": "Manohar of Mewar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Meeting_of_Rama_and_Parashurama,_from_the_Mewar_Ramayana.jpg"
+ },
+ "ramayana/boons": {
+  "image": "assets/epic/ramayana-boons.webp",
+  "artist": "Ravi Varma Press",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kaikeyi_vilap.jpg"
+ },
+ "ramayana/leaving": {
+  "image": "assets/epic/ramayana-leaving.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita_and_Lakshmana_leaving_the_palace_of_Ayodhya_for_exile.jpg"
+ },
+ "ramayana/guha": {
+  "image": "assets/epic/ramayana-guha.webp",
+  "artist": "Painter from the First Generation after Nainsukh",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita_and_Lakshmana_Cross_the_Ganga,_Folio_from_a_Ramayana_series.jpg"
+ },
+ "ramayana/prayaga": {
+  "image": "assets/epic/ramayana-prayaga.webp",
+  "artist": "Kangra workshop",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama,_Sita,_and_Lakshmana_at_the_Hermitage_of_Bharadvaja_Page_from_a_dispersed_Ramayana_(Story_of_King_Rama),_ca._1780.jpg"
+ },
+ "ramayana/death": {
+  "image": "assets/epic/ramayana-death.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Death_of_King_Dasharatha.jpg"
+ },
+ "ramayana/sandals": {
+  "image": "assets/epic/ramayana-sandals.webp",
+  "artist": "Guman, probably",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bharata_meets_Rama_in_Chitrakoot.jpg"
+ },
+ "ramayana/nandigrama": {
+  "image": "assets/epic/ramayana-nandigrama.webp",
+  "artist": "Guman",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bharata_returning_to_Ayodhya_with_Rama%27s_padukas_-_sandals.jpg"
+ },
+ "ramayana/anasuya": {
+  "image": "assets/epic/ramayana-anasuya.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sage_Atri_and_his_wife_Anusuya_welcoming_Rama_Sita_and_Lakshmana_in_their_hermitage.jpg"
+ },
+ "ramayana/viradha": {
+  "image": "assets/epic/ramayana-viradha.webp",
+  "artist": "Photo: SpeakingArch",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Destruction_of_Demon,_Viradha,_and_ascent_of_Sage_Sharabhanga_to_heaven,_Kangra_School_of_Art,_circa_1780_CE,_CSMVS,_Mumbai.jpg"
+ },
+ "ramayana/agastya": {
+  "image": "assets/epic/ramayana-agastya.webp",
+  "artist": "Master of the first generation after Nainsukh",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_ascetics_ask_Rama_for_protection..jpg"
+ },
+ "ramayana/jatayu": {
+  "image": "assets/epic/ramayana-jatayu.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:At_Panchavati_-_Lakshmana_preparing_food_and_Sita_making_a_garland_of_flowers.jpg"
+ },
+ "ramayana/surpanakha": {
+  "image": "assets/epic/ramayana-surpanakha.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lakshmana_cuts_the_nose_of_Surpanakha.jpg"
+ },
+ "ramayana/khara": {
+  "image": "assets/epic/ramayana-khara.webp",
+  "artist": "Unknown painter, Shangri",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Rama_piercing_the_Ravana%27s_neck_with_his_arrows-20131006.jpg"
+ },
+ "ramayana/abduction": {
+  "image": "assets/epic/ramayana-abduction.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ravana_comes_in_disguise_with_a_begging_bowl_to_abduct_Sita.jpg"
+ },
+ "ramayana/jatayufall": {
+  "image": "assets/epic/ramayana-jatayufall.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Ravana_Sita_Jathayu.jpg"
+ },
+ "ramayana/kabandha": {
+  "image": "assets/epic/ramayana-kabandha.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_attacks_Kabandha.jpg"
+ },
+ "ramayana/hanuman": {
+  "image": "assets/epic/ramayana-hanuman.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%81ma_and_Lak%E1%B9%A3ma%E1%B9%87a_meeting_Hanum%C4%81n_at_Rishyamukha.jpg"
+ },
+ "ramayana/alliance": {
+  "image": "assets/epic/ramayana-alliance.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Lakshmana_Meet_Sugriva_at_Matanga%E2%80%99s_Hermitage.jpg"
+ },
+ "ramayana/vali": {
+  "image": "assets/epic/ramayana-vali.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_Kills_Vali,_Folio_from_the_%27Impey%27_Ramayana_(Adventures_of_Rama)_LACMA_M.72.88.3.jpg"
+ },
+ "ramayana/rains": {
+  "image": "assets/epic/ramayana-rains.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_is_shown_with_his_brother_at_the_summit_of_Mount_Pavarasana.jpg"
+ },
+ "ramayana/search": {
+  "image": "assets/epic/ramayana-search.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Monkeys_and_Bears_Investigate_the_Rikshabila_Cave,_Folio_from_the_%27Shangri%27_Ramayana_(Adventures_of_Rama)_LACMA_M.74.5.11.jpg"
+ },
+ "ramayana/sampati": {
+  "image": "assets/epic/ramayana-sampati.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_with_Jambavan_and_Angada_Meet_Sampati,_the_Elder_Brother_of_Jatayu_-_1700-1800.jpg"
+ },
+ "ramayana/leap": {
+  "image": "assets/epic/ramayana-leap.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman%27s_visit_to_Lanka.jpg"
+ },
+ "ramayana/lankini": {
+  "image": "assets/epic/ramayana-lankini.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_golden_abode_of_King_Ravana_India.jpg"
+ },
+ "ramayana/ashoka": {
+  "image": "assets/epic/ramayana-ashoka.webp",
+  "artist": "Manaku",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sita_in_the_Garden_of_Lanka.jpg"
+ },
+ "ramayana/ring": {
+  "image": "assets/epic/ramayana-ring.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sita_accepting_a_jewel_from_Hanumana_sent_by_Rama,_1800s.jpg"
+ },
+ "ramayana/burning": {
+  "image": "assets/epic/ramayana-burning.webp",
+  "artist": "Unknown painter, bazaar print",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_then_allows_himself_to_be_captured_by_Ravana,_who_sets_his_tail_on_fire;_bazaar_art,_c.1910%27s.jpg"
+ },
+ "ramayana/seen": {
+  "image": "assets/epic/ramayana-seen.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Monkeys_plunder_the_Honey_Grove_on_Hanuman%27s_return_from_Lanka..jpg"
+ },
+ "ramayana/vibhishana": {
+  "image": "assets/epic/ramayana-vibhishana.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vibhisana_meet_Rama.jpg"
+ },
+ "ramayana/envoy": {
+  "image": "assets/epic/ramayana-envoy.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama%27s_Messenger_Angad_at_the_Court_of_Ravana.jpg"
+ },
+ "ramayana/indrajit": {
+  "image": "assets/epic/ramayana-indrajit.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Indrajit_worships_Devi_before_battle_Lakshmana_kills_him_on_the_battle_field.jpg"
+ },
+ "ramayana/ravana": {
+  "image": "assets/epic/ramayana-ravana.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_death_of_Ravana.jpg"
+ },
+ "ramayana/fire": {
+  "image": "assets/epic/ramayana-fire.webp",
+  "artist": "Mukund and Banwari, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sita_test_fires.png"
+ },
+ "ramayana/twins": {
+  "image": "assets/epic/ramayana-twins.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sita,_Lava,_and_Kusha_in_the_hermitage_of_Valmiki.jpg"
+ },
+ "ramayana/song": {
+  "image": "assets/epic/ramayana-song.webp",
+  "artist": "Govardhan, Freer Ramayana",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kusa_and_Lava_chant_the_poem_before_Rama.jpg"
+ },
+ "ramayana/earth": {
+  "image": "assets/epic/ramayana-earth.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sita_taken_by_Goddess_Earth.jpg"
+ },
+ "mahabharata/births": {
+  "image": "assets/epic/mahabharata-births.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pandu%27s_journey_from_the_hunt_to_his_death.jpg"
+ },
+ "mahabharata/day2": {
+  "image": "assets/epic/mahabharata-day2.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhima_kill_kalinga_prince_on_elephant.jpg"
+ },
+ "mahabharata/hanumanbhima": {
+  "image": "assets/epic/mahabharata-hanumanbhima.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhima_Tries_to_Lift_Hanuman%27s_Tail.jpg"
+ },
+ "mahabharata/lac": {
+  "image": "assets/epic/mahabharata-lac.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pandavas_save_from_lakshagriha_and_Bhima_kill_hidimb_demon.jpg"
+ },
+ "mahabharata/rajasuya": {
+  "image": "assets/epic/mahabharata-rajasuya.webp",
+  "artist": "Lakshmidasa, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:KALAMIDASA_yudhisthira_discussion_with_Vyasa_,_Dhaumya_and_his_brother_for_rajasuya_yagna.jpg"
+ },
+ "mahabharata/svayamvara": {
+  "image": "assets/epic/mahabharata-svayamvara.webp",
+  "artist": "Daswant and Kesho, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Arjun_hits_the_target.jpg"
+ },
+ "mahabharata/climb": {
+  "image": "assets/epic/mahabharata-climb.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:End_of_pandavas_and_Draupadi.jpg"
+ },
+ "mahabharata/day10": {
+  "image": "assets/epic/mahabharata-day10.webp",
+  "artist": "Painter of the court of Akbar, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Razmnama_Bhishma.jpg"
+ },
+ "mahabharata/day15": {
+  "image": "assets/epic/mahabharata-day15.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Death_of_Drona.jpg"
+ },
+ "mahabharata/day17": {
+  "image": "assets/epic/mahabharata-day17.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Arjuna_slays_Karna.jpg"
+ },
+ "mahabharata/day18": {
+  "image": "assets/epic/mahabharata-day18.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Duel_between_Duryodhan_and_Bhima._Illustrated_folio_from_Razmnama_(Persian_translation_of_Mahabharata)._1598_A.D.jpg"
+ },
+ "mahabharata/embassy": {
+  "image": "assets/epic/mahabharata-embassy.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Krishna_as_Envoy,_by_Raja_Ravi_Varma.jpg"
+ },
+ "mahabharata/heaven": {
+  "image": "assets/epic/mahabharata-heaven.webp",
+  "artist": "Mukund, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Raja_Yudhishtira_Surveys_Hell_in_Search_of_his_Brothers.jpg"
+ },
+ "mahabharata/mongoose": {
+  "image": "assets/epic/mahabharata-mongoose.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ashwamedha_yagna_of_yudhisthira.jpg"
+ },
+ "mahabharata/night14": {
+  "image": "assets/epic/mahabharata-night14.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kamal_Title_Karna_Attacks_Ghatotkacha_(text,_recto;_painting,_verso),_folio_from_a_Razmnama_(Book_of_War)_series.jpg"
+ },
+ "mahabharata/question": {
+  "image": "assets/epic/mahabharata-question.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Draupadi_humiliated_RRV.jpg"
+ },
+ "mahabharata/subhadra": {
+  "image": "assets/epic/mahabharata-subhadra.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Arjuna_and_Subhadra.jpg"
+ },
+ "mahabharata/vow": {
+  "image": "assets/epic/mahabharata-vow.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bheeshma_oath_by_RRV.jpg"
+ },
+ "mahabharata/weapon": {
+  "image": "assets/epic/mahabharata-weapon.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhima_and_aswathama,_razmnama._1598_mughal.jpg"
+ },
+ "mahabharata/women": {
+  "image": "assets/epic/mahabharata-women.webp",
+  "artist": "Photo: SpeakingArch",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pandavas_and_Draupadi_visiting_Gandhari,_Illustration_to_Razmnamah,_1598_CE,_Mughal_School_of_Art,_Baroda_Museum_and_Picture_Gallery,_Vadodara,_Gujarat.jpg"
+ },
+ "mahabharata/disguise": {
+  "image": "assets/epic/mahabharata-disguise.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Sairandhri_(1891).jpg"
+ },
+ "mahabharata/jayadratha": {
+  "image": "assets/epic/mahabharata-jayadratha.webp",
+  "artist": "Ravi Varma Press",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jaydrath_abduct_Draupadi.jpg"
+ },
+ "mahabharata/kichaka": {
+  "image": "assets/epic/mahabharata-kichaka.webp",
+  "artist": "Raja Ravi Varma",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Keechaka_and_Sairandhri,_1890.jpg"
+ },
+ "mahabharata/teaching": {
+  "image": "assets/epic/mahabharata-teaching.webp",
+  "artist": "Photo: SpeakingArch",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhishma_Pitamah,_lying_on_a_bed_of_arrows,_Razmnama_Illustration,_circa_1598_CE,_CSMVS,_Mumbai.jpg"
+ },
+ "mahabharata/day1": {
+  "image": "assets/epic/mahabharata-day1.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhima_leads_pandavas_in_first_day_battle.jpg"
+ },
+ "mahabharata/day5": {
+  "image": "assets/epic/mahabharata-day5.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Drona_attack_on_satyaki_at_fifth_day_battle.jpg"
+ },
+ "mahabharata/khandava": {
+  "image": "assets/epic/mahabharata-khandava.webp",
+  "artist": "Dhanu, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DHANU_pandavas_burn_khandava_forest_but_srnagaraka_birds_survive.jpg"
+ },
+ "mahabharata/horse": {
+  "image": "assets/epic/mahabharata-horse.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Babruvahana_meets_his_father_Arjuna.jpg"
+ },
+ "ramayana/home": {
+  "image": "assets/epic/ramayana-home.webp",
+  "artist": "Unknown painter",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Sita,_with_Lakshmana_returning_to_Ayodhya.jpg"
+ },
+ "ramayana/serpents": {
+  "image": "assets/epic/ramayana-serpents.webp",
+  "artist": "Unknown painter, Chamba",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rama_and_Lakshmana_in_the_grip_of_serpent%27s_coil.jpg"
+ },
+ "mahabharata/amba": {
+  "image": "assets/epic/mahabharata-amba.webp",
+  "artist": "Unknown painter, Razmnama",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Bhishma_and_parashurama_fight_for_Amba.jpg"
+ },
+ "mahabharata/exile": {
+  "image": "assets/epic/mahabharata-exile.webp",
+  "artist": "Sravana, Razmnama",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:SRAVANA_yudhisthira_and_draupadi_give_away_their_possessions_to_Brahmana.jpg"
+ },
+ "ramayana/bridge": {
+  "image": "assets/epic/ramayana-bridge.webp",
+  "artist": "Balasaheb Pant Pratinidhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Building_a_Bridge_to_Sri_Lanka.jpg"
+ },
+ "ramayana/herbs": {
+  "image": "assets/epic/ramayana-herbs.webp",
+  "artist": "Balasaheb Pant Pratinidhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Hanuman_returns_with_sanjeevani_mountain_for_laxmana%27s_life.jpg"
+ },
+ "ramayana/jewels": {
+  "image": "assets/epic/ramayana-jewels.webp",
+  "artist": "Balasaheb Pant Pratinidhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:When_Ravana_carried_Sita_first_on_his_shoulders_and_then_in_the_chariot,_she_threw_some_of_her_jewels_towards_the_monkeys.jpg"
+ },
+ "ramayana/kumbhakarna": {
+  "image": "assets/epic/ramayana-kumbhakarna.webp",
+  "artist": "Balasaheb Pant Pratinidhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kumbhakarna_in_war.jpg"
+ },
+ "ramayana/sarayu": {
+  "image": "assets/epic/ramayana-sarayu.webp",
+  "artist": "Unknown painter, Mewar",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ascent_of_Rama,_From_the_Mewar_Ramayana.jpg"
+ },
+ "ramayana/shabari": {
+  "image": "assets/epic/ramayana-shabari.webp",
+  "artist": "Balasaheb Pant Pratinidhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Shabari%27s_Hospitality.jpg"
+ }
+}

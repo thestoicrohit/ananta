@@ -42,6 +42,7 @@ export function toDevanagari(input) {
   for (let i = 0; i < s.length;) {
     const two = s.slice(i, i + 2);
     if (TWO.has(two)) { toks.push(two); i += 2; }
+    else if (s[i] === "ḷ" && !(s[i - 1] === "k" && s[i + 1] === "p")) { toks.push("ḻ"); i += 1; } // the southern and Marathi ḷ is a consonant, ळ (Āṇḍāḷ); the vowel ऌ lives only in kḷp-
     else { toks.push(s[i]); i += 1; }
   }
   let out = "";
@@ -68,3 +69,6 @@ export function devaName(node) {
   if (!node) return "";
   return node.nameHi || toDevanagari(node.name || "") || node.name || "";
 }
+
+// dates and hours in the language of the site, whatever language the browser itself is in
+export const dateLoc = () => (typeof document !== "undefined" && document.documentElement.lang.startsWith("hi") ? "hi-IN" : typeof navigator !== "undefined" && /^en/i.test(navigator.language || "") ? navigator.language : "en-IN");
