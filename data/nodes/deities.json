@@ -214,8 +214,8 @@
       "parent": "devi-realm",
       "description": "The Great Goddess, supreme in the Śākta traditions, the active power (śakti) without which the gods are inert. She manifests as Durgā, Kālī, Lakṣmī, Sarasvatī and Pārvatī. In the Devī Māhātmya she slays Mahiṣāsura and other asuras. Included here as the Śākta perspective in which the Goddess, not Viṣṇu or Śiva, is the ground of all.",
       "sources": [
-        "MkP:DM.1",
-        "MkP:DM.11"
+        "DM:1",
+        "DM:11"
       ],
       "tags": [
         "shakti",
@@ -349,8 +349,8 @@
       "parent": "devi",
       "description": "The warrior form of the Great Goddess, assembled from the combined energies (tejas) of all the gods to slay the buffalo-demon Mahiṣāsura whom no male god could defeat. She rides a lion and bears the weapons of all the Devas.",
       "sources": [
-        "MkP:DM.2",
-        "MkP:DM.3"
+        "DM:2",
+        "DM:3"
       ],
       "tags": [
         "shakti",
@@ -380,8 +380,8 @@
       "parent": "devi",
       "description": "The fierce, dark form of the Great Goddess, who springs from the brow of Durgā to slay Raktabīja and the demon hordes; destroyer of evil and of ego, garlanded with severed heads, standing upon Śiva.",
       "sources": [
-        "MkP:DM.7",
-        "MkP:DM.8"
+        "DM:7",
+        "DM:8"
       ],
       "tags": [
         "shakti",

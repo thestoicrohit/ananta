@@ -367,10 +367,8 @@
       "place": null,
       "tier": 4,
       "parent": "navagraha",
-      "description": "The planet Mars among the Navagraha, god of war and energy, born of the earth (Bhūmi).",
-      "sources": [
-        "BhP:5.22"
-      ],
+      "description": "The planet Mars among the Navagraha, god of war and energy, born of the earth (Bhūmi). The Bhāgavata says that he crosses each sign of the zodiac in three fortnights, unless he turns back on his path, and that he is seldom a kind visitor.",
+      "sources": ["BhP:5.22.14"],
       "tags": [
         "navagraha"
       ],

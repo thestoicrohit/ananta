@@ -109,7 +109,7 @@ export function initPalette({ graph, navigate, year, find = () => [], recent = (
       { s: A[0]?.s || 0, rows: A.map((x) => ({ ...x.a, group: "Go to" })) },
       { s: B[0]?.s || 0, rows: strong(B).slice(0, 8).map((x) => beingItem(x.n)) },
       { s: F[0]?.s || 0, rows: F.map((x) => festItem(x.e, "Festivals")) },
-      { s: (E[0]?.s || 0) - 1, rows: E.map((x) => ({ kind: "scene", group: "Scenes from the epics", draw: "epic", ...x })) },
+      { s: (E[0]?.s || 0) - 1, rows: E.map((x) => ({ kind: "scene", group: "Scenes from the great stories", draw: "epic", ...x })) },
     ].sort((x, y) => y.s - x.s);
     for (const g of groups) out.push(...g.rows);
     return out;

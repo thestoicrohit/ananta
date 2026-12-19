@@ -1,5 +1,21 @@
 # Ananta · Sanātana Cosmos — Project Handoff & Working Log
 
+> **2026-12-19 (night) · Four great stories, checked chapters, new links** (working copy only, not committed)
+> - **The life of Kṛṣṇa** (`tools/epics-src/krishna.txt`, 6 parts, 45 scenes, after Tagare's Bhāgavata 10 and 11; `#/epic/krishna`). `engine/js/braj.js` draws Braj close up (Yamunā, groves, villages) when a scene happens there; `S` lines set the light of a scene.
+>   Places of Kuṇḍina, Prāgjyotiṣa, Śoṇitapura, Akrūra Ghāṭ and the river's bends in Braj are from memory, not checked.
+> - **The story of the Goddess** (`tools/epics-src/devi.txt`, 4 parts, 22 scenes; `#/epic/devi`), after Pargiter's Mārkaṇḍeya Purāṇa 81 to 93, all thirteen chapters read for it. No map: `engine/js/devi.js` (`DeviStage`) has 21 "acts", one function each, named by an `A` line in the text.
+>   The Goddess is a light with rays, everyone else a star; Mahiṣa's four shapes are the same 620 sparks (`FORMS`). To add an act: a function in `A`, a sky in `ACT`, an `A` line. `epic-test` draws every act with a stand-in canvas, still and moving.
+> - **Paintings**: `art.json` now covers 145 of 187 scenes. Colour only; black-and-white photographs, a barcode-bearing book back, and one with a stock-photo mark were turned down. `mahabharata/drona` has none on purpose: "Arjun hits the target" is the svayaṃvara.
+> - **Uttarakāṇḍa** chapters checked against H. P. Shastri and M. N. Dutt, and corrected in the story, nodes, edges and lives. Kuśa is the elder twin.
+> - **217 new links** (`wave_kin.txt`, `wave_devi.txt`, `wave_named.txt`; 2,859 in all). `add-edges.mjs` takes `@epic/scene` as a source, `=id` for the sources on that being's own card, and a 7th field for the Hindi note. Cāmuṇḍā's card corrected: she is Kālī under a new name.
+> - **Fixed**: a link opened in Hindi or Hinglish could show its first page in English (`script.ready`; `app.js` waits for it). The "new version" pill is one line and speaks three languages. Phones rest at about 30 frames a second, 12 behind a card (`cosmos._rest`).
+> - **Festivals open their scene**: `scenes` in `data/festivals.json` (22 of them), button "Read the story" in `year.js`; `epic-test` checks each one exists.
+> - **English words no longer spelled out in Devanāgarī** ("Rāma crowned" became "राम च्रोव्नेद"): `english()` in `script.js` guards `asName`. A sweep of 45 addresses in Hindi leaves only credits, clock times and the Latin names of the 88 constellations.
+> - **Cards**: the lower worlds filled out and their verse numbers corrected from a real text (Bhāgavata 5.24.16, 17, 28 to 30). `MkP:DM.n` sources are now plain `DM:n`.
+> - Emoji newer than Unicode 13 show as an empty box on Windows 10: do not use them (🪈, 🪷 removed).
+> - What's New 2026-12-19b, `sw.js` v40. `auditAll()` on phone (Hindi), tablet (Hinglish) and desktop (English): no errors. Not tried on a real phone; the Hindi not read by a Hindi speaker.
+>
+
 > **2026-12-19 · The two epics, told whole** (`#/epic`, key **I**, rail "Epics", every being's card, Ctrl K, Ask)
 > - **The words**: `tools/epics-src/ramayana.txt` (7 books, 56 scenes) and `mahabharata.txt` (16 parts, 64 scenes), English and Hindi side by side; the format is explained at the top of
 >   `tools/build-epics.mjs`. Edit there, then `node tools/build-epics.mjs` writes `data/epics.json` + `data/epics-hi.json`. Hinglish is made from the Hindi by itself.

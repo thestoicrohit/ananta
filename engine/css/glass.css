@@ -1062,7 +1062,7 @@ body.yr-open .verse-modal { z-index: 70; }
 .tool-rail { transition: opacity 0.5s ease; }
 body.roaming:not(.reaching) :is(.legend, .crumbbar, .tool-rail, #ask):not(:hover):not(:focus-within) { opacity: 0.2; transition-duration: 0.35s; }
 
-.new-version { position: fixed; z-index: 120; left: 50%; bottom: 120px; transform: translateX(-50%); min-height: 42px; padding: 0 18px; border: none; border-radius: 999px;
+.new-version { position: fixed; z-index: 120; left: 50%; bottom: 120px; transform: translateX(-50%); min-height: 42px; white-space: nowrap; padding: 0 18px; border: none; border-radius: 999px;
   font: 600 14px var(--font-sans); color: var(--on-gold); background: var(--btn-gold); box-shadow: 0 12px 32px -8px rgba(0,0,0,0.7); cursor: pointer; max-width: 92vw; }
 
 /* round faces: keep the head, not the middle, of a tall picture */

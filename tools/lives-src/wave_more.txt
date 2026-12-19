@@ -4,7 +4,7 @@ v-virochana | vedic | 45 | Indra and Virocana ask about the Self | indra virocha
 d-namuchi | devasura | 42 | Namuci and the foam | indra namuchi | - | - | MBh:Shalya | Sworn not to kill Namuci by anything wet or dry, Indra slays him with the foam of the sea.
 d-sunda | devasura | 44 | Tilottamā and the two brothers | tilottama brahma sunda-upasunda | - | - | MBh:Adi | Brahmā has Tilottamā fashioned from the best of everything; the inseparable asuras Sunda and Upasunda kill each other over her.
 s-rambha | solar | 32 | Rambhā turned to stone | rambha vishvamitra indra | - | - | Ram:Bala | Sent to tempt him again, Rambhā is cursed by Viśvāmitra to stand as stone a thousand years.
-s-mali | solar | 80 | Viṣṇu routs Mālī | vishnu mali sumali malyavan | lanka | - | Ram:Uttara | The rākṣasa brothers storm the gods; Viṣṇu kills Mālī and drives Sumālī and Mālyavān to the underworld — Laṅkā stands empty for Kubera.
+s-mali | solar | 80 | Viṣṇu routs Mālī | vishnu mali sumali malyavan | lanka | - | Ram:Uttara.6-8 | The rākṣasa brothers storm the gods; Viṣṇu kills Mālī and drives Sumālī and Mālyavān to the underworld — Laṅkā stands empty for Kubera.
 s-ila | solar | 4 | Ila becomes Ilā | ila budha pururavas | - | - | BhP:9.1 | King Ila strays into a grove where all become female; as Ilā she marries Budha and bears Purūravas, founder of the Moon line.
 r-akampana | ramayana | 40 | Akampana carries the news | akampana ravana | lanka | - | Ram:Aranya | The lone survivor of Janasthāna tells Rāvaṇa of Rāma, and first suggests stealing Sītā.
 r-simhika | ramayana | 63 | Siṁhikā in the sea | hanuman simhika simhika-sea | - | - | Ram:Sundara | Mid-leap, the shadow-seizing demoness Siṁhikā drags at Hanumān; he enters her mouth and tears his way out.

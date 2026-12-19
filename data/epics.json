@@ -1,5 +1,5 @@
 {
- "about": "The two epics told scene by scene, for engine/js/epic.js. Built by tools/build-epics.mjs from tools/epics-src; edit there. Mahābhārata sections follow the numbering of K. M. Ganguli's translation, Rāmāyaṇa cantos that of R. T. H. Griffith's for the first six books; other editions differ by a few.",
+ "about": "The two epics, and the life of Kṛṣṇa after the Bhāgavata Purāṇa, and the Devī Māhātmya, told scene by scene, for engine/js/epic.js. Built by tools/build-epics.mjs from tools/epics-src; edit there. Mahābhārata sections follow the numbering of K. M. Ganguli's translation, Rāmāyaṇa cantos that of R. T. H. Griffith's for the first six books and H. P. Shastri's for the last; the Bhāgavata's chapters that of G. V. Tagare's; the Devī Māhātmya's (chapters 81-93 of the Mārkaṇḍeya Purāṇa) that of F. E. Pargiter's; other editions differ by a few.",
  "spots": {
   "siddhashrama": {
    "lat": 25.57,
@@ -60,6 +60,26 @@
    "lat": 20.89,
    "lon": 70.4,
    "name": "Prabhāsa"
+  },
+  "akrura-ghat": {
+   "lat": 27.54,
+   "lon": 77.69,
+   "name": "Akrūra Ghāṭ"
+  },
+  "kundina": {
+   "lat": 20.98,
+   "lon": 78.13,
+   "name": "Kuṇḍina in Vidarbha"
+  },
+  "pragjyotisha": {
+   "lat": 26.18,
+   "lon": 91.75,
+   "name": "Prāgjyotiṣa"
+  },
+  "shonitapura": {
+   "lat": 26.63,
+   "lon": 92.8,
+   "name": "Śoṇitapura"
   }
  },
  "epics": {
@@ -196,10 +216,15 @@
         "Ram:Bala.48-49"
        ],
        "at": "mithila",
-       "pic": "ahalya-redemption",
        "title": "Ahalyā is seen again",
        "text": "In a deserted hermitage Ahalyā has lived for ages on air alone, lying in ashes, unseen by anyone, under her husband Gautama's curse. When Rāma steps in, the curse ends. The brothers touch her feet, and Gautama returns to her.",
-       "note": "In many later tellings she has been turned to stone. Vālmīki does not say so."
+       "note": "In many later tellings she has been turned to stone. Vālmīki does not say so.",
+       "img": {
+        "image": "assets/epic/ramayana-ahalya.webp",
+        "artist": "Govardhan, Freer Rāmāyaṇa, 1597–1605",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ahalya_bows_to_Rama.jpg"
+       }
       },
       {
        "id": "bow",
@@ -583,7 +608,12 @@
        "at": "panchavati",
        "title": "The golden deer",
        "text": "Rāvaṇa forces Mārīca to help him. Mārīca would rather die by Rāma's hand than Rāvaṇa's, and walks past the hut as a deer of gold and jewels. Sītā longs for it. Dying far off, he cries out in Rāma's voice, and Sītā sends Lakṣmaṇa away with bitter words.",
-       "pic": "maricha"
+       "img": {
+        "image": "assets/epic/ramayana-deer.webp",
+        "artist": "Unknown painter; Metropolitan Museum",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Demon_Marichi_Tries_to_Dissuade_Ravana_(IA_mma_the_demon_marichi_tries_to_dissuade_ravana_37954).jpg"
+       }
       },
       {
        "id": "abduction",
@@ -1255,6 +1285,7 @@
        "at": "naimisharanya",
        "title": "The king hears his own story",
        "text": "At Rāma's horse sacrifice in the Naimiṣa forest, a golden image of Sītā sits in the wife's place. Two young singers begin the Rāmāyaṇa. Day after day Rāma listens, and slowly understands whose sons they are.",
+       "note": "The famous fight, in which the boys tie up the horse and beat the army, is told in the Padma Purāṇa. Vālmīki has no battle here.",
        "img": {
         "image": "assets/epic/ramayana-song.webp",
         "artist": "Govardhan, Freer Ramayana",
@@ -1349,7 +1380,12 @@
        "title": "The poet and the scribe",
        "text": "Vyāsa has the whole poem in his mind and needs someone to write it. Gaṇeśa agrees, if the telling never pauses. Vyāsa agrees, if Gaṇeśa writes nothing he does not understand. Whenever the poet needs a moment, he makes a verse knotty.",
        "note": "The scholars' critical edition leaves this scene out as a later addition.",
-       "pic": "vyasa"
+       "img": {
+        "image": "assets/epic/mahabharata-scribe.webp",
+        "artist": "Mewar painter, 17th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ganesa_writing_the_Mahabharat.jpeg"
+       }
       },
       {
        "id": "vow",
@@ -1413,7 +1449,7 @@
        "at": "hastinapura",
        "title": "Three sons of Vyāsa",
        "text": "The young king dies childless, so Satyavatī calls her first son, Vyāsa. One widow shuts her eyes at his wild looks, and her son Dhṛtarāṣṭra is born blind. The other turns pale, and bears pale Pāṇḍu. A maid is not afraid, and bears wise Vidura.",
-       "pic": "satyavati"
+       "pic": "vyasa"
       },
       {
        "id": "karnaborn",
@@ -1508,7 +1544,12 @@
        ],
        "title": "The price of a thumb",
        "text": "Turned away for his birth, the forest boy Ekalavya makes a clay image of Droṇa and teaches himself before it, until he shoots better than Arjuna. Droṇa asks for a teacher's fee: the right thumb. Ekalavya cuts it off, smiling.",
-       "pic": "ekalavya"
+       "img": {
+        "image": "assets/epic/mahabharata-ekalavya.webp",
+        "artist": "From Myths of the Hindus & Buddhists, 1913",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Myths_of_the_Hindus_%26_Buddhists_-_Ekalavya.jpg"
+       }
       },
       {
        "id": "tournament",
@@ -1567,7 +1608,12 @@
        ],
        "title": "Bhīma in the forest",
        "text": "Bhīma carries his tired family through the night. A rākṣasa comes to eat them; his sister Hiḍimbā falls in love instead. Their son is Ghaṭotkaca, who will come whenever he is thought of. In a village nearby Bhīma goes with a cartload of food to Baka, and eats it in front of him.",
-       "pic": "hidimbi"
+       "img": {
+        "image": "assets/epic/mahabharata-hidimba.webp",
+        "artist": "Ravi Varma Press",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_and_Hedemba.jpeg"
+       }
       },
       {
        "id": "svayamvara",
@@ -1663,7 +1709,12 @@
        "at": "girivraja",
        "title": "The man in two halves",
        "text": "Yudhiṣṭhira cannot be emperor while Jarāsandha holds scores of kings in prison. Kṛṣṇa, Bhīma and Arjuna enter his city dressed as brahmins. Bhīma wrestles him for days and finally tears him apart, for he was born in two halves and joined.",
-       "pic": "jarasandha"
+       "img": {
+        "image": "assets/epic/mahabharata-jarasandha.webp",
+        "artist": "Unknown painter, Bhāgavata Purāṇa folio",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Bhima_Slays_Jarasandha-_Page_from_a_Dispersed_Bhagavata_Purana_Manuscript_(IA_mma_bhima_slays_jarasandha_page_from_a_dispersed_bhagavata_purana_manuscript_37850).jpg"
+       }
       },
       {
        "id": "rajasuya",
@@ -1797,9 +1848,14 @@
         "MBh:Vana.38-47"
        ],
        "at": "himavan",
-       "pic": "kiratarjuniya",
        "title": "The hunter on the mountain",
-       "text": "Arjuna goes alone to the Himālaya for weapons. He and a wild hunter shoot the same boar, quarrel and fight until Arjuna drops. He lays a garland on a clay image of Śiva, and sees it on the hunter's head. Śiva gives him his own weapon, and Indra sends a chariot from heaven."
+       "text": "Arjuna goes alone to the Himālaya for weapons. He and a wild hunter shoot the same boar, quarrel and fight until Arjuna drops. He lays a garland on a clay image of Śiva, and sees it on the hunter's head. Śiva gives him his own weapon, and Indra sends a chariot from heaven.",
+       "img": {
+        "image": "assets/epic/mahabharata-kirata.webp",
+        "artist": "From Myths of the Hindus & Buddhists, 1913",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Myths_of_the_Hindus_%26_Buddhists_-_Kirat-Arjuna.jpg"
+       }
       },
       {
        "id": "hanumanbhima",
@@ -1873,7 +1929,12 @@
        ],
        "title": "The armour cut away",
        "text": "The Sun warns Karṇa in a dream: Indra will come as a beggar for your armour. Do not give it. \"I have never refused anyone,\" says Karṇa. He cuts the golden skin from his own body, and the shamed god gives him a spear that can kill once.",
-       "pic": "karna"
+       "img": {
+        "image": "assets/epic/mahabharata-armour.webp",
+        "artist": "Bamapada Banerjee",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Karan_offering_an_old_poor_man,_bent_with_age_and_destitution,_a_Kavach_that_is_embedded_in_his_arms_and_is_retrieved_by_culling_with_a_knife.jpg"
+       }
       },
       {
        "id": "yaksha",
@@ -1964,7 +2025,7 @@
        "at": "viratanagara",
        "title": "The dancing teacher goes to war",
        "text": "The Kauravas raid the cattle, and only boastful Prince Uttara is home. He sees the enemy and runs. His driver, the dancing teacher, catches him, takes Gāṇḍīva from the tree and defeats them all alone. The year is over. The princess marries Arjuna's son Abhimanyu.",
-       "pic": "arjuna"
+       "pic": "bhishma"
       }
      ]
     },
@@ -1987,7 +2048,12 @@
        "at": "dvaraka",
        "title": "An army, or one unarmed man",
        "text": "Both cousins come for Kṛṣṇa's help and find him asleep. He wakes and sees Arjuna first. One may have his great army, the other himself, weaponless. Arjuna chooses Kṛṣṇa. Duryodhana goes home delighted with the army.",
-       "pic": "krishna"
+       "img": {
+        "image": "assets/epic/mahabharata-choice.webp",
+        "artist": "Himachal Pradesh painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Arjuna_chooses_Krishna.jpg"
+       }
       },
       {
        "id": "embassy",
@@ -2029,7 +2095,7 @@
        "at": "hastinapura",
        "title": "Karṇa learns his mother's name",
        "text": "Kṛṣṇa tells Karṇa the truth: you are the eldest, and the kingdom is yours. Karṇa will not leave the friend who stood by him. Kuntī comes to the river to beg. He promises her this much: whatever happens, she will still have five sons.",
-       "pic": "kunti"
+       "pic": "karna"
       }
      ]
     },
@@ -2059,9 +2125,14 @@
         "p": "-",
         "lead": "bhishma"
        },
-       "pic": "gita-upadesha",
        "title": "Arjuna puts down his bow",
-       "text": "Between the armies Arjuna sees his teachers, uncles and cousins, and his bow slips from his hand. Kṛṣṇa, his driver, speaks to him of duty, of the self that is never killed, of acting without grasping at the fruit, and shows him all the worlds in one body. Arjuna stands up."
+       "text": "Between the armies Arjuna sees his teachers, uncles and cousins, and his bow slips from his hand. Kṛṣṇa, his driver, speaks to him of duty, of the self that is never killed, of acting without grasping at the fruit, and shows him all the worlds in one body. Arjuna stands up.",
+       "img": {
+        "image": "assets/epic/mahabharata-gita.webp",
+        "artist": "Unknown artist; Wellcome Collection",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_scene_from_the_Mahabharata;_Arjuna_requests_instruction_fr_Wellcome_V0045044.jpg"
+       }
       },
       {
        "id": "day1",
@@ -2143,7 +2214,12 @@
        },
        "title": "Day 3. Kṛṣṇa breaks his word",
        "text": "Garuḍa meets the half-moon. Bhīṣma is destroying everything, and Arjuna cannot bring himself to fight him hard. Kṛṣṇa, who swore not to fight, leaps down with his discus. Bhīṣma folds his hands: come, kill me. Arjuna holds Kṛṣṇa back by both arms.",
-       "pic": "bhishma"
+       "img": {
+        "image": "assets/epic/mahabharata-day3.webp",
+        "artist": "Kangra painter, about 1800",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Pandavas_opposing_the_Kauravas_in_semi-circular_position.jpg"
+       }
       },
       {
        "id": "day4",
@@ -2166,7 +2242,12 @@
        },
        "title": "Day 4. The first of the hundred",
        "text": "The half-moon is drawn up once more. Bhīma kills eight of Duryodhana's brothers, the first of the hundred to fall. Bhagadatta's elephant strikes him down, and his son Ghaṭotkaca comes roaring to cover him.",
-       "pic": "bhima"
+       "img": {
+        "image": "assets/epic/mahabharata-day4.webp",
+        "artist": "Fazl, Razmnama",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghatotkacha_and_three_demons_chase_behind_bhagadatta_,_made_by_fazl_from_clevander_museum.jpg"
+       }
       },
       {
        "id": "day5",
@@ -2218,7 +2299,7 @@
        },
        "title": "Day 6. Bhīma on foot",
        "text": "The shapes are exchanged: the makara is now the Pāṇḍavas', the crane the Kauravas'. Bhīma leaves his chariot and walks into the enemy with his mace. Dhṛṣṭadyumna finds the empty chariot, weeps, and follows the path of broken elephants to him.",
-       "pic": "dhrishtadyumna"
+       "pic": "bhima"
       },
       {
        "id": "day7",
@@ -2351,7 +2432,7 @@
        },
        "title": "Day 11. Take Yudhiṣṭhira alive",
        "text": "Droṇa commands, and Karṇa, who had stayed away while Bhīṣma led, enters the war. The plan is to capture Yudhiṣṭhira and make him gamble again. Droṇa almost has him when Arjuna comes, and it grows dark.",
-       "pic": "karna"
+       "pic": "yudhishthira"
       },
       {
        "id": "day12",
@@ -2375,7 +2456,12 @@
        },
        "title": "Day 12. The elephant king",
        "text": "Suśarman and his brothers swear to die or kill Arjuna, and draw him far away. Old Bhagadatta on his elephant breaks through everyone left. He throws Viṣṇu's own weapon at Arjuna. Kṛṣṇa takes it on his chest, where it becomes a garland, and Arjuna shoots.",
-       "pic": "bhagadatta"
+       "img": {
+        "image": "assets/epic/mahabharata-day12.webp",
+        "artist": "Unknown painter, Razmnama",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Fighting_Arjuna,_Susarma_Unleashes_the_Suparna_Weapon_which_Invokes_Garuda%22,_Folio_from_a_Razmnama_MET_DP333011.jpg"
+       }
       },
       {
        "id": "day13",
@@ -2518,7 +2604,7 @@
        },
        "title": "Day 16. Nakula is let go",
        "text": "Karṇa commands at last. He beats Nakula, hooks his bow round his neck, and sends him back alive. He has not forgotten his promise to Kuntī. Nakula never learns why.",
-       "pic": "nakula"
+       "pic": "karna"
       },
       {
        "id": "day17",
@@ -2811,7 +2897,12 @@
        "at": "prabhasa",
        "title": "The end of Kṛṣṇa's people",
        "text": "The boys of Dvārakā mock some sages, and are cursed to die by an iron club. They grind it to dust and throw it in the sea, and it grows back as reeds. At Prabhāsa, drunk, they kill each other with them. Balarāma leaves as a white serpent. A hunter takes Kṛṣṇa's foot for a deer.",
-       "pic": "krishna"
+       "img": {
+        "image": "assets/epic/mahabharata-clubs.webp",
+        "artist": "Wood engraver of the Barddhaman Mahābhārata, 19th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Death_of_Balarama_-_Illustrations_from_the_Barddhaman_edition_of_Mahabharata.jpg"
+       }
       },
       {
        "id": "sea",
@@ -2825,7 +2916,7 @@
        "at": "dvaraka",
        "title": "The sea takes Dvārakā",
        "text": "Arjuna leads the widows and children out, and the sea comes in behind them, street by street. Bandits attack on the road. He reaches for Gāṇḍīva and can barely string it. The weapons do not come when he calls.",
-       "pic": "arjuna"
+       "pic": "krishna"
       }
      ]
     },
@@ -2883,6 +2974,1500 @@
         "artist": "Mukund, Razmnama",
         "license": "Public domain",
         "source": "https://commons.wikimedia.org/wiki/File:Raja_Yudhishtira_Surveys_Hell_in_Search_of_his_Brothers.jpg"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "krishna": {
+   "title": "The Life of Kṛṣṇa",
+   "node": "bhagavata-purana",
+   "books": [
+    {
+     "id": "prison",
+     "name": "Born in a prison",
+     "blurb": "A voice speaks from the sky, and a king believes it.",
+     "scenes": [
+      {
+       "id": "voice",
+       "who": [
+        "kamsa",
+        "devaki",
+        "vasudeva"
+       ],
+       "sources": [
+        "BhP:10.1"
+       ],
+       "at": "mathura",
+       "title": "The wedding drive",
+       "text": "Kaṃsa loves his cousin Devakī so much that he drives her wedding chariot himself. Then a voice speaks from the sky: her eighth child will kill you. He has her by the hair, sword drawn, when Vasudeva makes a terrible promise. He will hand over every son himself.",
+       "pic": "kamsa"
+      },
+      {
+       "id": "seventh",
+       "who": [
+        "yogamaya",
+        "rohini-devi",
+        "balarama",
+        "devaki",
+        "vasudeva",
+        "kamsa"
+       ],
+       "sources": [
+        "BhP:10.1-2"
+       ],
+       "at": "gokul",
+       "mood": "night",
+       "title": "Six sons, and the seventh",
+       "text": "Kaṃsa sends the first boy home alive, since only the eighth can harm him. Then Nārada speaks to him, and fear wins. He chains the parents and kills their children one after another. The goddess Yogamāyā carries the seventh, unborn, across the river to Rohiṇī. He will be Balarāma.",
+       "pic": "yogamaya"
+      },
+      {
+       "id": "midnight",
+       "who": [
+        "krishna",
+        "devaki",
+        "vasudeva"
+       ],
+       "sources": [
+        "BhP:10.3"
+       ],
+       "at": "mathura",
+       "mood": "night",
+       "title": "The child at midnight",
+       "text": "In the dark of midnight a child is born with four arms, holding conch, discus, mace and lotus, and the cell is full of light. His parents know who he is, and Devakī begs him to hide it. Before their eyes he becomes an ordinary baby.",
+       "pic": "krishna"
+      },
+      {
+       "id": "river",
+       "who": [
+        "vasudeva",
+        "krishna",
+        "ananta-shesha",
+        "yamuna",
+        "yashoda",
+        "yogamaya"
+       ],
+       "sources": [
+        "BhP:10.3"
+       ],
+       "at": "gokul",
+       "mood": "storm",
+       "title": "The river makes way",
+       "text": "The guards sleep and the bolted doors swing open. Vasudeva walks out into the rain, and the serpent Śeṣa spreads his hoods over father and child. The Yamunā in flood lets them cross. He lays his son beside the sleeping Yaśodā, takes her newborn girl, goes back, and puts on his own chains.",
+       "note": "The basket on Vasudeva's head is how painters show it. The Bhāgavata does not mention one.",
+       "img": {
+        "image": "assets/epic/krishna-river.webp",
+        "artist": "Unknown painter, about 1720",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Unknown_artist,_India_-_Vasudeva_carries_the_Infant_Krishna_across_the_Yamuna_River_-_93.3_-_Minneapolis_Institute_of_Art.jpg"
+       }
+      },
+      {
+       "id": "goddess",
+       "who": [
+        "yogamaya",
+        "kamsa",
+        "devaki",
+        "vasudeva"
+       ],
+       "sources": [
+        "BhP:10.4"
+       ],
+       "at": "mathura",
+       "mood": "night",
+       "title": "The girl who could not be killed",
+       "text": "Devakī begs for this one daughter. Kaṃsa pulls the baby from her arms and swings her at a stone. She slips from his hand, rises into the sky, and stands there with eight arms, armed. \"Fool,\" she says, \"the one who will kill you is already born.\" He frees the parents and asks their pardon. By morning he has ordered the newborns killed.",
+       "img": {
+        "image": "assets/epic/krishna-goddess.webp",
+        "artist": "Raja Ravi Varma, 1890",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Kamsa_maya_(1890).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "gokula",
+     "name": "The butter thief",
+     "blurb": "A village, a mother, and a child no one can explain.",
+     "scenes": [
+      {
+       "id": "festival",
+       "who": [
+        "nanda",
+        "yashoda",
+        "krishna",
+        "vasudeva",
+        "rohini-devi"
+       ],
+       "sources": [
+        "BhP:10.5"
+       ],
+       "at": "gokul",
+       "title": "Butter in the air",
+       "text": "Nanda has a son in his old age, and all the village runs to see. The cowherds drench each other in milk and curds and throw butter. When Nanda goes to Mathurā to pay his tax, Vasudeva asks after the boy, and dares not say why he asks. \"Go home,\" he tells him. \"Something is wrong in Gokula.\"",
+       "img": {
+        "image": "assets/epic/krishna-festival.webp",
+        "artist": "Nathdwara painter, 19th century; photo Wmpearl",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Celebration_of_the_Birth_of_Krishna,_distemper,_Dayton_Art_Institute.JPG"
+       }
+      },
+      {
+       "id": "putana",
+       "who": [
+        "putana",
+        "krishna",
+        "yashoda",
+        "kamsa"
+       ],
+       "sources": [
+        "BhP:10.6"
+       ],
+       "at": "gokul",
+       "mood": "night",
+       "title": "The beautiful nurse",
+       "text": "A lovely stranger walks in, lifts the baby, and puts him to a breast smeared with poison. Kṛṣṇa drinks the poison and her life with it. Pūtanā falls as her true self, crushing trees for miles, and the women find him playing on her body. Because she had fed him, she is given a mother's reward.",
+       "img": {
+        "image": "assets/epic/krishna-putana.webp",
+        "artist": "Unknown painter, about 1610",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Putana.jpg"
+       }
+      },
+      {
+       "id": "whirlwind",
+       "who": [
+        "trinavarta",
+        "shakatasura",
+        "krishna",
+        "yashoda"
+       ],
+       "sources": [
+        "BhP:10.7"
+       ],
+       "at": "gokul",
+       "mood": "dust",
+       "title": "The cart and the whirlwind",
+       "text": "Left to nap under a cart, the baby cries for milk and kicks, and the loaded cart turns over. No one believes the children who saw it. Later a demon comes as a whirlwind, blinds the village with dust and carries him off. In the sky the child grows as heavy as a mountain and holds on to its throat.",
+       "img": {
+        "image": "assets/epic/krishna-whirlwind.webp",
+        "artist": "Unknown painter, 1525–1540",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_defeats_Trinavarta.jpg"
+       }
+      },
+      {
+       "id": "mouth",
+       "who": [
+        "yashoda",
+        "krishna",
+        "balarama"
+       ],
+       "sources": [
+        "BhP:10.8"
+       ],
+       "at": "gokul",
+       "mood": "stars",
+       "title": "\"Open your mouth\"",
+       "text": "The boys tell on him: Kṛṣṇa has been eating earth. \"I haven't. Look for yourself.\" Yaśodā looks, and inside the small mouth she sees the sky, the mountains and seas, the stars, Vraja, and herself looking in. Then he lets her forget, and she takes him on her lap again.",
+       "pic": "yashoda"
+      },
+      {
+       "id": "rope",
+       "who": [
+        "yashoda",
+        "krishna"
+       ],
+       "sources": [
+        "BhP:10.9"
+       ],
+       "at": "gokul",
+       "title": "Two fingers short",
+       "text": "He has broken the butter pot and is feeding monkeys. Yaśodā chases him, drops her stick when she sees he is afraid, and tries to tie him to a mortar. The rope is two fingers too short. She adds another, and another. It is always two fingers too short, until he sees how tired she is and lets himself be bound.",
+       "img": {
+        "image": "assets/epic/krishna-rope.webp",
+        "artist": "Unknown painter; Metropolitan Museum",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna%27s_Earthly_Ties-_Page_from_a_Dispersed_Manuscript_Bivamangalastava_(IA_mma_krishnas_earthly_ties_page_from_a_dispersed_manuscript_bivamangalastava_73295).jpg"
+       }
+      },
+      {
+       "id": "trees",
+       "who": [
+        "krishna",
+        "nalakubara",
+        "narada",
+        "nanda"
+       ],
+       "sources": [
+        "BhP:10.10-11"
+       ],
+       "at": "gokul",
+       "title": "Two trees fall",
+       "text": "Still tied, he crawls between two arjuna trees, and the mortar jams behind him. He pulls. Both trees come down, and out of them step two shining sons of Kubera, whom Nārada had cursed long ago for their pride. Nanda finds his son dragging the mortar, laughs, and unties him.",
+       "img": {
+        "image": "assets/epic/krishna-trees.webp",
+        "artist": "Unknown artist; Wellcome Collection",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baby_Krishna_tied_to_a_mortar_which_is_caught_in_between_two_Wellcome_V0045043.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "forest",
+     "name": "The forest by the river",
+     "blurb": "Cows, a flute, and one demon after another.",
+     "scenes": [
+      {
+       "id": "move",
+       "who": [
+        "nanda",
+        "krishna",
+        "balarama",
+        "vatsasura",
+        "bakasura-crane"
+       ],
+       "sources": [
+        "BhP:10.11"
+       ],
+       "at": "vrindavan",
+       "title": "The carts go to Vṛndāvana",
+       "text": "Too much has happened in Gokula, and the elders load the carts and move to a forest called Vṛndāvana. The two brothers are sent out with the calves. One calf is a demon in disguise. At the water a giant crane swallows Kṛṣṇa, and spits him out again because he burns. He takes it by the beak and splits it like a blade of grass.",
+       "pic": "nanda"
+      },
+      {
+       "id": "agha",
+       "who": [
+        "aghasura",
+        "krishna",
+        "putana",
+        "bakasura-crane"
+       ],
+       "sources": [
+        "BhP:10.12"
+       ],
+       "at": "vrindavan",
+       "mood": "night",
+       "title": "The cave with teeth",
+       "text": "Pūtanā and the crane had a brother, the serpent Agha. He lies across the path with his mouth open, lip on the ground and lip in the clouds, and the boys take it for a fine cave. \"It looks just like a snake,\" they laugh, and walk in. Kṛṣṇa follows them in and grows until the serpent cannot breathe.",
+       "img": {
+        "image": "assets/epic/krishna-agha.webp",
+        "artist": "Unknown artist, 1918 or earlier",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Another_demon_called_Agasura_(_a_dinosaur)_is_killed_by_Krishna.jpg"
+       }
+      },
+      {
+       "id": "stolen",
+       "who": [
+        "brahma",
+        "krishna",
+        "balarama"
+       ],
+       "sources": [
+        "BhP:10.13-14"
+       ],
+       "at": "vrindavan",
+       "title": "The year Brahmā stole",
+       "text": "To test the child, Brahmā hides all the calves and all the boys. So Kṛṣṇa becomes them: each boy, each stick and horn, each calf. For a year the mothers love their sons more than ever and cannot say why. Brahmā returns after what is to him a moment, and finds every one of them four-armed and shining. He bows down.",
+       "img": {
+        "image": "assets/epic/krishna-stolen.webp",
+        "artist": "Unknown painter, 1525–1550",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Brahma_Salutes_Krishna_(recto);_Text_(verso);_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_M.91.69.jpg"
+       }
+      },
+      {
+       "id": "balarama",
+       "who": [
+        "balarama",
+        "dhenukasura",
+        "pralambasura",
+        "krishna"
+       ],
+       "sources": [
+        "BhP:10.15",
+        "BhP:10.18"
+       ],
+       "at": "vrindavan",
+       "title": "The elder brother's turn",
+       "text": "The boys want palm fruit from a grove guarded by Dhenuka, a demon donkey. Balarāma swings him by the legs to the top of a tree. Another day the losers of a game must carry the winners, and one of the boys, the demon Pralamba, runs off with Balarāma on his back. One blow of the fist ends it.",
+       "img": {
+        "image": "assets/epic/krishna-balarama.webp",
+        "artist": "Unknown painter; Brooklyn Museum",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Balarama_Kills_the_Ass_Demon,_Page_from_a_Dispersed_Bhagavata_Purana_Series.jpg"
+       }
+      },
+      {
+       "id": "kaliya",
+       "who": [
+        "kaliya",
+        "krishna",
+        "balarama",
+        "yashoda",
+        "nanda",
+        "yamuna"
+       ],
+       "sources": [
+        "BhP:10.16"
+       ],
+       "at": "vrindavan",
+       "mood": "poison",
+       "title": "Dancing on the serpent",
+       "text": "One pool of the Yamunā boils with the poison of Kāliya, and birds fall dead over it. Kṛṣṇa climbs a tree and jumps in. The serpent wraps him tight while his mother is held back on the bank. Then he slips free and dances on the hundred and one heads, treading down each one that rises. Kāliya's wives beg for his life. He is sent away to the sea, and the water is sweet again.",
+       "img": {
+        "image": "assets/epic/krishna-kaliya.webp",
+        "artist": "First generation after Manaku and Nainsukh",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:MET_DT236736.jpg"
+       }
+      },
+      {
+       "id": "wildfire",
+       "who": [
+        "krishna",
+        "balarama",
+        "agni"
+       ],
+       "sources": [
+        "BhP:10.17",
+        "BhP:10.19"
+       ],
+       "at": "vrindavan",
+       "mood": "fire",
+       "title": "\"Close your eyes\"",
+       "text": "Twice the summer forest catches fire around them, once at midnight as the village sleeps beside the river, once when the cows have strayed into the tall reeds. \"Don't be afraid,\" Kṛṣṇa tells his friends. \"Close your eyes.\" When they open them, the fire is gone. He has swallowed it.",
+       "img": {
+        "image": "assets/epic/krishna-wildfire.webp",
+        "artist": "Unknown painter, about 1730",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Krishna_Swallows_the_Forest_Fire,_Folio_from_a_Bhagavata_Purana_(History_of_God)_series_-_1991.177_-_Arthur_M._Sackler_Museum.jpg"
+       }
+      },
+      {
+       "id": "flute",
+       "who": [
+        "krishna",
+        "yamuna",
+        "vrindavan"
+       ],
+       "sources": [
+        "BhP:10.21"
+       ],
+       "at": "vrindavan",
+       "mood": "dawn",
+       "title": "The flute",
+       "text": "Autumn clears the water, and Kṛṣṇa walks into the forest with a peacock feather in his hair, playing. The women of Vraja stop their work to talk of nothing else. What did that flute do, they ask, to deserve his lips? Even the river slows down to listen.",
+       "img": {
+        "image": "assets/epic/krishna-flute.webp",
+        "artist": "Guler or Kangra painter",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_with_flute.jpg"
+       }
+      },
+      {
+       "id": "wives",
+       "who": [
+        "krishna",
+        "balarama"
+       ],
+       "sources": [
+        "BhP:10.23"
+       ],
+       "at": "vrindavan",
+       "title": "The women who brought the food",
+       "text": "The cowherds are hungry. Kṛṣṇa sends them to ask some Brahmins at a sacrifice, who are too busy with their ritual to answer. \"Ask their wives.\" The women pick up everything they have cooked and go, though husbands and brothers stand in the way. Later the men are ashamed: they had the rites, and their wives had the love.",
+       "img": {
+        "image": "assets/epic/krishna-wives.webp",
+        "artist": "Unknown painter; San Diego Museum of Art",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Brahmin%27s_wives_feed_Krishna_(6124512327).jpg"
+       }
+      },
+      {
+       "id": "govardhana",
+       "who": [
+        "krishna",
+        "indra",
+        "nanda",
+        "balarama"
+       ],
+       "sources": [
+        "BhP:10.24-25"
+       ],
+       "at": "govardhana",
+       "mood": "storm",
+       "title": "The hill on one hand",
+       "text": "Why worship Indra for rain, asks the boy, when it is the hill and the cows that keep us? So the feast goes to the hill. Indra sends the clouds that end the world. Kṛṣṇa lifts Govardhana as easily as a mushroom, and for seven days the whole village stands dry beneath it with its cows. Indra calls off the storm.",
+       "img": {
+        "image": "assets/epic/krishna-govardhana.webp",
+        "artist": "Unknown painter, about 1590",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:%22Krishna_Holds_Up_Mount_Govardhan_to_Shelter_the_Villagers_of_Braj%22,_Folio_from_a_Harivamsa_(The_Legend_of_Hari_(Krishna))_MET_DP231327.jpg"
+       }
+      },
+      {
+       "id": "call",
+       "who": [
+        "krishna",
+        "yogamaya",
+        "chandra"
+       ],
+       "sources": [
+        "BhP:10.29-30"
+       ],
+       "at": "vrindavan",
+       "mood": "moon",
+       "title": "The call in the moonlight",
+       "text": "On an autumn night the full moon rises red as saffron, and the flute is heard. The women leave the milk on the fire and go. He tells them to go home; they will not. Then they begin to feel proud, and he is gone. All night they ask the trees: have you seen him? They follow his footprints, and beside them the prints of one other woman.",
+       "note": "The Bhāgavata never names her. Later devotees hear the name Rādhā in this very chapter.",
+       "img": {
+        "image": "assets/epic/krishna-call.webp",
+        "artist": "Kangra or Guler painter, about 1780",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Gopis_Search_For_Krishna.jpg"
+       }
+      },
+      {
+       "id": "circle",
+       "who": [
+        "krishna",
+        "rasa-lila"
+       ],
+       "sources": [
+        "BhP:10.31-33"
+       ],
+       "at": "vrindavan",
+       "mood": "moon",
+       "title": "The circle",
+       "text": "They sing to him on the riverbank until he comes back. \"I can never repay you,\" he says, \"not in the lifetime of a god.\" Then they join hands, and he stands between every two of them, so that each has him beside her. The gods stop their chariots to watch. The bangles and anklets can be heard over the music.",
+       "img": {
+        "image": "assets/epic/krishna-circle.webp",
+        "artist": "Bundi painter, about 1675–1700",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna%27s_Dance_of_Delight_(Rasa_Lila)_LACMA_M.75.66.jpg"
+       }
+      },
+      {
+       "id": "beasts",
+       "who": [
+        "arishtasura",
+        "keshi",
+        "vyomasura",
+        "krishna",
+        "kamsa",
+        "narada"
+       ],
+       "sources": [
+        "BhP:10.36-37"
+       ],
+       "at": "vrindavan",
+       "mood": "dust",
+       "title": "A bull, a horse and a thief",
+       "text": "Ariṣṭa comes as a bull that shakes the ground, and is thrown by his own horns. Nārada now tells Kaṃsa everything: whose son this is, and where he was hidden. So Keśin comes as a horse as fast as thought, and Kṛṣṇa puts his arm down its throat. Vyoma, playing thief among the boys, shuts them in a cave, and is the last.",
+       "img": {
+        "image": "assets/epic/krishna-beasts.webp",
+        "artist": "Chamba painter, about 1750",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_Destroys_the_Horse_Demon_Keshi_(recto),_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord);_Dipak_Raga_(verso)_LACMA_AC1999.127.1_(1_of_3).jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "mathura",
+     "name": "The return to Mathurā",
+     "blurb": "Kaṃsa sends a chariot, and Vraja loses its light.",
+     "scenes": [
+      {
+       "id": "leaving",
+       "who": [
+        "akrura",
+        "krishna",
+        "balarama",
+        "yashoda",
+        "nanda"
+       ],
+       "sources": [
+        "BhP:10.39"
+       ],
+       "at": "vrindavan",
+       "mood": "dawn",
+       "title": "The chariot at dawn",
+       "text": "Akrūra has come with an invitation from Kaṃsa to a festival of the bow. His name means \"not cruel\". Who gave him such a name, the women cry, when he is taking our eyes away? They stand in the road until the flag is out of sight, and then until the dust is, still as a painting.",
+       "img": {
+        "image": "assets/epic/krishna-leaving.webp",
+        "artist": "Unknown painter, about 1560–1580; Cleveland Museum of Art",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:India,_Rajasthan_(Delhi-Agra),_16th_century_-_Akrura_Drives_Krishna_and_Balarama_to_Mathura_(Isarda_Bhagavata_Purana)_-_1971.234_-_Cleveland_Museum_of_Art.tif"
+       }
+      },
+      {
+       "id": "vision",
+       "who": [
+        "akrura",
+        "krishna",
+        "balarama",
+        "ananta-shesha",
+        "vishnu"
+       ],
+       "sources": [
+        "BhP:10.39-40"
+       ],
+       "at": "akrura-ghat",
+       "mood": "stars",
+       "title": "What Akrūra saw in the water",
+       "text": "On the way Akrūra stops to bathe, and under the water he sees the two brothers. He comes up: they are sitting in the chariot. He goes down again, and there lies the serpent of a thousand heads, with the Lord of all worlds resting in his coils. He stands in the river and sings.",
+       "img": {
+        "image": "assets/epic/krishna-vision.webp",
+        "artist": "Basohli painter, about 1760",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Akrura%27s_Mystic_Vision_of_Krishna.jpg"
+       }
+      },
+      {
+       "id": "city",
+       "who": [
+        "krishna",
+        "balarama",
+        "trivakra",
+        "kamsa"
+       ],
+       "sources": [
+        "BhP:10.41-42"
+       ],
+       "at": "mathura",
+       "title": "A day in the city",
+       "text": "The cowherd boys walk through Mathurā wide-eyed. The king's washerman insults them and loses his head. A weaver dresses them and a garland-maker gives them flowers. Kṛṣṇa asks a bent woman for her sandal paste, puts his foot on hers, lifts her chin with two fingers, and she stands straight. Then he strings the great bow, and it breaks. Kaṃsa hears it.",
+       "img": {
+        "image": "assets/epic/krishna-city.webp",
+        "artist": "Unknown painter, about 1560–1580",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_Kills_the_Evil_King_Kamsa%27s_Washerman.jpg"
+       }
+      },
+      {
+       "id": "arena",
+       "who": [
+        "krishna",
+        "kamsa",
+        "balarama",
+        "kuvalayapida",
+        "chanura",
+        "mushtika",
+        "devaki",
+        "vasudeva",
+        "ugrasena"
+       ],
+       "sources": [
+        "BhP:10.43-44"
+       ],
+       "at": "mathura",
+       "title": "The wrestling ground",
+       "text": "A maddened elephant blocks the gate, and Kṛṣṇa walks in with its tusk on his shoulder. The champions Cāṇūra and Muṣṭika fall to the two boys. Kaṃsa shouts for everyone's death, and Kṛṣṇa leaps up to the throne, takes him by the hair and throws him down. Then the brothers open their parents' chains. Devakī dares not embrace them; she sees who they are.",
+       "img": {
+        "image": "assets/epic/krishna-arena.webp",
+        "artist": "Mughal painter, about 1590; Victoria and Albert Museum",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna-kills-the-evil-king-of-Mathura-Kansa---Mughal-Painting-c1590_V_%26_A.jpg"
+       }
+      },
+      {
+       "id": "school",
+       "who": [
+        "sandipani",
+        "krishna",
+        "balarama",
+        "panchajana",
+        "yama",
+        "sudama"
+       ],
+       "sources": [
+        "BhP:10.45"
+       ],
+       "at": "mahakaleshwar",
+       "title": "The teacher's fee",
+       "text": "Old Ugrasena is king again, and the brothers go to school with Sāndīpani in Avantī. They learn everything at one hearing. For his fee the teacher asks for the son he lost in the sea at Prabhāsa. They search the sea, take the conch Pāñcajanya from a demon, blow it at the gates of Death, and bring the boy home.",
+       "img": {
+        "image": "assets/epic/krishna-school.webp",
+        "artist": "Malwa painter, about 1640",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_Receives_the_Sacred_Thread_and_Returns_his_Preceptor_Sandipani%27s_Son,_Folio_from_a_Bhagavata_Purana_(Ancient_Stories_of_the_Lord)_LACMA_AC1995.220.2.jpg"
+       }
+      },
+      {
+       "id": "bee",
+       "who": [
+        "uddhava",
+        "krishna",
+        "nanda",
+        "yashoda"
+       ],
+       "sources": [
+        "BhP:10.46-47"
+       ],
+       "at": "vrindavan",
+       "mood": "dawn",
+       "title": "The song to the bee",
+       "text": "Kṛṣṇa sends his friend Uddhava to comfort Vraja. Nanda talks all night, and Yaśodā only weeps. A bee comes near one of the women, and she scolds it as if it were the messenger: you are like him, you leave a flower once you have tasted it. Uddhava came to teach them wisdom. He goes home wishing to be a blade of grass where they walk.",
+       "pic": "uddhava"
+      }
+     ]
+    },
+    {
+     "id": "dvaraka",
+     "name": "The city in the sea",
+     "blurb": "The cowherd becomes a king's friend, and the lord of a golden city.",
+     "scenes": [
+      {
+       "id": "siege",
+       "who": [
+        "jarasandha",
+        "krishna",
+        "balarama",
+        "kalayavana"
+       ],
+       "sources": [
+        "BhP:10.50"
+       ],
+       "at": "dvaraka",
+       "title": "Seventeen sieges",
+       "text": "Kaṃsa's widows go home to their father, Jarāsandha of Magadha, who marches on Mathurā seventeen times and loses seventeen armies. Before the eighteenth, Kālayavana arrives from the west with thirty million men. So Kṛṣṇa has a city of gold and crystal built in the sea, and by his own power moves his whole people there.",
+       "img": {
+        "image": "assets/epic/krishna-siege.webp",
+        "artist": "Attributed to Fattu, 1769",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Attributed_to_Fattu_-_The_Siege_of_Mathura_by_Jarasandha_from_the_series_Guler-Basholi_%22Bhagavata_Purana%22_-_Google_Art_Project.jpg"
+       }
+      },
+      {
+       "id": "sleeper",
+       "who": [
+        "muchukunda",
+        "kalayavana",
+        "krishna",
+        "indra"
+       ],
+       "sources": [
+        "BhP:10.51"
+       ],
+       "at": "mathura",
+       "mood": "night",
+       "title": "The man asleep in the cave",
+       "text": "Kṛṣṇa walks out of Mathurā unarmed, and Kālayavana runs after him, jeering, into a cave. He kicks the man lying there. But it is King Mucukunda, who fought so long for the gods that his family and his age were gone, and who asked them only for sleep. He opens his eyes, and the one who woke him burns to ash.",
+       "pic": "indra"
+      },
+      {
+       "id": "rukmini",
+       "who": [
+        "rukmini",
+        "krishna",
+        "rukmi",
+        "shishupala",
+        "jarasandha",
+        "balarama"
+       ],
+       "sources": [
+        "BhP:10.52-54"
+       ],
+       "at": "kundina",
+       "title": "The letter",
+       "text": "Princess Rukmiṇī is to be married to Śiśupāla against her will. She sends a Brahmin to a man she has never met: come, and carry me off as I leave the goddess's temple. He drives all night. As she walks out among the waiting kings, he lifts her into his chariot. Her brother Rukmī gives chase and loses half his hair, and she begs his life.",
+       "img": {
+        "image": "assets/epic/krishna-rukmini.webp",
+        "artist": "Unknown painter, about 1610",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Brahmin_Delivers_Rukmini%27s_Letter_to_Krishna-_Page_from_a_Dispersed_Bhagavata_Purana_(Ancient_Stories_of_Lord_Vishnu)_(IA_mma_the_brahmin_delivers_rukminis_letter_to_krishna_page_from_a_dispersed_bhag_37862).jpg"
+       }
+      },
+      {
+       "id": "gem",
+       "who": [
+        "satrajit",
+        "jambavan",
+        "krishna",
+        "jambavati",
+        "satyabhama",
+        "akrura",
+        "surya"
+       ],
+       "sources": [
+        "BhP:10.56-57"
+       ],
+       "at": "dvaraka",
+       "title": "The jewel and the bear",
+       "text": "Satrājit owns a jewel of the Sun. His brother wears it to hunt and does not come back, and people whisper that Kṛṣṇa took it. He follows the trail: a man killed by a lion, a lion killed by a bear, and in the bear's cave a child playing with the gem. They wrestle for twenty-eight days, until old Jāmbavān knows him for Rāma, whom he served an age ago.",
+       "img": {
+        "image": "assets/epic/krishna-gem.webp",
+        "artist": "Nepalese painter, about 1775",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:A_Lion_Kills_Prasenajit_in_the_Jungle.jpg"
+       }
+      },
+      {
+       "id": "naraka",
+       "who": [
+        "narakasura",
+        "krishna",
+        "satyabhama",
+        "garuda",
+        "mura",
+        "prithvi",
+        "indra"
+       ],
+       "sources": [
+        "BhP:10.59"
+       ],
+       "at": "pragjyotisha",
+       "title": "Naraka's prisoners",
+       "text": "Naraka has stolen the earrings of the gods' own mother. Kṛṣṇa flies on Garuḍa with Satyabhāmā to his fortress in the east, through walls of water, fire and wire, and kills him. Inside are sixteen thousand captive princesses. He marries them all at the same hour, in as many forms. On the way home Satyabhāmā wants a tree from heaven, and gets it.",
+       "note": "Many families remember this day in the lamps of Naraka Caturdaśī, the eve of Dīpāvali.",
+       "img": {
+        "image": "assets/epic/krishna-naraka.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_Battles_the_Armies_of_the_Demon_Naraka-_Page_from_a_Dispersed_Bhagavata_Purana_Manuscript_(IA_mma_krishna_battles_the_armies_of_the_demon_naraka_page_from_a_dispersed_bhagav_37849).jpg"
+       }
+      },
+      {
+       "id": "usha",
+       "who": [
+        "usha",
+        "aniruddha",
+        "banasura",
+        "shiva",
+        "krishna",
+        "jvara"
+       ],
+       "sources": [
+        "BhP:10.62-63"
+       ],
+       "at": "shonitapura",
+       "title": "The man in the dream",
+       "text": "Uṣā falls in love with a man she saw in a dream. Her friend Citralekhā draws every prince she can think of, until Uṣā blushes: it is Kṛṣṇa's grandson. Citralekhā flies to Dvārakā and brings him, asleep, on his bed. Uṣā's father, thousand-armed Bāṇa, ties him up, and Śiva himself comes to fight for Bāṇa. Kṛṣṇa leaves Bāṇa four arms, and everyone goes to the wedding.",
+       "img": {
+        "image": "assets/epic/krishna-usha.webp",
+        "artist": "Unknown painter, about 1800",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Aniruddha_is_abducted_by_Usa%27s_handmaid_(6124500403).jpg"
+       }
+      },
+      {
+       "id": "homes",
+       "who": [
+        "narada",
+        "krishna",
+        "rukmini",
+        "satyabhama",
+        "uddhava"
+       ],
+       "sources": [
+        "BhP:10.69"
+       ],
+       "at": "dvaraka",
+       "title": "One man in every house",
+       "text": "How can one man have sixteen thousand wives? Nārada goes to see. In the first house Kṛṣṇa washes his feet. In the next he is playing dice, in the next playing with his small sons, in another at prayer, riding, joking, planning a war, arranging a daughter's wedding. He is in every house at once, and at home in each.",
+       "img": {
+        "image": "assets/epic/krishna-homes.webp",
+        "artist": "Kesu Kalan or Miskina, about 1585",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Dwarka.jpg"
+       }
+      },
+      {
+       "id": "shishupala",
+       "who": [
+        "krishna",
+        "shishupala",
+        "jarasandha",
+        "bhima",
+        "yudhishthira"
+       ],
+       "sources": [
+        "BhP:10.72",
+        "BhP:10.74"
+       ],
+       "at": "indraprastha",
+       "title": "The guest of honour",
+       "text": "Bhīma fights Jarāsandha for twenty-seven days, until Kṛṣṇa splits a twig to show him how, and the captive kings go free. At Yudhiṣṭhira's great rite the first honour goes to Kṛṣṇa, and Śiśupāla stands up to abuse him. The discus flies. A light leaves the dead man's body and enters Kṛṣṇa: hatred, too, had kept him thinking of God.",
+       "img": {
+        "image": "assets/epic/krishna-shishupala.webp",
+        "artist": "Kulu painter, 1794; photo SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_Decapitates_Sisupala,_Kulu_School,_1794_Lahore_Museum.jpg"
+       }
+      },
+      {
+       "id": "sudama",
+       "who": [
+        "sudama",
+        "krishna",
+        "rukmini"
+       ],
+       "sources": [
+        "BhP:10.80-81"
+       ],
+       "at": "dvaraka",
+       "title": "Four handfuls of rice",
+       "text": "A poor Brahmin goes to see the friend he went to school with. His wife has begged four handfuls of flattened rice to send as a gift, tied in a rag. Kṛṣṇa seats him on his own bed, and they talk of the night they were lost in a storm fetching firewood. Then he finds the rag and eats a handful with delight. The man goes home having asked for nothing, and where his hut stood there is a palace.",
+       "note": "This book calls him only \"a Brahmin friend\". Tradition knows him as Sudāmā.",
+       "img": {
+        "image": "assets/epic/krishna-sudama.webp",
+        "artist": "Unknown painter, 17th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Krishna_welcoming_Sudama,_from_a_Bhagavata_Purna_-_Google_Art_Project.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "last",
+     "name": "The last days",
+     "blurb": "Everyone is met once more, and then the sea comes in.",
+     "scenes": [
+      {
+       "id": "eclipse",
+       "who": [
+        "krishna",
+        "balarama",
+        "nanda",
+        "yashoda",
+        "devaki",
+        "rohini-devi",
+        "vasudeva"
+       ],
+       "sources": [
+        "BhP:10.82"
+       ],
+       "at": "kurukshetra",
+       "mood": "eclipse",
+       "title": "They meet again",
+       "text": "For a great eclipse of the Sun people come from all over the land to bathe at Kurukṣetra, and among the carts are Nanda's. Yaśodā takes both grown men on her lap and forgets every year between. Devakī holds her and says, we can never repay you. The women of Vraja look at him and blame the Creator for giving eyes eyelids.",
+       "pic": "balarama"
+      },
+      {
+       "id": "six",
+       "who": [
+        "devaki",
+        "krishna",
+        "balarama",
+        "mahabali"
+       ],
+       "sources": [
+        "BhP:10.85"
+       ],
+       "at": "dvaraka",
+       "title": "The six who were lost",
+       "text": "You brought your teacher's son back from the dead, Devakī says to her sons. Let me see mine. They go down to Bali's world and return with six small children. She holds them on her lap, smells their hair, and feeds them. Then they remember who they were, bow to her, and rise into the sky while everyone watches.",
+       "note": "Between this and the next scene lies the great war, told in full in the Mahābhārata.",
+       "pic": "devaki"
+      },
+      {
+       "id": "prank",
+       "who": [
+        "samba",
+        "narada",
+        "vishvamitra",
+        "durvasa",
+        "ugrasena"
+       ],
+       "sources": [
+        "BhP:11.1"
+       ],
+       "at": "dvaraka",
+       "title": "A joke on the sages",
+       "text": "Bored young Yādavas dress Sāmba as a pregnant woman and ask some visiting sages what she will bear. \"An iron club,\" they answer, \"that will end your family.\" And there it is, in the folds of the dress. They grind it to powder and throw it in the sea. The waves bring it back to shore, where it grows as reeds. A hunter finds the last piece inside a fish.",
+       "img": {
+        "image": "assets/epic/krishna-prank.webp",
+        "artist": "Wood engraver of the Barddhaman Mahābhārata, 19th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Samba_dressed_as_a_pregnant_woman,_presented_to_the_sages_-_Illustrations_from_the_Barddhaman_edition_of_Mahabharata.jpg"
+       }
+      },
+      {
+       "id": "uddhava",
+       "who": [
+        "uddhava",
+        "krishna"
+       ],
+       "sources": [
+        "BhP:11.6",
+        "BhP:11.29"
+       ],
+       "at": "dvaraka",
+       "mood": "dawn",
+       "title": "The friend who would not leave",
+       "text": "Uddhava reads the signs and understands. \"Take me with you,\" he says. \"I cannot bear half a moment without you.\" Kṛṣṇa talks with him instead, long and gently, about how to live: the last great teaching before the end. Then he sends him north to Badarī. Uddhava walks round him, lays his head on his feet, and goes, weeping.",
+       "pic": "krishna"
+      },
+      {
+       "id": "reeds",
+       "who": [
+        "samba",
+        "pradyumna",
+        "satyaki",
+        "akrura",
+        "aniruddha",
+        "balarama",
+        "krishna"
+       ],
+       "sources": [
+        "BhP:11.30"
+       ],
+       "at": "prabhasa",
+       "mood": "dust",
+       "title": "The reeds on the shore",
+       "text": "At Prabhāsa the Yādavas bathe, give gifts, and then drink. A quarrel starts. When the weapons break they pull up the reeds, and in their hands the reeds are iron. Father kills son and friend kills friend. Balarāma walks down to the edge of the sea, sits in meditation, and leaves the world.",
+       "img": {
+        "image": "assets/epic/krishna-reeds.webp",
+        "artist": "Wood engraver of the Barddhaman Mahābhārata, 19th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Yadavas_killing_each_other_-_Illustrations_from_the_Barddhaman_edition_of_Mahabharata.jpg"
+       }
+      },
+      {
+       "id": "arrow",
+       "who": [
+        "krishna",
+        "jara",
+        "brahma"
+       ],
+       "sources": [
+        "BhP:11.30-31"
+       ],
+       "at": "prabhasa",
+       "mood": "dawn",
+       "title": "The hunter's arrow",
+       "text": "Kṛṣṇa sits under a pippala tree, one foot resting on his thigh. A hunter named Jarā sees a deer's mouth among the leaves, and shoots. The tip is the last piece of the iron club. He comes near, sees, and falls at his feet. \"Do not be afraid,\" Kṛṣṇa says. \"You did what I wished.\" The gods gather to watch him go, and cannot see which way he went.",
+       "img": {
+        "image": "assets/epic/krishna-arrow.webp",
+        "artist": "Wood engraver of the Barddhaman Mahābhārata, 19th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Death_of_Krishna_-_Illustrations_from_the_Barddhaman_edition_of_Mahabharata.jpg"
+       }
+      },
+      {
+       "id": "sea",
+       "who": [
+        "arjuna",
+        "vasudeva",
+        "devaki",
+        "ugrasena"
+       ],
+       "sources": [
+        "BhP:11.31"
+       ],
+       "at": "dvaraka",
+       "mood": "storm",
+       "title": "The sea comes in",
+       "text": "Devakī and Vasudeva look for their sons and cannot find them, and their lives go out with the news. Arjuna performs the rites and leads the last women, children and old men away. Behind them the sea rises over the golden city and covers everything but one house, where, the story says, he still lives.",
+       "pic": "arjuna"
+      }
+     ]
+    }
+   ]
+  },
+  "devi": {
+   "title": "The Glory of the Goddess",
+   "node": "devi-mahatmya",
+   "books": [
+    {
+     "id": "sleep",
+     "name": "The goddess who is sleep",
+     "blurb": "Two men who have lost everything ask a sage why they still care.",
+     "scenes": [
+      {
+       "id": "exiles",
+       "who": [
+        "suratha",
+        "samadhi-vaishya",
+        "medhas"
+       ],
+       "sources": [
+        "DM:1",
+        "MkP:81"
+       ],
+       "act": "forest",
+       "pic": "devi-mahatmya",
+       "title": "Two men in a forest",
+       "text": "King Suratha has lost his kingdom to his enemies and his treasury to his own ministers. He rides into the forest alone, and cannot stop wondering whether his elephant is being fed. There he meets a merchant, Samādhi, thrown out by his wife and sons for his money. He cannot stop wondering whether they are well."
+      },
+      {
+       "id": "question",
+       "who": [
+        "medhas",
+        "suratha",
+        "samadhi-vaishya",
+        "devi"
+       ],
+       "sources": [
+        "DM:1",
+        "MkP:81"
+       ],
+       "act": "forest",
+       "title": "\"Why do we still love them?\"",
+       "text": "They ask the sage Medhas how two men can see a thing clearly and be caught in it all the same. Look at the birds, he says. Hungry themselves, they drop the grain into their young ones' beaks. It is the Great Illusion that holds the world together. She is a goddess, and she also sets free. Then who is she, asks the king.",
+       "pic": "devi"
+      },
+      {
+       "id": "ocean",
+       "who": [
+        "vishnu",
+        "brahma",
+        "madhu",
+        "kaitabha",
+        "ananta-shesha",
+        "devi"
+       ],
+       "sources": [
+        "DM:1",
+        "MkP:81"
+       ],
+       "act": "ocean",
+       "title": "Sleep leaves Viṣṇu's eyes",
+       "text": "At the end of an age there is only water, and Viṣṇu asleep on the serpent. Two demons, Madhu and Kaiṭabha, come out of his ear and turn on Brahmā, who stands on the lotus. Brahmā does not call Viṣṇu. He sings to the Sleep that lies upon his eyes. She rises, and the god wakes.",
+       "img": {
+        "image": "assets/epic/devi-ocean.webp",
+        "artist": "Unknown painter, about 1800; Detroit Institute of Arts",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Vishnu_on_Serpent_Shesha_and_Vishnu_Battling_Demons_Madhu_and_Kaitabha_-_69.424_-_Detroit_Institute_of_Arts.jpg"
+       }
+      },
+      {
+       "id": "dryland",
+       "who": [
+        "vishnu",
+        "madhu",
+        "kaitabha"
+       ],
+       "sources": [
+        "DM:1",
+        "MkP:81"
+       ],
+       "act": "wrestle",
+       "title": "\"Where there is no water\"",
+       "text": "Viṣṇu wrestles them with his bare arms for five thousand years. Proud of their strength, and confused by the goddess, they offer him a wish. He wishes to kill them. They look at the endless sea and say: then do it where the earth is not covered by water. \"So be it,\" he says, and his discus falls.",
+       "img": {
+        "image": "assets/epic/devi-dryland.webp",
+        "artist": "Sirohi painter, 1675–1700",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Vishnu_madhu_kaitabh.jpg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "buffalo",
+     "name": "The buffalo",
+     "blurb": "What no god could do alone, all of them do together.",
+     "scenes": [
+      {
+       "id": "lights",
+       "who": [
+        "durga",
+        "vishnu",
+        "shiva",
+        "brahma",
+        "indra",
+        "agni",
+        "mahishasura"
+       ],
+       "sources": [
+        "DM:2",
+        "MkP:82"
+       ],
+       "act": "lights",
+       "title": "One light from all the gods",
+       "text": "The buffalo demon Mahiṣa has beaten the gods in a war of a hundred years, and they wander the earth like men. Viṣṇu and Śiva hear it, and frown. Fire pours from their faces, and then from every god, and runs together like a mountain burning. Its light fills the three worlds. It becomes a woman.",
+       "img": {
+        "image": "assets/epic/devi-lights.webp",
+        "artist": "Unknown Pahari painter; Metropolitan Museum",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Creation_of_Durga-_Page_from_a_Dispersed_Markandeya_Purana-_(Stories_of_the_Sage_Markandeya)_(IA_mma_the_creation_of_durga_page_from_a_dispersed_markandeya_purana_stories_of_37958).jpg"
+       }
+      },
+      {
+       "id": "gifts",
+       "who": [
+        "durga",
+        "shiva",
+        "vishnu",
+        "varuna",
+        "agni",
+        "vayu",
+        "indra",
+        "himavan",
+        "devi-lion"
+       ],
+       "sources": [
+        "DM:2",
+        "MkP:82"
+       ],
+       "act": "gifts",
+       "title": "What each of them gave her",
+       "text": "Śiva draws a trident out of his own trident for her, and Viṣṇu a discus out of his discus. The Wind gives a bow, Fire a spear, the Sea a garland that does not fade. Indra gives the thunderbolt and his elephant's bell. Himavān, the mountain, gives her a lion. She laughs aloud, and all the worlds shake.",
+       "img": {
+        "image": "assets/epic/devi-gifts.webp",
+        "artist": "Purkhu family, Kangra, 19th century; photo SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Goddess_Durga_receiving_weapons_from_Gods_to_help_slay_the_butfalo-demon_Mahishasura,_attributed_to_the_family_of_Purkhu_from_the_Kangra_School_of_Art,_circa_19th_century_CE,_Government_Museum_and_Art_Gallery,_C_(1).jpg"
+       }
+      },
+      {
+       "id": "host",
+       "who": [
+        "durga",
+        "devi-lion",
+        "mahishasura",
+        "chikshura",
+        "chamara"
+       ],
+       "sources": [
+        "DM:2-3",
+        "MkP:82-83"
+       ],
+       "act": "host",
+       "title": "Like fire through a forest",
+       "text": "The demon army comes from every side with chariots, horses and elephants. She fights as if it were a game, while the sages sing. Her breaths turn into hundreds of soldiers of her own. Her lion goes through the host like fire through a forest. Mahiṣa's generals Cikṣura and Cāmara fall.",
+       "img": {
+        "image": "assets/epic/devi-host.webp",
+        "artist": "Sirohi painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Great_Goddess_Battles_the_Demons,_Folio_from_a_dispersed_manuscript_of_the_%22Devi_Mahatmya%22.jpg"
+       }
+      },
+      {
+       "id": "shapes",
+       "who": [
+        "mahishasura",
+        "durga",
+        "devi-lion"
+       ],
+       "sources": [
+        "DM:3",
+        "MkP:83"
+       ],
+       "act": "shapes",
+       "title": "Buffalo, lion, man, elephant",
+       "text": "Mahiṣa comes himself, tossing mountains on his horns, and the sea spills over where his tail strikes it. She throws her noose around him, and he is a lion. She raises her sword, and he is a man with a blade. Her arrows reach him, and he is an elephant dragging at her lion. Then he is the buffalo again.",
+       "img": {
+        "image": "assets/epic/devi-shapes.webp",
+        "artist": "Guler painter",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/wiki/File:Durga_Confronts_the_Buffalo_Demon_Mahisha-_Scene_from_the_Devi_Mahatmya_MET_LC-2005_436_2_001.jpg"
+       }
+      },
+      {
+       "id": "fall",
+       "who": [
+        "durga",
+        "mahishasura",
+        "devi-lion"
+       ],
+       "sources": [
+        "DM:3",
+        "MkP:83"
+       ],
+       "act": "fall",
+       "title": "\"Roar while I drink\"",
+       "text": "\"Roar, fool, for the moment it takes me to finish this cup,\" she says. \"Soon the gods will roar here.\" She leaps onto him, sets her foot on his neck and drives in the spear. He struggles half out of the buffalo's mouth in his own shape, and there her sword finds him. All heaven sings.",
+       "img": {
+        "image": "assets/epic/devi-fall.webp",
+        "artist": "Guler painter, about 1750–1775",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Durga_Slaying_the_Buffalo_Demon_LACMA_M.86.345.8.jpg"
+       }
+      },
+      {
+       "id": "hymn",
+       "who": [
+        "durga",
+        "indra",
+        "agni",
+        "vayu",
+        "surya"
+       ],
+       "sources": [
+        "DM:4",
+        "MkP:84"
+       ],
+       "act": "hymn",
+       "title": "\"Whenever we remember you\"",
+       "text": "The gods bow and praise her, pitiless in battle and merciful at heart, who sends even her enemies to heaven. They honour her with flowers from Indra's garden. Ask for something, she says. You have done everything, they answer. Only this: whenever we remember you, come. \"So be it,\" she says, and is gone.",
+       "img": {
+        "image": "assets/epic/devi-hymn.webp",
+        "artist": "Unknown painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Gods_invoke_Devi.JPG"
+       }
+      }
+     ]
+    },
+    {
+     "id": "brothers",
+     "name": "The two brothers",
+     "blurb": "Two demon kings own everything beautiful in the world but one.",
+     "scenes": [
+      {
+       "id": "river",
+       "who": [
+        "parvati",
+        "devi",
+        "kali",
+        "indra",
+        "himavan"
+       ],
+       "sources": [
+        "DM:5",
+        "MkP:85"
+       ],
+       "act": "river",
+       "title": "She steps out of Pārvatī",
+       "text": "Two brothers, Śumbha and Niśumbha, have taken the work of the Sun, the Moon and the Wind. The gods go to the Himālaya and remember her. Pārvatī comes down to bathe and asks whom they are praising. From her own body another steps out, bright, and answers: me. Pārvatī is left dark, and is called Kālikā.",
+       "pic": "parvati"
+      },
+      {
+       "id": "messenger",
+       "who": [
+        "devi",
+        "shumbha",
+        "nishumbha",
+        "chanda-munda"
+       ],
+       "sources": [
+        "DM:5",
+        "MkP:85"
+       ],
+       "act": "messenger",
+       "title": "The proposal",
+       "text": "Caṇḍa and Muṇḍa see her shining on the mountain. You own every jewel in the three worlds, they tell Śumbha, so why not this one? He sends a smooth-tongued messenger to offer marriage. All you say is true, she answers. But when I was foolish I made a vow. I can only marry the one who beats me in a fight.",
+       "img": {
+        "image": "assets/epic/devi-messenger.webp",
+        "artist": "Unknown Pahari painter; Walters Art Museum",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Indian_-_The_Goddess_and_the_Messenger_-_Walters_W880.jpg"
+       }
+      },
+      {
+       "id": "ash",
+       "who": [
+        "devi",
+        "dhumralochana",
+        "devi-lion",
+        "shumbha"
+       ],
+       "sources": [
+        "DM:6",
+        "MkP:86"
+       ],
+       "act": "ash",
+       "title": "One sound",
+       "text": "Śumbha sends his general Dhūmralocana, the Smoke-eyed, with sixty thousand demons, to drag her back by the hair. You are strong, she says, and you have an army. What could I do? He runs at her. She makes one sound, and he is ash. The lion sees to the rest.",
+       "pic": "devi-lion"
+      },
+      {
+       "id": "brow",
+       "who": [
+        "kali",
+        "devi",
+        "chanda-munda",
+        "chamunda"
+       ],
+       "sources": [
+        "DM:7",
+        "MkP:87"
+       ],
+       "act": "brow",
+       "title": "Kālī",
+       "text": "Caṇḍa and Muṇḍa come next. Her face goes dark as ink with anger, and out of her brow leaps Kālī, gaunt, in a tiger skin and a garland of skulls. She throws elephants into her mouth, bells and riders and all. She brings back two heads, laughing. For these two, says the goddess, you will be called Cāmuṇḍā.",
+       "img": {
+        "image": "assets/epic/devi-brow.webp",
+        "artist": "Unknown painter, about 1825–1835",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Kali_Fights_Demons_Chanda_and_Munda_-_c._1825-35.png"
+       }
+      },
+      {
+       "id": "mothers",
+       "who": [
+        "saptamatrika",
+        "brahmani",
+        "maheshvari",
+        "kaumari",
+        "vaishnavi",
+        "varahi",
+        "indrani",
+        "devi",
+        "shiva"
+       ],
+       "sources": [
+        "DM:8",
+        "MkP:88"
+       ],
+       "act": "mothers",
+       "title": "The Mothers",
+       "text": "Now every demon clan marches. Out of the gods come their own powers, each with her god's form, weapon and mount: one on swans, one on a bull, one on a peacock, one on Garuḍa, one a boar, one part lion, one on an elephant. The goddess sends Śiva himself with her terms: give back heaven, or come.",
+       "note": "The text names seven powers here. Later lists of seven or eight Mothers differ a little from one another.",
+       "img": {
+        "image": "assets/epic/devi-mothers.webp",
+        "artist": "Nepalese painter, early 18th century",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ashta-Matrika.jpg"
+       }
+      },
+      {
+       "id": "drops",
+       "who": [
+        "raktabija",
+        "kali",
+        "devi",
+        "indrani",
+        "vaishnavi"
+       ],
+       "sources": [
+        "DM:8",
+        "MkP:88"
+       ],
+       "act": "drops",
+       "title": "Every drop a demon",
+       "text": "Raktabīja cannot be wounded safely. Wherever a drop of his blood touches the ground, another like him stands up. The Mothers strike, and the world fills with him. Open your mouth wide, the goddess tells Kālī. She strikes, and Kālī drinks his blood as it flows. He falls with none left in him.",
+       "img": {
+        "image": "assets/epic/devi-drops.webp",
+        "artist": "Guler painter, about 1800–1825",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Durga_Fighting_Titans,_Folio_from_a_Devimahatmya_(Glory_of_the_Goddess)_LACMA_M.86.345.10.jpg"
+       }
+      },
+      {
+       "id": "nishumbha",
+       "who": [
+        "nishumbha",
+        "shumbha",
+        "devi",
+        "devi-lion",
+        "kali"
+       ],
+       "sources": [
+        "DM:9",
+        "MkP:89"
+       ],
+       "act": "second",
+       "title": "The man inside the heart",
+       "text": "The brothers come together. Niśumbha strikes the lion, loses his sword, his spear and his club, and falls. Śumbha comes on with eight arms that fill the sky, and falls too. Niśumbha gets up with ten thousand arms. Her dart opens his heart, and another man steps out of it, shouting \"Stop!\" She laughs, and her sword ends him.",
+       "img": {
+        "image": "assets/epic/devi-nishumbha.webp",
+        "artist": "Jaipur painter",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Hindu_Goddess_Durga_Slaying_the_Demon_Nishumbha,_Folio_from_a_Devimahatmya_(Glory_of_the_Goddess)_LACMA_M.77.118.jpg"
+       }
+      },
+      {
+       "id": "alone",
+       "who": [
+        "devi",
+        "shumbha",
+        "kali",
+        "brahmani",
+        "vaishnavi",
+        "varahi"
+       ],
+       "sources": [
+        "DM:10",
+        "MkP:90"
+       ],
+       "act": "one",
+       "title": "\"I am alone here\"",
+       "text": "You win by other women's strength, Śumbha shouts. There is no one here but me, she answers. Who else is there in the world? Look: they are my own powers, coming home. And the Mothers go into her, one after another, until a single woman stands in the field. \"Now,\" she says, \"hold steady.\"",
+       "pic": "shumbha"
+      },
+      {
+       "id": "sky",
+       "who": [
+        "devi",
+        "shumbha"
+       ],
+       "sources": [
+        "DM:10",
+        "MkP:90"
+       ],
+       "act": "sky",
+       "title": "The fight in the air",
+       "text": "With his last weapon broken he comes with his fists, seizes her and leaps into the sky. They fight there with nothing under them. She whirls him round and throws him down, and her dart goes through his heart. The earth shakes to its islands. Then the sky clears, the rivers go back to their beds, and the sacred fires burn quietly.",
+       "pic": "devi"
+      }
+     ]
+    },
+    {
+     "id": "promise",
+     "name": "The promise",
+     "blurb": "She says she will come back, and how to know her.",
+     "scenes": [
+      {
+       "id": "again",
+       "who": [
+        "devi",
+        "vindhyavasini",
+        "shakambhari",
+        "durgamasura",
+        "bhramari",
+        "arunasura"
+       ],
+       "sources": [
+        "DM:11",
+        "MkP:91"
+       ],
+       "act": "again",
+       "title": "How she will come back",
+       "text": "The gods sing that she fills the universe, and that every woman in the world is her. She tells them when she will return. As Yaśodā's daughter, living in the Vindhya hills. After a hundred years without rain, with a hundred eyes, and then feeding the world with greens from her own body. Once, as a cloud of bees.",
+       "pic": "vindhyavasini"
+      },
+      {
+       "id": "reading",
+       "who": [
+        "devi",
+        "devi-mahatmya"
+       ],
+       "sources": [
+        "DM:12",
+        "MkP:92"
+       ],
+       "act": "reading",
+       "title": "Where this is read",
+       "text": "Listen to this on the eighth, the ninth and the fourteenth day of the moon, she tells them, and at the great worship in autumn. A shrine of mine where it is always read, I will never leave. Then she vanishes while they are still looking at her, and the gods go back to their own work.",
+       "note": "The great worship in autumn is Navarātri, when this text is still read aloud.",
+       "img": {
+        "image": "assets/epic/devi-reading.webp",
+        "artist": "Kangra painter, about 1825–1830; photo SpeakingArch",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Devi_Mahatamya,_circa_1825-1830_CE,_Kangra_School_of_Art,_Himachal_State_Museum,_Shimla.jpg"
+       }
+      },
+      {
+       "id": "bank",
+       "who": [
+        "suratha",
+        "samadhi-vaishya",
+        "devi",
+        "savarni-manu",
+        "medhas"
+       ],
+       "sources": [
+        "DM:13",
+        "MkP:93"
+       ],
+       "act": "bank",
+       "title": "What the two men asked for",
+       "text": "The king and the merchant go down to a river, shape her out of wet earth, and worship her for three years. She comes. The king asks for his kingdom back, and one that will not end. He will be born again as the Manu Sāvarṇi, father of an age. The merchant asks only to be free of \"I\" and \"mine\". He gets it.",
+       "img": {
+        "image": "assets/epic/devi-bank.webp",
+        "artist": "Sirohi painter, about 1630",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Goddess_and_a_Worshipper,_Folio_from_a_Devimahatmya_(Glory_of_the_Goddess)_LACMA_M.79.191.11.jpg"
        }
       }
      ]

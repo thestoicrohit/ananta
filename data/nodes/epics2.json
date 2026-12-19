@@ -191,20 +191,15 @@
       "aliases": [
         "Luv"
       ],
-      "epithets": [
-        "Elder son of Rāma and Sītā",
-        "The boy who fought Rāma's army"
-      ],
+      "epithets": ["Younger twin of Kuśa", "The boy who fought Rāma's army"],
       "tradition": [
         "vaishnava",
         "pan-hindu"
       ],
       "domain": "ramayana",
       "revealLevel": 4,
-      "description": "One of the twin sons born to Sītā in Vālmīki's hermitage after her banishment, raised never knowing their father; when Rāma's Aśvamedha horse passed, Lava and Kuśa seized it and withstood the whole army, until Vālmīki revealed who they were.",
-      "sources": [
-        "Ram:Uttara"
-      ],
+      "description": "The younger of the twin sons born to Sītā in Vālmīki's hermitage after her banishment, raised never knowing their father. Vālmīki's epic has him sing it before Rāma; the Padma Purāṇa adds that he tied up the king's sacrificial horse and fought the army that came for it.",
+      "sources": ["Ram:Uttara.66", "Ram:Uttara.93-94", "PP:Patala.54-64"],
       "tags": [
         "ramayana"
       ],
@@ -217,20 +212,15 @@
       "aliases": [
         "Kush"
       ],
-      "epithets": [
-        "Younger son of Rāma and Sītā",
-        "First singer of the Rāmāyaṇa"
-      ],
+      "epithets": ["Elder son of Rāma and Sītā", "First singer of the Rāmāyaṇa"],
       "tradition": [
         "vaishnava",
         "pan-hindu"
       ],
       "domain": "ramayana",
       "revealLevel": 4,
-      "description": "The other twin son of Rāma and Sītā, who with his brother learned the whole Rāmāyaṇa from Vālmīki and sang it before Rāma's court — the poem returning to the king as the song of his own sons.",
-      "sources": [
-        "Ram:Uttara"
-      ],
+      "description": "The elder twin son of Rāma and Sītā, named for the kuśa grass he was blessed with at birth. With his brother he learned the whole Rāmāyaṇa from Vālmīki and sang it before Rāma's court, the poem returning to the king as the song of his own sons.",
+      "sources": ["Ram:Uttara.66", "Ram:Uttara.93-94", "Ram:Uttara.107"],
       "tags": [
         "ramayana"
       ],

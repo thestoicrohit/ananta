@@ -24,7 +24,7 @@ export class Gallery {
     this._onKey = (e) => this._key(e);
   }
   get ready() { return this.items.length > 0; }
-  // the paintings of the two epics join the wall once their book is loaded; the names follow the language
+  // the paintings of the great stories join the wall once their book is loaded; the names follow the language
   _addScenes(list) {
     this.items.push(...list.map((s) => ({ id: `scene-${s.epic}-${s.id}`, type: "scene", scene: s, get name() { return s.told().title; }, media: s.img })));
     if (!this.root) return; this._chips(); this._fill();
@@ -115,7 +115,7 @@ export class Gallery {
     this.lbImg.src = "../" + n.media.image; this.lbImg.alt = n.name;
     this.lbStage.style.setProperty("--pic", `url("${new URL("../" + n.media.image, location.href).href}")`); // absolute: a relative url() in a custom property resolves against the stylesheet
     const info = this.lbInfo; info.replaceChildren();
-    const kindLabel = { deity: "Deity", avatar: "Avatāra", character: "Being of the epics", figure: "Sage or saint", story: "Story", scene: "Scene of the epics", text: "Text", place: "Place", loka: "World", yuga: "Age" }[n.type] || n.type;
+    const kindLabel = { deity: "Deity", avatar: "Avatāra", character: "Being of the epics", figure: "Sage or saint", story: "Story", scene: "Scene of a great story", text: "Text", place: "Place", loka: "World", yuga: "Age" }[n.type] || n.type;
     info.append(h("div", "gal-lb-kicker", `${kindLabel} · ${i + 1} of ${this.list.length}`), h("h3", "gal-lb-name", n.name));
     if (n.epithets?.length) info.appendChild(h("div", "gal-lb-epi", this.graph.epi(n).slice(0, 2).join(" · ")));
     info.appendChild(h("p", "gal-lb-desc", n.scene ? n.scene.told().text : this.graph.about(n)));

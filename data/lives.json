@@ -2764,7 +2764,7 @@
       ],
       "summary": "Viśravas' first son, by Devavarṇinī, is Vaiśravaṇa — Kubera, who by penance becomes lord of wealth and first holds Laṅkā.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.3"
       ]
     },
     {
@@ -2783,7 +2783,7 @@
       ],
       "summary": "Sent by her father Sumālī, Kaikasī approaches the sage Viśravas at dusk; he foretells fierce sons. Ten-headed Rāvaṇa, giant Kumbhakarṇa and Śūrpaṇakhā are born — and last the gentle Vibhīṣaṇa.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.9"
       ]
     },
     {
@@ -2855,8 +2855,8 @@
       ],
       "summary": "Born to Añjanā by the Wind, the infant leaps for the Sun thinking it a fruit; Indra's bolt strikes his jaw, and the gods give boons.",
       "sources": [
-        "Ram:Kish",
-        "Ram:Uttara"
+        "Ram:Kish.66",
+        "Ram:Uttara.35-36"
       ]
     },
     {
@@ -2873,7 +2873,7 @@
       "place": "lanka",
       "summary": "The rākṣasa brothers storm the gods; Viṣṇu kills Mālī and drives Sumālī and Mālyavān to the underworld — Laṅkā stands empty for Kubera.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.6-8"
       ]
     },
     {
@@ -2892,7 +2892,7 @@
       "story": "ravana-boon",
       "summary": "The three sons of Viśravas do penance: Rāvaṇa wins near-invincibility, Vibhīṣaṇa a righteous mind, and Kumbhakarṇa — through Sarasvatī's trick — sleep.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.10"
       ]
     },
     {
@@ -2908,7 +2908,7 @@
       "place": "lanka",
       "summary": "Rāvaṇa drives his half-brother Kubera out of Laṅkā and takes the Puṣpaka chariot.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.11"
       ]
     },
     {
@@ -2924,7 +2924,7 @@
       "place": "kailasa",
       "summary": "Rāvaṇa tries to uproot the mountain; Śiva presses it down with a toe, and Rāvaṇa's cry gives him his name.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.16"
       ]
     },
     {
@@ -2939,7 +2939,7 @@
       ],
       "summary": "Kārtavīrya stops the river with his arms, floods Rāvaṇa's worship, and ties up the lord of Laṅkā until his grandfather asks for him.",
       "sources": [
-        "Ram:Uttara.32"
+        "Ram:Uttara.31-33"
       ],
       "verify": true
     },
@@ -2970,7 +2970,7 @@
       "place": "kishkindha",
       "summary": "Attacking Vālī at his prayers, Rāvaṇa is tucked under the vānara's arm and carried over four oceans; the two become friends.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.34"
       ]
     },
     {
@@ -4158,7 +4158,7 @@
       "place": "mathura",
       "summary": "Śatrughna catches the demon without his trident, and builds a city where he fell.",
       "sources": [
-        "Ram:Uttara.69"
+        "Ram:Uttara.68-70"
       ],
       "verify": true
     },
@@ -4176,7 +4176,7 @@
       "place": "ayodhya",
       "summary": "Hearing that citizens doubt the queen, Rāma has Lakṣmaṇa leave the pregnant Sītā near Vālmīki's hermitage.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.43-48"
       ]
     },
     {
@@ -4192,7 +4192,8 @@
       ],
       "summary": "Sītā bears twins in Vālmīki's hermitage; the sage teaches them his poem.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.66",
+        "Ram:Uttara.93"
       ]
     },
     {
@@ -4207,11 +4208,11 @@
         "valmiki",
         "sita"
       ],
-      "place": "ayodhya",
+      "place": "naimisharanya",
       "story": "lava-kusha-ashvamedha",
       "summary": "At Rāma's horse sacrifice the boys sing the epic; Rāma learns they are his sons.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.92-95"
       ]
     },
     {
@@ -4227,10 +4228,10 @@
         "lava",
         "kusha"
       ],
-      "place": "ayodhya",
+      "place": "naimisharanya",
       "summary": "Asked for a public oath, Sītā calls on the Earth, who rises on a throne and takes her in.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.95-97"
       ]
     },
     {
@@ -4246,7 +4247,7 @@
       "place": "ayodhya",
       "summary": "Bound by Rāma's vow during Time's visit, Lakṣmaṇa lets Durvāsas in, is banished, and gives up his body at the Sarayū.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.103-106"
       ]
     },
     {
@@ -4281,7 +4282,7 @@
       "place": "ayodhya",
       "summary": "Rāma walks into the Sarayū with his people and returns to his Vaiṣṇava form; Hanumān and Vibhīṣaṇa are told to stay on earth.",
       "sources": [
-        "Ram:Uttara"
+        "Ram:Uttara.107-110"
       ]
     },
     {

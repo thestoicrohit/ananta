@@ -1,0 +1,15 @@
+# Wave: the ties the Devī Māhātmya itself tells (Pargiter's translation, read chapter by chapter for tools/epics-src/devi.txt).
+# from | relation | to | sources | tag | note | Hindi note
+suratha | companion_of | samadhi-vaishya | @devi/exiles @devi/bank | puranic | A king and a merchant, both cast out, who sit down by the same teacher. | राजा और वैश्य, दोनों निष्कासित, एक ही गुरु के पास बैठते हैं।
+kaitabha | linked_with | devi | @devi/dryland | puranic | Her illusion makes him offer Viṣṇu a wish. | उन्हीं की माया से वह विष्णु को वर माँगने को कहता है।
+madhu | linked_with | devi | @devi/dryland | puranic | Confused by her, he offers Viṣṇu the wish that ends him. | उनकी माया से मोहित होकर वह विष्णु को वही वर देता है जिससे उसका अंत होता है।
+devi-lion | linked_with | himavan | @devi/gifts | puranic | The mountain gives the lion to the Goddess. | पर्वतराज ही देवी को यह सिंह देते हैं।
+shumbha | enemy_of | devi | @devi/messenger @devi/sky | puranic | He asks her to marry him, and then sends armies. | पहले विवाह का प्रस्ताव, फिर सेनाएँ।
+nishumbha | enemy_of | devi | @devi/nishumbha | puranic | Another man steps out of his pierced heart, and she ends him too. | उसके चिरे हृदय से एक और पुरुष निकलता है, और वे उसका भी अंत करती हैं।
+raktabija | enemy_of | saptamatrika | @devi/drops | puranic | Every wound they give him makes more of him. | उनके हर घाव से उसके और रूप खड़े हो जाते हैं।
+kali | linked_with | parvati | @devi/river | puranic | When the bright Goddess steps out of her body, Pārvatī is left dark and is called Kālikā. | तेजस्विनी देवी के निकलने पर पार्वती श्याम रह जाती हैं और कालिका कहलाती हैं।
+devi | emanates_from | parvati | @devi/river | puranic | She steps out of Pārvatī's own body to answer the gods. | देवताओं को उत्तर देने वे पार्वती के ही शरीर से प्रकट होती हैं।
+shiva | linked_with | devi | @devi/mothers | puranic | She sends him as her messenger to the demon kings. | वे उन्हें अपना दूत बनाकर असुर राजाओं के पास भेजती हैं।
+chamunda | identified_with | kali | @devi/brow | puranic | Kālī is given this name for bringing back two heads. | दो सिर लाने के कारण काली को ही यह नाम मिलता है।
+vindhyavasini | child_of | yashoda | @devi/again | puranic | She says she will be born of Yaśodā and live in the Vindhya hills. | वे कहती हैं कि यशोदा के गर्भ से जन्म लेकर विंध्य में रहेंगी।
+medhas | linked_with | devi-mahatmya | @devi/question @devi/bank | puranic | The whole story is what he tells the king and the merchant. | पूरी कथा वही है जो वे राजा और वैश्य को सुनाते हैं।

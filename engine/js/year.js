@@ -623,6 +623,9 @@ export class SacredYear {
       play.onclick = () => { this.close(); this.onStory(tale.id); };
       acts.appendChild(play);
     }
+    for (const key of e.fest.scenes || []) { // the scene of a great story this day remembers
+      const name = this.sceneName?.(key); if (!name) continue; const b = h("button", "yr-share", (hindi() ? "➳ कथा पढ़ें: " : "➳ Read the story: ") + name); b.onclick = () => { this.close(); this.onScene(...key.split("/")); }; acts.appendChild(b);
+    }
     const share = h("button", "yr-share", "🪔 Send a card");
     share.onclick = () => this.cards?.openFestival({ id: e.fest.id, kind: e.fest.kind, name: this._fx(e.fest, "name").split(" · ")[0], why: this._fx(e.fest, "why"), date: fmtLong(e.date), lunar, nodes: e.fest.nodes, link: location.href.split("#")[0] + "#/year/" + e.fest.id });
     acts.appendChild(share); hero.appendChild(acts);

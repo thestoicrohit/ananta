@@ -47,7 +47,10 @@
       "aka": [
         "Ram Navami"
       ],
-      "why": "Rāma's birth: the Rāmāyaṇa sets it in Caitra, on the ninth lunar day, at noon."
+      "why": "Rāma's birth: the Rāmāyaṇa sets it in Caitra, on the ninth lunar day, at noon.",
+      "scenes": [
+        "ramayana/birth"
+      ]
     },
     {
       "id": "hanuman-jayanti",
@@ -61,7 +64,10 @@
         "Hanuman Jayanti"
       ],
       "why": "Hanumān's birth, kept on the Caitra full moon across north India.",
-      "note": "Many south-Indian calendars keep it in Mārgaśīrṣa or Vaiśākha instead."
+      "note": "Many south-Indian calendars keep it in Mārgaśīrṣa or Vaiśākha instead.",
+      "scenes": [
+        "ramayana/leap"
+      ]
     },
     {
       "id": "akshaya-tritiya",
@@ -177,7 +183,10 @@
         "Guru Purnima",
         "Vyasa Purnima"
       ],
-      "why": "The teacher's full moon, kept as the birthday of Vyāsa, arranger of the Vedas."
+      "why": "The teacher's full moon, kept as the birthday of Vyāsa, arranger of the Vedas.",
+      "scenes": [
+        "mahabharata/scribe"
+      ]
     },
     {
       "id": "naga-panchami",
@@ -219,7 +228,10 @@
         "Krishna Jayanti"
       ],
       "why": "Kṛṣṇa's birth at midnight in Kaṁsa's prison, on the dark eighth under Rohiṇī.",
-      "note": "Pūrṇimānta calendars call this month Bhādrapada — the same night."
+      "note": "Pūrṇimānta calendars call this month Bhādrapada — the same night.",
+      "scenes": [
+        "krishna/midnight"
+      ]
     },
     {
       "id": "hartalika",
@@ -287,7 +299,10 @@
         "Navaratri",
         "Durga Puja"
       ],
-      "why": "Night one of nine: the daughter of the mountain."
+      "why": "Night one of nine: the daughter of the mountain.",
+      "scenes": [
+        "devi/exiles"
+      ]
     },
     {
       "id": "navaratri-2",
@@ -298,7 +313,10 @@
         "brahmacharini",
         "durga"
       ],
-      "why": "Night two: the goddess in her penance."
+      "why": "Night two: the goddess in her penance.",
+      "scenes": [
+        "devi/ocean"
+      ]
     },
     {
       "id": "navaratri-3",
@@ -309,7 +327,10 @@
         "chandraghanta",
         "durga"
       ],
-      "why": "Night three: the bell of the moon on her brow."
+      "why": "Night three: the bell of the moon on her brow.",
+      "scenes": [
+        "devi/lights"
+      ]
     },
     {
       "id": "navaratri-4",
@@ -320,7 +341,10 @@
         "kushmanda",
         "durga"
       ],
-      "why": "Night four: she whose smile kindled the cosmic egg."
+      "why": "Night four: she whose smile kindled the cosmic egg.",
+      "scenes": [
+        "devi/gifts"
+      ]
     },
     {
       "id": "navaratri-5",
@@ -331,7 +355,10 @@
         "skandamata",
         "kartikeya"
       ],
-      "why": "Night five: the mother of Skanda, her son on her lap."
+      "why": "Night five: the mother of Skanda, her son on her lap.",
+      "scenes": [
+        "devi/host"
+      ]
     },
     {
       "id": "navaratri-6",
@@ -343,7 +370,10 @@
         "mahishasura",
         "mahishasura-mardini"
       ],
-      "why": "Night six: the warrior born in Kātyāyana's hermitage to slay Mahiṣa."
+      "why": "Night six: the warrior born in Kātyāyana's hermitage to slay Mahiṣa.",
+      "scenes": [
+        "devi/fall"
+      ]
     },
     {
       "id": "navaratri-7",
@@ -353,7 +383,10 @@
       "nodes": [
         "kalaratri"
       ],
-      "why": "Night seven: the dark night that devours fear."
+      "why": "Night seven: the dark night that devours fear.",
+      "scenes": [
+        "devi/brow"
+      ]
     },
     {
       "id": "navaratri-8",
@@ -369,7 +402,10 @@
         "dakshineswar",
         "vaishno-devi"
       ],
-      "why": "Night eight: the radiant white goddess — the height of Durgā Pūjā in Bengal."
+      "why": "Night eight: the radiant white goddess — the height of Durgā Pūjā in Bengal.",
+      "scenes": [
+        "devi/mothers"
+      ]
     },
     {
       "id": "navaratri-9",
@@ -381,7 +417,10 @@
         "siddhidatri",
         "durga"
       ],
-      "why": "Night nine: the giver of every perfection."
+      "why": "Night nine: the giver of every perfection.",
+      "scenes": [
+        "devi/alone"
+      ]
     },
     {
       "id": "vijayadashami",
@@ -402,7 +441,11 @@
         "Dasara",
         "Dashain"
       ],
-      "why": "Victory: Durgā over Mahiṣa, and — in the north — Rāma over Rāvaṇa."
+      "why": "Victory: Durgā over Mahiṣa, and — in the north — Rāma over Rāvaṇa.",
+      "scenes": [
+        "devi/fall",
+        "ramayana/ravana"
+      ]
     },
     {
       "id": "sharad-purnima",
@@ -415,7 +458,10 @@
         "krishna",
         "radha"
       ],
-      "why": "The autumn full moon of the Rāsa dance in Vṛndāvana."
+      "why": "The autumn full moon of the Rāsa dance in Vṛndāvana.",
+      "scenes": [
+        "krishna/circle"
+      ]
     },
     {
       "id": "dhanteras",
@@ -447,7 +493,10 @@
         "Choti Diwali",
         "Narak Chaturdashi"
       ],
-      "why": "Kṛṣṇa and Satyabhāmā slew Naraka and freed his sixteen thousand captives."
+      "why": "Kṛṣṇa and Satyabhāmā slew Naraka and freed his sixteen thousand captives.",
+      "scenes": [
+        "krishna/naraka"
+      ]
     },
     {
       "id": "diwali",
@@ -469,7 +518,10 @@
         "Deepavali",
         "Deepawali"
       ],
-      "why": "The festival of lamps: Lakṣmī welcomed into every house; Rāma home in Ayodhyā; Kālī worshipped in Bengal."
+      "why": "The festival of lamps: Lakṣmī welcomed into every house; Rāma home in Ayodhyā; Kālī worshipped in Bengal.",
+      "scenes": [
+        "ramayana/home"
+      ]
     },
     {
       "id": "govardhan-puja",
@@ -489,7 +541,10 @@
         "Annakut",
         "Padwa"
       ],
-      "why": "For the hill Kṛṣṇa lifted against Indra's storm — and for Bali's yearly return."
+      "why": "For the hill Kṛṣṇa lifted against Indra's storm — and for Bali's yearly return.",
+      "scenes": [
+        "krishna/govardhana"
+      ]
     },
     {
       "id": "bhai-dooj",
@@ -578,7 +633,10 @@
         "Vaikuntha Ekadashi",
         "Mokshada Ekadashi"
       ],
-      "why": "The day the Gītā was spoken on the field of Kurukṣetra; in the south, the gates of Vaikuṇṭha open."
+      "why": "The day the Gītā was spoken on the field of Kurukṣetra; in the south, the gates of Vaikuṇṭha open.",
+      "scenes": [
+        "mahabharata/gita"
+      ]
     },
     {
       "id": "datta-jayanti",
@@ -648,7 +706,10 @@
         "bhishma",
         "kurukshetra-war"
       ],
-      "why": "On his bed of arrows Bhīṣma waited for the Sun to turn north, and left his body on this day."
+      "why": "On his bed of arrows Bhīṣma waited for the Sun to turn north, and left his body on this day.",
+      "scenes": [
+        "mahabharata/teaching"
+      ]
     },
     {
       "id": "mahashivaratri",
@@ -775,7 +836,10 @@
         "Janaki Jayanti",
         "Sita Jayanti"
       ],
-      "why": "Sītā is found in the furrow as King Janaka ploughs the sacrificial field."
+      "why": "Sītā is found in the furrow as King Janaka ploughs the sacrificial field.",
+      "scenes": [
+        "ramayana/bow"
+      ]
     },
     {
       "id": "kurma-jayanti",
@@ -815,7 +879,10 @@
         "Lalahi Chhath"
       ],
       "why": "Balarāma, the plough-bearer, Kṛṣṇa’s elder brother.",
-      "note": "Kept as Hal Ṣaṣṭhī two days before Janmāṣṭamī. Other calendars place Balarāma’s birth on Bhādrapada Śukla Ṣaṣṭhī, a fortnight later, or on Śrāvaṇa Pūrṇimā."
+      "note": "Kept as Hal Ṣaṣṭhī two days before Janmāṣṭamī. Other calendars place Balarāma’s birth on Bhādrapada Śukla Ṣaṣṭhī, a fortnight later, or on Śrāvaṇa Pūrṇimā.",
+      "scenes": [
+        "krishna/seventh"
+      ]
     },
     {
       "id": "varaha-jayanti",

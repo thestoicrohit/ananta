@@ -1,19 +1,24 @@
-// epic.js — the Rāmāyaṇa and the Mahābhārata, told whole. The story scrolls; beside it the land of India lies open and the
-// road of the story draws itself from place to place. On the eighteen days of the war the land gives way to the field (battle.js).
+// epic.js — the Rāmāyaṇa, the Mahābhārata, the life of Kṛṣṇa and the Devī Māhātmya, told whole. The story scrolls; beside it the land of India lies open and the
+// road of the story draws itself from place to place. On the eighteen days of the war the land gives way to the field (battle.js); for Kṛṣṇa the map comes down into Braj (braj.js); the Goddess has a sky of her own (devi.js).
 // Words: data/epics.json + data/epics-hi.json, built by tools/build-epics.mjs. Built on the Chronicle's scroll.
-// Key I · #/epic · #/epic/ramayana/<scene> · #/epic/mahabharata/<scene>
+// Key I · #/epic · #/epic/<ramayana|mahabharata|krishna|devi>/<scene>
 import { Chronicle } from "./chronicle.js";
 import { shareLink } from "./lifeline.js";
 import { Battle } from "./battle.js";
+import { Braj, BRAJ } from "./braj.js";
+import { DeviStage } from "./devi.js";
 
 const h = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const COS = Math.cos((22 * Math.PI) / 180), proj = (lat, lon) => [(lon - 60) * COS * 10, (38 - lat) * 10]; // the Sacred Atlas's own projection
 const TAU = Math.PI * 2, STORE = "ananta.epic", FONT = '"Inter", system-ui, "Noto Sans Devanagari", sans-serif', SERIF = 'Georgia, "Noto Serif Devanagari", serif';
-const COLOR = { ramayana: "#f0b65c", mahabharata: "#e58fb6" }, ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII".split(" ");
+const COLOR = { ramayana: "#f0b65c", mahabharata: "#e58fb6", krishna: "#7fb2ff", devi: "#ff9a7e" }, ROMAN = "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII".split(" ");
 const LEDE = {
   ramayana: ["A prince walks into the forest to keep his father's word. Follow him from Ayodhyā to Laṅkā and home again.", "एक राजकुमार पिता के वचन के लिए वन चला जाता है। अयोध्या से लंका और फिर घर तक उनके साथ चलिए।"],
   mahabharata: ["Five brothers, a hundred cousins and one throne. Follow them from the court to the forest, to the field, and up into the snow.", "पाँच भाई, सौ चचेरे भाई और एक सिंहासन। दरबार से वन, वन से रणभूमि, और फिर हिमालय तक उनके साथ चलिए।"],
+  krishna: ["Born in a prison, raised among cows, king of a city in the sea. His whole life, after the Bhāgavata Purāṇa.", "कारागार में जन्म, गायों के बीच बचपन, और समुद्र में एक नगरी। भागवत पुराण के अनुसार उनका पूरा जीवन।"],
+  devi: ["The gods have lost. One light gathers out of all of them, and it is a woman. The Devī Māhātmya, read aloud every Navarātri.", "देवता हार चुके हैं। सबका तेज मिलकर एक होता है, और वह एक स्त्री है। देवी माहात्म्य, जिसका पाठ हर नवरात्रि में होता है।"],
 };
+const FACE = { ramayana: "rama", mahabharata: "gita-upadesha", krishna: "krishna", devi: "durga" }, NEXT = { ramayana: "mahabharata", mahabharata: "krishna", krishna: "devi", devi: "ramayana" };
 
 // where the stories' forests stood, for the trees on the map: latitude, longitude, reach in degrees, trees
 const FORESTS = [[19.6, 80.4, 2.6, 46], [27.3, 80.6, 0.9, 11], [29.5, 76.4, 0.7, 9], [15.2, 76.2, 1.2, 14], [25.1, 81, 0.8, 9], [23.2, 78.4, 1.8, 18]];
@@ -21,7 +26,7 @@ const FIRE = new Set(["burning", "lac", "khandava", "fire", "svayamvara", "rite"
 
 export class Epic extends Chronicle {
   constructor(graph, engine, ui, opts) {
-    super(graph, engine, ui, opts); Object.assign(this, { kin: opts.kin, nameOf: opts.nameOf }); this.subject = { epic: null }; this.battle = new Battle(); this.cam = null;
+    super(graph, engine, ui, opts); Object.assign(this, { kin: opts.kin, nameOf: opts.nameOf }); this.subject = { epic: null }; this.battle = new Battle(); this.braj = new Braj(proj); this.goddess = new DeviStage(); this.cam = null;
     try { this.mark = JSON.parse(localStorage.getItem(STORE) || "{}") || {}; } catch { this.mark = {}; }
   }
   get ready() { return true; }
@@ -34,11 +39,12 @@ export class Epic extends Chronicle {
   scenesOf(id) { return this.byBeing?.get(id) || []; }
   // on a being's card: the scenes it appears in, three of them and the way to the rest
   cardRow(id) {
-    const all = this.scenesOf(id); if (!all.length) return null; const T = this.t.bind(this), box = h("div", "moments ep-row"), far = all.length > 3 ? [all[0], all[all.length >> 1], all.at(-1)] : all; box.append(h("h2", "section-h", T("Scenes from the epics", "महाकाव्यों के दृश्य")));
+    const all = this.scenesOf(id); if (!all.length) return null; const T = this.t.bind(this), box = h("div", "moments ep-row"), far = all.length > 3 ? [all[0], all[all.length >> 1], all.at(-1)] : all; box.append(h("h2", "section-h", T("Scenes from the great stories", "महाकथाओं के दृश्य")));
     for (const [key, sid] of far) { const { book, scene } = this._find(key, sid), w = this.said(key, book, scene), r = h("button", "mom-row"), x = h("span", "mom-text"); r.append(h("span", "mom-dot")); x.append(h("span", "mom-title", w.title), h("span", "mom-sub", `${this.title(key)} · ${this.said(key, book).name}`)); r.append(x); r.onclick = () => this.open(key, sid); box.append(r); }
     return box;
   }
   _find(key, id) { for (const book of this.data.epics[key].books) for (const scene of book.scenes) if (scene.id === id) return { book, scene }; return null; }
+  sceneName(key) { if (!this.data) return null; const [epic, id] = key.split("/"), at = this._find(epic, id); return at && this.said(epic, at.book, at.scene).title; }
   // every painting made for a scene, for the credits
   pictures() { const out = []; if (this.data) for (const [epic, e] of Object.entries(this.data.epics)) for (const b of e.books) for (const s of b.scenes) if (s.img) out.push({ epic, id: s.id, title: this.said(epic, b, s).title, img: s.img, told: () => this.said(epic, b, s), open: () => this.open(epic, s.id) }); return out; }
   // for Ask: "what happened on day 13 of the war?", "महाभारत की कथा", "Ramayan ki kahani sunao"
@@ -47,8 +53,8 @@ export class Epic extends Chronicle {
     const n = war && +(/\bday (\d{1,2})\b/.exec(q) || /\b(\d{1,2})(?:st|nd|rd|th) day\b/.exec(q) || /(\d{1,2})\s?(?:ve|va|vaan|van|ven|vein|वें|वे|वाँ|वां|वा)?\s?(?:din\b|दिन)/.exec(q) || [])[1], act = (label, id, scene) => ({ label, type: "epic", id, scene });
     const base = { question: raw, kind: "epic", subject: null, lines: [], path: [], follow: [] };
     if (n >= 1 && n <= 18) { const key = "mahabharata", [b, s] = this.data.epics[key].books.flatMap((b) => b.scenes.map((s) => [b, s])).find(([, s]) => s.day?.n === n && !s.day.night), w = this.said(key, b, s); return { ...base, headline: w.title, lead: w.text, cites: s.sources, actions: [act(T("➳ See the field that day", "➳ उस दिन की रणभूमि देखें"), key, s.id)] }; }
-    const key = /\bramayan/.test(q) || /रामायण/.test(q) ? "ramayana" : /\bmahabharat/.test(q) || /महाभारत/.test(q) ? "mahabharata" : null;
-    if (key && /\b(tell|read|show|story|whole|play|summar\w+|katha|kahani|sunao|dikhao|padho)\b|कथा|कहानी|सुनाओ|दिखाओ|पढ़/.test(q) && q.split(/\s+/).length < 9) { const at = this._marked(key); return { ...base, headline: this.title(key), lead: T(...LEDE[key]), actions: [act(T("➳ From the beginning", "➳ आरंभ से"), key), ...(at ? [act(T("Continue: ", "आगे पढ़ें: ") + this.said(key, at.book, at.scene).title, key, at.scene.id)] : [])] }; }
+    const key = /\b(life|story|katha|kahani|jeevan|jivan) of (lord |shri |sri )?kri?shna|\bkri?shna('s)? (ki |ka |ke )?(whole |poori |puri )?(life|story|katha|kahani|jeevan|jivan|leela|lila)\b/.test(q) || /कृष्ण (का|की) (पूरा |पूरी |संपूर्ण )?(जीवन|कथा|कहानी|लीला)/.test(q) ? "krishna" : /\bdev[iy]\s?mah[aā]tm|\bdurga\s?sapt\w*|\bchandi\s?pa(a)?th/.test(q) || /देवी\s?माहात्म्य|देवी\s?महात्म्य|दुर्गा\s?सप्तशती|चंडी\s?पाठ/.test(q) ? "devi" : /\bramayan/.test(q) || /रामायण/.test(q) ? "ramayana" : /\bmahabharat/.test(q) || /महाभारत/.test(q) ? "mahabharata" : null;
+    if (key && /\b(tell|read|show|story|whole|life|play|summar\w+|katha|jeevan|jivan|lila|leela|kahani|sunao|dikhao|padho)\b|कथा|कहानी|जीवन|लीला|सुनाओ|दिखाओ|पढ़/.test(q) && q.split(/\s+/).length < 9) { const at = this._marked(key); return { ...base, headline: this.title(key), lead: T(...LEDE[key]), actions: [act(T("➳ From the beginning", "➳ आरंभ से"), key), ...(at ? [act(T("Continue: ", "आगे पढ़ें: ") + this.said(key, at.book, at.scene).title, key, at.scene.id)] : [])] }; }
     return null;
   }
   // for Go anywhere: scenes by their title, in the language of the reader
@@ -73,16 +79,16 @@ export class Epic extends Chronicle {
     const start = Math.max(0, this.sections.findIndex((s) => id && (s.scene?.id === id || (s.kind === "era" && s.book.id === id))));
     this.scroller.scrollTo({ top: start ? this.sections[start].node.offsetTop : 0, behavior: "instant" }); this._activate(start, true); this._onScroll(); this.setHash?.(this._hashFor(start ? id : null)); this._run();
   }
-  close() { this._unlook?.(); this._turn = (this._turn || 0) + 1; const was = this.isOpen(); super.close(); document.body.classList.remove("epic-open"); cancelAnimationFrame(this._raf); if (this._held) { this.engine.paused = this._wasPaused; this._held = false; } if (was) this.battle.clear(); }
-  _teardown() { super._teardown(); this._size?.disconnect(); cancelAnimationFrame(this._raf); this.cam = this.goal = this.now_ = null; this.battle.clear(); }
+  close() { this._unlook?.(); this._turn = (this._turn || 0) + 1; const was = this.isOpen(); super.close(); document.body.classList.remove("epic-open"); cancelAnimationFrame(this._raf); if (this._held) { this.engine.paused = this._wasPaused; this._held = false; } if (was) { this.battle.clear(); this.goddess.clear(); } }
+  _teardown() { super._teardown(); this._size?.disconnect(); cancelAnimationFrame(this._raf); this.cam = this.goal = this.now_ = null; this.battle.clear(); this.goddess.clear(); }
   relang() { if (this.isOpen()) { const s = this.sections[this.active]; this.open(this.subject.epic, s?.scene?.id || s?.book?.id); } }
 
   _build() {
-    const T = this.t.bind(this), key = this.subject.epic, root = h("div", "chron epic"); root.setAttribute("role", "dialog"); root.setAttribute("aria-label", key ? this.title(key) : T("The two great epics", "दो महाकाव्य")); root.style.setProperty("--era", COLOR[key] || "#eac482");
+    const T = this.t.bind(this), key = this.subject.epic, root = h("div", "chron epic"); root.setAttribute("role", "dialog"); root.setAttribute("aria-label", key ? this.title(key) : T("The great stories", "महाकथाएँ")); root.style.setProperty("--era", COLOR[key] || "#eac482");
     const cv = h("canvas", "ep-stage"), col = h("div", "chron-col"), scroller = h("div", "chron-scroll"), bar = h("div", "chron-bar"), rail = h("nav", "chron-rail"), fill = h("div", "chron-fill"); cv.setAttribute("aria-hidden", "true");
     const ctl = (cls, text, label, fn) => { const b = h("button", "chron-btn " + cls, text); b.setAttribute("aria-label", label); b.title = label; b.onclick = fn; return b; };
     const play = ctl("chron-play", "▶", T("Play it for me (Space)", "चलाएँ (Space)"), () => (this.playing ? this.stop() : this.play()));
-    if (key) bar.append(ctl("ep-all", "☰", T("Both epics", "दोनों महाकाव्य"), () => this.open()), play);
+    if (key) bar.append(ctl("ep-all", "☰", T("All the stories", "सभी कथाएँ"), () => this.open()), play);
     bar.append(ctl("", "🔗", T("Share this page", "यह पृष्ठ साझा करें"), (e) => shareLink(this._hashFor(this.sections[this.active]?.scene?.id), e.currentTarget, "Ānanta")), ctl("chron-x", "✕", T("Close (Esc)", "बंद करें (Esc)"), () => this.close()));
     rail.setAttribute("aria-label", T("The books", "कांड और पर्व")); rail.append(fill); col.append(scroller, bar); if (key) col.append(rail); root.append(cv, col);
     this.sections = []; const add = (node, meta) => { node.classList.add("chron-sec"); node.dataset.i = this.sections.length; scroller.append(node); this.sections.push({ node, ...meta }); return this.sections.length - 1; };
@@ -93,9 +99,9 @@ export class Epic extends Chronicle {
 
   // ---- which of the two ----
   _choose(add) {
-    const T = this.t.bind(this), s = h("section", "ep-choose"); s.append(h("div", "chron-kicker", "Ānanta"), h("h1", "chron-hero chron-hero-sm", T("The two great epics", "दो महाकाव्य")), h("p", "chron-lede", T("Told from beginning to end, scene by scene, while the road of the story draws itself across the land.", "आदि से अंत तक, दृश्य दर दृश्य, और साथ-साथ कथा का मार्ग भूमि पर बनता जाता है।")));
+    const T = this.t.bind(this), s = h("section", "ep-choose"); s.append(h("div", "chron-kicker", "Ānanta"), h("h1", "chron-hero chron-hero-sm", T("The great stories", "महाकथाएँ")), h("p", "chron-lede", T("Four stories told whole, scene by scene. The two epics and the life of Kṛṣṇa draw their road across the land; the story of the Goddess opens the sky.", "चार कथाएँ, आदि से अंत तक, दृश्य दर दृश्य। दोनों महाकाव्यों और कृष्ण के जीवन का मार्ग भूमि पर बनता जाता है; देवी की कथा आकाश में खुलती है।")));
     for (const key of Object.keys(this.data.epics)) {
-      const e = this.data.epics[key], n = e.books.reduce((a, b) => a + b.scenes.length, 0), card = h("div", "ep-pick"), pic = this.graph.get(key === "ramayana" ? "rama" : "gita-upadesha")?.media?.image; card.style.setProperty("--era", COLOR[key]);
+      const e = this.data.epics[key], n = e.books.reduce((a, b) => a + b.scenes.length, 0), card = h("div", "ep-pick"), pic = this.graph.get(FACE[key])?.media?.image; card.style.setProperty("--era", COLOR[key]);
       const go = h("button", "ep-pick-go"); if (pic) { const im = h("img"); im.src = "../" + pic; im.alt = ""; go.append(im); }
       const words = h("span", "ep-pick-words"); words.append(h("b", null, this.title(key)), h("span", null, T(...LEDE[key])), h("em", null, T(`${e.books.length} ${key === "ramayana" ? "books" : "parts"}, ${n} scenes`, `${e.books.length} ${key === "ramayana" ? "कांड" : "भाग"}, ${n} दृश्य`))); go.append(words); go.onclick = () => this.open(key); card.append(go);
       const at = this._marked(key); if (at) { const r = h("button", "chron-ghost chron-small", T("Continue: ", "आगे पढ़ें: ") + this.said(key, at.book, at.scene).title); r.onclick = () => this.open(key, at.scene.id); card.append(r); }
@@ -117,9 +123,11 @@ export class Epic extends Chronicle {
       const j = add(s, { kind: "era", book: b, step: k }); first.set(b, j); const dot = h("button", "chron-dot"); dot.style.top = `${(i / Math.max(1, e.books.length - 1)) * 100}%`; dot.title = w.name; dot.setAttribute("aria-label", w.name); dot.onclick = () => this.goTo(j, false); this.rail.append(dot);
       for (const sc of b.scenes) add(this._scene(key, b, sc), { kind: "scene", book: b, scene: sc, step: ++k });
     });
-    const other = key === "ramayana" ? "mahabharata" : "ramayana", end = h("section", "chron-end"), a2 = h("div", "chron-acts"), b1 = h("button", "chron-cta", this.title(other) + " →"), b2 = h("button", "chron-ghost", T("↺ Begin again", "↺ फिर से")); b1.onclick = () => this.open(other); b2.onclick = () => this.goTo(0, false); a2.append(b1, b2);
-    end.append(h("div", "chron-kicker", this.title(key)), h("h2", "chron-hero chron-hero-sm", T("Here the story ends", "यहाँ कथा समाप्त होती है")), h("p", "chron-lede", T("The road behind you is everywhere it went.", "पीछे बना मार्ग वे सब स्थान हैं जहाँ कथा गई।")), a2,
-      h("p", "ep-about", key === "ramayana" ? T("Told after Vālmīki. Chapter numbers of the first six books follow Griffith's English translation; other editions differ by a few. Places are those tradition points to.", "वाल्मीकि रामायण के अनुसार। पहले छह कांडों की सर्ग-संख्या ग्रिफ़िथ के अंग्रेज़ी अनुवाद के अनुसार है; अन्य संस्करणों में थोड़ा अंतर होता है। स्थान परंपरा के अनुसार हैं।")
+    const other = NEXT[key], end = h("section", "chron-end"), a2 = h("div", "chron-acts"), b1 = h("button", "chron-cta", this.title(other) + " →"), b2 = h("button", "chron-ghost", T("↺ Begin again", "↺ फिर से")); b1.onclick = () => this.open(other); b2.onclick = () => this.goTo(0, false); a2.append(b1, b2);
+    end.append(h("div", "chron-kicker", this.title(key)), h("h2", "chron-hero chron-hero-sm", T("Here the story ends", "यहाँ कथा समाप्त होती है")), h("p", "chron-lede", key === "devi" ? T("Whenever she is remembered, she has said she will come.", "उन्होंने कहा है कि जब-जब उनका स्मरण होगा, वे आएँगी।") : T("The road behind you is everywhere it went.", "पीछे बना मार्ग वे सब स्थान हैं जहाँ कथा गई।")), a2,
+      h("p", "ep-about", key === "ramayana" ? T("Told after Vālmīki. Chapter numbers of the first six books follow Griffith's English translation, those of the last book Shastri's; other editions differ by a few. Places are those tradition points to.", "वाल्मीकि रामायण के अनुसार। पहले छह कांडों की सर्ग-संख्या ग्रिफ़िथ के और अंतिम कांड की शास्त्री के अंग्रेज़ी अनुवाद के अनुसार है; अन्य संस्करणों में थोड़ा अंतर होता है। स्थान परंपरा के अनुसार हैं।")
+        : key === "krishna" ? T("Told after the tenth and eleventh books of the Bhāgavata Purāṇa. Chapter numbers follow G. V. Tagare's English translation; other editions differ by a few. In Braj the map comes close: the villages stand where pilgrims visit them today, while the trees and the bends of the river are drawn, not measured.", "भागवत पुराण के दशम और एकादश स्कंध के अनुसार। अध्याय-संख्या जी. वी. टागरे के अंग्रेज़ी अनुवाद की है; अन्य संस्करणों में थोड़ा अंतर होता है। व्रज में नक्शा पास आ जाता है: गाँव वहीं हैं जहाँ आज यात्री जाते हैं, पर वृक्ष और नदी के मोड़ चित्र हैं, माप नहीं।")
+        : key === "devi" ? T("Told after the Devī Māhātmya, thirteen chapters inside the Mārkaṇḍeya Purāṇa, where F. E. Pargiter's English translation numbers them 81 to 93; other editions differ. The text gives no map, so the lights and sparks here are a drawing of its words, not of any place.", "देवी माहात्म्य के अनुसार, जो मार्कंडेय पुराण के तेरह अध्याय हैं; एफ. ई. पार्जिटर के अंग्रेज़ी अनुवाद में इनकी संख्या 81 से 93 है, अन्य संस्करणों में अंतर होता है। ग्रंथ कोई नक्शा नहीं देता, इसलिए यहाँ के प्रकाश और चिनगारियाँ उसके शब्दों का चित्र हैं, किसी स्थान का नहीं।")
         : T("The eighteen books are told here in sixteen parts. Chapter numbers follow K. M. Ganguli's complete English translation; other editions differ. The arrays are drawn after the names the text gives them, not from any plan of the battle. Places are those tradition points to.", "अठारह पर्व यहाँ सोलह भागों में कहे गए हैं। अध्याय-संख्या के. एम. गांगुली के संपूर्ण अंग्रेज़ी अनुवाद के अनुसार है; अन्य संस्करणों में अंतर होता है। व्यूह ग्रंथ में दिए नामों के अनुसार बनाए गए हैं, युद्ध के किसी नक्शे से नहीं। स्थान परंपरा के अनुसार हैं।"))); add(end, { kind: "end", step: k });
     this.steps = e.books.flatMap((b) => b.scenes);
     this.days = h("div", "ep-days"); if (key === "mahabharata") { const daily = this.steps.filter((s) => s.day && s.day.n && !s.day.night); this.days.setAttribute("role", "group"); this.days.setAttribute("aria-label", T("The eighteen days", "अठारह दिन")); for (const s of daily) { const b = h("button", "ep-day", s.day.n); b.dataset.n = s.day.n; b.setAttribute("aria-label", T(`Day ${s.day.n}`, `दिन ${s.day.n}`)); b.onclick = () => this.goTo(this.sections.findIndex((x) => x.scene === s), false); this.days.append(b); } this.root.append(this.days); }
@@ -150,28 +158,29 @@ export class Epic extends Chronicle {
   _sync(s) {
     if (!s || !this.isOpen()) return; const now = performance.now(), before = this.now_, prev = before?.place; let step = s.step ?? 0;
     const steps = this.steps || [], road = []; for (let i = 0; i < step; i++) { const p = this.place(steps[i].at); if (p && steps[i].at !== road.at(-1)?.id) road.push({ id: steps[i].at, ...p }); }
-    const sc = s.scene, day = sc?.day || null, place = sc ? (sc.at ? road.at(-1) : null) : null, forward = !!before && step > before.step && sc?.at && road.length > 1 && prev?.id !== sc.at;
-    this.now_ = { s, step, road, place, day, t: now, leg: forward ? now : 0, who: sc ? sc.who.slice(0, 6) : [] };
-    if (day) this.battle.set(day, now, this._still()); this.days?.classList.toggle("on", !!day); for (const b of this.days?.children || []) { const n = +b.dataset.n; b.classList.toggle("now", !!day && n === day.n); b.classList.toggle("past", !!day && n < day.n); if (day && n === day.n && this.days.scrollWidth > this.days.clientWidth) this.days.scrollTo({ left: b.offsetLeft - (this.days.clientWidth - b.offsetWidth) / 2, behavior: "smooth" }); }
+    const sc = s.scene, day = sc?.day || null, act = this.subject.epic !== "devi" ? null : sc?.act || (s.kind === "era" ? s.book.scenes[0].act : s.kind === "end" ? "hymn" : "reading"), place = sc ? (sc.at ? road.at(-1) : null) : null, forward = !!before && step > before.step && sc?.at && road.length > 1 && prev?.id !== sc.at;
+    this.now_ = { s, step, road, place, day, act, t: now, leg: forward ? now : 0, who: sc ? sc.who.slice(0, 6) : [] };
+    if (act) this.goddess.set(act, now); if (day) this.battle.set(day, now, this._still()); this.days?.classList.toggle("on", !!day); for (const b of this.days?.children || []) { const n = +b.dataset.n; b.classList.toggle("now", !!day && n === day.n); b.classList.toggle("past", !!day && n < day.n); if (day && n === day.n && this.days.scrollWidth > this.days.clientWidth) this.days.scrollTo({ left: b.offsetLeft - (this.days.clientWidth - b.offsetWidth) / 2, behavior: "smooth" }); }
     // where to look: the last step of the road, the whole book, or the whole land
-    let pts = place ? [place, ...(road.length > 1 && sc.at ? [road.at(-2)] : [])] : s.kind === "era" ? s.book.scenes.map((x) => this.place(x.at)).filter(Boolean) : s.kind === "end" ? road : []; if (pts.length && Math.hypot(pts[0].x - pts.at(-1).x, pts[0].y - pts.at(-1).y) < 4 && place) pts = [place];
-    this.goal = this._frame(pts, place ? 74 : 110); this.cam ||= { ...this._frame([], 0) };
+    let pts = place ? [place, ...(road.length > 1 && sc.at ? [road.at(-2)] : [])] : s.kind === "era" ? s.book.scenes.map((x) => this.place(x.at)).filter(Boolean) : s.kind === "end" ? road : []; const near = this.subject.epic === "krishna" && (sc ? BRAJ.has(sc.at) : s.kind === "era" && s.book.scenes.every((x) => BRAJ.has(x.at))); // all of Braj fits in one look
+    if (near) pts = place ? [place] : pts; else if (pts.length && Math.hypot(pts[0].x - pts.at(-1).x, pts[0].y - pts.at(-1).y) < 4 && place) pts = [place];
+    this.goal = near ? this._frame(pts, place ? 2 : 2.8, 0.5) : this._frame(pts, place ? 74 : 110); this.cam ||= { ...this._frame([], 0) };
   }
   _still() { return matchMedia("(prefers-reduced-motion: reduce)").matches; }
   _fit() { const cv = this.cv; if (!cv) return; const d = Math.min(2, devicePixelRatio || 1); cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d); this.dpr = d; const c = this.col, narrow = innerWidth <= 760, L = c.offsetLeft + c.offsetWidth; this.box = narrow ? { x: 0, y: 0, w: innerWidth, h: Math.max(160, c.offsetTop) } : { x: L, y: 0, w: innerWidth - L, h: innerHeight }; this.land = null; if (this.now_) { const s = this.now_.s; this.now_.leg = 0; this._sync(s); } }
-  _frame(pts, least) {
+  _frame(pts, least, pad = 40) {
     const B = this.box; if (!pts.length) { const s = Math.min(B.w / 330, B.h / 330); return { x: 189, y: 178, s }; }
-    const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), w = Math.max(least, (x1 - x0) * 1.5 + 40), H = Math.max(least, (y1 - y0) * 1.45 + 40);
+    const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), w = Math.max(least, (x1 - x0) * 1.5 + pad), H = Math.max(least, (y1 - y0) * 1.45 + pad);
     return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, s: Math.min(B.w / w, B.h / H) };
   }
 
   _run() { cancelAnimationFrame(this._raf); let last = 0; const tick = (now) => { if (!this.isOpen()) return; this._raf = requestAnimationFrame(tick); if (now - last < 15 || document.hidden) return; const dt = Math.min(60, now - last); last = now; this._draw(now, dt); }; this._raf = requestAnimationFrame(tick); }
   _draw(now, dt) {
     const N = this.now_, cv = this.cv; if (!N || !cv || !this.goal || !this.cam) return; const c = cv.getContext("2d"), still = this._still(), k = still ? 1 : 1 - Math.exp(-dt / 420), B = this.box, C = this.cam, G = this.goal;
-    C.x += (G.x - C.x) * k; C.y += (G.y - C.y) * k; C.s *= Math.pow(G.s / C.s, k); this.field = still ? +!!N.day : Math.max(0, Math.min(1, (this.field || 0) + (N.day ? dt : -dt) / 700));
+    C.x += (G.x - C.x) * k; C.y += (G.y - C.y) * k; C.s *= Math.pow(G.s / C.s, k); const stage = N.day || N.act; this.field = still || N.act ? +!!stage : Math.max(0, Math.min(1, (this.field || 0) + (N.day ? dt : -dt) / 700));
     c.setTransform(this.dpr, 0, 0, this.dpr, 0, 0); c.globalAlpha = 1;
     if (this.field < 1) this._map(c, now, still); else { c.fillStyle = "#0b0f1f"; c.fillRect(0, 0, innerWidth, innerHeight); }
-    if (this.field > 0 && this.battle.day) this.battle.draw(c, { x: B.x, y: B.y, w: B.w, h: B.h }, now, { T: this.t.bind(this), nameOf: this.nameOf, colorOf: (id) => this.kin.color(id) || "#f2c777", still, fade: this.field, font: FONT }); else if (!N.day && this.battle.day) this.battle.clear();
+    if (N.act) this.goddess.draw(c, B, now, { T: this.t.bind(this), nameOf: this.nameOf, colorOf: (id) => this.kin.color(id) || "#f2c777", still, font: FONT }); else if (this.field > 0 && this.battle.day) this.battle.draw(c, { x: B.x, y: B.y, w: B.w, h: B.h }, now, { T: this.t.bind(this), nameOf: this.nameOf, colorOf: (id) => this.kin.color(id) || "#f2c777", still, fade: this.field, font: FONT }); else if (!N.day && this.battle.day) this.battle.clear();
   }
 
   // ---- the land ----
@@ -186,7 +195,8 @@ export class Epic extends Chronicle {
     const soil = c.createRadialGradient(190, 170, 10, 190, 170, 190); soil.addColorStop(0, "#4d4029"); soil.addColorStop(0.6, "#33301f"); soil.addColorStop(1, "rgba(22,28,38,0)"); c.fillStyle = soil; for (const p of L.land) c.fill(p);
     c.strokeStyle = "rgba(120,190,214,0.1)"; c.lineWidth = 9 / Math.sqrt(S); for (const p of L.coast) c.stroke(p); c.strokeStyle = "rgba(214,196,150,0.62)"; c.lineWidth = 1.2 / S; for (const p of L.coast) c.stroke(p);
     c.strokeStyle = "rgba(110,178,206,0.5)"; c.lineWidth = 1.6 / S; for (const r of L.rivers) c.stroke(r.p); c.restore();
-    this._marks(c, at, S, B, now, still);
+    if (S < 120) this._marks(c, at, S, B, now, still);
+    if (this.subject.epic === "krishna") this.braj.draw(c, { at, S, B, now, still, scene: N.s.scene?.id, mood: N.s.scene?.mood, since: now - N.t, past: N.step > this.steps.findIndex((x) => x.id === "siege") });
     c.textAlign = "center"; c.textBaseline = "alphabetic"; const taken = [], room = (x, y, w, hh) => { const b = [x - w / 2 - 5, y - hh, x + w / 2 + 5, y + 5]; if (b[0] < B.x + 4 || b[2] > B.x + B.w - 4 || b[1] < 4 || b[3] > B.y + B.h - 4 || taken.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) return false; taken.push(b); return true; };
     const say = (text, x, y, fs, col, { w = 500, f = FONT, must } = {}) => { c.font = `${w} ${fs}px ${f}`; const tw = c.measureText(text).width; if (must) { x = Math.max(B.x + tw / 2 + 8, Math.min(B.x + B.w - tw / 2 - 8, x)); taken.push([x - tw / 2 - 5, y - fs, x + tw / 2 + 5, y + 5]); } else if (!room(x, y, tw, fs)) return; c.lineWidth = 4; c.strokeStyle = "rgba(9,13,24,0.8)"; c.strokeText(text, x, y); c.fillStyle = col; c.fillText(text, x, y); };
 
@@ -223,7 +233,7 @@ export class Epic extends Chronicle {
     if (head && N.road.length) { const q = c.createRadialGradient(head[0], head[1], 0, head[0], head[1], 20); q.addColorStop(0, "rgba(255,240,205,0.95)"); q.addColorStop(0.25, "rgba(255,206,120,0.45)"); q.addColorStop(1, "rgba(255,206,120,0)"); c.fillStyle = q; c.beginPath(); c.arc(head[0], head[1], 20, 0, TAU); c.fill(); }
     // the other places of the road, then rivers and ranges, wherever there is room
     for (const p of [...seen.values()].reverse()) if (p.id !== N.place?.id) { const q = at(p.x, p.y); say(p.name, q[0], q[1] + 17, small ? 11 : 13, "rgba(236,222,190,0.82)"); }
-    for (const r of L.rivers) { const q = at(...r.mid); say(this.nameOf(r.id), q[0], q[1] - 6, small ? 10 : 12, "rgba(134,196,220,0.75)", { f: SERIF }); }
+    for (const r of L.rivers) { const q = S >= 120 && r.id === "yamuna" ? this.braj.name(at, B) : at(...r.mid); say(this.nameOf(r.id), q[0], q[1] - 6, small ? 10 : 12, "rgba(134,196,220,0.75)", { f: SERIF }); }
     if (geo?.ranges?.[0]) { const r = L.ranges[0], q = at(...r[Math.floor(r.length / 2)]); say(hi ? "हिमालय" : geo.ranges[0].name, q[0], q[1] - 15, small ? 11 : 13, "rgba(214,206,186,0.6)", { f: SERIF }); }
   }
 

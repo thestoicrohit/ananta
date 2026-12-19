@@ -840,7 +840,15 @@ export class ViewEngine {
     this._ride = p ? { dom, x: p.x, y: p.y } : null;
   }
 
-  start() { const loop = () => { this._frame(); this._raf = requestAnimationFrame(loop); }; loop(); }
+  start() { let last = 0; const loop = (now = 0) => { this._raf = requestAnimationFrame(loop); if (now - last < this._rest(now)) return; last = now; this._frame(); }; loop(); }
+  // On a touch screen the sky keeps full pace while anything flies, glides or is held; at rest its slow wheeling needs
+  // only 30 pictures a second, and 12 when a card covers most of it. Less heat, longer battery, and cards that scroll freely.
+  _rest(now) {
+    if ((this._touch ??= matchMedia("(pointer: coarse)").matches) === false) return 0;
+    const c = this.cam, g = this.camTarget; if (this._flight || this._wheel || this._drift || this._hand || this._keys?.size || this._diveAt || this._blooms.length || this._comets?.length || Math.abs(c.scale / g.scale - 1) > 0.002 || Math.hypot(c.x - g.x, c.y - g.y) * c.scale > 0.5) return 0;
+    if (!(now - this._coverAt < 400)) { let open = 0; for (let i = 0; i < 9; i++) if (document.elementFromPoint(innerWidth * (0.2 + 0.3 * (i % 3)), innerHeight * (0.25 + 0.25 * Math.floor(i / 3))) === this.canvas) open++; this._coverAt = now; this._covered = open < 4; }
+    return this._covered ? 80 : 30;
+  }
   stop() { cancelAnimationFrame(this._raf); }
 
   _frame() {

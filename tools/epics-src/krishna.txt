@@ -1,0 +1,265 @@
+# prison | Born in a prison | कारागार में जन्म | A voice speaks from the sky, and a king believes it. | आकाश से एक वाणी होती है, और एक राजा उस पर विश्वास कर लेता है।
+
+@ voice | mathura | kamsa,devaki,vasudeva | BhP:10.1
+T The wedding drive | विवाह का रथ
+E Kaṃsa loves his cousin Devakī so much that he drives her wedding chariot himself. Then a voice speaks from the sky: her eighth child will kill you. He has her by the hair, sword drawn, when Vasudeva makes a terrible promise. He will hand over every son himself.
+H कंस अपनी चचेरी बहन देवकी से इतना स्नेह करता है कि विवाह का रथ स्वयं हाँकता है। तभी आकाशवाणी होती है: इसकी आठवीं संतान तुझे मारेगी। वह देवकी के केश पकड़कर तलवार खींच लेता है, तब वसुदेव एक भयानक वचन देते हैं। वे हर पुत्र स्वयं लाकर सौंप देंगे।
+
+@ seventh | gokul | yogamaya,rohini-devi,balarama,devaki,vasudeva,kamsa | BhP:10.1-2
+S night
+T Six sons, and the seventh | छह पुत्र, और सातवाँ
+E Kaṃsa sends the first boy home alive, since only the eighth can harm him. Then Nārada speaks to him, and fear wins. He chains the parents and kills their children one after another. The goddess Yogamāyā carries the seventh, unborn, across the river to Rohiṇī. He will be Balarāma.
+H पहले बालक को कंस जीवित लौटा देता है, क्योंकि भय तो आठवें से है। फिर नारद उससे कुछ कहते हैं और भय जीत जाता है। वह माता-पिता को बेड़ियों में डाल देता है और एक के बाद एक संतानों को मारता है। सातवें को देवी योगमाया गर्भ से ही नदी पार रोहिणी के पास पहुँचा देती हैं। वे ही बलराम होंगे।
+
+@ midnight | mathura | krishna,devaki,vasudeva | BhP:10.3
+S night
+T The child at midnight | आधी रात का बालक
+E In the dark of midnight a child is born with four arms, holding conch, discus, mace and lotus, and the cell is full of light. His parents know who he is, and Devakī begs him to hide it. Before their eyes he becomes an ordinary baby.
+H आधी रात के अंधकार में एक बालक जन्म लेता है, चार भुजाओं में शंख, चक्र, गदा और पद्म लिए, और कारागार प्रकाश से भर जाता है। माता-पिता पहचान जाते हैं कि वह कौन है, और देवकी विनती करती हैं कि यह रूप छिपा लो। उनके देखते-देखते वह एक साधारण शिशु बन जाता है।
+
+@ river | gokul | vasudeva,krishna,ananta-shesha,yamuna,yashoda,yogamaya | BhP:10.3
+S storm
+T The river makes way | नदी मार्ग देती है
+E The guards sleep and the bolted doors swing open. Vasudeva walks out into the rain, and the serpent Śeṣa spreads his hoods over father and child. The Yamunā in flood lets them cross. He lays his son beside the sleeping Yaśodā, takes her newborn girl, goes back, and puts on his own chains.
+H पहरेदार सो जाते हैं और बंद द्वार अपने आप खुल जाते हैं। वसुदेव वर्षा में निकल पड़ते हैं और शेषनाग पिता-पुत्र पर फण फैलाकर पीछे चलते हैं। उफनती यमुना मार्ग दे देती है। वे पुत्र को सोई हुई यशोदा के पास रखते हैं, उनकी नवजात कन्या उठाते हैं, लौट आते हैं, और अपनी बेड़ियाँ स्वयं पहन लेते हैं।
+N The basket on Vasudeva's head is how painters show it. The Bhāgavata does not mention one. | वसुदेव के सिर पर टोकरी चित्रकारों की कल्पना है। भागवत में उसका उल्लेख नहीं है।
+
+@ goddess | mathura | yogamaya,kamsa,devaki,vasudeva | BhP:10.4
+S night
+T The girl who could not be killed | जिसे मारा न जा सका
+E Devakī begs for this one daughter. Kaṃsa pulls the baby from her arms and swings her at a stone. She slips from his hand, rises into the sky, and stands there with eight arms, armed. "Fool," she says, "the one who will kill you is already born." He frees the parents and asks their pardon. By morning he has ordered the newborns killed.
+H देवकी इस एक बेटी के प्राण माँगती हैं। कंस शिशु को उनकी गोद से छीनकर पत्थर पर पटकना चाहता है। वह हाथ से छूटकर आकाश में उठ जाती है और आठ भुजाओं में शस्त्र लिए खड़ी हो जाती है। "मूर्ख, तुझे मारने वाला जन्म ले चुका है।" कंस माता-पिता को छोड़कर क्षमा माँगता है। पर सवेरा होते-होते वह नवजात शिशुओं को मारने की आज्ञा दे चुका होता है।
+
+# gokula | The butter thief | माखनचोर | A village, a mother, and a child no one can explain. | एक गाँव, एक माँ, और एक बालक जिसे कोई समझ नहीं पाता।
+
+@ festival | gokul | nanda,yashoda,krishna,vasudeva,rohini-devi | BhP:10.5
+T Butter in the air | उड़ता हुआ माखन
+E Nanda has a son in his old age, and all the village runs to see. The cowherds drench each other in milk and curds and throw butter. When Nanda goes to Mathurā to pay his tax, Vasudeva asks after the boy, and dares not say why he asks. "Go home," he tells him. "Something is wrong in Gokula."
+H बुढ़ापे में नंद के घर पुत्र हुआ है और सारा गाँव देखने दौड़ पड़ता है। ग्वाले एक-दूसरे को दूध-दही से भिगोते हैं और माखन उछालते हैं। नंद कर देने मथुरा जाते हैं तो वसुदेव बालक का हाल पूछते हैं, पर यह कह नहीं सकते कि क्यों। वे कहते हैं, "घर लौट जाओ, गोकुल में अपशकुन हो रहे हैं।"
+
+@ putana | gokul | putana,krishna,yashoda,kamsa | BhP:10.6
+S night
+T The beautiful nurse | सुंदर धाय
+E A lovely stranger walks in, lifts the baby, and puts him to a breast smeared with poison. Kṛṣṇa drinks the poison and her life with it. Pūtanā falls as her true self, crushing trees for miles, and the women find him playing on her body. Because she had fed him, she is given a mother's reward.
+H एक सुंदर अनजान स्त्री घर में आती है, शिशु को उठाती है और विष लगा स्तन पिलाती है। कृष्ण विष के साथ उसके प्राण भी पी जाते हैं। पूतना अपने असली रूप में गिरती है और कोसों तक पेड़ कुचल जाते हैं; स्त्रियाँ बालक को उसके शरीर पर खेलता पाती हैं। उसने दूध पिलाया था, इसलिए उसे माता की गति मिलती है।
+
+@ whirlwind | gokul | trinavarta,shakatasura,krishna,yashoda | BhP:10.7
+S dust
+T The cart and the whirlwind | छकड़ा और बवंडर
+E Left to nap under a cart, the baby cries for milk and kicks, and the loaded cart turns over. No one believes the children who saw it. Later a demon comes as a whirlwind, blinds the village with dust and carries him off. In the sky the child grows as heavy as a mountain and holds on to its throat.
+H छकड़े के नीचे सुलाया गया शिशु दूध के लिए रोता है, पैर चलाता है, और भरा हुआ छकड़ा उलट जाता है। जिन बच्चों ने देखा, उनकी बात कोई नहीं मानता। फिर तृणावर्त बवंडर बनकर आता है, गाँव को धूल से अंधा कर देता है और उसे उड़ा ले जाता है। आकाश में बालक पर्वत जैसा भारी हो जाता है और उसका गला नहीं छोड़ता।
+
+@ mouth | gokul | yashoda,krishna,balarama | BhP:10.8
+S stars
+T "Open your mouth" | "मुँह खोलो"
+E The boys tell on him: Kṛṣṇa has been eating earth. "I haven't. Look for yourself." Yaśodā looks, and inside the small mouth she sees the sky, the mountains and seas, the stars, Vraja, and herself looking in. Then he lets her forget, and she takes him on her lap again.
+H साथी शिकायत करते हैं कि कृष्ण ने मिट्टी खाई है। "नहीं खाई, स्वयं देख लो।" यशोदा देखती हैं, और उस छोटे से मुख में उन्हें आकाश, पर्वत, समुद्र, तारे, पूरा व्रज और स्वयं वे भी दिखती हैं। फिर वे यह सब भुला देते हैं, और माँ उन्हें फिर गोद में ले लेती हैं।
+
+@ rope | gokul | yashoda,krishna | BhP:10.9
+T Two fingers short | दो अंगुल छोटी
+E He has broken the butter pot and is feeding monkeys. Yaśodā chases him, drops her stick when she sees he is afraid, and tries to tie him to a mortar. The rope is two fingers too short. She adds another, and another. It is always two fingers too short, until he sees how tired she is and lets himself be bound.
+H वे मटकी फोड़कर बंदरों को माखन खिला रहे हैं। यशोदा पीछे दौड़ती हैं, उन्हें डरा देखकर छड़ी फेंक देती हैं, और ऊखल से बाँधना चाहती हैं। रस्सी दो अंगुल छोटी पड़ती है। वे और जोड़ती हैं, फिर और। हर बार दो अंगुल छोटी, जब तक कि माँ की थकान देखकर वे स्वयं बँध नहीं जाते।
+
+@ trees | gokul | krishna,nalakubara,narada,nanda | BhP:10.10-11
+T Two trees fall | दो वृक्ष गिरते हैं
+E Still tied, he crawls between two arjuna trees, and the mortar jams behind him. He pulls. Both trees come down, and out of them step two shining sons of Kubera, whom Nārada had cursed long ago for their pride. Nanda finds his son dragging the mortar, laughs, and unties him.
+H बँधे-बँधे ही वे अर्जुन के दो वृक्षों के बीच घुटनों चलते हैं और ऊखल पीछे अटक जाती है। वे खींचते हैं। दोनों वृक्ष गिर पड़ते हैं और उनमें से कुबेर के दो तेजस्वी पुत्र निकलते हैं, जिन्हें नारद ने बहुत पहले उनके घमंड के लिए शाप दिया था। नंद पुत्र को ऊखल घसीटते पाते हैं, हँसते हैं और खोल देते हैं।
+
+# forest | The forest by the river | नदी किनारे का वन | Cows, a flute, and one demon after another. | गायें, एक बाँसुरी, और एक के बाद एक असुर।
+
+@ move | vrindavan | nanda,krishna,balarama,vatsasura,bakasura-crane | BhP:10.11
+T The carts go to Vṛndāvana | छकड़े वृंदावन चले
+E Too much has happened in Gokula, and the elders load the carts and move to a forest called Vṛndāvana. The two brothers are sent out with the calves. One calf is a demon in disguise. At the water a giant crane swallows Kṛṣṇa, and spits him out again because he burns. He takes it by the beak and splits it like a blade of grass.
+H गोकुल में बहुत कुछ हो चुका है, इसलिए बड़े-बूढ़े छकड़े भरकर वृंदावन नाम के वन में आ बसते हैं। दोनों भाई बछड़े चराने भेजे जाते हैं। एक बछड़ा वेश बदले असुर है। पानी के पास एक विशाल बगुला कृष्ण को निगल जाता है, पर जलन से उगल देता है। वे उसकी चोंच पकड़कर उसे तिनके की तरह चीर देते हैं।
+
+@ agha | vrindavan | aghasura,krishna,putana,bakasura-crane | BhP:10.12
+S night
+T The cave with teeth | दाँतों वाली गुफा
+E Pūtanā and the crane had a brother, the serpent Agha. He lies across the path with his mouth open, lip on the ground and lip in the clouds, and the boys take it for a fine cave. "It looks just like a snake," they laugh, and walk in. Kṛṣṇa follows them in and grows until the serpent cannot breathe.
+H पूतना और बगुले का एक भाई था, अजगर अघासुर। वह मार्ग में मुँह खोले पड़ा है, एक होंठ धरती पर और एक बादलों में, और बालक उसे सुंदर गुफा समझते हैं। "यह तो अजगर जैसी दिखती है," वे हँसते हैं और भीतर चले जाते हैं। कृष्ण पीछे जाते हैं और इतने बढ़ते हैं कि अजगर साँस नहीं ले पाता।
+
+@ stolen | vrindavan | brahma,krishna,balarama | BhP:10.13-14
+T The year Brahmā stole | ब्रह्मा ने जो वर्ष चुराया
+E To test the child, Brahmā hides all the calves and all the boys. So Kṛṣṇa becomes them: each boy, each stick and horn, each calf. For a year the mothers love their sons more than ever and cannot say why. Brahmā returns after what is to him a moment, and finds every one of them four-armed and shining. He bows down.
+H बालक को परखने के लिए ब्रह्मा सारे बछड़े और सारे ग्वाल-बाल छिपा देते हैं। तब कृष्ण स्वयं वे सब बन जाते हैं: हर बालक, हर लाठी और सींग, हर बछड़ा। वर्ष भर माताएँ अपने पुत्रों को पहले से अधिक चाहती हैं और कारण नहीं जानतीं। ब्रह्मा अपने एक क्षण बाद लौटते हैं और उन सबको चतुर्भुज और दीप्त पाते हैं। वे प्रणाम करते हैं।
+
+@ balarama | vrindavan | balarama,dhenukasura,pralambasura,krishna | BhP:10.15;BhP:10.18
+T The elder brother's turn | बड़े भाई की बारी
+E The boys want palm fruit from a grove guarded by Dhenuka, a demon donkey. Balarāma swings him by the legs to the top of a tree. Another day the losers of a game must carry the winners, and one of the boys, the demon Pralamba, runs off with Balarāma on his back. One blow of the fist ends it.
+H ग्वाल-बाल ताड़ के फल चाहते हैं, पर वन की रखवाली गधे के रूप में धेनुकासुर करता है। बलराम उसे पैरों से घुमाकर पेड़ की चोटी पर फेंक देते हैं। एक दिन खेल में हारे हुए जीतने वालों को पीठ पर ढोते हैं, और उनमें छिपा प्रलंबासुर बलराम को लेकर भागता है। मुट्ठी के एक प्रहार से बात समाप्त हो जाती है।
+
+@ kaliya | vrindavan | kaliya,krishna,balarama,yashoda,nanda,yamuna | BhP:10.16
+S poison
+T Dancing on the serpent | नाग पर नृत्य
+E One pool of the Yamunā boils with the poison of Kāliya, and birds fall dead over it. Kṛṣṇa climbs a tree and jumps in. The serpent wraps him tight while his mother is held back on the bank. Then he slips free and dances on the hundred and one heads, treading down each one that rises. Kāliya's wives beg for his life. He is sent away to the sea, and the water is sweet again.
+H यमुना का एक कुंड कालिय के विष से खौलता है और ऊपर उड़ते पक्षी मरकर गिर जाते हैं। कृष्ण वृक्ष पर चढ़कर कूद पड़ते हैं। नाग उन्हें जकड़ लेता है और तट पर स्त्रियाँ यशोदा को रोके रखती हैं। फिर वे छूटकर उसके एक सौ एक फणों पर नाचते हैं और जो फण उठता है उसे पैर से दबा देते हैं। कालिय की पत्नियाँ प्राण माँगती हैं। उसे समुद्र में भेज दिया जाता है और जल फिर मीठा हो जाता है।
+
+@ wildfire | vrindavan | krishna,balarama,agni | BhP:10.17;BhP:10.19
+S fire
+T "Close your eyes" | "आँखें बंद करो"
+E Twice the summer forest catches fire around them, once at midnight as the village sleeps beside the river, once when the cows have strayed into the tall reeds. "Don't be afraid," Kṛṣṇa tells his friends. "Close your eyes." When they open them, the fire is gone. He has swallowed it.
+H ग्रीष्म के सूखे वन में दो बार आग उन्हें घेर लेती है, एक बार आधी रात को जब सब नदी किनारे सोए हैं, और एक बार जब गायें ऊँची मूँज में भटक गई हैं। कृष्ण मित्रों से कहते हैं, "डरो मत, आँखें बंद करो।" आँखें खुलती हैं तो आग नहीं है। वे उसे पी चुके हैं।
+
+@ flute | vrindavan | krishna,yamuna,vrindavan | BhP:10.21
+S dawn
+T The flute | बाँसुरी
+E Autumn clears the water, and Kṛṣṇa walks into the forest with a peacock feather in his hair, playing. The women of Vraja stop their work to talk of nothing else. What did that flute do, they ask, to deserve his lips? Even the river slows down to listen.
+H शरद में जल निर्मल हो गया है, और कृष्ण मोरपंख लगाए, बाँसुरी बजाते वन में प्रवेश करते हैं। व्रज की स्त्रियाँ काम छोड़कर बस उसी की बातें करती हैं। वे पूछती हैं, इस बाँसुरी ने कौन सा पुण्य किया है कि उनके होंठों पर रहती है? नदी भी सुनने के लिए धीमी हो जाती है।
+
+@ wives | vrindavan | krishna,balarama | BhP:10.23
+T The women who brought the food | जो भोजन लेकर आईं
+E The cowherds are hungry. Kṛṣṇa sends them to ask some Brahmins at a sacrifice, who are too busy with their ritual to answer. "Ask their wives." The women pick up everything they have cooked and go, though husbands and brothers stand in the way. Later the men are ashamed: they had the rites, and their wives had the love.
+H ग्वाल-बाल भूखे हैं। कृष्ण उन्हें यज्ञ कर रहे ब्राह्मणों के पास भेजते हैं, जो कर्मकांड में इतने व्यस्त हैं कि उत्तर भी नहीं देते। "उनकी पत्नियों से कहो।" वे स्त्रियाँ जो कुछ पका था सब लेकर चल पड़ती हैं, पति और भाई रोकते रह जाते हैं। बाद में पुरुष लज्जित होते हैं: उनके पास विधि थी, और उनकी पत्नियों के पास प्रेम।
+
+@ govardhana | govardhana | krishna,indra,nanda,balarama | BhP:10.24-25
+S storm
+T The hill on one hand | एक हाथ पर पर्वत
+E Why worship Indra for rain, asks the boy, when it is the hill and the cows that keep us? So the feast goes to the hill. Indra sends the clouds that end the world. Kṛṣṇa lifts Govardhana as easily as a mushroom, and for seven days the whole village stands dry beneath it with its cows. Indra calls off the storm.
+H बालक पूछता है, वर्षा के लिए इंद्र की पूजा क्यों, जब हमें तो यह पर्वत और ये गायें पालती हैं? सो भोग पर्वत को चढ़ता है। इंद्र प्रलय के बादल भेजते हैं। कृष्ण गोवर्धन को कुकुरमुत्ते की तरह सहज उठा लेते हैं, और सात दिन तक पूरा गाँव गायों सहित उसके नीचे सूखा खड़ा रहता है। इंद्र वर्षा रोक देते हैं।
+
+@ call | vrindavan | krishna,yogamaya,chandra | BhP:10.29-30
+S moon
+T The call in the moonlight | चाँदनी में पुकार
+E On an autumn night the full moon rises red as saffron, and the flute is heard. The women leave the milk on the fire and go. He tells them to go home; they will not. Then they begin to feel proud, and he is gone. All night they ask the trees: have you seen him? They follow his footprints, and beside them the prints of one other woman.
+H शरद की रात में केसर जैसा लाल पूर्ण चंद्र उगता है और बाँसुरी सुनाई देती है। स्त्रियाँ आग पर चढ़ा दूध छोड़कर चल पड़ती हैं। वे घर लौटने को कहते हैं; वे नहीं लौटतीं। फिर उनके मन में गर्व आता है, और वे ओझल हो जाते हैं। रात भर वे वृक्षों से पूछती हैं: क्या तुमने उन्हें देखा? वे उनके पदचिह्नों पर चलती हैं, और पास ही एक और स्त्री के पदचिह्न मिलते हैं।
+N The Bhāgavata never names her. Later devotees hear the name Rādhā in this very chapter. | भागवत उनका नाम नहीं बताता। बाद के भक्त इसी अध्याय में राधा का नाम सुनते हैं।
+
+@ circle | vrindavan | krishna,rasa-lila | BhP:10.31-33
+S moon
+T The circle | रास मंडल
+E They sing to him on the riverbank until he comes back. "I can never repay you," he says, "not in the lifetime of a god." Then they join hands, and he stands between every two of them, so that each has him beside her. The gods stop their chariots to watch. The bangles and anklets can be heard over the music.
+H वे नदी तट पर गाती रहती हैं जब तक वे लौट नहीं आते। वे कहते हैं, "मैं तुम्हारा ऋण देवताओं की आयु पाकर भी नहीं चुका सकता।" फिर सब हाथ थामती हैं और वे हर दो के बीच खड़े हो जाते हैं, हर एक के पास। देवता विमान रोककर देखते हैं। कंगनों और नूपुरों की झंकार संगीत से ऊपर सुनाई देती है।
+
+@ beasts | vrindavan | arishtasura,keshi,vyomasura,krishna,kamsa,narada | BhP:10.36-37
+S dust
+T A bull, a horse and a thief | एक साँड़, एक घोड़ा और एक चोर
+E Ariṣṭa comes as a bull that shakes the ground, and is thrown by his own horns. Nārada now tells Kaṃsa everything: whose son this is, and where he was hidden. So Keśin comes as a horse as fast as thought, and Kṛṣṇa puts his arm down its throat. Vyoma, playing thief among the boys, shuts them in a cave, and is the last.
+H अरिष्टासुर धरती कँपाता साँड़ बनकर आता है और अपने ही सींगों से पटका जाता है। अब नारद कंस को सब बता देते हैं: यह किसका पुत्र है और कहाँ छिपाया गया था। तब केशी मन जैसी गति वाला घोड़ा बनकर आता है और कृष्ण अपनी भुजा उसके मुँह में डाल देते हैं। व्योमासुर खेल में चोर बनकर बालकों को गुफा में बंद करता है, और वह अंतिम है।
+
+# mathura | The return to Mathurā | मथुरा वापसी | Kaṃsa sends a chariot, and Vraja loses its light. | कंस एक रथ भेजता है, और व्रज का उजाला चला जाता है।
+
+@ leaving | vrindavan | akrura,krishna,balarama,yashoda,nanda | BhP:10.39
+S dawn
+T The chariot at dawn | भोर का रथ
+E Akrūra has come with an invitation from Kaṃsa to a festival of the bow. His name means "not cruel". Who gave him such a name, the women cry, when he is taking our eyes away? They stand in the road until the flag is out of sight, and then until the dust is, still as a painting.
+H अक्रूर कंस की ओर से धनुष-यज्ञ का निमंत्रण लाए हैं। उनके नाम का अर्थ है "जो क्रूर न हो"। स्त्रियाँ रोती हैं, यह नाम किसने रखा, जब वे हमारी आँखें ही लिए जा रहे हैं? वे मार्ग में खड़ी रहती हैं, पहले जब तक ध्वजा दिखती है, फिर जब तक धूल, चित्र की तरह निश्चल।
+
+@ vision | akrura-ghat | akrura,krishna,balarama,ananta-shesha,vishnu | BhP:10.39-40
+S stars
+T What Akrūra saw in the water | अक्रूर ने जल में क्या देखा
+E On the way Akrūra stops to bathe, and under the water he sees the two brothers. He comes up: they are sitting in the chariot. He goes down again, and there lies the serpent of a thousand heads, with the Lord of all worlds resting in his coils. He stands in the river and sings.
+H मार्ग में अक्रूर स्नान के लिए रुकते हैं और जल के भीतर दोनों भाइयों को देखते हैं। ऊपर आते हैं तो वे रथ में बैठे हैं। फिर डुबकी लगाते हैं, और वहाँ सहस्र फणों वाले शेष हैं, जिनकी कुंडली में सब लोकों के स्वामी विराजमान हैं। वे नदी में खड़े-खड़े स्तुति करने लगते हैं।
+
+@ city | mathura | krishna,balarama,trivakra,kamsa | BhP:10.41-42
+T A day in the city | नगर में एक दिन
+E The cowherd boys walk through Mathurā wide-eyed. The king's washerman insults them and loses his head. A weaver dresses them and a garland-maker gives them flowers. Kṛṣṇa asks a bent woman for her sandal paste, puts his foot on hers, lifts her chin with two fingers, and she stands straight. Then he strings the great bow, and it breaks. Kaṃsa hears it.
+H ग्वाल-बाल चकित आँखों से मथुरा में घूमते हैं। राजा का धोबी अपमान करता है और सिर गँवाता है। एक बुनकर उन्हें वस्त्र पहनाता है और एक माली मालाएँ देता है। कृष्ण एक कुबड़ी स्त्री से चंदन माँगते हैं, उसके पैर पर पैर रखकर दो अंगुलियों से ठोड़ी उठाते हैं, और वह सीधी खड़ी हो जाती है। फिर वे विशाल धनुष पर डोरी चढ़ाते हैं और वह टूट जाता है। वह ध्वनि कंस सुनता है।
+
+@ arena | mathura | krishna,kamsa,balarama,kuvalayapida,chanura,mushtika,devaki,vasudeva,ugrasena | BhP:10.43-44
+T The wrestling ground | अखाड़ा
+E A maddened elephant blocks the gate, and Kṛṣṇa walks in with its tusk on his shoulder. The champions Cāṇūra and Muṣṭika fall to the two boys. Kaṃsa shouts for everyone's death, and Kṛṣṇa leaps up to the throne, takes him by the hair and throws him down. Then the brothers open their parents' chains. Devakī dares not embrace them; she sees who they are.
+H द्वार पर मदमत्त हाथी खड़ा है, और कृष्ण उसका दाँत कंधे पर रखे भीतर आते हैं। पहलवान चाणूर और मुष्टिक दोनों बालकों के हाथों गिरते हैं। कंस सबको मारने की आज्ञा चिल्लाता है, तब कृष्ण मंच पर कूदकर उसे केश से पकड़कर नीचे पटक देते हैं। फिर दोनों भाई माता-पिता की बेड़ियाँ खोलते हैं। देवकी गले लगाने का साहस नहीं करतीं; वे जान गई हैं कि ये कौन हैं।
+
+@ school | mahakaleshwar | sandipani,krishna,balarama,panchajana,yama,sudama | BhP:10.45
+T The teacher's fee | गुरु-दक्षिणा
+E Old Ugrasena is king again, and the brothers go to school with Sāndīpani in Avantī. They learn everything at one hearing. For his fee the teacher asks for the son he lost in the sea at Prabhāsa. They search the sea, take the conch Pāñcajanya from a demon, blow it at the gates of Death, and bring the boy home.
+H वृद्ध उग्रसेन फिर राजा हैं, और दोनों भाई अवंती में सांदीपनि के यहाँ पढ़ने जाते हैं। एक बार सुनकर सब सीख लेते हैं। दक्षिणा में गुरु अपना वह पुत्र माँगते हैं जो प्रभास में समुद्र में खो गया था। वे समुद्र में खोजते हैं, एक असुर से पांचजन्य शंख पाते हैं, यमराज के द्वार पर उसे बजाते हैं, और बालक को घर ले आते हैं।
+
+@ bee | vrindavan | uddhava,krishna,nanda,yashoda | BhP:10.46-47
+S dawn
+T The song to the bee | भ्रमर से बातें
+E Kṛṣṇa sends his friend Uddhava to comfort Vraja. Nanda talks all night, and Yaśodā only weeps. A bee comes near one of the women, and she scolds it as if it were the messenger: you are like him, you leave a flower once you have tasted it. Uddhava came to teach them wisdom. He goes home wishing to be a blade of grass where they walk.
+H कृष्ण अपने मित्र उद्धव को व्रज को धीरज देने भेजते हैं। नंद रात भर बातें करते हैं, यशोदा केवल रोती हैं। एक भौंरा एक गोपी के पास आता है और वह उसे ही दूत मानकर उलाहना देती है: तू भी उन्हीं जैसा है, रस लेकर फूल को छोड़ जाता है। उद्धव उन्हें ज्ञान देने आए थे। वे यह चाहते हुए लौटते हैं कि जहाँ ये चलती हैं वहाँ की घास बन जाएँ।
+
+# dvaraka | The city in the sea | समुद्र में नगर | The cowherd becomes a king's friend, and the lord of a golden city. | ग्वाला राजाओं का मित्र और स्वर्ण नगरी का स्वामी बनता है।
+
+@ siege | dvaraka | jarasandha,krishna,balarama,kalayavana | BhP:10.50
+T Seventeen sieges | सत्रह घेरे
+E Kaṃsa's widows go home to their father, Jarāsandha of Magadha, who marches on Mathurā seventeen times and loses seventeen armies. Before the eighteenth, Kālayavana arrives from the west with thirty million men. So Kṛṣṇa has a city of gold and crystal built in the sea, and by his own power moves his whole people there.
+H कंस की विधवाएँ अपने पिता मगधराज जरासंध के पास जाती हैं, जो सत्रह बार मथुरा पर चढ़ाई करता है और सत्रह सेनाएँ खोता है। अठारहवीं से पहले पश्चिम से कालयवन तीन करोड़ सैनिक लेकर आ पहुँचता है। तब कृष्ण समुद्र में सोने और स्फटिक की नगरी बनवाते हैं और अपनी सारी प्रजा को वहाँ पहुँचा देते हैं।
+
+@ sleeper | mathura | muchukunda,kalayavana,krishna,indra | BhP:10.51
+S night
+T The man asleep in the cave | गुफा में सोया पुरुष
+E Kṛṣṇa walks out of Mathurā unarmed, and Kālayavana runs after him, jeering, into a cave. He kicks the man lying there. But it is King Mucukunda, who fought so long for the gods that his family and his age were gone, and who asked them only for sleep. He opens his eyes, and the one who woke him burns to ash.
+H कृष्ण बिना शस्त्र मथुरा से निकलते हैं और कालयवन ताने देता हुआ पीछे-पीछे एक गुफा में घुस जाता है। वह वहाँ लेटे पुरुष को लात मारता है। पर वे राजा मुचुकुंद हैं, जो देवताओं के लिए इतने समय लड़े कि उनका परिवार और युग बीत गए, और जिन्होंने उनसे केवल नींद माँगी। वे आँखें खोलते हैं और जगाने वाला भस्म हो जाता है।
+
+@ rukmini | kundina | rukmini,krishna,rukmi,shishupala,jarasandha,balarama | BhP:10.52-54
+T The letter | पत्र
+E Princess Rukmiṇī is to be married to Śiśupāla against her will. She sends a Brahmin to a man she has never met: come, and carry me off as I leave the goddess's temple. He drives all night. As she walks out among the waiting kings, he lifts her into his chariot. Her brother Rukmī gives chase and loses half his hair, and she begs his life.
+H राजकुमारी रुक्मिणी का विवाह उनकी इच्छा के विरुद्ध शिशुपाल से तय है। वे एक ब्राह्मण को उनके पास भेजती हैं जिन्हें कभी देखा नहीं: आइए, और जब मैं देवी के मंदिर से निकलूँ तो मुझे ले जाइए। वे रात भर रथ चलाते हैं। प्रतीक्षा करते राजाओं के बीच से वे उन्हें रथ पर उठा लेते हैं। भाई रुक्मी पीछा करता है और आधे केश गँवाता है; रुक्मिणी उसके प्राण माँग लेती हैं।
+
+@ gem | dvaraka | satrajit,jambavan,krishna,jambavati,satyabhama,akrura,surya | BhP:10.56-57
+T The jewel and the bear | मणि और भालू
+E Satrājit owns a jewel of the Sun. His brother wears it to hunt and does not come back, and people whisper that Kṛṣṇa took it. He follows the trail: a man killed by a lion, a lion killed by a bear, and in the bear's cave a child playing with the gem. They wrestle for twenty-eight days, until old Jāmbavān knows him for Rāma, whom he served an age ago.
+H सत्राजित के पास सूर्य की दी हुई मणि है। उसका भाई उसे पहनकर शिकार को जाता है और लौटता नहीं, और लोग कानाफूसी करते हैं कि कृष्ण ने ली है। वे चिह्नों पर चलते हैं: सिंह का मारा पुरुष, भालू का मारा सिंह, और गुफा में मणि से खेलता एक बच्चा। अट्ठाईस दिन मल्लयुद्ध होता है, तब वृद्ध जांबवान पहचानते हैं कि ये वही राम हैं जिनकी सेवा उन्होंने एक युग पहले की थी।
+
+@ naraka | pragjyotisha | narakasura,krishna,satyabhama,garuda,mura,prithvi,indra | BhP:10.59
+T Naraka's prisoners | नरक के बंदी
+E Naraka has stolen the earrings of the gods' own mother. Kṛṣṇa flies on Garuḍa with Satyabhāmā to his fortress in the east, through walls of water, fire and wire, and kills him. Inside are sixteen thousand captive princesses. He marries them all at the same hour, in as many forms. On the way home Satyabhāmā wants a tree from heaven, and gets it.
+H नरकासुर ने देवमाता अदिति के कुंडल चुरा लिए हैं। कृष्ण सत्यभामा के साथ गरुड़ पर पूर्व में उसके दुर्ग जाते हैं, जल, अग्नि और पाशों के घेरे पार करते हैं और उसका वध करते हैं। भीतर सोलह हज़ार राजकुमारियाँ बंदी हैं। वे उतने ही रूप धरकर एक ही मुहूर्त में सबसे विवाह करते हैं। लौटते समय सत्यभामा को स्वर्ग का पारिजात चाहिए, और वह उन्हें मिलता है।
+N Many families remember this day in the lamps of Naraka Caturdaśī, the eve of Dīpāvali. | बहुत से घरों में दीपावली से पहले नरक चतुर्दशी के दीप इसी दिन की स्मृति हैं।
+
+@ usha | shonitapura | usha,aniruddha,banasura,shiva,krishna,jvara | BhP:10.62-63
+T The man in the dream | सपने का पुरुष
+E Uṣā falls in love with a man she saw in a dream. Her friend Citralekhā draws every prince she can think of, until Uṣā blushes: it is Kṛṣṇa's grandson. Citralekhā flies to Dvārakā and brings him, asleep, on his bed. Uṣā's father, thousand-armed Bāṇa, ties him up, and Śiva himself comes to fight for Bāṇa. Kṛṣṇa leaves Bāṇa four arms, and everyone goes to the wedding.
+H उषा को सपने में देखे एक पुरुष से प्रेम हो जाता है। सखी चित्रलेखा हर राजकुमार का चित्र बनाती है, और एक पर उषा लजा जाती हैं: वे कृष्ण के पौत्र हैं। चित्रलेखा उड़कर द्वारका जाती है और उन्हें सोते हुए पलंग सहित ले आती है। सहस्र भुजाओं वाला पिता बाणासुर उन्हें बाँध लेता है, और उसके लिए स्वयं शिव युद्ध करने आते हैं। कृष्ण बाण की चार भुजाएँ छोड़ देते हैं, और सब विवाह में जाते हैं।
+
+@ homes | dvaraka | narada,krishna,rukmini,satyabhama,uddhava | BhP:10.69
+T One man in every house | हर घर में वही
+E How can one man have sixteen thousand wives? Nārada goes to see. In the first house Kṛṣṇa washes his feet. In the next he is playing dice, in the next playing with his small sons, in another at prayer, riding, joking, planning a war, arranging a daughter's wedding. He is in every house at once, and at home in each.
+H एक पुरुष की सोलह हज़ार पत्नियाँ कैसे? नारद देखने जाते हैं। पहले घर में कृष्ण उनके चरण धोते हैं। दूसरे में वे चौसर खेल रहे हैं, तीसरे में बच्चों को दुलार रहे हैं, कहीं ध्यान में हैं, कहीं घोड़े पर, कहीं हँसी कर रहे हैं, कहीं युद्ध की मंत्रणा, कहीं बेटी का विवाह। वे एक साथ हर घर में हैं, और हर घर उनका अपना है।
+
+@ shishupala | indraprastha | krishna,shishupala,jarasandha,bhima,yudhishthira | BhP:10.72;BhP:10.74
+T The guest of honour | अग्रपूजा
+E Bhīma fights Jarāsandha for twenty-seven days, until Kṛṣṇa splits a twig to show him how, and the captive kings go free. At Yudhiṣṭhira's great rite the first honour goes to Kṛṣṇa, and Śiśupāla stands up to abuse him. The discus flies. A light leaves the dead man's body and enters Kṛṣṇa: hatred, too, had kept him thinking of God.
+H भीम सत्ताईस दिन जरासंध से लड़ते हैं, तब कृष्ण एक टहनी चीरकर उपाय दिखाते हैं और बंदी राजा छूट जाते हैं। युधिष्ठिर के राजसूय में अग्रपूजा कृष्ण को मिलती है और शिशुपाल खड़ा होकर अपशब्द कहता है। चक्र चलता है। मृत शरीर से एक ज्योति निकलकर कृष्ण में समा जाती है: द्वेष में भी उसका मन भगवान पर ही लगा था।
+
+@ sudama | dvaraka | sudama,krishna,rukmini | BhP:10.80-81
+T Four handfuls of rice | चार मुट्ठी चिउड़ा
+E A poor Brahmin goes to see the friend he went to school with. His wife has begged four handfuls of flattened rice to send as a gift, tied in a rag. Kṛṣṇa seats him on his own bed, and they talk of the night they were lost in a storm fetching firewood. Then he finds the rag and eats a handful with delight. The man goes home having asked for nothing, and where his hut stood there is a palace.
+H एक निर्धन ब्राह्मण अपने गुरुकुल के मित्र से मिलने जाता है। पत्नी ने माँगकर चार मुट्ठी चिउड़ा चिथड़े में बाँध दिया है। कृष्ण उन्हें अपने पलंग पर बैठाते हैं, और वे उस रात की बातें करते हैं जब लकड़ी लाते हुए आँधी में खो गए थे। फिर वे पोटली ढूँढ़ लेते हैं और आनंद से एक मुट्ठी खा जाते हैं। मित्र कुछ माँगे बिना लौटता है, और जहाँ झोपड़ी थी वहाँ महल खड़ा है।
+N This book calls him only "a Brahmin friend". Tradition knows him as Sudāmā. | यह ग्रंथ उन्हें केवल "ब्राह्मण मित्र" कहता है। परंपरा उन्हें सुदामा नाम से जानती है।
+
+# last | The last days | अंतिम दिन | Everyone is met once more, and then the sea comes in. | सबसे एक बार फिर मिलना होता है, और फिर समुद्र आ जाता है।
+
+@ eclipse | kurukshetra | krishna,balarama,nanda,yashoda,devaki,rohini-devi,vasudeva | BhP:10.82
+S eclipse
+T They meet again | फिर मिलन
+E For a great eclipse of the Sun people come from all over the land to bathe at Kurukṣetra, and among the carts are Nanda's. Yaśodā takes both grown men on her lap and forgets every year between. Devakī holds her and says, we can never repay you. The women of Vraja look at him and blame the Creator for giving eyes eyelids.
+H सूर्य के बड़े ग्रहण पर सारे देश से लोग कुरुक्षेत्र में स्नान करने आते हैं, और उन छकड़ों में नंद के भी हैं। यशोदा दोनों बड़े हो चुके पुत्रों को गोद में भर लेती हैं और बीच के सब वर्ष भूल जाती हैं। देवकी उन्हें गले लगाकर कहती हैं, यह ऋण कभी नहीं चुकेगा। व्रज की स्त्रियाँ उन्हें देखती हैं और विधाता को कोसती हैं कि आँखों को पलकें क्यों दीं।
+
+@ six | dvaraka | devaki,krishna,balarama,mahabali | BhP:10.85
+T The six who were lost | जो छह खो गए थे
+E You brought your teacher's son back from the dead, Devakī says to her sons. Let me see mine. They go down to Bali's world and return with six small children. She holds them on her lap, smells their hair, and feeds them. Then they remember who they were, bow to her, and rise into the sky while everyone watches.
+H देवकी पुत्रों से कहती हैं, तुम गुरु के पुत्र को मृत्यु से लौटा लाए। मुझे मेरे दिखा दो। वे बलि के लोक में जाते हैं और छह छोटे बालकों को लेकर लौटते हैं। माँ उन्हें गोद में लेती हैं, सिर सूँघती हैं, दूध पिलाती हैं। फिर उन्हें याद आ जाता है कि वे कौन थे; वे प्रणाम करते हैं और सबके देखते आकाश में चले जाते हैं।
+N Between this and the next scene lies the great war, told in full in the Mahābhārata. | इस और अगले दृश्य के बीच महायुद्ध है, जिसकी पूरी कथा महाभारत में है।
+
+@ prank | dvaraka | samba,narada,vishvamitra,durvasa,ugrasena | BhP:11.1
+T A joke on the sages | ऋषियों से ठिठोली
+E Bored young Yādavas dress Sāmba as a pregnant woman and ask some visiting sages what she will bear. "An iron club," they answer, "that will end your family." And there it is, in the folds of the dress. They grind it to powder and throw it in the sea. The waves bring it back to shore, where it grows as reeds. A hunter finds the last piece inside a fish.
+H ऊबे हुए यादव युवक सांब को गर्भवती स्त्री बनाकर आए हुए ऋषियों से पूछते हैं कि यह क्या जन्म देगी। "लोहे का मूसल, जो तुम्हारे कुल का नाश करेगा।" और वह सचमुच वस्त्रों में मिलता है। वे उसे घिसकर चूरा समुद्र में बहा देते हैं। लहरें उसे तट पर लौटा लाती हैं, जहाँ वह एरका घास बनकर उगता है। अंतिम टुकड़ा एक शिकारी को मछली के पेट में मिलता है।
+
+@ uddhava | dvaraka | uddhava,krishna | BhP:11.6;BhP:11.29
+S dawn
+T The friend who would not leave | जो मित्र जाना न चाहे
+E Uddhava reads the signs and understands. "Take me with you," he says. "I cannot bear half a moment without you." Kṛṣṇa talks with him instead, long and gently, about how to live: the last great teaching before the end. Then he sends him north to Badarī. Uddhava walks round him, lays his head on his feet, and goes, weeping.
+H उद्धव लक्षण देखकर समझ जाते हैं। "मुझे भी साथ ले चलिए, मैं आधा क्षण भी आपके बिना नहीं सह सकता।" कृष्ण इसके बदले उनसे देर तक, स्नेह से बातें करते हैं कि जीना कैसे चाहिए: अंत से पहले का अंतिम महान उपदेश। फिर वे उन्हें उत्तर में बदरी भेजते हैं। उद्धव परिक्रमा करते हैं, चरणों पर सिर रखते हैं और रोते हुए चल देते हैं।
+
+@ reeds | prabhasa | samba,pradyumna,satyaki,akrura,aniruddha,balarama,krishna | BhP:11.30
+S dust
+T The reeds on the shore | तट की एरका घास
+E At Prabhāsa the Yādavas bathe, give gifts, and then drink. A quarrel starts. When the weapons break they pull up the reeds, and in their hands the reeds are iron. Father kills son and friend kills friend. Balarāma walks down to the edge of the sea, sits in meditation, and leaves the world.
+H प्रभास में यादव स्नान और दान करते हैं, और फिर मदिरा पीते हैं। झगड़ा छिड़ जाता है। शस्त्र टूटते हैं तो वे एरका घास उखाड़ लेते हैं, और हाथ में आते ही वह लोहा हो जाती है। पिता पुत्र को और मित्र मित्र को मारता है। बलराम समुद्र के किनारे जाकर ध्यान में बैठते हैं और संसार छोड़ देते हैं।
+
+@ arrow | prabhasa | krishna,jara,brahma | BhP:11.30-31
+S dawn
+T The hunter's arrow | शिकारी का बाण
+E Kṛṣṇa sits under a pippala tree, one foot resting on his thigh. A hunter named Jarā sees a deer's mouth among the leaves, and shoots. The tip is the last piece of the iron club. He comes near, sees, and falls at his feet. "Do not be afraid," Kṛṣṇa says. "You did what I wished." The gods gather to watch him go, and cannot see which way he went.
+H कृष्ण पीपल के नीचे बैठे हैं, एक चरण जाँघ पर रखे। जरा नाम का शिकारी पत्तों में उसे मृग का मुख समझकर बाण चला देता है। बाण की नोक मूसल का अंतिम टुकड़ा है। पास आकर वह देखता है और चरणों में गिर पड़ता है। कृष्ण कहते हैं, "डरो मत, तुमने वही किया जो मैं चाहता था।" देवता उन्हें जाते देखने आते हैं, पर देख नहीं पाते कि वे किधर गए।
+
+@ sea | dvaraka | arjuna,vasudeva,devaki,ugrasena | BhP:11.31
+S storm
+T The sea comes in | समुद्र आ जाता है
+E Devakī and Vasudeva look for their sons and cannot find them, and their lives go out with the news. Arjuna performs the rites and leads the last women, children and old men away. Behind them the sea rises over the golden city and covers everything but one house, where, the story says, he still lives.
+H देवकी और वसुदेव पुत्रों को खोजते हैं और नहीं पाते, और समाचार के साथ ही उनके प्राण निकल जाते हैं। अर्जुन संस्कार करते हैं और बची हुई स्त्रियों, बच्चों और वृद्धों को ले चलते हैं। पीछे समुद्र स्वर्ण नगरी पर चढ़ आता है और एक घर छोड़कर सब डुबो देता है, जहाँ, कथा कहती है, वे आज भी रहते हैं।

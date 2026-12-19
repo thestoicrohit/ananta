@@ -1,0 +1,129 @@
+# Wave: the closest ties of the three great stories, which the map had left out. "@epic/scene" stands for that scene's own sources.
+# from | relation | to | sources | tag | note | Hindi note
+# --- Krishna ---
+krishna | sibling_of | balarama | @krishna/seventh | puranic | The two brothers grow up together among the cowherds. | दोनों भाई ग्वालों के बीच साथ-साथ बड़े होते हैं।
+kamsa | enemy_of | devaki | @krishna/voice @krishna/goddess | puranic | He shuts his own cousin in prison and kills her first six sons. | वह अपनी चचेरी बहन को कारागार में डालता है और उसके पहले छह पुत्रों को मार देता है।
+kamsa | enemy_of | vasudeva | @krishna/voice | puranic | Vasudeva buys Devakī's life by promising him every child. | वसुदेव हर संतान सौंपने का वचन देकर देवकी के प्राण बचाते हैं।
+yogamaya | linked_with | devaki | @krishna/seventh | puranic | She carries Devakī's seventh child to Rohiṇī's womb. | वे देवकी के सातवें गर्भ को रोहिणी के गर्भ में पहुँचा देती हैं।
+yogamaya | linked_with | balarama | @krishna/seventh | puranic | Moved from one mother to another before his birth. | जन्म से पहले वे एक माता से दूसरी माता के पास पहुँचाए गए।
+yogamaya | linked_with | rohini-devi | @krishna/seventh | puranic | Yogamāyā brings the unborn Balarāma to her. | योगमाया अजन्मे बलराम को उनके पास ले आती हैं।
+yamuna | linked_with | vasudeva | @krishna/river | puranic | The river gives him a path on the night of the birth. | जन्म की रात नदी उन्हें मार्ग देती है।
+ananta-shesha | serves | krishna | @krishna/river | puranic | The serpent spreads his hoods over the newborn in the rain. | वर्षा में शेषनाग नवजात पर अपने फन फैला देते हैं।
+yamuna | linked_with | krishna | @krishna/river @krishna/flute | puranic | His childhood is spent on her banks. | उनका बचपन इसी नदी के तट पर बीता।
+nanda | companion_of | vasudeva | @krishna/festival @krishna/eclipse | puranic | Two friends, each a father to the same child. | दो मित्र, और दोनों एक ही बालक के पिता।
+yashoda | companion_of | rohini-devi | @krishna/festival @krishna/whirlwind | puranic | They bring up the two boys in one house. | दोनों माताएँ एक ही घर में दोनों बालकों को पालती हैं।
+putana | serves | kamsa | @krishna/putana | puranic | Sent to kill every newborn in the villages. | गाँवों के हर नवजात को मारने के लिए भेजी गई।
+aghasura | sibling_of | putana | @krishna/agha | puranic | He lies in wait to avenge his sister and brother. | अपनी बहन और भाई का बदला लेने के लिए घात लगाता है।
+aghasura | sibling_of | bakasura-crane | @krishna/agha | puranic
+narada | linked_with | nalakubara | @krishna/trees | puranic | His curse turns Kubera's two sons into trees until Kṛṣṇa frees them. | उनके शाप से कुबेर के दोनों पुत्र वृक्ष बन जाते हैं, जब तक कृष्ण उन्हें मुक्त नहीं करते।
+brahma | devotee_of | krishna | @krishna/stolen | puranic | He hides the boys and calves for a year, and then bows to the child. | वे एक वर्ष तक ग्वालबालों और बछड़ों को छिपाते हैं, फिर बालक के आगे झुक जाते हैं।
+kaliya | linked_with | yamuna | @krishna/kaliya | puranic | His poison makes one pool of her boil. | उसके विष से नदी का एक कुंड खौलने लगता है।
+indra | enemy_of | nanda | @krishna/govardhana | puranic | He sends a storm on the village when Nanda's offering goes to the hill. | जब नंद की पूजा पर्वत को जाती है, तो वे गाँव पर तूफ़ान भेज देते हैं।
+narada | linked_with | kamsa | @krishna/beasts | puranic | He tells Kaṃsa whose son the cowherd boy is. | वे कंस को बताते हैं कि वह ग्वाला बालक किसका पुत्र है।
+akrura | serves | kamsa | @krishna/leaving | puranic | Sent to bring the brothers to Mathurā, though his heart is with them. | दोनों भाइयों को मथुरा लाने भेजे गए, पर मन उन्हीं के साथ था।
+akrura | devotee_of | vishnu | @krishna/vision | puranic | He sees Viṣṇu on the serpent under the water of the Yamunā. | वे यमुना के जल में शेष पर विराजमान विष्णु को देखते हैं।
+trivakra | serves | kamsa | @krishna/city | puranic | She grinds his sandal paste, and gives it to Kṛṣṇa. | वह उसके लिए चंदन घिसती है, और उसे कृष्ण को दे देती है।
+balarama | enemy_of | kamsa | @krishna/arena | puranic | When Kaṃsa falls, Balarāma fights his eight brothers. | कंस के गिरने पर बलराम उसके आठ भाइयों से लड़ते हैं।
+krishna | companion_of | ugrasena | @krishna/arena @krishna/school | puranic | He gives the old king back his throne. | वे वृद्ध राजा को उनका सिंहासन लौटा देते हैं।
+yama | boon | sandipani | @krishna/school | puranic | Yama gives back the teacher's lost son when Kṛṣṇa asks for him. | कृष्ण के माँगने पर यम गुरु का खोया पुत्र लौटा देते हैं।
+uddhava | linked_with | yashoda | @krishna/bee | puranic | He brings her news of her son from Mathurā. | वे मथुरा से उनके पुत्र का समाचार लाते हैं।
+uddhava | linked_with | nanda | @krishna/bee | puranic
+jarasandha | enemy_of | balarama | @krishna/siege | puranic | Seventeen times the two brothers break his siege of Mathurā. | दोनों भाई सत्रह बार मथुरा का घेरा तोड़ते हैं।
+shishupala | enemy_of | balarama | @krishna/rukmini | puranic | Balarāma beats back his friends when Rukmiṇī leaves with Kṛṣṇa. | जब रुक्मिणी कृष्ण के साथ जाती हैं, बलराम उसके साथियों को खदेड़ देते हैं।
+shishupala | linked_with | rukmini | @krishna/rukmini | puranic | The groom her brother had chosen, left waiting. | भाई का चुना हुआ वर, जो प्रतीक्षा करता रह गया।
+muchukunda | serves | indra | @krishna/sleeper | puranic | He guarded the gods so long that he asked only for sleep. | उन्होंने देवताओं की इतने समय रक्षा की कि वर में केवल नींद माँगी।
+jambavan | devotee_of | krishna | @krishna/gem | puranic | After twenty-eight days of wrestling he knows his Rāma again. | अट्ठाईस दिन के मल्लयुद्ध के बाद वे अपने राम को फिर पहचान लेते हैं।
+narakasura | enemy_of | indra | @krishna/naraka | puranic | He steals the earrings of Indra's mother. | वह इंद्र की माता के कुंडल छीन लेता है।
+satyabhama | enemy_of | narakasura | @krishna/naraka | puranic | She rides with Kṛṣṇa to his city. | वे कृष्ण के साथ उसके नगर तक जाती हैं।
+garuda | serves | krishna | @krishna/naraka | puranic | He carries Kṛṣṇa over the walls of Prāgjyotiṣa. | वे कृष्ण को प्राग्ज्योतिष की दीवारों के पार ले जाते हैं।
+aniruddha | enemy_of | banasura | @krishna/usha | puranic | Found in the princess's rooms, and bound with serpents. | राजकुमारी के महल में मिले, और नागपाश में बाँधे गए।
+narada | devotee_of | krishna | @krishna/homes | puranic | He goes from house to house and finds Kṛṣṇa at home in every one. | वे घर-घर जाते हैं और हर घर में कृष्ण को पाते हैं।
+vishvamitra | curse_consequence | samba | @krishna/prank | puranic | One of the sages whose curse falls on the boys who try to fool them. | उन ऋषियों में एक जिनका शाप छल करने वाले लड़कों पर पड़ता है।
+# --- Ramayana ---
+rama | sibling_of | bharata | @ramayana/birth @ramayana/sandals | puranic | Bharata will not take the throne, and rules for Rāma's sandals. | भरत सिंहासन नहीं लेते, और राम की पादुकाओं के नाम पर राज चलाते हैं।
+rama | sibling_of | shatrughna | @ramayana/birth | puranic
+bharata | sibling_of | lakshmana | @ramayana/birth | puranic
+bharata | sibling_of | shatrughna | @ramayana/birth @ramayana/nandigrama | puranic | Shatrughna is always at his side. | शत्रुघ्न सदा उनके साथ रहते हैं।
+lakshmana | sibling_of | shatrughna | @ramayana/birth | puranic | Twin sons of Sumitrā. | सुमित्रा के जुड़वाँ पुत्र।
+lava | sibling_of | kusha | @ramayana/twins | puranic | Twins, born in Vālmīki's hermitage. | वाल्मीकि के आश्रम में जन्मे जुड़वाँ भाई।
+narada | linked_with | valmiki | @ramayana/verse | puranic | He tells Vālmīki the story of Rāma in outline. | वे वाल्मीकि को राम की कथा संक्षेप में सुनाते हैं।
+brahma | boon | valmiki | @ramayana/verse | puranic | He asks him to tell it all in the new verse. | वे उनसे पूरी कथा उसी नए छंद में कहने को कहते हैं।
+rama | disciple_of | vishvamitra | @ramayana/asked @ramayana/tataka | puranic | The sage takes him from home and teaches him the weapons of the gods. | ऋषि उन्हें घर से ले जाते हैं और देवताओं के अस्त्र सिखाते हैं।
+lakshmana | disciple_of | vishvamitra | @ramayana/asked | puranic
+vasishtha | linked_with | dasharatha | @ramayana/rite @ramayana/asked | puranic | The priest of his house, whose word he takes. | उनके कुलगुरु, जिनकी बात वे मानते हैं।
+parashurama | linked_with | rama | @ramayana/parashurama | puranic | He hands him Viṣṇu's bow, and gives way to him. | वे उन्हें विष्णु का धनुष देते हैं और उनके लिए मार्ग छोड़ देते हैं।
+lakshmana | serves | sita | @ramayana/leaving @ramayana/rumour | puranic | He follows her into exile, and is later made to leave her there. | वे वनवास में उनके साथ जाते हैं, और बाद में उन्हें वन में छोड़ने की आज्ञा भी उन्हीं को मिलती है।
+bharadvaja | companion_of | rama | @ramayana/prayaga @ramayana/home | puranic | He receives the exiles at Prayāga, and points them to Citrakūṭa. | वे प्रयाग में वनवासियों का स्वागत करते हैं और चित्रकूट का मार्ग बताते हैं।
+atri | companion_of | rama | @ramayana/anasuya | puranic | Host to the three at the edge of the deep forest. | घने वन के किनारे तीनों के आतिथेय।
+agastya | boon | rama | @ramayana/agastya @ramayana/ravana | puranic | He gives him a bow, two quivers and a sword kept for him. | वे उन्हें धनुष, दो तरकश और उनके लिए रखी तलवार देते हैं।
+surpanakha | enemy_of | rama | @ramayana/surpanakha @ramayana/khara | puranic | She asks him to marry her, and is sent to his brother. | वह उनसे विवाह माँगती है, और वे उसे भाई के पास भेज देते हैं।
+surpanakha | enemy_of | sita | @ramayana/surpanakha | puranic
+ravana | enemy_of | sita | @ramayana/abduction @ramayana/ashoka | puranic | He carries her to Laṅkā and gives her a year to yield. | वह उन्हें लंका ले जाता है और मानने के लिए एक वर्ष देता है।
+maricha | linked_with | sita | @ramayana/deer | puranic | The golden deer she asks for. | वही स्वर्ण मृग जिसे वे माँगती हैं।
+jatayu | companion_of | sita | @ramayana/jatayufall | puranic | The old vulture dies trying to save her. | बूढ़े गिद्धराज उन्हें बचाते हुए प्राण दे देते हैं।
+jatayu | companion_of | dasharatha | @ramayana/jatayu | puranic | An old friend of Rāma's father. | राम के पिता के पुराने मित्र।
+hanuman | serves | sita | @ramayana/ring | puranic | He brings her Rāma's ring across the sea. | वे समुद्र पार उन्हें राम की अंगूठी पहुँचाते हैं।
+hanuman | companion_of | lakshmana | @ramayana/herbs | puranic | He carries a whole mountain of herbs to save him. | उन्हें बचाने के लिए वे औषधियों का पूरा पर्वत उठा लाते हैं।
+hanuman | enemy_of | ravana | @ramayana/burning | puranic | With his tail on fire he burns the king's city. | जलती पूँछ से वे राजा का नगर जला देते हैं।
+jambavan | serves | rama | @ramayana/search | puranic
+angada | serves | rama | @ramayana/envoy | puranic | Rāma's envoy to Rāvaṇa before the battle. | युद्ध से पहले रावण के पास राम के दूत।
+angada | serves | sugriva | @ramayana/search | puranic | Sugrīva sends him south to look for Sītā. | सुग्रीव उन्हें सीता की खोज में दक्षिण भेजते हैं।
+angada | enemy_of | ravana | @ramayana/envoy | puranic
+sampati | companion_of | angada | @ramayana/sampati | puranic | He tells the search party where Sītā is. | वे खोजी दल को बताते हैं कि सीता कहाँ हैं।
+lankini | enemy_of | hanuman | @ramayana/lankini | puranic | The guardian of the city, felled with one blow. | नगर की रक्षिका, जो एक ही प्रहार में गिर जाती है।
+indrajit | enemy_of | rama | @ramayana/serpents | puranic | He binds both brothers with arrows that are serpents. | वह दोनों भाइयों को सर्प-बाणों से बाँध देता है।
+garuda | companion_of | rama | @ramayana/serpents | puranic | At his coming the serpent arrows flee. | उनके आते ही सर्प-बाण भाग जाते हैं।
+vibhishana | enemy_of | indrajit | @ramayana/indrajit | puranic | He shows Lakṣmaṇa where his nephew makes his offering. | वे लक्ष्मण को वह स्थान दिखाते हैं जहाँ उनका भतीजा यज्ञ करता है।
+vibhishana | companion_of | lakshmana | @ramayana/indrajit | puranic
+agni | linked_with | sita | @ramayana/fire | puranic | The Fire lifts her out unburnt and gives her back. | अग्निदेव उन्हें अछूता निकालकर लौटा देते हैं।
+brahma | linked_with | rama | @ramayana/fire | puranic | He tells Rāma who he is. | वे राम को बताते हैं कि वे कौन हैं।
+valmiki | companion_of | sita | @ramayana/rumour @ramayana/twins | puranic | He gives her shelter when she is sent away. | निर्वासन में वे उन्हें अपने आश्रम में शरण देते हैं।
+prithvi | linked_with | sita | @ramayana/earth | puranic | The Earth rises on a throne and takes her daughter home. | धरती सिंहासन पर प्रकट होकर अपनी पुत्री को साथ ले जाती हैं।
+durvasa | linked_with | lakshmana | @ramayana/lakshmanaend | puranic | His anger at the door costs Lakṣmaṇa his life. | द्वार पर उनके क्रोध का मूल्य लक्ष्मण अपने प्राणों से चुकाते हैं।
+# --- Mahabharata ---
+ganesha | linked_with | vyasa | @mahabharata/scribe | folk | He writes the poem down as Vyāsa speaks; a story found in some editions only. | व्यास बोलते हैं और वे लिखते जाते हैं; यह कथा केवल कुछ संस्करणों में मिलती है।
+yudhishthira | sibling_of | bhima | @mahabharata/births | puranic
+yudhishthira | sibling_of | arjuna | @mahabharata/births | puranic
+yudhishthira | sibling_of | nakula | @mahabharata/births | puranic | Half-brother, and the one he asks to have back at the lake. | सौतेले भाई, जिन्हें वे सरोवर पर वापस माँगते हैं।
+yudhishthira | sibling_of | sahadeva | @mahabharata/births | puranic
+bhima | sibling_of | arjuna | @mahabharata/births | puranic
+arjuna | sibling_of | nakula | @mahabharata/births | puranic
+bhima | sibling_of | sahadeva | @mahabharata/births | puranic
+bhima | sibling_of | nakula | @mahabharata/births | puranic
+arjuna | sibling_of | sahadeva | @mahabharata/births | puranic
+dhritarashtra | sibling_of | pandu | @mahabharata/niyoga | puranic | The elder is blind, so the younger is made king. | बड़े भाई नेत्रहीन थे, इसलिए छोटे राजा बने।
+pandu | sibling_of | vidura | @mahabharata/niyoga | puranic
+ambika | sibling_of | ambalika | @mahabharata/amba | puranic | Two of the three princesses Bhīṣma carried off. | भीष्म द्वारा हरी गई तीन राजकुमारियों में से दो।
+vyasa | linked_with | ambika | @mahabharata/niyoga | puranic | She shuts her eyes in fear of him, and her son is born blind. | वे भय से आँखें मूँद लेती हैं, और उनका पुत्र नेत्रहीन जन्मता है।
+vyasa | linked_with | ambalika | @mahabharata/niyoga | puranic | She turns pale at the sight of him, and so is her son. | उन्हें देखकर वे पीली पड़ जाती हैं, और पुत्र भी वैसा ही होता है।
+amba | linked_with | parashurama | @mahabharata/amba | puranic | He fights Bhīṣma for her sake, and cannot win. | वे उसके लिए भीष्म से लड़ते हैं, पर जीत नहीं पाते।
+vasuki | companion_of | bhima | @mahabharata/poison | puranic | Under the river he lets him drink the nāgas' strength. | नदी के नीचे वे उन्हें नागों का बल पीने देते हैं।
+arjuna | disciple_of | drona | @mahabharata/drona | puranic | The pupil who sees only the eye of the bird. | वह शिष्य जिसे केवल पक्षी की आँख दिखती है।
+karna | enemy_of | draupadi | @mahabharata/question | puranic | He mocks her in the gaming hall. | वे द्यूत-सभा में उनका उपहास करते हैं।
+shakuni | enemy_of | yudhishthira | @mahabharata/dice | puranic | He plays for Duryodhana, and wins every throw. | वह दुर्योधन की ओर से खेलता है और हर दाँव जीतता है।
+yudhishthira | enemy_of | duryodhana | @mahabharata/dice @mahabharata/day18 | puranic | Two cousins and one throne. | दो चचेरे भाई और एक सिंहासन।
+krishna | sibling_of | subhadra | @mahabharata/subhadra | puranic | He lets Arjuna carry his sister away. | वे अर्जुन को अपनी बहन का हरण करने देते हैं।
+balarama | sibling_of | subhadra | @mahabharata/subhadra | puranic
+agni | linked_with | arjuna | @mahabharata/khandava | puranic | Fed with the Khāṇḍava forest, the Fire gives him the Gāṇḍīva bow. | खांडव वन पाकर अग्निदेव उन्हें गांडीव धनुष देते हैं।
+mayasura | companion_of | arjuna | @mahabharata/khandava | puranic | Spared from the fire, he builds the Pāṇḍavas their hall. | अग्नि से बचाए जाने पर वह पांडवों के लिए सभा-भवन बनाता है।
+takshaka | enemy_of | arjuna | @mahabharata/khandava | puranic | His home and his wife are lost in that fire. | उस अग्नि में उसका घर और पत्नी नष्ट हो जाते हैं।
+surya | boon | yudhishthira | @mahabharata/vessel | puranic | A copper pot that does not empty until Draupadī has eaten. | ताँबे का वह पात्र जो द्रौपदी के भोजन करने तक ख़ाली नहीं होता।
+shiva | boon | arjuna | @mahabharata/kirata | puranic | After the fight on the mountain he gives him the Pāśupata weapon. | पर्वत पर युद्ध के बाद वे उन्हें पाशुपत अस्त्र देते हैं।
+hanuman | sibling_of | bhima | @mahabharata/hanumanbhima | puranic | Both are sons of the Wind; they meet on a forest path. | दोनों वायुपुत्र हैं; एक वन-पथ पर मिलते हैं।
+indra | linked_with | karna | @mahabharata/armour | puranic | He comes as a beggar for the armour Karṇa was born in. | वे याचक बनकर उस कवच के लिए आते हैं जिसके साथ कर्ण जन्मे थे।
+draupadi | serves | sudeshna | @mahabharata/disguise | puranic | A queen works as a queen's maid for a year. | एक रानी एक वर्ष तक दूसरी रानी की दासी बनकर रहती है।
+yudhishthira | serves | virata | @mahabharata/disguise | puranic | In hiding, he plays dice with the king. | अज्ञातवास में वे राजा के साथ पासे खेलते हैं।
+uttaraa | disciple_of | arjuna | @mahabharata/uttara | puranic | She knows him as Bṛhannalā, her dancing teacher. | वे उन्हें अपने नृत्यगुरु बृहन्नला के रूप में जानती हैं।
+uttara-prince | sibling_of | uttaraa | @mahabharata/uttara | puranic
+krishna | linked_with | karna | @mahabharata/karnatruth | puranic | He tells him whose son he is, and asks him to change sides. | वे उन्हें बताते हैं कि वे किसके पुत्र हैं, और पक्ष बदलने को कहते हैं।
+krishna | enemy_of | duryodhana | @mahabharata/embassy | puranic | He comes to ask for peace, and they try to seize him. | वे शांति माँगने आते हैं, और उन्हें पकड़ने का प्रयास होता है।
+arjuna | enemy_of | bhishma | @mahabharata/day10 | puranic | He shoots from behind Śikhaṇḍin, and weeps for it. | वे शिखंडी के पीछे से बाण चलाते हैं, और रोते हैं।
+shikhandi | enemy_of | bhishma | @mahabharata/day10 | puranic | The one warrior Bhīṣma will not fight. | वह योद्धा जिससे भीष्म युद्ध नहीं करते।
+ghatotkacha | enemy_of | bhagadatta | @mahabharata/day4 | puranic | He comes roaring to cover his father. | वे अपने पिता की रक्षा के लिए गरजते हुए आते हैं।
+jayadratha | enemy_of | abhimanyu | @mahabharata/day13 | puranic | He shuts the gap behind the boy. | वह बालक के पीछे का मार्ग बंद कर देता है।
+drona | enemy_of | abhimanyu | @mahabharata/day13 | puranic
+ashwatthama | enemy_of | draupadi | @mahabharata/raid @mahabharata/weapon | puranic | He kills her five sons as they sleep. | वह सोते हुए उनके पाँचों पुत्रों को मार देता है।
+ashwatthama | enemy_of | parikshit | @mahabharata/weapon | puranic | His last weapon is turned on an unborn child. | उसका अंतिम अस्त्र एक अजन्मे शिशु की ओर मुड़ता है।
+gandhari | curse_consequence | krishna | @mahabharata/women @mahabharata/clubs | puranic | Her curse: his own people will kill one another. | उनका शाप: उनके अपने लोग एक-दूसरे को मार डालेंगे।
+yudhishthira | disciple_of | bhishma | @mahabharata/teaching | puranic | He learns a king's duty from a man on a bed of arrows. | वे शरशय्या पर लेटे पितामह से राजधर्म सीखते हैं।
+gandhari | companion_of | kunti | @mahabharata/elders | puranic | They leave for the forest together, and die there. | दोनों साथ वन जाती हैं, और वहीं देह त्यागती हैं।

@@ -73,7 +73,7 @@ async function boot() {
   let pilgrim = null; // the Pilgrim's Path — puṇya, ranks, quests, the daily riddle
   startFocusManners();
   startPicFit(); // every framed picture shown whole
-  let epic = null; // the two epics, told whole
+  let epic = null; // the great stories, told whole
   let learn = null; // the families of each universe, as a scroll
   let chronicle = null; // the scroll-told Chronicle of the cosmos
   let askRun = null; // set once the Ask box is built — lets #/ask/<question> links run a question // the timeline dock (history of the cosmos / a being's life)
@@ -442,7 +442,7 @@ async function boot() {
       if ((e.key === "b" || e.key === "B") && !document.querySelector("body.gal-open, body.chron-open, .coach, .share-modal.open, .codex.open, .yr.open, .atlas.open")) b.onclick();
     });
   }
-  // ---------- The two epics, scene by scene, over the land and the field of Kurukṣetra ----------
+  // ---------- The great stories (the two epics, the life of Kṛṣṇa, the Goddess), scene by scene, over the land and the field of Kurukṣetra ----------
   epic = new Epic(graph, engine, ui, { kin, voice, nameOf: (id) => { const n = graph.get(id); return !n ? id : engine.script === "deva" ? devaName(n) : n.name; },
     onOpenBeing: (id) => engine.locate(id), setHash: (f) => setHash(f), onClose: () => { if (/^#\/epic/.test(location.hash)) setHash(cardHash()); } });
   epic.atlas = atlas; window.__epic = epic;
@@ -450,7 +450,7 @@ async function boot() {
     const views = [chronicle, atlas, gallery, skyview, worlds, heavens, learn], eo = epic.open.bind(epic); epic.open = (...a) => { engine.cancelTour(); for (const v of [...views, year]) if (v?.isOpen?.()) v.close(); return eo(...a); };
     for (const v of views) if (v) { const o = v.open.bind(v); v.open = (...a) => { epic.close(); return o(...a); }; }
     const b = document.createElement("button"); b.className = "tool tool-epic"; b.innerHTML = `<span class="tool-ico">➳</span><span class="tool-label">Epics</span>`;
-    b.dataset.tip = "The Rāmāyaṇa and the Mahābhārata, scene by scene across the land (I)"; b.setAttribute("aria-label", "The two epics, scene by scene"); b.onclick = () => epic.open(); utility.querySelector(".tg-play")?.prepend(b);
+    b.dataset.tip = "The Rāmāyaṇa, the Mahābhārata, the life of Kṛṣṇa and the Goddess, scene by scene (I)"; b.setAttribute("aria-label", "The great stories, scene by scene"); b.onclick = () => epic.open(); utility.querySelector(".tg-play")?.prepend(b);
     window.addEventListener("keydown", (e) => {
       const tag = e.target?.tagName || ""; if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
       if ((e.key === "i" || e.key === "I") && !document.querySelector("body.gal-open, body.chron-open, .coach, .share-modal.open, .codex.open, .yr.open, .atlas.open")) b.onclick();
@@ -474,6 +474,7 @@ async function boot() {
     colorOf: (id) => engine.domainColor(id),
   });
   { const yop = year.open.bind(year); year.open = (...a) => { engine.cancelTour(); learn?.close(); epic?.close(); chronicle?.close(); atlas?.close(); gallery?.close(); return yop(...a); }; }
+  year.onScene = (key, id) => epic.open(key, id); year.sceneName = (key) => { const name = epic.sceneName(key), id = year.cur?.fest?.id; if (!name) epic.load().then(() => { if (year.isOpen?.() && id && year.cur?.fest?.id === id) year.open(id); }).catch(() => {}); return name; };
   year.onVerse = (cite) => ui.showVerse(cite);
   if (atlas) atlas.yearFn = year;
   if (year.ready) {
@@ -1024,7 +1025,7 @@ async function boot() {
   const deepLink = parseHash(initialHash);
   initIntro(() => {
     engine.home();
-    if (deepLink) applyHashString(initialHash);
+    if (deepLink) Promise.race([script.ready, new Promise((r) => setTimeout(r, 6000))]).then(() => graph.setHindi(script.mode !== "latin")).catch(() => {}).then(() => { if (location.hash === initialHash) applyHashString(initialHash); });
     // first visit: a short guided walkthrough, then the darśana of the day
     else {
       // (held back while the Chronicle is being told — it starts once that closes)
@@ -1037,12 +1038,15 @@ async function boot() {
   if (deepLink) document.getElementById("enter")?.click();
 
   // ---- "New in Ānanta": once, for someone who has been here before (a first visit gets the walkthrough) ----
-  const WN_VER = "2026-12-19a";
+  const WN_VER = "2026-12-19b";
   function whatsNewDue() { try { return localStorage.getItem("ananta.whatsNew") !== WN_VER; } catch { return false; } }
   function showWhatsNew() {
     try { localStorage.setItem("ananta.whatsNew", WN_VER); } catch {}
     const items = [
-      ["➳", "The two great epics, told whole", "Scroll through the Rāmāyaṇa and the Mahābhārata in 120 scenes while the road draws itself across the land. 82 show an old painting of that very moment; tap it to see it large. At Kurukṣetra the armies move in the arrays the text names.", () => epic.open()],
+      ["☀", "The story of the Goddess", "Every god gives up his light, and it becomes one woman. The Devī Māhātmya in 22 scenes, in a sky of its own: the buffalo who changes shape, the drops that turn into demons, the Mothers going home.", () => epic.open("devi")],
+      ["♪", "The life of Kṛṣṇa", "From the prison at midnight to the hunter's arrow, in 45 scenes after the Bhāgavata Purāṇa. In Braj the map comes close enough to see the river and the groves.", () => epic.open("krishna")],
+      ["➳", "Four great stories, told whole", "The Rāmāyaṇa and the Mahābhārata, and now two more: 187 scenes in all, 145 of them with a painting of their own. Tap a picture to see it large.", () => epic.open()],
+      year?.ready && ["🗓", "The story behind the festival", "Open a festival and read the scene it remembers: Rāma's birth on Rāma Navamī, the lifted hill on Govardhana Pūjā, and a scene of the Goddess for each of her nine nights.", () => year.open()],
       year?.ready && ["🪔", "Cards to send your family", "Today, a festival or a family birthday as a picture card, in your language and with your name on it. Open a festival and press Send a card.", () => year.open()],
       ["✦", "Ask in your own language", "Ask in Hindi or Hinglish, typed or aloud: \u201cRavan ko kisne mara?\u201d Search understands राम as well as Rama.", () => document.getElementById("ask-input")?.focus()],
       ["अ", "The site in Hinglish", "Choose English, हिंदी or Hinglish from the language button. The timeline, the journeys and every tagline now speak all three."],
@@ -1068,7 +1072,7 @@ async function boot() {
     ].filter(Boolean);
     const root = ael("div", "wn"); root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "New in Ānanta");
     const card = ael("div", "wn-card");
-    card.append(ael("div", "wn-k", "New in Ānanta"), ael("h2", "wn-t", "The sky has come closer"));
+    card.append(ael("div", "wn-k", "New in Ānanta"), ael("h2", "wn-t", "Four great stories"));
     const grid = ael("div", "wn-grid");
     const close = () => { root.classList.remove("open"); window.removeEventListener("keydown", onKey, true); setTimeout(() => root.remove(), 400); };
     for (const [ico, title, sub, run] of items) {

@@ -74,7 +74,7 @@ rasatala | followed_by | patala | BhP:5.24.7 | puranic |
 satyaloka | abode_of | brahma | BhP:2.5.39 BhP:3.11 | puranic |
 svarga | abode_of | indra | BhP:5.24 | puranic |
 sutala | abode_of | mahabali | BhP:8.22 BhP:5.24.18 | puranic | Vāmana gives Sutala to Bali and guards his gate.
-talatala | abode_of | mayasura | BhP:5.24.27 | puranic |
+talatala | abode_of | mayasura | BhP:5.24.28 | puranic |
 mahatala | abode_of | nagas | BhP:5.24.29 | puranic |
 vitala | abode_of | shiva | BhP:5.24.17 | puranic | Śiva dwells there as Hāṭakeśvara.
 jana-loka | abode_of | kumaras | BhP:3.11 | puranic+verify |

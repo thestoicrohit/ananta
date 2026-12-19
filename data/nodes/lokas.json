@@ -208,10 +208,8 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
-      "description": "The first of the seven lower worlds (the bila-svarga, 'subterranean heavens'), realms of asuras, nāgas and dānavas, described as more opulent than the heavens above.",
-      "sources": [
-        "BhP:5.24.7"
-      ],
+      "description": "The first of the seven lower worlds, the bila-svarga or 'subterranean heavens', where asuras, nāgas and dānavas live in more comfort than the gods above. Bala rules here, the son of Maya, who made ninety-six kinds of magic and from whose yawn three kinds of women were born.",
+      "sources": ["BhP:5.24.7", "BhP:5.24.8", "BhP:5.24.16"],
       "tags": [
         "loka",
         "lower"
@@ -235,10 +233,8 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
-      "description": "The second lower world, associated with Śiva as Haṭakeśvara and his hosts.",
-      "sources": [
-        "BhP:5.24.9"
-      ],
+      "description": "The second lower world, where Śiva lives as Hāṭakeśvara, the lord of gold, with Bhavānī and his hosts of spirits. A river called Hāṭakī flows from the two of them, and the fire that drinks it gives back the gold named hāṭaka.",
+      "sources": ["BhP:5.24.17"],
       "tags": [
         "loka",
         "lower"
@@ -290,10 +286,8 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
-      "description": "The fourth lower world, kingdom of the dānava Maya, the great architect and sorcerer.",
-      "sources": [
-        "BhP:5.24.27"
-      ],
+      "description": "The fourth lower world, kingdom of the dānava Maya, the great architect and sorcerer. Śiva burned his three cities, then was pleased with him and gave him a kingdom again, and under Śiva's protection Maya lives here without fear.",
+      "sources": ["BhP:5.24.28"],
       "tags": [
         "loka",
         "lower"
@@ -317,10 +311,8 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
-      "description": "The fifth lower world, home of the many-hooded nāgas descended from Kadrū.",
-      "sources": [
-        "BhP:5.24.29"
-      ],
+      "description": "The fifth lower world, home of the many-hooded nāgas descended from Kadrū, Takṣaka, Kāliya, Kuhaka and Suṣeṇa among them. They live happily with their families, and are always a little afraid of Garuḍa.",
+      "sources": ["BhP:5.24.29"],
       "tags": [
         "loka",
         "lower"
@@ -344,10 +336,8 @@
       "yuga": null,
       "tier": 3,
       "parent": "one-universe",
-      "description": "The sixth lower world, dwelling of the Daityas and Dānavas, the enduring enemies of the Devas.",
-      "sources": [
-        "BhP:5.24.30"
-      ],
+      "description": "The sixth lower world, dwelling of the Daityas and Dānavas, the Paṇis, the Nivātakavacas and the Kāleyas, old enemies of the gods. Strong as they are, they live like snakes in their holes, for the words of Saramā, Indra's messenger, still frighten them.",
+      "sources": ["BhP:5.24.30"],
       "tags": [
         "loka",
         "lower"

@@ -1,0 +1,142 @@
+# sleep | The goddess who is sleep | वह देवी जो निद्रा हैं | Two men who have lost everything ask a sage why they still care. | सब कुछ खो चुके दो मनुष्य एक ऋषि से पूछते हैं कि मन फिर भी क्यों नहीं मानता।
+
+@ exiles | - | suratha,samadhi-vaishya,medhas | DM:1;MkP:81
+A forest
+P devi-mahatmya
+T Two men in a forest | वन में दो मनुष्य
+E King Suratha has lost his kingdom to his enemies and his treasury to his own ministers. He rides into the forest alone, and cannot stop wondering whether his elephant is being fed. There he meets a merchant, Samādhi, thrown out by his wife and sons for his money. He cannot stop wondering whether they are well.
+H राजा सुरथ का राज्य शत्रुओं ने छीन लिया और कोष अपने ही मंत्रियों ने। वे अकेले वन में चले आते हैं, पर मन में यही चिंता है कि उनके हाथी को चारा मिलता होगा या नहीं। वहाँ उन्हें समाधि नाम का एक वैश्य मिलता है, जिसे धन के लोभ में पत्नी और पुत्रों ने निकाल दिया है। उसे यही चिंता है कि वे कुशल से तो हैं।
+
+@ question | - | medhas,suratha,samadhi-vaishya,devi | DM:1;MkP:81
+A forest
+T "Why do we still love them?" | "फिर भी मोह क्यों है?"
+E They ask the sage Medhas how two men can see a thing clearly and be caught in it all the same. Look at the birds, he says. Hungry themselves, they drop the grain into their young ones' beaks. It is the Great Illusion that holds the world together. She is a goddess, and she also sets free. Then who is she, asks the king.
+H वे मेधा ऋषि से पूछते हैं कि सब समझते हुए भी मनुष्य मोह में क्यों बँधा रहता है। ऋषि कहते हैं, इन पक्षियों को देखो: स्वयं भूखे हैं, फिर भी दाना बच्चों की चोंच में डालते हैं। महामाया ही संसार को बाँधे रखती हैं। वे देवी हैं, और वही मुक्त भी करती हैं। राजा पूछते हैं: वे देवी कौन हैं?
+
+@ ocean | - | vishnu,brahma,madhu,kaitabha,ananta-shesha,devi | DM:1;MkP:81
+A ocean
+T Sleep leaves Viṣṇu's eyes | विष्णु की आँखों से निद्रा जाती है
+E At the end of an age there is only water, and Viṣṇu asleep on the serpent. Two demons, Madhu and Kaiṭabha, come out of his ear and turn on Brahmā, who stands on the lotus. Brahmā does not call Viṣṇu. He sings to the Sleep that lies upon his eyes. She rises, and the god wakes.
+H कल्प के अंत में केवल जल है, और शेषनाग पर सोए विष्णु। उनके कान से मधु और कैटभ नाम के दो असुर निकलते हैं और कमल पर खड़े ब्रह्मा को मारने बढ़ते हैं। ब्रह्मा विष्णु को नहीं पुकारते। वे उस निद्रा की स्तुति करते हैं जो उनकी आँखों पर छाई है। वे उठती हैं, और भगवान जाग जाते हैं।
+
+@ dryland | - | vishnu,madhu,kaitabha | DM:1;MkP:81
+A wrestle
+T "Where there is no water" | "जहाँ जल न हो"
+E Viṣṇu wrestles them with his bare arms for five thousand years. Proud of their strength, and confused by the goddess, they offer him a wish. He wishes to kill them. They look at the endless sea and say: then do it where the earth is not covered by water. "So be it," he says, and his discus falls.
+H विष्णु पाँच हज़ार वर्ष तक उनसे बाहुयुद्ध करते हैं। बल के गर्व में और देवी की माया से मोहित होकर वे उन्हें वर माँगने को कहते हैं। विष्णु उनका वध माँगते हैं। वे चारों ओर जल ही जल देखकर कहते हैं: तो वहाँ मारो जहाँ धरती जल में डूबी न हो। "ऐसा ही हो," विष्णु कहते हैं, और उनका चक्र चल जाता है।
+
+# buffalo | The buffalo | महिषासुर | What no god could do alone, all of them do together. | जो कोई एक देवता न कर सका, वह सब मिलकर करते हैं।
+
+@ lights | - | durga,vishnu,shiva,brahma,indra,agni,mahishasura | DM:2;MkP:82
+A lights
+T One light from all the gods | सब देवताओं का एक तेज
+E The buffalo demon Mahiṣa has beaten the gods in a war of a hundred years, and they wander the earth like men. Viṣṇu and Śiva hear it, and frown. Fire pours from their faces, and then from every god, and runs together like a mountain burning. Its light fills the three worlds. It becomes a woman.
+H महिषासुर ने सौ वर्ष के युद्ध में देवताओं को हरा दिया है, और वे मनुष्यों की तरह धरती पर भटक रहे हैं। यह सुनकर विष्णु और शिव की भौंहें तन जाती हैं। उनके मुख से तेज निकलता है, फिर हर देवता से, और सब मिलकर जलते पर्वत सा हो जाता है। उसका प्रकाश तीनों लोकों में भर जाता है। वही एक स्त्री बन जाता है।
+
+@ gifts | - | durga,shiva,vishnu,varuna,agni,vayu,indra,himavan,devi-lion | DM:2;MkP:82
+A gifts
+T What each of them gave her | हर देवता का उपहार
+E Śiva draws a trident out of his own trident for her, and Viṣṇu a discus out of his discus. The Wind gives a bow, Fire a spear, the Sea a garland that does not fade. Indra gives the thunderbolt and his elephant's bell. Himavān, the mountain, gives her a lion. She laughs aloud, and all the worlds shake.
+H शिव अपने त्रिशूल से एक त्रिशूल निकालकर उन्हें देते हैं और विष्णु अपने चक्र से एक चक्र। वायु धनुष देते हैं, अग्नि शक्ति, और समुद्र कभी न मुरझाने वाली माला। इंद्र वज्र और अपने हाथी का घंटा देते हैं। हिमवान उन्हें सिंह देते हैं। वे ज़ोर से हँसती हैं, और सारे लोक काँप उठते हैं।
+
+@ host | - | durga,devi-lion,mahishasura,chikshura,chamara | DM:2-3;MkP:82-83
+A host
+T Like fire through a forest | वन में आग की तरह
+E The demon army comes from every side with chariots, horses and elephants. She fights as if it were a game, while the sages sing. Her breaths turn into hundreds of soldiers of her own. Her lion goes through the host like fire through a forest. Mahiṣa's generals Cikṣura and Cāmara fall.
+H असुर-सेना रथ, घोड़े और हाथी लेकर चारों ओर से टूट पड़ती है। ऋषि स्तुति कर रहे हैं और वे ऐसे लड़ती हैं मानो खेल हो। उनकी साँसें सैकड़ों सैनिक बन जाती हैं। उनका सिंह सेना में ऐसे चलता है जैसे वन में आग। महिष के सेनापति चिक्षुर और चामर मारे जाते हैं।
+
+@ shapes | - | mahishasura,durga,devi-lion | DM:3;MkP:83
+A shapes
+T Buffalo, lion, man, elephant | भैंसा, सिंह, मनुष्य, हाथी
+E Mahiṣa comes himself, tossing mountains on his horns, and the sea spills over where his tail strikes it. She throws her noose around him, and he is a lion. She raises her sword, and he is a man with a blade. Her arrows reach him, and he is an elephant dragging at her lion. Then he is the buffalo again.
+H महिष स्वयं आता है। सींगों से पर्वत उछालता है, और उसकी पूँछ की मार से समुद्र उमड़ पड़ता है। वे पाश फेंकती हैं, तो वह सिंह बन जाता है। तलवार उठाती हैं, तो वह खड्ग लिए मनुष्य है। बाण लगते हैं, तो वह हाथी बनकर उनके सिंह को खींचने लगता है। फिर वही भैंसा।
+
+@ fall | - | durga,mahishasura,devi-lion | DM:3;MkP:83
+A fall
+T "Roar while I drink" | "जब तक मैं पीती हूँ, गरज ले"
+E "Roar, fool, for the moment it takes me to finish this cup," she says. "Soon the gods will roar here." She leaps onto him, sets her foot on his neck and drives in the spear. He struggles half out of the buffalo's mouth in his own shape, and there her sword finds him. All heaven sings.
+H "मूर्ख, जब तक मैं यह मधु पीती हूँ, तब तक गरज ले," वे कहती हैं। "फिर यहाँ देवता गरजेंगे।" वे उछलकर उस पर चढ़ जाती हैं, पैर से गला दबाती हैं और शूल से वार करती हैं। वह भैंसे के मुख से अपने असली रूप में आधा ही निकल पाता है कि उनकी तलवार चल जाती है। सारा स्वर्ग गा उठता है।
+
+@ hymn | - | durga,indra,agni,vayu,surya | DM:4;MkP:84
+A hymn
+T "Whenever we remember you" | "जब-जब हम स्मरण करें"
+E The gods bow and praise her, pitiless in battle and merciful at heart, who sends even her enemies to heaven. They honour her with flowers from Indra's garden. Ask for something, she says. You have done everything, they answer. Only this: whenever we remember you, come. "So be it," she says, and is gone.
+H देवता झुककर स्तुति करते हैं: आप युद्ध में कठोर और हृदय में करुणामयी हैं, शत्रुओं को भी स्वर्ग देती हैं। वे इंद्र के उपवन के फूल चढ़ाते हैं। देवी कहती हैं, कुछ माँगो। वे कहते हैं, आपने सब कर दिया। बस इतना कि जब-जब हम आपको स्मरण करें, आप आएँ। "ऐसा ही हो," कहकर वे अंतर्धान हो जाती हैं।
+
+# brothers | The two brothers | दो भाई | Two demon kings own everything beautiful in the world but one. | दो असुर राजाओं के पास संसार की हर सुंदर वस्तु है, एक को छोड़कर।
+
+@ river | - | parvati,devi,kali,indra,himavan | DM:5;MkP:85
+A river
+T She steps out of Pārvatī | पार्वती के शरीर से
+E Two brothers, Śumbha and Niśumbha, have taken the work of the Sun, the Moon and the Wind. The gods go to the Himālaya and remember her. Pārvatī comes down to bathe and asks whom they are praising. From her own body another steps out, bright, and answers: me. Pārvatī is left dark, and is called Kālikā.
+H शुंभ और निशुंभ नाम के दो भाइयों ने सूर्य, चंद्र और वायु तक के अधिकार छीन लिए हैं। देवता हिमालय जाकर देवी का स्मरण करते हैं। पार्वती स्नान करने आती हैं और पूछती हैं कि स्तुति किसकी हो रही है। उन्हीं के शरीर से एक तेजस्विनी निकलकर कहती हैं: मेरी। पार्वती श्याम हो जाती हैं और कालिका कहलाती हैं।
+
+@ messenger | - | devi,shumbha,nishumbha,chanda-munda | DM:5;MkP:85
+A messenger
+T The proposal | विवाह का प्रस्ताव
+E Caṇḍa and Muṇḍa see her shining on the mountain. You own every jewel in the three worlds, they tell Śumbha, so why not this one? He sends a smooth-tongued messenger to offer marriage. All you say is true, she answers. But when I was foolish I made a vow. I can only marry the one who beats me in a fight.
+H चंड और मुंड उन्हें पर्वत पर दमकते देखते हैं। वे शुंभ से कहते हैं: तीनों लोकों के सब रत्न आपके पास हैं, तो यह क्यों नहीं? वह मीठी बातें करने वाला एक दूत विवाह का प्रस्ताव लेकर भेजता है। वे कहती हैं, तुमने सब सच कहा। पर नासमझी में मैंने एक प्रण कर लिया था: जो मुझे युद्ध में जीतेगा, वही मेरा पति होगा।
+
+@ ash | - | devi,dhumralochana,devi-lion,shumbha | DM:6;MkP:86
+A ash
+T One sound | एक हुंकार
+E Śumbha sends his general Dhūmralocana, the Smoke-eyed, with sixty thousand demons, to drag her back by the hair. You are strong, she says, and you have an army. What could I do? He runs at her. She makes one sound, and he is ash. The lion sees to the rest.
+H शुंभ अपने सेनापति धूम्रलोचन को साठ हज़ार असुरों के साथ भेजता है कि उसे बाल पकड़कर घसीट लाओ। वे कहती हैं: तुम बलवान हो, सेना भी है, मैं भला क्या कर सकती हूँ? वह झपटता है। वे केवल एक हुंकार भरती हैं, और वह भस्म हो जाता है। शेष काम सिंह कर देता है।
+
+@ brow | - | kali,devi,chanda-munda,chamunda | DM:7;MkP:87
+A brow
+T Kālī | काली
+E Caṇḍa and Muṇḍa come next. Her face goes dark as ink with anger, and out of her brow leaps Kālī, gaunt, in a tiger skin and a garland of skulls. She throws elephants into her mouth, bells and riders and all. She brings back two heads, laughing. For these two, says the goddess, you will be called Cāmuṇḍā.
+H अब चंड और मुंड आते हैं। क्रोध से देवी का मुख स्याही सा काला हो जाता है, और उनके ललाट से काली प्रकट होती हैं: कृश शरीर, बाघ की खाल, मुंडों की माला। वे हाथियों को घंटों और सवारों समेत मुँह में डाल लेती हैं। फिर हँसती हुई दो सिर ले आती हैं। देवी कहती हैं: इन दोनों के कारण तुम चामुंडा कहलाओगी।
+
+@ mothers | - | saptamatrika,brahmani,maheshvari,kaumari,vaishnavi,varahi,indrani,devi,shiva | DM:8;MkP:88
+A mothers
+T The Mothers | मातृकाएँ
+E Now every demon clan marches. Out of the gods come their own powers, each with her god's form, weapon and mount: one on swans, one on a bull, one on a peacock, one on Garuḍa, one a boar, one part lion, one on an elephant. The goddess sends Śiva himself with her terms: give back heaven, or come.
+H अब असुरों के सारे कुल चल पड़ते हैं। देवताओं के शरीर से उनकी शक्तियाँ निकलती हैं, हर एक अपने देवता के रूप, शस्त्र और वाहन के साथ: कोई हंसों पर, कोई बैल पर, कोई मोर पर, कोई गरुड़ पर, कोई वराही, कोई नारसिंही, कोई हाथी पर। देवी स्वयं शिव को दूत बनाकर भेजती हैं: स्वर्ग लौटा दो, या लड़ने आओ।
+N The text names seven powers here. Later lists of seven or eight Mothers differ a little from one another. | यहाँ ग्रंथ सात शक्तियाँ गिनाता है। बाद की सूचियों में सात या आठ मातृकाओं के नाम थोड़े अलग मिलते हैं।
+
+@ drops | - | raktabija,kali,devi,indrani,vaishnavi | DM:8;MkP:88
+A drops
+T Every drop a demon | हर बूँद से एक असुर
+E Raktabīja cannot be wounded safely. Wherever a drop of his blood touches the ground, another like him stands up. The Mothers strike, and the world fills with him. Open your mouth wide, the goddess tells Kālī. She strikes, and Kālī drinks his blood as it flows. He falls with none left in him.
+H रक्तबीज को घायल करना ही संकट है। उसके रक्त की जो बूँद धरती छूती है, उससे वैसा ही एक और असुर खड़ा हो जाता है। मातृकाएँ वार करती हैं, और संसार उसी से भर जाता है। देवी काली से कहती हैं: अपना मुख फैलाओ। वे वार करती हैं, और काली बहता हुआ रक्त पीती जाती हैं। रक्तहीन होकर वह गिर पड़ता है।
+
+@ nishumbha | - | nishumbha,shumbha,devi,devi-lion,kali | DM:9;MkP:89
+A second
+T The man inside the heart | हृदय से निकला पुरुष
+E The brothers come together. Niśumbha strikes the lion, loses his sword, his spear and his club, and falls. Śumbha comes on with eight arms that fill the sky, and falls too. Niśumbha gets up with ten thousand arms. Her dart opens his heart, and another man steps out of it, shouting "Stop!" She laughs, and her sword ends him.
+H अब दोनों भाई साथ आते हैं। निशुंभ सिंह पर वार करता है, तलवार, शक्ति और गदा सब खो देता है, और गिर पड़ता है। शुंभ आठ भुजाओं से आकाश घेरकर आता है, और वह भी मूर्छित हो जाता है। निशुंभ दस हज़ार भुजाओं के साथ उठता है। देवी का शूल उसका हृदय चीरता है, और उसमें से एक और पुरुष "ठहर!" कहता निकलता है। वे हँसती हैं, और उनकी तलवार उसका अंत कर देती है।
+
+@ alone | - | devi,shumbha,kali,brahmani,vaishnavi,varahi | DM:10;MkP:90
+A one
+T "I am alone here" | "मैं यहाँ अकेली ही हूँ"
+E You win by other women's strength, Śumbha shouts. There is no one here but me, she answers. Who else is there in the world? Look: they are my own powers, coming home. And the Mothers go into her, one after another, until a single woman stands in the field. "Now," she says, "hold steady."
+H शुंभ चिल्लाता है: तू दूसरी देवियों के बल पर लड़ती है। वे कहती हैं: इस संसार में मैं अकेली ही हूँ, मुझसे अलग दूसरी कौन है? देख, ये मेरी ही शक्तियाँ हैं, मुझमें लौट रही हैं। एक-एक कर सब मातृकाएँ उनमें समा जाती हैं, और मैदान में एक ही स्त्री रह जाती है। वे कहती हैं: "अब स्थिर रह।"
+
+@ sky | - | devi,shumbha | DM:10;MkP:90
+A sky
+T The fight in the air | आकाश में युद्ध
+E With his last weapon broken he comes with his fists, seizes her and leaps into the sky. They fight there with nothing under them. She whirls him round and throws him down, and her dart goes through his heart. The earth shakes to its islands. Then the sky clears, the rivers go back to their beds, and the sacred fires burn quietly.
+H अंतिम शस्त्र टूटने पर वह मुट्ठियाँ तानकर आता है, उन्हें पकड़कर आकाश में उछल जाता है। वहाँ दोनों बिना किसी आधार के लड़ते हैं। वे उसे घुमाकर धरती पर फेंक देती हैं, और उनका शूल उसके हृदय के पार हो जाता है। द्वीपों समेत धरती काँप उठती है। फिर आकाश निर्मल हो जाता है, नदियाँ अपने तटों में लौट आती हैं, और यज्ञ की अग्नि शांत होकर जलने लगती है।
+
+# promise | The promise | वचन | She says she will come back, and how to know her. | वे कहती हैं कि फिर आएँगी, और यह भी कि कैसे पहचानना।
+
+@ again | - | devi,vindhyavasini,shakambhari,durgamasura,bhramari,arunasura | DM:11;MkP:91
+A again
+T How she will come back | वे फिर कैसे आएँगी
+E The gods sing that she fills the universe, and that every woman in the world is her. She tells them when she will return. As Yaśodā's daughter, living in the Vindhya hills. After a hundred years without rain, with a hundred eyes, and then feeding the world with greens from her own body. Once, as a cloud of bees.
+H देवता गाते हैं कि आप ही से यह विश्व भरा है, और संसार की सब स्त्रियाँ आप ही हैं। वे बताती हैं कि फिर कब आएँगी। यशोदा की पुत्री होकर, विंध्य में रहने वाली। सौ वर्ष की अनावृष्टि के बाद, सौ नेत्रों के साथ, और फिर अपने शरीर से उपजे शाक से संसार का पेट भरती हुई। और एक बार, भौंरों का झुंड बनकर।
+
+@ reading | - | devi,devi-mahatmya | DM:12;MkP:92
+A reading
+T Where this is read | जहाँ यह पढ़ा जाता है
+E Listen to this on the eighth, the ninth and the fourteenth day of the moon, she tells them, and at the great worship in autumn. A shrine of mine where it is always read, I will never leave. Then she vanishes while they are still looking at her, and the gods go back to their own work.
+H वे कहती हैं: अष्टमी, नवमी और चतुर्दशी को, और शरद की महापूजा में इसे सुनना। मेरे जिस मंदिर में इसका नित्य पाठ होगा, उसे मैं कभी नहीं छोड़ूँगी। फिर देखते-देखते वे अंतर्धान हो जाती हैं, और देवता अपने-अपने काम पर लौट जाते हैं।
+N The great worship in autumn is Navarātri, when this text is still read aloud. | शरद की महापूजा ही नवरात्रि है, जिसमें आज भी इसका पाठ होता है।
+
+@ bank | - | suratha,samadhi-vaishya,devi,savarni-manu,medhas | DM:13;MkP:93
+A bank
+T What the two men asked for | दोनों ने क्या माँगा
+E The king and the merchant go down to a river, shape her out of wet earth, and worship her for three years. She comes. The king asks for his kingdom back, and one that will not end. He will be born again as the Manu Sāvarṇi, father of an age. The merchant asks only to be free of "I" and "mine". He gets it.
+H राजा और वैश्य नदी के तट पर जाते हैं, मिट्टी से देवी की मूर्ति बनाते हैं और तीन वर्ष तक पूजा करते हैं। वे दर्शन देती हैं। राजा अपना राज्य माँगते हैं, और ऐसा राज्य जो नष्ट न हो। वे अगले जन्म में सावर्णि मनु होंगे। वैश्य केवल इतना माँगता है कि "मैं" और "मेरा" से छूट जाए। उसे वही मिलता है।

@@ -2,7 +2,7 @@
 // online), falling back to the cache when offline, and caching every successful same-origin GET
 // so the whole cosmos — engine, data and artwork — becomes available with no connection.
 
-const CACHE = "ananta-cache-v38";
+const CACHE = "ananta-cache-v40";
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
@@ -10,7 +10,7 @@ self.addEventListener("install", (e) => {
     // the whole engine and every data file, so the map works offline from the first visit;
     // artwork is cached as it is viewed (each fetch below). Missing files are skipped, never fatal.
     caches.open(CACHE).then((c) => Promise.all([
-      "./", "./index.html", "./css/app.css", "./css/glass.css", "./js/chronicle.js", "./js/atlas.js", "./js/pilgrim.js", "./js/picfit.js", "./js/gallery.js", "./js/year.js", "./js/skyview.js", "./js/worlds.js", "./js/heavens.js", "./js/travel.js", "./js/kin.js", "./js/learn.js", "./js/epic.js", "./js/battle.js", "./js/skymap.js", "./js/skyair.js", "./js/skyids.js", "./js/ephem.js", "./js/palette.js", "./js/mansions.js", "./js/thumb.js", "./js/panchanga.js", "./js/focus.js", "../assets/hero-creation-960.webp", "./manifest.webmanifest",
+      "./", "./index.html", "./css/app.css", "./css/glass.css", "./js/chronicle.js", "./js/atlas.js", "./js/pilgrim.js", "./js/picfit.js", "./js/gallery.js", "./js/year.js", "./js/skyview.js", "./js/worlds.js", "./js/heavens.js", "./js/travel.js", "./js/kin.js", "./js/learn.js", "./js/epic.js", "./js/battle.js", "./js/braj.js", "./js/devi.js", "./js/skymap.js", "./js/skyair.js", "./js/skyids.js", "./js/ephem.js", "./js/palette.js", "./js/mansions.js", "./js/thumb.js", "./js/panchanga.js", "./js/focus.js", "../assets/hero-creation-960.webp", "./manifest.webmanifest",
       "./icon.svg", "./js/ambient.js", "./js/icons.js", "./js/app.js", "./js/ask.js",
       "./js/compare.js", "./js/cosmos.js", "./js/look.js", "./js/figures.js", "./js/cosmos3d.js", "./js/data.js",
       "./js/deeptime.js", "./js/intro.js", "./js/journey.js", "./js/lifeline.js",

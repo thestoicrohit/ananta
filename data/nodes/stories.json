@@ -330,8 +330,8 @@
       "tier": null,
       "description": "The buffalo-demon Mahiṣāsura, granted that no man or god may kill him, conquers heaven and drives out the Devas. Their combined energies (tejas) blaze forth and take form as the warrior Goddess Durgā, armed by every god; after a great battle she slays Mahiṣa — the central myth of the Śākta tradition.",
       "sources": [
-        "MkP:DM.2",
-        "MkP:DM.3"
+        "DM:2",
+        "DM:3"
       ],
       "tags": [
         "shakti",
@@ -346,7 +346,7 @@
           "tag": "puranic",
           "summary": "The Devī Māhātmya recounts how the gods' pooled radiance becomes Durgā, who receives each god's weapon, rides a lion, and after a titanic duel beheads Mahiṣāsura as he shifts between buffalo and man — establishing the Goddess as the supreme power.",
           "sources": [
-            "MkP:DM.2-DM.4"
+            "DM:2-4"
           ],
           "verify": true,
           "_verifyNote": "Devī Māhātmya chapters 2-4 (Madhyama Caritra). Confirm chapter numbering."

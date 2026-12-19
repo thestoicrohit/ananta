@@ -896,7 +896,7 @@ export class UI {
 
     const list = el("div", "credits-list"), scenes = this.epicFn?.pictures?.() || [];
     if (scenes.length) top.firstChild.textContent = `Image credits · ${credited.length + scenes.length}`;
-    for (const s of scenes) { // the paintings of the two epics, scene by scene
+    for (const s of scenes) { // the paintings of the great stories, scene by scene
       const row = el("div", "credit-row"), name = el("button", "credit-name", s.title), a = el("a", "credit-src", [s.img.artist, s.img.license].filter(Boolean).join(" · ") + " ↗");
       name.onclick = () => { this.closeCredits(); this.epicFn.open(s.epic, s.id); }; a.href = s.img.source; a.target = "_blank"; a.rel = "noopener noreferrer"; row.append(name, a); list.appendChild(row);
     }

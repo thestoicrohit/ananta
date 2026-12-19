@@ -115,9 +115,7 @@
       "aliases": [
         "The Aśvamedha of Rāma"
       ],
-      "epithets": [
-        "When Rāma's sons fought his army"
-      ],
+      "epithets": ["When Rāma's sons fought his army"],
       "tradition": [
         "vaishnava",
         "pan-hindu"
@@ -127,13 +125,24 @@
       "description": "How the twin sons raised in the forest seized the sacrificial horse of the father they had never met, and sang him his own story.",
       "tellings": [
         {
-          "label": "Uttara Kāṇḍa",
-          "summary": "The horse of Rāma's Aśvamedha wanders to Vālmīki's hermitage, where Lava and Kuśa tie it up and defeat in turn Lakṣmaṇa, Bharata, Śatrughna and Hanumān, and then Rāma's own forces. Only when Vālmīki reveals them as Sītā's sons — and they sing the Rāmāyaṇa he has taught them — does Rāma know his children, and long for the wife he had cast away.",
+          "label": "Padma Purāṇa, Pātāla Khaṇḍa",
+          "summary": "Rāma's sacrificial horse, guarded by Śatrughna, wanders to Vālmīki's hermitage. Lava reads the proud writing on its forehead and ties it up. He beats the general and Hanumān, but Śatrughna strikes him senseless; then Kuśa comes, and the army falls. The twins lead Hanumān and Sugrīva home by their tails to show their mother. Sītā laughs, then has them freed, and the horse sent back. From Vālmīki Rāma learns whose sons they are.",
           "tradition": [
             "vaishnava"
           ],
           "sources": [
-            "Ram:Uttara"
+            "PP:Patala.54-66"
+          ],
+          "tag": "puranic"
+        },
+        {
+          "label": "Vālmīki Rāmāyaṇa, Uttara Kāṇḍa",
+          "summary": "Here there is no battle. Vālmīki brings the two boys to the sacrifice and tells them to sing. Rāma hears the Rāmāyaṇa from them, learns that they are Sītā's sons, and sends for her.",
+          "tradition": [
+            "vaishnava"
+          ],
+          "sources": [
+            "Ram:Uttara.93-95"
           ],
           "tag": "puranic"
         }

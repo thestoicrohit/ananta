@@ -1,7 +1,8 @@
 // build-epics.mjs — turns tools/epics-src/*.txt into data/epics.json (English, places, people, sources) and data/epics-hi.json.
 // Format: "# id | name | Hindi | blurb | Hindi"  a book · "@ id | place | who,who | Source;Source"  a scene, then
-// "T title | Hindi" "E text" "H Hindi text" "N note | Hindi" "P picture-id" "D day | kaurava | pandava | commander".
+// "T title | Hindi" "E text" "H Hindi text" "N note | Hindi" "P picture-id" "S night|storm|moon|dawn|dust|fire|poison|stars|eclipse" (the light of the scene, for the life of Kṛṣṇa) "A act" (what the sky shows, for the Goddess: engine/js/devi.js) "D day | kaurava | pandava | commander".
 import { readFileSync, existsSync, writeFileSync, readdirSync } from "node:fs";
+import { ACTS } from "../engine/js/devi.js";
 const root = new URL("../", import.meta.url), read = (p) => JSON.parse(readFileSync(new URL(p, root), "utf8"));
 const nodes = new Map(); for (const f of readdirSync(new URL("data/nodes/", root))) for (const n of read("data/nodes/" + f).nodes || []) nodes.set(n.id, n);
 const art = read("data/media.json").art, places = read("data/geo.json").places, srcKeys = read("data/sources.json").sources;
@@ -12,11 +13,14 @@ const SPOTS = {
   "valmiki-ashrama": [26.61, 80.27, "Vālmīki's hermitage", "वाल्मीकि आश्रम"], varanavata: [29.11, 77.43, "Vāraṇāvata", "वारणावत"],
   kampilya: [27.61, 79.28, "Kāmpilya", "कांपिल्य"], viratanagara: [27.42, 76.18, "Virāṭa's city", "विराटनगर"],
   girivraja: [25.03, 85.42, "Girivraja", "गिरिव्रज"], prabhasa: [20.89, 70.4, "Prabhāsa", "प्रभास"],
+  "akrura-ghat": [27.54, 77.69, "Akrūra Ghāṭ", "अक्रूर घाट"], kundina: [20.98, 78.13, "Kuṇḍina in Vidarbha", "कुंडिनपुर, विदर्भ"],
+  pragjyotisha: [26.18, 91.75, "Prāgjyotiṣa", "प्राग्ज्योतिषपुर"], shonitapura: [26.63, 92.8, "Śoṇitapura", "शोणितपुर"],
   kamyaka: [29.75, 76.3, "The Kāmyaka forest", "काम्यक वन"], dvaitavana: [29.4, 77.0, "The Dvaita forest", "द्वैतवन"],
 };
 const ARRAYS = new Set(["vajra", "krauncha", "garuda", "halfmoon", "makara", "shyena", "mandala", "ocean", "shringataka", "sarvatobhadra", "shakata", "chakra", "chakrashakata", "brihaspati", "three", "-"]);
-const TITLES = { ramayana: ["The Rāmāyaṇa", "रामायण", "ramayana"], mahabharata: ["The Mahābhārata", "महाभारत", "mahabharata"] };
-const bad = [], out = { about: "The two epics told scene by scene, for engine/js/epic.js. Built by tools/build-epics.mjs from tools/epics-src; edit there. Mahābhārata sections follow the numbering of K. M. Ganguli's translation, Rāmāyaṇa cantos that of R. T. H. Griffith's for the first six books; other editions differ by a few.", spots: {}, epics: {} }, hi = { spots: {}, epics: {}, scenes: {} };
+const TITLES = { ramayana: ["The Rāmāyaṇa", "रामायण", "ramayana"], mahabharata: ["The Mahābhārata", "महाभारत", "mahabharata"], krishna: ["The Life of Kṛṣṇa", "कृष्ण का जीवन", "bhagavata-purana"], devi: ["The Glory of the Goddess", "देवी माहात्म्य", "devi-mahatmya"] };
+const MOODS = new Set("night storm moon dawn dust fire poison stars eclipse".split(" "));
+const bad = [], out = { about: "The two epics, and the life of Kṛṣṇa after the Bhāgavata Purāṇa, and the Devī Māhātmya, told scene by scene, for engine/js/epic.js. Built by tools/build-epics.mjs from tools/epics-src; edit there. Mahābhārata sections follow the numbering of K. M. Ganguli's translation, Rāmāyaṇa cantos that of R. T. H. Griffith's for the first six books and H. P. Shastri's for the last; the Bhāgavata's chapters that of G. V. Tagare's; the Devī Māhātmya's (chapters 81-93 of the Mārkaṇḍeya Purāṇa) that of F. E. Pargiter's; other editions differ by a few.", spots: {}, epics: {} }, hi = { spots: {}, epics: {}, scenes: {} };
 let words = 0; const ART = JSON.parse(readFileSync(new URL("tools/epics-src/art.json", root), "utf8")); // paintings of the scenes themselves, kept in assets/epic
 for (const [key, [title, titleHi, node]] of Object.entries(TITLES)) {
   const epic = { title, node, books: [] }; hi.epics[key] = titleHi; out.epics[key] = epic; const recent = [], ids = new Set(); let book, sc;
@@ -29,7 +33,8 @@ for (const [key, [title, titleHi, node]] of Object.entries(TITLES)) {
     else if (k === "E") { sc.text = raw; words += raw.split(" ").length; }
     else if (k === "H") sc.hi[1] = raw;
     else if (k === "N") { sc.note = f[0]; sc.hi[2] = f[1]; }
-    else if (k === "P") sc.pic = raw;
+    else if (k === "P") sc.pic = raw; else if (k === "S") { sc.mood = raw; if (!MOODS.has(raw)) bad.push(`${sc.id}: light ${raw}`); }
+    else if (k === "A") { sc.act = raw; if (!ACTS.includes(raw)) bad.push(`${sc.id}: act ${raw}`); }
     else if (k === "D") { sc.day = { n: +f[0], k: f[1], p: f[2], lead: f[3] }; if (f[4]) sc.day.night = true; for (const a of [f[1], f[2]]) if (!ARRAYS.has(a)) bad.push(`${sc.id}: array ${a}`); }
     else bad.push("? " + line);
   }

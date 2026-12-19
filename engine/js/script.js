@@ -58,7 +58,10 @@ let UI = null, named = null; const told = new Map();
 const json = (u) => fetch(u).then((r) => r.json());
 const loadUI = () => (UI ||= Promise.all([json("../data/ui-hi.json"), json("../data/short-hi.json")]).then(([d, s]) => (UI = { phrases: { ...s.epithets, ...d.notes, ...d.phrases }, loci: d.loci, patterns: d.patterns.map(([a, b]) => [new RegExp(`^${a}$`), b]) })).catch(() => { UI = null; }));
 const SANSKRIT = /[āīūṛṝḷśṣṭḍṇṅñṃṁḥḻĀĪŪṚŚṢṬḌṆ]/;
-const asName = (k) => (k.length < 40 && SANSKRIT.test(k) && /^[\p{L}\p{M}\s'-]+$/u.test(k) && k.split(/\s+/).length < 4 && !/\b(the|of|and|to|in|is|a)\b/i.test(k) ? toDevanagari(k).replace(/्(?=\s|$)/g, "") : null);
+// a short label with an English word in it must not be spelled out letter by letter: "Rāma crowned", "Your yātrā", "Daṇḍaka Forest"
+const ENGLISH = /^(?:\w*[fqwxz]\w*|your|my|lake|forest|mount|river|cosmos|slays?|king|queen|temple|story|born|sun|moon|day|night|age|end|hill|city|sea|sons?|fire|song|test|curse|sage|lord|great)$/i;
+const english = (k) => k.split(/\s+/).some((w) => /^[a-z]{3,}$/.test(w) || (/^[A-Za-z]+$/.test(w) && ENGLISH.test(w)));
+const asName = (k) => (k.length < 40 && !english(k) && SANSKRIT.test(k) && /^[\p{L}\p{M}\s'-]+$/u.test(k) && k.split(/\s+/).length < 4 && !/\b(the|of|and|to|in|is|a)\b/i.test(k) ? toDevanagari(k).replace(/्(?=\s|$)/g, "") : null);
 // "Vālmīki Rāmāyaṇa Bala.2": the book, and the part of an epic, are said in Hindi; the number stays
 function cited(k) {
   const m = /^(.+?)(?: ([A-Z][a-z]+(?:[.-][A-Z][a-z]+)*))?[. ]?([\d.,–-]*)$/.exec(k); if (!m || (!m[2] && !m[3])) return null;
@@ -88,11 +91,11 @@ const REVPH = Object.fromEntries(Object.entries(PH).map(([k, v]) => [v, k]));
 export const aloud = (t) => say(String(t).trim()) || t;
 export const inHindi = (text) => HI[text] || text;
 const SWAP = new WeakMap(); // a text node, or an element's attributes, as written in English
-const STAY = "canvas, script, style, .desc, .ll-sum, .telling-sum, .brand, textarea, [contenteditable], .node-deva, .verse-dev, .verse-iast, .pn-dev, [lang=sa], .lang-menu, .art-credit, .chron-credit, .node-name";
+const STAY = "canvas, script, style, .desc, .ll-sum, .telling-sum, .brand, .intro-title, textarea, [contenteditable], .node-deva, .verse-dev, .verse-iast, .pn-dev, [lang=sa], .lang-menu, .art-credit, .chron-credit, .node-name";
 
 // Hinglish is the Hindi page with every Hindi word spelled in Roman letters, on the page and on the canvas alike
 const SAID = new WeakMap(); // a text node, or an element's attributes, as they were before that
-const ATTRS = ["placeholder", "title", "aria-label", "data-tip"], KEEP = ".brand, script, style, textarea, [contenteditable], .node-deva, .verse-dev, .verse-iast, .pn-dev, [lang=sa], .lang-menu";
+const ATTRS = ["placeholder", "title", "aria-label", "data-tip"], KEEP = ".brand, .intro-title, script, style, textarea, [contenteditable], .node-deva, .verse-dev, .verse-iast, .pn-dev, [lang=sa], .lang-menu";
 let hing = false; const drawn = new Map();
 const onCanvas = (t) => { if (!hing || typeof t !== "string" || !needsHinglish(t)) return t; let r = drawn.get(t); if (r == null) { if (drawn.size > 6000) drawn.clear(); drawn.set(t, (r = toHinglish(t))); } return r; };
 for (const k of ["fillText", "strokeText", "measureText"]) { const was = CanvasRenderingContext2D.prototype[k]; CanvasRenderingContext2D.prototype[k] = function (t, ...a) { return was.call(this, this.keepScript ? t : onCanvas(t), ...a); }; }
@@ -119,7 +122,7 @@ export class Script {
     const again = () => { if (this.mode === "latin") return; this._apply(document.body, HI, PH); if (hing) romanise(document.body); };
     this.obs = new MutationObserver(() => { if (this.mode === "latin" || raf) return; raf = requestAnimationFrame(() => { raf = 0; again(); }); }); // one pass a frame, never put off
     this.obs.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ATTRS });
-    if (this.mode !== "latin") this.set(this.mode);
+    this.ready = this.mode === "latin" ? Promise.resolve() : this.set(this.mode).catch(() => {}); // a link opened at the start waits for the language
   }
   toggle() { const i = LANGS.findIndex((l) => l[0] === this.mode); this.set(LANGS[(i + 1) % LANGS.length][0]); } // the D key goes round
   async set(m) {
